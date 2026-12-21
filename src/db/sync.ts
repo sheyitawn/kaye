@@ -6,7 +6,9 @@ import { exportBackup, importBackup, resetAll, type Backup } from './backup'
 export const SYNC_ON = !!CLOUD_URL
 
 export function signedIn(): boolean {
-  return SYNC_ON && !!db.cloud.currentUser.value?.isLoggedIn
+  if (!SYNC_ON) return false
+  const id = db.cloud.currentUserId
+  return !!id && id !== 'unauthorized'
 }
 
 /** Anything worth keeping on this device; settings alone don't count. */
@@ -16,9 +18,9 @@ export async function hasLocalProgress(): Promise<boolean> {
 }
 
 /** Settings nobody changed: on first sync they'd overwrite the account's own. */
-function isDefault(s: Settings): boolean {
-  const { createdAt: _a, ...mine } = s
-  const { createdAt: _b, ...defaults } = { ...DEFAULT_SETTINGS }
+export function isDefault(s: Settings): boolean {
+  const { createdAt: _a, onboardedAt: _o, ...mine } = s
+  const { createdAt: _b, onboardedAt: _p, ...defaults } = { ...DEFAULT_SETTINGS }
   return JSON.stringify(Object.entries(mine).sort()) === JSON.stringify(Object.entries(defaults).sort())
 }
 

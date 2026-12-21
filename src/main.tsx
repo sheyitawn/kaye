@@ -3,6 +3,8 @@ import { createRoot } from 'react-dom/client'
 import { registerSW } from 'virtual:pwa-register'
 import { App } from './App'
 import { ensureSettings } from './db/actions'
+// Catches the browser's install prompt early, for the intro's Install button.
+import './ui/install'
 import '@fontsource-variable/nunito'
 import './styles.css'
 

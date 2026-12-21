@@ -5,6 +5,11 @@ import { db } from '../db/db'
 import { hasLocalProgress, signIn, signOut, SYNC_ON, syncNow, type FirstSync } from '../db/sync'
 import { Icon } from './Icon'
 
+/** Who's signed in to sync ('unauthorized' when nobody is); undefined with sync off. */
+export const useSyncUserId: () => string | undefined = SYNC_ON
+  ? () => useObservable(db.cloud.currentUser)?.userId
+  : () => undefined
+
 /** The Sync card at the top of Settings. */
 export function SyncCard() {
   return SYNC_ON ? <SyncCardOn /> : null

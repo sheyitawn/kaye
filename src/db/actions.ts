@@ -42,9 +42,11 @@ export async function ensureSettings() {
   await db.settings.put({ ...DEFAULT_SETTINGS, createdAt: Date.now() })
 }
 
+/** Changes only the given fields, so with sync on, two devices' changes merge instead of overwriting. */
 export async function updateSettings(patch: Partial<Settings>) {
-  const s = await getSettings()
-  await db.settings.put({ ...s, ...patch, id: 'main' })
+  const { id: _id, ...fields } = patch
+  if (await db.settings.update('main', fields)) return
+  await db.settings.put({ ...DEFAULT_SETTINGS, createdAt: Date.now(), ...fields, id: 'main' })
 }
 
 // ---------- time ----------

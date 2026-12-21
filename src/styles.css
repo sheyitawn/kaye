@@ -2585,3 +2585,195 @@ a.card.module-tile,
   margin: 0;
   font-size: 1.3rem;
 }
+
+/* ---------- first-run intro ---------- */
+.welcome {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+  padding-bottom: calc(env(safe-area-inset-bottom) + 20px);
+}
+.welcome-top {
+  display: grid;
+  grid-template-columns: 48px 1fr 48px;
+  align-items: center;
+  min-height: 48px;
+}
+.welcome-top .checkin-steps {
+  justify-content: center;
+}
+.welcome-top .link-btn {
+  justify-self: end;
+}
+.link-btn {
+  padding: 8px 4px;
+  border: 0;
+  background: none;
+  color: var(--ink-3);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+.link-btn:hover {
+  color: var(--ink);
+}
+.welcome-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 22px;
+  padding: 16px 0 24px;
+  animation: step-in 0.35s var(--ease-out);
+}
+.welcome-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.welcome-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+.welcome-head h1,
+.welcome-hello h1,
+.welcome-ready h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  line-height: 1.15;
+}
+.welcome-head p,
+.welcome-hello p,
+.welcome-ready p {
+  margin: 0;
+  max-width: 32ch;
+  color: var(--ink-3);
+  font-weight: 600;
+}
+.welcome-icon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 6px;
+  border-radius: 26px;
+  color: var(--k);
+  background: color-mix(in srgb, var(--k) 14%, transparent);
+  animation: pop-in 0.45s var(--ease-out) both;
+}
+.welcome-icon.big {
+  width: 112px;
+  height: 112px;
+  border-radius: 36px;
+}
+.welcome-hello,
+.welcome-ready {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+.welcome-hello h1 {
+  margin-top: 12px;
+  font-size: 2.2rem;
+}
+.welcome-logo {
+  border-radius: 28px;
+  box-shadow: 0 6px 0 var(--primary-edge, #a42e0e);
+  animation: pop-in 0.5s var(--ease-out) both;
+}
+.welcome-ready .welcome-icon {
+  animation: pop-in 0.5s var(--ease-out) both, bob 2.4s ease-in-out 0.6s infinite;
+}
+.welcome-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.welcome-list li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  animation: rise 0.4s var(--ease-out) both;
+}
+.welcome-list li:nth-child(2) {
+  animation-delay: 0.07s;
+}
+.welcome-list li:nth-child(3) {
+  animation-delay: 0.14s;
+}
+.welcome-list li:nth-child(4) {
+  animation-delay: 0.21s;
+}
+.welcome-list .kind-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+}
+.welcome-list div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.welcome-list span:not(.kind-badge) {
+  color: var(--ink-3);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+.field-label {
+  margin-bottom: 6px;
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: var(--ink-2);
+}
+.day-picker {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+.day-picker button {
+  aspect-ratio: 1;
+  max-height: 48px;
+  border-radius: 14px;
+  border: 2px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-2);
+  font: inherit;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 3px 0 var(--line);
+}
+.day-picker button:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+.day-picker button[aria-pressed='true'] {
+  border-color: var(--blue);
+  background: var(--soft-blue);
+  color: var(--blue-text);
+  box-shadow: 0 3px 0 var(--blue-edge);
+}
+.install-steps {
+  margin: 0;
+  padding: 16px 18px 16px 38px;
+  border-radius: 18px;
+  background: var(--surface-2);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-weight: 600;
+}
+.install-steps svg {
+  vertical-align: -2px;
+  color: var(--blue);
+}

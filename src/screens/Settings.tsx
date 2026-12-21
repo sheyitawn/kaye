@@ -7,6 +7,7 @@ import { backupFileName, exportBackup, importBackup, parseBackup, resetAll } fro
 import { NEW_CARDS_MAX, NEW_CARDS_MIN } from '../engine/difficulty'
 import { PageHeader } from '../ui/common'
 import { Icon } from '../ui/Icon'
+import { href } from '../router'
 import { SyncCard } from '../ui/Sync'
 import { SYNC_ON } from '../db/sync'
 
@@ -174,6 +175,9 @@ export function SettingsScreen() {
           Reset everything
         </button>
       </div>
+      <a className="btn ghost block" href={href('welcome', 'again')} style={{ marginTop: 16 }}>
+        Show the intro again
+      </a>
       <p className="tiny muted center" style={{ marginTop: 24 }}>
         Kàyé · Phase 1 · content plan starts {content.catalog.planStart}
       </p>

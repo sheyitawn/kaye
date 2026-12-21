@@ -27,6 +27,8 @@ export interface Settings {
   theme: ThemeChoice
   bookStatus: Record<string, BookStatus>
   createdAt: number
+  /** When you finished or skipped the first-run intro. */
+  onboardedAt?: number
 }
 
 export interface CardRow {

@@ -4,9 +4,9 @@ import { content } from './content'
 import { activeDays, dayStatus, getSettings } from './db/actions'
 import { streakInfo, type StreakInfo } from './engine/streak'
 import { celebrate, Celebrations } from './ui/celebrate'
-import { href, useRoute, type Route } from './router'
+import { go, href, useRoute, type Route } from './router'
 import { Icon } from './ui/Icon'
-import { SyncPrompt } from './ui/Sync'
+import { SyncPrompt, useSyncUserId } from './ui/Sync'
 import { Empty } from './ui/common'
 import { formatClock, useBlockTimer } from './ui/timer'
 import { TodayScreen, TomorrowNewScreen } from './screens/Today'
@@ -21,11 +21,13 @@ import { NotebookScreen } from './screens/Notebook'
 import { ProgressScreen } from './screens/Progress'
 import { LibraryScreen } from './screens/Library'
 import { SettingsScreen } from './screens/Settings'
+import { WelcomeScreen } from './screens/Welcome'
+import { needsOnboarding } from './db/onboarding'
 import { ModuleMapScreen, TeachBackScreen } from './screens/Capstone'
 
 /** Screens that take over the page: no tab bar while you work. */
 function isFocus(r: Route): boolean {
-  return ['lesson', 'quick', 'exam', 'recall'].includes(r.name) || (r.name === 'review' && r.params.length > 0 && r.params[0] !== '')
+  return ['lesson', 'quick', 'exam', 'recall', 'welcome'].includes(r.name) || (r.name === 'review' && r.params.length > 0 && r.params[0] !== '')
 }
 
 function screen(r: Route): ReactNode {
@@ -79,6 +81,8 @@ function screen(r: Route): ReactNode {
       return <LibraryScreen />
     case 'settings':
       return <SettingsScreen />
+    case 'welcome':
+      return <WelcomeScreen replay={a === 'again'} />
     default:
       return <Empty>Page not found.</Empty>
   }
@@ -101,6 +105,13 @@ export function App() {
   }, [])
   const [menu, setMenu] = useState(false)
   const focus = isFocus(route)
+  // First run on this device: the intro comes before anything else.
+  const syncUser = useSyncUserId()
+  const firstRun = useLiveQuery(needsOnboarding, [syncUser])
+  const holding = firstRun === undefined || (firstRun && route.name !== 'welcome')
+  useEffect(() => {
+    if (firstRun && route.name !== 'welcome') go('welcome')
+  }, [firstRun, route.name])
 
   useEffect(() => {
     const t = settings?.theme ?? 'system'
@@ -112,6 +123,8 @@ export function App() {
   }, [settings?.theme])
 
   useEffect(() => setMenu(false), [route])
+
+  if (holding) return null
 
   return (
     <div className="app">
