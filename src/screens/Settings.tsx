@@ -1,0 +1,193 @@
+import { useRef, useState } from 'react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { catalogEntries, content, isLive } from '../content'
+import { getSettings, updateSettings } from '../db/actions'
+import type { Settings } from '../db/db'
+import { backupFileName, exportBackup, importBackup, parseBackup, resetAll } from '../db/backup'
+import { NEW_CARDS_MAX, NEW_CARDS_MIN } from '../engine/difficulty'
+import { PageHeader } from '../ui/common'
+import { Icon } from '../ui/Icon'
+
+const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
+
+export function SettingsScreen() {
+  const s = useLiveQuery(getSettings, [])
+  const [msg, setMsg] = useState<{ tone: 'good' | 'bad'; text: string } | null>(null)
+  const fileRef = useRef<HTMLInputElement>(null)
+  if (!s) return null
+  const set = (patch: Partial<Settings>) => void updateSettings(patch)
+  const live = catalogEntries().filter((e) => isLive(e.id))
+
+  return (
+    <div>
+      <PageHeader title="Settings" back="today" />
+
+      <div className="section-title">Memory</div>
+      <div className="card stack">
+        <label className="field">
+          Target retention: {Math.round(s.desiredRetention * 100)}%
+          <input
+            type="range"
+            min={0.8}
+            max={0.95}
+            step={0.01}
+            value={s.desiredRetention}
+            onChange={(e) => set({ desiredRetention: Number(e.target.value) })}
+            aria-valuetext={`${Math.round(s.desiredRetention * 100)} percent`}
+          />
+        </label>
+        <p className="small muted" style={{ margin: 0 }}>
+          The share of cards you should still recall when they come due. 90% is the default; higher means more reviews.
+        </p>
+        <label className="field">
+          New cards a day: {s.newPerDay}
+          <input type="range" min={NEW_CARDS_MIN} max={NEW_CARDS_MAX} step={1} value={s.newPerDay} onChange={(e) => set({ newPerDay: Number(e.target.value) })} />
+        </label>
+        <p className="small muted" style={{ margin: 0 }}>
+          Kàyé raises or lowers this each day from your rolling accuracy (target 80–90%).
+        </p>
+      </div>
+
+      <div className="section-title">Days and Blocks</div>
+      <div className="card stack">
+        <div className="row" style={{ gap: 8 }}>
+          <label className="field grow">
+            Block (min)
+            <input type="number" min={20} max={90} value={s.blockMinutes} onChange={(e) => set({ blockMinutes: Math.max(20, Math.min(90, Number(e.target.value) || 50)) })} />
+          </label>
+          <label className="field grow">
+            Break (min)
+            <input type="number" min={5} max={30} value={s.breakMinutes} onChange={(e) => set({ breakMinutes: Math.max(5, Math.min(30, Number(e.target.value) || 10)) })} />
+          </label>
+        </div>
+        <div>
+          <div className="small" style={{ fontWeight: 600, color: 'var(--ink-2)', marginBottom: 4 }}>
+            Mode
+          </div>
+          <div className="segmented" role="group" aria-label="Mode">
+            <button aria-pressed={s.mode === 'sprint'} onClick={() => set({ mode: 'sprint' })}>
+              Sprint (full days)
+            </button>
+            <button aria-pressed={s.mode === 'work'} onClick={() => set({ mode: 'work' })}>
+              Work (2-hour days)
+            </button>
+          </div>
+        </div>
+        <label className="field">
+          Sprint ends (back to work)
+          <input type="date" value={s.sprintEnd} onChange={(e) => e.target.value && set({ sprintEnd: e.target.value })} />
+        </label>
+        <label className="field">
+          Weekly exam day
+          <select value={s.examDay} onChange={(e) => set({ examDay: Number(e.target.value) })}>
+            {DAYS.map((d, i) => (
+              <option key={d} value={i}>
+                {d}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+
+      <div className="section-title">Modules</div>
+      <div className="card stack">
+        <ModulePicker label="Deep module (about 70–75% of Blocks)" value={s.deepModule} onChange={(v) => set({ deepModule: v })} />
+        <ModulePicker label="Broad module (the rest)" value={s.broadModule} onChange={(v) => set({ broadModule: v })} />
+        {live.length < 2 && <p className="small muted" style={{ margin: 0 }}>Only {content.modules.get(live[0]?.id ?? '')?.title ?? 'one module'} is live, so it fills both for now.</p>}
+      </div>
+
+      <div className="section-title">Appearance</div>
+      <div className="card">
+        <div className="segmented" role="group" aria-label="Theme">
+          {(['system', 'light', 'dark'] as const).map((t) => (
+            <button key={t} aria-pressed={s.theme === t} onClick={() => set({ theme: t })}>
+              {t[0].toUpperCase() + t.slice(1)}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="section-title">Your data</div>
+      <div className="card stack">
+        <p className="small muted" style={{ margin: 0 }}>
+          Everything stays on this device. Export a backup now and then, and before switching phones.
+        </p>
+        <div className="row wrap">
+          <button
+            className="btn"
+            onClick={async () => {
+              const data = await exportBackup()
+              const blob = new Blob([JSON.stringify(data)], { type: 'application/json' })
+              const url = URL.createObjectURL(blob)
+              const a = document.createElement('a')
+              a.href = url
+              a.download = backupFileName()
+              a.click()
+              URL.revokeObjectURL(url)
+              setMsg({ tone: 'good', text: 'Backup downloaded.' })
+            }}
+          >
+            <Icon name="download" size={18} /> Export backup
+          </button>
+          <button className="btn" onClick={() => fileRef.current?.click()}>
+            <Icon name="upload" size={18} /> Import backup
+          </button>
+          <input
+            ref={fileRef}
+            type="file"
+            accept="application/json,.json"
+            hidden
+            onChange={async (e) => {
+              const f = e.target.files?.[0]
+              e.target.value = ''
+              if (!f) return
+              try {
+                const b = parseBackup(await f.text())
+                if (!window.confirm(`Replace everything on this device with the backup from ${new Date(b.exportedAt).toLocaleString()}?`)) return
+                const counts = await importBackup(b)
+                setMsg({ tone: 'good', text: `Imported: ${counts.cardState ?? 0} cards, ${counts.reviewLog ?? 0} reviews, ${counts.lessonProgress ?? 0} lessons.` })
+              } catch (err) {
+                setMsg({ tone: 'bad', text: (err as Error).message })
+              }
+            }}
+          />
+        </div>
+        {msg && (
+          <div className={`notice ${msg.tone} small`} role="status">
+            {msg.text}
+          </div>
+        )}
+        <button
+          className="btn danger"
+          onClick={async () => {
+            if (!window.confirm('Delete all progress, cards and notes on this device? This cannot be undone.')) return
+            if (!window.confirm('Really delete everything? Export a backup first if you might want it.')) return
+            await resetAll()
+            setMsg({ tone: 'good', text: 'Everything was reset.' })
+          }}
+        >
+          Reset everything
+        </button>
+      </div>
+      <p className="tiny muted center" style={{ marginTop: 24 }}>
+        Kàyé · Phase 1 · content plan starts {content.catalog.planStart}
+      </p>
+    </div>
+  )
+}
+
+function ModulePicker({ label, value, onChange }: { label: string; value: string; onChange: (v: string) => void }) {
+  return (
+    <label className="field">
+      {label}
+      <select value={value} onChange={(e) => onChange(e.target.value)}>
+        {catalogEntries().map((e) => (
+          <option key={e.id} value={e.id} disabled={!isLive(e.id)}>
+            {e.order}. {e.title}
+            {isLive(e.id) ? '' : ' (coming soon)'}
+          </option>
+        ))}
+      </select>
+    </label>
+  )
+}

@@ -1,0 +1,1453 @@
+{
+  "id": "m0",
+  "title": "Learning How to Learn",
+  "kind": "foundation",
+  "status": "live",
+  "summary": "The retention system every other module runs on.",
+  "hours": { "core": 20, "full": 20 },
+  "books": [
+    { "id": "make-it-stick", "title": "Make It Stick", "authors": "Brown, Roediger & McDaniel", "year": 2014, "role": "spine", "read": "F", "hours": 7, "notes": "Chapter 8 is the how-to manual." },
+    { "id": "dunlosky-2013", "title": "Improving Students' Learning With Effective Learning Techniques (Psychological Science in the Public Interest 14(1))", "authors": "Dunlosky, Rawson, Marsh, Nathan & Willingham", "year": 2013, "role": "support", "read": "S", "hours": 2 },
+    { "id": "ultralearning", "title": "Ultralearning", "authors": "Scott Young", "year": 2019, "role": "support", "read": "S", "hours": 3 },
+    { "id": "fluent-forever", "title": "Fluent Forever", "authors": "Gabriel Wyner", "year": 2014, "role": "support", "read": "S", "hours": 1, "notes": "Flashcard design and spaced repetition chapters only." },
+    { "id": "nielsen-2018", "title": "Augmenting Long-term Memory", "authors": "Michael Nielsen", "year": 2018, "role": "support", "read": "F", "hours": 1 },
+    { "id": "mind-for-numbers", "title": "A Mind for Numbers", "authors": "Barbara Oakley", "year": 2014, "role": "reference", "read": "K", "notes": "Optional; mostly repeats Make It Stick." },
+    { "id": "how-we-learn", "title": "How We Learn", "authors": "Benedict Carey", "year": 2014, "role": "reference", "read": "K", "notes": "Optional; mostly repeats Make It Stick." }
+  ],
+  "units": [
+    {
+      "id": "m0-u1",
+      "title": "Why rereading fails",
+      "lessons": [
+        {
+          "id": "m0-u1-l1",
+          "title": "The fluency illusion",
+          "minutes": 8,
+          "summary": "Rereading feels like learning; testing beats it a week later.",
+          "notebookTask": { "page": "A-1", "prompt": "Write why familiarity isn't mastery." },
+          "steps": [
+            {
+              "id": "m0-u1-l1-s1",
+              "type": "pretest",
+              "prompt": "Two groups study the same short passage. One keeps rereading it; the other spends the extra time recalling it from memory. Who remembers more a week later?",
+              "options": ["The rereaders", "The self-testers", "About the same"],
+              "answer": 1,
+              "explanation": "Self-testing wins by a wide margin. This lesson shows why, and why it doesn't feel that way while you study.",
+              "source": "Roediger & Karpicke 2006"
+            },
+            {
+              "id": "m0-u1-l1-s2",
+              "type": "concept",
+              "title": "Rereading feels like learning",
+              "body": "Each time you reread, the words get easier to process. That ease is called **fluency**, and the brain treats it as a sign that you know the material.\n\nBut seeing something and recognising it is not the same as producing it from memory. An exam, a design review or a sensor failing at sea all ask you to produce it.",
+              "example": "Rereading your notes on PID tuning feels smooth. Closing the notebook and writing the tuning steps from memory shows what is actually there.",
+              "source": "Make It Stick, ch. 1"
+            },
+            {
+              "id": "m0-u1-l1-s3",
+              "type": "predict",
+              "prompt": "Roediger & Karpicke (2006) tested students soon after study and again a week later. Predict: who is ahead 5 minutes after studying?",
+              "options": ["The restudy group", "The self-test group", "They are tied"],
+              "answer": 0,
+              "diagram": {
+                "widget": "bars",
+                "params": {
+                  "unit": "% of idea units recalled",
+                  "max": 100,
+                  "timeline": [
+                    { "label": "5 minutes", "items": [["Restudy", 81], ["Self-test", 75]], "note": "Experiment 1: one extra study period vs one test." },
+                    { "label": "1 week", "items": [["Restudy", 40], ["Self-test", 61]], "note": "Experiment 2: four study periods vs one study period and three tests." }
+                  ]
+                }
+              },
+              "check": "Now move the slider from 5 minutes to 1 week and watch the bars swap.",
+              "explanation": "At 5 minutes restudy is slightly ahead (81% vs 75%): the text is still fresh. A week later the order flips: repeated testing 61%, repeated study 40%. How well you do straight after studying is a poor guide to what you'll keep.",
+              "source": "Roediger & Karpicke 2006, Psychological Science 17(3)"
+            },
+            {
+              "id": "m0-u1-l1-s4",
+              "type": "concept",
+              "title": "Why testing wins",
+              "body": "Recalling something is not just a check: it changes the memory. Each successful retrieval makes the route back to it easier to find next time, and every failed one shows you a gap.\n\nRereading only shows you the material again. In the 2006 study the rereaders also **predicted** they would remember more. Their confidence went up while their memory went down.",
+              "diagram": { "widget": "bars", "params": { "items": [["Study ×4", 40], ["Study + 3 tests", 61]], "unit": "% recalled after 1 week", "max": 100 } },
+              "source": "Roediger & Karpicke 2006, experiment 2"
+            },
+            {
+              "id": "m0-u1-l1-s5",
+              "type": "mcq",
+              "prompt": "In that study, how did the rereaders' confidence compare with their results a week later?",
+              "options": [
+                "Less confident, and they remembered less",
+                "More confident, and they remembered more",
+                "More confident, yet they remembered less",
+                "Accurately calibrated"
+              ],
+              "answer": 2,
+              "explanation": "The repeated-study group predicted higher recall than the repeated-test group but recalled less. Fluency inflated their confidence. 'More confident and remembered more' is tempting because confidence usually tracks knowledge; here it didn't.",
+              "source": "Roediger & Karpicke 2006"
+            },
+            {
+              "id": "m0-u1-l1-s6",
+              "type": "cloze",
+              "text": "Rereading builds ___: the feeling that material is easy to process, which we mistake for ___.",
+              "blanks": [["fluency", "familiarity"], ["mastery", "learning", "knowledge", "understanding"]],
+              "explanation": "Fluency is real, but it measures how easy the text is to read right now, not whether you can produce it later.",
+              "source": "Make It Stick, ch. 1"
+            },
+            {
+              "id": "m0-u1-l1-s7",
+              "type": "typed",
+              "prompt": "Name the technique that beat rereading at one week.",
+              "accept": ["retrieval practice", "self-testing", "self testing", "testing", "practice testing", "retrieval", "recall", "testing yourself", "test yourself", "quizzing"],
+              "keywords": ["test|retriev|recall|quiz"],
+              "explanation": "Retrieval practice: producing the answer from memory, in a test, a quiz, a flashcard or a blank-page recall.",
+              "source": "Roediger & Karpicke 2006"
+            },
+            {
+              "id": "m0-u1-l1-s8",
+              "type": "recall",
+              "prompt": "Close the app. In Notebook A, write why rereading feels effective but isn't. Then come back and tick what you covered.",
+              "page": "A-1",
+              "keyPoints": [
+                "Rereading creates fluency: the text feels easy and familiar",
+                "Familiarity (recognising) is mistaken for mastery (producing it)",
+                "Restudy only looked better at 5 minutes (81% vs 75%)",
+                "After a week, testing won: 61% vs 40%",
+                "Rereaders were more confident even though they remembered less"
+              ]
+            }
+          ],
+          "cards": [
+            { "id": "m0-c-fluency", "kind": "why", "front": "Why do rereaders feel more confident yet remember less?", "back": "Rereading makes the text fluent (easy to process), and fluency feels like knowing. Recognising isn't recalling, so confidence rises while retention doesn't.", "source": "Make It Stick, ch. 1; Roediger & Karpicke 2006" },
+            { "id": "m0-c-testing-effect", "kind": "what", "front": "Roediger & Karpicke (2006): who was ahead at 5 minutes, and who at 1 week?", "back": "Restudy was slightly ahead at 5 minutes (81% vs 75%). After a week, repeated testing won clearly (61% vs 40%).", "source": "Roediger & Karpicke 2006" },
+            { "id": "m0-c-retrieval-changes", "kind": "why", "front": "Why does recalling something strengthen it more than rereading it?", "back": "Retrieval exercises the route back to the memory and makes it easier to find next time; it also exposes gaps. Rereading only re-exposes the material.", "source": "Make It Stick, ch. 2" }
+          ]
+        },
+        {
+          "id": "m0-u1-l2",
+          "title": "What actually works",
+          "minutes": 7,
+          "summary": "Dunlosky's ratings: high, moderate and low utility techniques.",
+          "steps": [
+            {
+              "id": "m0-u1-l2-s1",
+              "type": "pretest",
+              "prompt": "Which of these did Dunlosky et al. (2013) rate as low utility?",
+              "options": ["Distributed practice", "Practice testing", "Highlighting"],
+              "answer": 2,
+              "source": "Dunlosky et al. 2013"
+            },
+            {
+              "id": "m0-u1-l2-s2",
+              "type": "concept",
+              "title": "Ten techniques, three ratings",
+              "body": "Dunlosky and colleagues (2013) reviewed the evidence for ten common study techniques and rated how well each works across different learners, materials and tests.\n\n**High utility:** practice testing, distributed practice.\n**Moderate:** elaborative interrogation, self-explanation, interleaved practice.\n**Low:** summarisation, highlighting, the keyword mnemonic, imagery for text, rereading.\n\nThe two techniques students use most, rereading and highlighting, are both rated low.",
+              "source": "Dunlosky et al. 2013, PSPI 14(1)"
+            },
+            {
+              "id": "m0-u1-l2-s3",
+              "type": "sort",
+              "prompt": "Sort each technique into its Dunlosky rating.",
+              "categories": ["High utility", "Moderate utility", "Low utility"],
+              "items": [
+                { "text": "Practice testing", "category": 0 },
+                { "text": "Distributed practice", "category": 0 },
+                { "text": "Elaborative interrogation", "category": 1 },
+                { "text": "Self-explanation", "category": 1 },
+                { "text": "Interleaved practice", "category": 1 },
+                { "text": "Summarisation", "category": 2 },
+                { "text": "Highlighting", "category": 2 },
+                { "text": "Rereading", "category": 2 }
+              ],
+              "explanation": "Only testing and spacing earned 'high'. Interleaving is moderate: the evidence was promising but narrower. Summarising is low as usually done (with the book open).",
+              "source": "Dunlosky et al. 2013"
+            },
+            {
+              "id": "m0-u1-l2-s4",
+              "type": "mcq",
+              "prompt": "Why is highlighting rated low even though it feels productive?",
+              "options": [
+                "It takes too long",
+                "It involves no retrieval and little thinking about meaning; it only selects text",
+                "It works only for maths",
+                "It damages the book"
+              ],
+              "answer": 1,
+              "explanation": "Highlighting is selection, not retrieval. You never have to produce anything from memory, and it can pull attention to isolated facts. 'Takes too long' is wrong: it's quick, which is part of why it's popular.",
+              "source": "Dunlosky et al. 2013"
+            },
+            {
+              "id": "m0-u1-l2-s5",
+              "type": "multi",
+              "prompt": "Which two techniques is every Kàyé session built around?",
+              "options": ["Practice testing", "Rereading", "Distributed practice", "Highlighting", "Summarisation"],
+              "answers": [0, 2],
+              "explanation": "Retrieval (practice testing) and spacing (distributed practice): the only two rated high utility. Everything else in Kàyé supports them.",
+              "source": "Dunlosky et al. 2013"
+            },
+            {
+              "id": "m0-u1-l2-s6",
+              "type": "concept",
+              "title": "Low utility isn't useless",
+              "body": "The ratings describe how broadly the evidence supports each technique as people usually use it. Change how you use one and it can move up.\n\nA summary written with the book open is copying. A summary written **from memory**, then checked, is retrieval practice. That's why Kàyé asks for summaries only after you have tried to recall, and why your Cornell notes get cue questions instead of highlights.",
+              "source": "Dunlosky et al. 2013; Make It Stick, ch. 8"
+            },
+            {
+              "id": "m0-u1-l2-s7",
+              "type": "typed",
+              "prompt": "How do you turn summarising into a high-utility technique? Answer in a few words.",
+              "accept": ["write it from memory", "summarise from memory", "from memory", "close the book first", "closed book"],
+              "keywords": ["memory|close|closed|without looking|without notes|blank page"],
+              "explanation": "Write the summary from memory with the book closed, then check it against the source. That makes it retrieval.",
+              "modelAnswer": "Close the book and write the summary from memory, then check it."
+            },
+            {
+              "id": "m0-u1-l2-s8",
+              "type": "recall",
+              "prompt": "Without looking, list the two high-utility and the three moderate-utility techniques.",
+              "keyPoints": ["Practice testing", "Distributed practice", "Elaborative interrogation", "Self-explanation", "Interleaved practice"]
+            }
+          ],
+          "cards": [
+            { "id": "m0-c-dunlosky-high", "kind": "what", "front": "Which two study techniques did Dunlosky et al. (2013) rate high utility?", "back": "Practice testing and distributed (spaced) practice.", "source": "Dunlosky et al. 2013" },
+            { "id": "m0-c-dunlosky-low", "kind": "why", "front": "Why are rereading and highlighting rated low utility?", "back": "They feel productive but involve no retrieval and little deep processing, and their benefits were weak or inconsistent across learners and materials.", "source": "Dunlosky et al. 2013" },
+            { "id": "m0-c-summary-memory", "kind": "how", "front": "How do you turn a low-utility habit like summarising into retrieval practice?", "back": "Write the summary from memory with the book closed, then check it against the source.", "source": "Make It Stick, ch. 8" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m0-u2",
+      "title": "Retrieval practice",
+      "lessons": [
+        {
+          "id": "m0-u2-l1",
+          "title": "Testing is learning",
+          "minutes": 9,
+          "summary": "Brain dumps, cue questions and pre-testing before reading.",
+          "notebookTask": { "page": "A-2", "prompt": "Your first blank-page brain dump." },
+          "steps": [
+            {
+              "id": "m0-u2-l1-s1",
+              "type": "pretest",
+              "prompt": "You're about to read a chapter on Kalman filters. Which of these helps you learn most from it?",
+              "options": ["Highlight while you read", "Skim the summary first", "Try to answer questions about it first, even if you get them wrong"],
+              "answer": 2,
+              "explanation": "Attempting answers first, even wrong ones, primes you to notice and keep the right answers when you meet them.",
+              "source": "Make It Stick, ch. 4"
+            },
+            {
+              "id": "m0-u2-l1-s2",
+              "type": "concept",
+              "title": "Three ways to retrieve",
+              "body": "**Brain dump.** A blank page, the book closed: write everything you remember about a topic, push past the first stall, then check and mark the gaps.\n\n**Cue questions.** In Cornell notes the left column holds questions. Cover the notes and answer them.\n\n**Pre-testing.** Try questions before you are taught. Generating an answer, even a wrong one, makes you search your memory and primes you for the real answer. This is the **generation effect**.",
+              "example": "Before the next sea trial, brain-dump the boat's failsafe sequence from memory, then check it against the code.",
+              "source": "Make It Stick, ch. 2 and 4"
+            },
+            {
+              "id": "m0-u2-l1-s3",
+              "type": "concept",
+              "title": "The Learn session loop",
+              "body": "Every Learn session in Kàyé follows the same loop. Retrieval comes before and after the new material.",
+              "diagram": { "widget": "flow", "params": { "steps": ["Pre-test", "Study", "Blank-page recall", "Check key points", "Make cards"], "loop": true } }
+            },
+            {
+              "id": "m0-u2-l1-s4",
+              "type": "order",
+              "prompt": "Put a Learn session in order.",
+              "items": [
+                "Pre-test: try questions you can't answer yet",
+                "Study the lesson or reading chunk",
+                "Blank-page recall with the book closed",
+                "Check your recall against the key points",
+                "Make 3–6 new cards"
+              ],
+              "explanation": "Pre-test first to prime, recall before checking so the recall is honest, and cards last so they target what you actually missed."
+            },
+            {
+              "id": "m0-u2-l1-s5",
+              "type": "cloze",
+              "text": "Trying to produce an answer before you've been taught it is called the ___ effect, and it helps even when your attempt is ___.",
+              "blanks": [["generation"], ["wrong", "incorrect", "a mistake", "mistaken"]],
+              "explanation": "The generation effect: the effort of searching memory makes the correct answer stick better when it arrives, even after a wrong guess.",
+              "source": "Make It Stick, ch. 4"
+            },
+            {
+              "id": "m0-u2-l1-s6",
+              "type": "mcq",
+              "prompt": "Halfway through a brain dump you get stuck. What should you do?",
+              "options": [
+                "Open your notes straight away",
+                "Push for another minute, then check and mark the gaps",
+                "Stop and reread the chapter",
+                "Skip the brain dump today"
+              ],
+              "answer": 1,
+              "explanation": "The effort of searching is what strengthens memory, and the gaps you mark tell you what to study. Opening the notes immediately turns retrieval back into rereading.",
+              "source": "Make It Stick, ch. 2"
+            },
+            {
+              "id": "m0-u2-l1-s7",
+              "type": "recall",
+              "prompt": "Your first brain dump. On page A-2, write everything you remember from Unit 1 with the app closed. Then tick what you got.",
+              "page": "A-2",
+              "keyPoints": [
+                "Fluency makes rereading feel like learning",
+                "Recognising is not the same as recalling",
+                "Testing beat restudy at one week (61% vs 40%)",
+                "High utility: practice testing and distributed practice",
+                "Moderate: elaborative interrogation, self-explanation, interleaving",
+                "Low: rereading, highlighting, summarising (as usually done)"
+              ]
+            }
+          ],
+          "cards": [
+            { "id": "m0-c-pretest", "kind": "why", "front": "Why attempt questions before you've been taught the answers?", "back": "Generating an answer, even a wrong one, makes you search memory and primes you to notice and keep the right answer when it comes (the generation effect).", "source": "Make It Stick, ch. 4" },
+            { "id": "m0-c-brain-dump", "kind": "how", "front": "How do you do a brain dump?", "back": "Blank page, book closed: write everything you remember about the topic for a few minutes, push past the first stall, then check and mark the gaps.", "source": "Make It Stick, ch. 2" },
+            { "id": "m0-c-cue-questions", "kind": "why", "front": "Why write questions in the Cornell cue column instead of headings?", "back": "Questions let you test yourself: cover the notes, answer the cue, then check. Headings only prompt recognition.", "source": "Make It Stick, ch. 8" }
+          ]
+        },
+        {
+          "id": "m0-u2-l2",
+          "title": "Knowing what you know",
+          "minutes": 7,
+          "summary": "Confidence ratings and illusions of knowing.",
+          "steps": [
+            {
+              "id": "m0-u2-l2-s1",
+              "type": "pretest",
+              "prompt": "Which is the best sign that you really know something?",
+              "options": ["It looks familiar when you see it", "You can explain it with the book closed", "You highlighted it"],
+              "answer": 1,
+              "source": "Make It Stick, ch. 5"
+            },
+            {
+              "id": "m0-u2-l2-s2",
+              "type": "concept",
+              "title": "Illusions of knowing",
+              "body": "We judge our own learning by how it feels, and feelings mislead. Fluency, familiarity and hindsight (\"I knew that\") all make us overconfident.\n\n**Calibration** means your confidence matches your accuracy. From now on Kàyé asks you to rate your confidence from 1 to 5 before it shows the answer. A confident answer (4 or 5) that turns out wrong is an **illusion of knowing**: Kàyé flags it and brings it back within 48 hours.",
+              "source": "Make It Stick, ch. 5"
+            },
+            {
+              "id": "m0-u2-l2-s3",
+              "type": "mcq",
+              "prompt": "You rate your confidence 5 and get the answer wrong. What does Kàyé do?",
+              "options": [
+                "Nothing; mistakes are just data",
+                "Lowers your streak",
+                "Flags it as an illusion of knowing and brings it back within 48 hours",
+                "Removes the question"
+              ],
+              "answer": 2,
+              "explanation": "Confident errors are the ones you'd never review on your own, so Kàyé schedules an extra review within 48 hours. Mistakes are data, but this kind of data needs a fast follow-up."
+            },
+            {
+              "id": "m0-u2-l2-s4",
+              "type": "mcq",
+              "prompt": "Which situation is most likely to produce an illusion of knowing?",
+              "options": [
+                "Taking a closed-book practice test",
+                "Rereading your notes the night before an exam",
+                "Explaining the topic to a friend",
+                "Solving problems without worked examples"
+              ],
+              "answer": 1,
+              "explanation": "Rereading right before a test maximises fluency and familiarity, the two feelings that inflate confidence. The other three all force you to produce something, which exposes gaps.",
+              "source": "Make It Stick, ch. 5"
+            },
+            {
+              "id": "m0-u2-l2-s5",
+              "type": "mcq",
+              "prompt": "Why is a correct answer you were unsure about worth reviewing sooner?",
+              "options": [
+                "It isn't: correct is correct",
+                "It lowers your accuracy score",
+                "You may have half-guessed; the memory is fragile and will fade fast",
+                "Only wrong answers matter"
+              ],
+              "answer": 2,
+              "explanation": "Low confidence on a correct answer signals a weak memory. Kàyé's Quick sessions weight those items 1.5× so they come back sooner."
+            },
+            {
+              "id": "m0-u2-l2-s6",
+              "type": "match",
+              "prompt": "Match each result to what it means.",
+              "pairs": [
+                ["Confident and right", "Well calibrated: keep the normal schedule"],
+                ["Confident and wrong", "Illusion of knowing: extra review within 48 h"],
+                ["Unsure and right", "Fragile memory: review it sooner"],
+                ["Unsure and wrong", "Known gap: learn it again"]
+              ],
+              "explanation": "The dangerous cell is confident and wrong: you wouldn't choose to review it, so the app has to."
+            },
+            {
+              "id": "m0-u2-l2-s7",
+              "type": "recall",
+              "prompt": "In your own words: what is calibration, and how does Kàyé measure it?",
+              "keyPoints": [
+                "Calibration means confidence matches accuracy",
+                "We judge learning by feel; fluency and familiarity inflate confidence",
+                "Kàyé asks for confidence 1–5 before showing the answer",
+                "Confident (4–5) and wrong = illusion of knowing",
+                "Those come back within 48 hours"
+              ]
+            }
+          ],
+          "cards": [
+            { "id": "m0-c-calibration", "kind": "what", "front": "What is calibration?", "back": "How well your confidence matches your accuracy: when you feel sure you're usually right, and when you feel unsure you're often wrong.", "source": "Make It Stick, ch. 5" },
+            { "id": "m0-c-illusion", "kind": "why", "front": "Why is 'confident but wrong' the most dangerous result?", "back": "You won't review what you think you know, so the error persists. Kàyé flags it as an illusion of knowing and brings it back within 48 hours.", "source": "Make It Stick, ch. 5" },
+            { "id": "m0-c-familiar", "kind": "why", "front": "Why is familiarity a poor sign that you know something?", "back": "Familiarity comes from exposure. Recognising material is much easier than recalling or using it, so it overstates what you can actually do.", "source": "Make It Stick, ch. 5" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m0-u3",
+      "title": "Spacing",
+      "lessons": [
+        {
+          "id": "m0-u3-l1",
+          "title": "The forgetting curve",
+          "minutes": 8,
+          "summary": "Memory decays; each spaced review flattens the curve.",
+          "steps": [
+            {
+              "id": "m0-u3-l1-s1",
+              "type": "pretest",
+              "prompt": "With no review at all, what shape does forgetting usually follow?",
+              "options": ["Slow at first, then sudden", "A straight line down", "Fast at first, then slower"],
+              "answer": 2,
+              "source": "Ebbinghaus 1885"
+            },
+            {
+              "id": "m0-u3-l1-s2",
+              "type": "concept",
+              "title": "Memory decays fast, then slowly",
+              "body": "Hermann Ebbinghaus (1885) measured his own forgetting of lists of nonsense syllables. Most of the loss came soon after learning; after that it slowed.\n\nA review restores recall. A successful review also makes the memory more **stable**, so the next decline is slower. Spaced reviews turn a steep curve into a flat one.",
+              "diagram": { "widget": "forgetting-curve", "params": { "reviews": [], "horizon": 30, "interactive": false } },
+              "source": "Ebbinghaus 1885"
+            },
+            {
+              "id": "m0-u3-l1-s3",
+              "type": "predict",
+              "prompt": "You learn something today and review it on days 1, 3 and 7. Predict: compared with no reviews, where is your recall on day 30?",
+              "options": ["About the same", "Much higher", "Lower"],
+              "answer": 1,
+              "diagram": { "widget": "forgetting-curve", "params": { "reviews": [1, 3, 7], "horizon": 30, "interactive": true } },
+              "check": "Drag the review points, remove them or add more, and watch recall on day 30.",
+              "explanation": "Each review restores recall and raises stability, so later decline is slower and day-30 recall stays far higher. The curve uses the FSRS forgetting formula with stability growing after each review; the numbers are illustrative.",
+              "source": "FSRS forgetting curve"
+            },
+            {
+              "id": "m0-u3-l1-s4",
+              "type": "mcq",
+              "prompt": "What does each well-timed review do to the forgetting curve?",
+              "options": [
+                "Makes the next decline steeper",
+                "Removes forgetting for good",
+                "Makes the next decline slower, so the curve flattens",
+                "Nothing after the first review"
+              ],
+              "answer": 2,
+              "explanation": "Reviews raise stability, so each decline is slower than the last. 'Removes forgetting for good' is tempting, but every memory keeps decaying; reviews only slow it."
+            },
+            {
+              "id": "m0-u3-l1-s5",
+              "type": "cloze",
+              "text": "In FSRS, a card's ___ is the number of days until its predicted recall falls to 90%.",
+              "blanks": [["stability"]],
+              "explanation": "Stability is measured in days. At 0.90 desired retention, the next interval is roughly equal to the card's stability.",
+              "source": "FSRS (open-spaced-repetition)"
+            },
+            {
+              "id": "m0-u3-l1-s6",
+              "type": "mcq",
+              "prompt": "Why is a review that feels a bit hard often more useful than one that feels easy?",
+              "options": [
+                "Hard reviews are shorter",
+                "Effortful retrieval strengthens memory more than easy retrieval",
+                "Easy reviews reset the curve",
+                "It isn't; easy reviews are always better"
+              ],
+              "answer": 1,
+              "explanation": "Retrieving something that has started to fade takes effort, and that effort builds a stronger memory. Reviewing too early, while it's still easy, adds little.",
+              "source": "Bjork & Bjork 2011"
+            },
+            {
+              "id": "m0-u3-l1-s7",
+              "type": "recall",
+              "prompt": "In Notebook A, sketch the forgetting curve with and without reviews, and explain it in two sentences.",
+              "keyPoints": [
+                "Steep drop soon after learning, then slower",
+                "Each review restores recall",
+                "Each successful review makes the next decline slower",
+                "Reviews work best just as recall starts to slip"
+              ]
+            }
+          ],
+          "cards": [
+            { "id": "m0-c-forgetting-shape", "kind": "what", "front": "What shape does forgetting follow without review?", "back": "Fast loss soon after learning, then slower: a curve that drops steeply, then flattens (Ebbinghaus 1885).", "source": "Ebbinghaus 1885" },
+            { "id": "m0-c-review-flattens", "kind": "why", "front": "Why does spaced review flatten the forgetting curve?", "back": "Each successful retrieval raises the memory's stability, so recall decays more slowly afterwards and the next review can come later.", "source": "FSRS; Make It Stick, ch. 3" },
+            { "id": "m0-c-stability", "kind": "what", "front": "In FSRS, what is a card's stability?", "back": "The number of days for predicted recall to fall to 90%. At 0.90 desired retention the next interval roughly equals the stability.", "source": "FSRS" }
+          ]
+        },
+        {
+          "id": "m0-u3-l2",
+          "title": "Gaps that grow",
+          "minutes": 9,
+          "summary": "The best gap grows with how long you need to remember; FSRS at 0.90.",
+          "notebookTask": { "page": "A-3", "prompt": "Write your review cadence: +1 d, +1 w, +1 m, +3 m." },
+          "steps": [
+            {
+              "id": "m0-u3-l2-s1",
+              "type": "pretest",
+              "prompt": "You need to remember something for a year. Roughly what gap between your first two study sessions works best?",
+              "options": ["10 minutes", "1 day", "About 3–5 weeks", "6 months"],
+              "answer": 2,
+              "source": "Cepeda et al. 2008"
+            },
+            {
+              "id": "m0-u3-l2-s2",
+              "type": "concept",
+              "title": "The gap grows with the goal",
+              "body": "Cepeda et al. (2008) varied both the gap between study sessions and the delay before the final test. The best gap grew with the delay, but as a shrinking share of it: about **20–40%** of a one-week retention interval, but only about **5–10%** of a one-year interval.\n\nSo short gaps for short goals, longer gaps for long ones. Kàyé checks each finished module at **+1 day, +1 week, +1 month and +3 months**.",
+              "source": "Cepeda et al. 2008, Psychological Science 19(11)"
+            },
+            {
+              "id": "m0-u3-l2-s3",
+              "type": "concept",
+              "title": "FSRS picks the dates for you",
+              "body": "Your flashcards use **FSRS**. After each card you rate your recall: Again, Hard, Good or Easy. FSRS updates the card's stability and difficulty and schedules the next review for when your predicted recall drops to the **desired retention**, 0.90 by default.\n\nKa shows the next date under each button before you choose. New cards are limited to 10–20 a day; reviews are never capped. Try it below: rate a demo card several times and watch the gaps grow.",
+              "diagram": { "widget": "interval-preview", "params": {} },
+              "source": "FSRS (open-spaced-repetition)"
+            },
+            {
+              "id": "m0-u3-l2-s4",
+              "type": "match",
+              "prompt": "Match each rating to what it does.",
+              "pairs": [
+                ["Again", "You forgot: the card returns within minutes and its stability drops"],
+                ["Hard", "Recalled with real struggle: a shorter gap than Good"],
+                ["Good", "Recalled with some effort: the normal next gap"],
+                ["Easy", "Recalled instantly: a much longer gap"]
+              ],
+              "explanation": "Be honest with Hard and Good. Pressing Easy on a struggle pushes the card out too far and you'll meet it again only after it's gone."
+            },
+            {
+              "id": "m0-u3-l2-s5",
+              "type": "typed",
+              "prompt": "Kàyé's desired retention is 0.90. In a word or two: what happens to your daily review load if you raise it to 0.97?",
+              "accept": ["it increases", "increases", "goes up", "rises", "more reviews", "it rises", "higher"],
+              "keywords": ["increas|rise|more|grow|higher|up|bigger|larger|doubl|triple"],
+              "explanation": "Higher target retention means shorter gaps, so many more reviews. The load climbs steeply as the target approaches 100%.",
+              "source": "FSRS"
+            },
+            {
+              "id": "m0-u3-l2-s6",
+              "type": "mcq",
+              "prompt": "Why does Kàyé cap new cards but never reviews?",
+              "options": [
+                "Reviews are faster than new cards",
+                "New cards matter less",
+                "Skipped reviews turn into forgetting; new cards are the lever that controls tomorrow's load",
+                "Capping reviews is technically impossible"
+              ],
+              "answer": 2,
+              "explanation": "A due review is a memory about to slip; skipping it means relearning. Today's new cards create every future review, so limiting them is how you control workload."
+            },
+            {
+              "id": "m0-u3-l2-s7",
+              "type": "cloze",
+              "text": "Kàyé checks each finished module at +1 day, +1 ___, +1 month and +3 ___.",
+              "blanks": [["week", "wk", "w"], ["months", "month", "m"]],
+              "explanation": "Growing gaps: each check comes roughly when recall would otherwise be slipping."
+            },
+            {
+              "id": "m0-u3-l2-s8",
+              "type": "recall",
+              "prompt": "On page A-3, write your review cadence and why the gaps grow.",
+              "page": "A-3",
+              "keyPoints": [
+                "Module checks at +1 day, +1 week, +1 month, +3 months",
+                "The best gap grows with how long you need to remember",
+                "About 20–40% of a 1-week horizon, 5–10% of a 1-year horizon (Cepeda 2008)",
+                "FSRS schedules cards for 90% predicted recall",
+                "10–20 new cards a day; reviews never capped"
+              ]
+            }
+          ],
+          "cards": [
+            { "id": "m0-c-cepeda", "kind": "what", "front": "What did Cepeda et al. (2008) find about the best gap between study sessions?", "back": "It grows with how long you need to remember, but as a shrinking share: about 20–40% of a 1-week retention interval, about 5–10% of a 1-year one.", "source": "Cepeda et al. 2008" },
+            { "id": "m0-c-cap-new", "kind": "why", "front": "Why cap new cards but never cap reviews?", "back": "Today's new cards create every future review. Capping reviews lets due memories slip; capping new cards controls tomorrow's load.", "source": "FSRS practice" },
+            { "id": "m0-c-desired-retention", "kind": "when", "front": "When would you raise desired retention above 0.90?", "back": "Only when forgetting is very costly and you can afford many more reviews: the workload climbs steeply as the target nears 100%.", "source": "FSRS" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m0-u4",
+      "title": "Interleaving and difficulty",
+      "lessons": [
+        {
+          "id": "m0-u4-l1",
+          "title": "Mix it up",
+          "minutes": 8,
+          "summary": "Interleaved 63% vs blocked 20% at one week; a small study and a moderate effect overall.",
+          "steps": [
+            {
+              "id": "m0-u4-l1-s1",
+              "type": "pretest",
+              "prompt": "Students practise four kinds of maths problem, either one kind at a time (blocked) or mixed together (interleaved). Who scores higher on a test a week later?",
+              "options": ["Blocked", "No difference", "Interleaved"],
+              "answer": 2,
+              "source": "Rohrer & Taylor 2007"
+            },
+            {
+              "id": "m0-u4-l1-s2",
+              "type": "concept",
+              "title": "Blocked looks better, interleaved lasts",
+              "body": "**Interleaving** mixes different kinds of problems in one session, so each one first asks: which kind is this, and which method fits? Blocked practice lets you repeat one method without ever choosing it.\n\nIn Rohrer & Taylor (2007), blocked practice looked far better during practice (89% vs 60%). A week later the interleaved group won, 63% vs 20%. Move the slider to see the swap.",
+              "diagram": {
+                "widget": "bars",
+                "params": {
+                  "unit": "% correct",
+                  "max": 100,
+                  "timeline": [
+                    { "label": "During practice", "items": [["Blocked", 89], ["Interleaved", 60]] },
+                    { "label": "Test 1 week later", "items": [["Blocked", 20], ["Interleaved", 63]] }
+                  ]
+                }
+              },
+              "source": "Rohrer & Taylor 2007, Instructional Science 35"
+            },
+            {
+              "id": "m0-u4-l1-s3",
+              "type": "concept",
+              "title": "Read the caveats",
+              "body": "That famous result came from a small study (18 students). A 2019 meta-analysis by Brunmair & Richter found a **moderate** overall effect (g = 0.42), and a smaller one for maths than for some other materials.\n\nInterleaving helps most when the items are easy to confuse and you already have basic competence with each. So Kàyé keeps a lesson's own practice blocked until you pass it once, then mixes it into Quick sessions and exams.",
+              "example": "Once you can tune a PID loop and fit a Nomoto model separately, mix them, so every problem starts with 'which tool is this?'",
+              "source": "Brunmair & Richter 2019, Psychological Bulletin"
+            },
+            {
+              "id": "m0-u4-l1-s4",
+              "type": "mcq",
+              "prompt": "Why did interleaved practice look worse during the practice session itself?",
+              "options": [
+                "The interleaved students were weaker",
+                "Choosing the method for each problem is harder, so practice scores drop even though learning is better",
+                "Interleaved problems were harder",
+                "They did fewer problems"
+              ],
+              "answer": 1,
+              "explanation": "Identifying the problem type is extra work, so practice accuracy falls. That work is exactly what the delayed test rewards. Students were assigned to conditions, so 'weaker students' doesn't explain it.",
+              "source": "Rohrer & Taylor 2007"
+            },
+            {
+              "id": "m0-u4-l1-s5",
+              "type": "mcq",
+              "prompt": "Which statement about the interleaving evidence is accurate?",
+              "options": [
+                "Interleaving always triples test scores",
+                "It works best before you know the basics",
+                "The overall effect is moderate (g = 0.42); the 63% vs 20% result came from a small study",
+                "It has only been shown for sport"
+              ],
+              "answer": 2,
+              "explanation": "The headline result is striking but small-sample. The meta-analysis is the better guide: a real but moderate effect, smaller for maths. 'Before you know the basics' is backwards.",
+              "source": "Brunmair & Richter 2019"
+            },
+            {
+              "id": "m0-u4-l1-s6",
+              "type": "multi",
+              "prompt": "Where does Kàyé interleave?",
+              "options": ["Quick sessions", "Weekly exams", "A lesson's first practice", "Monthly exams"],
+              "answers": [0, 1, 3],
+              "explanation": "A lesson's own first practice stays blocked until you've passed it once; after that it's mixed everywhere."
+            },
+            {
+              "id": "m0-u4-l1-s7",
+              "type": "typed",
+              "prompt": "What question does interleaving force you to answer before each problem?",
+              "accept": ["which method", "which kind of problem is this", "what type of problem is this", "which strategy", "which approach", "which method do i use"],
+              "keywords": ["which|what", "method|kind|type|strategy|approach|tool|technique"],
+              "explanation": "Which kind of problem is this, and which method fits? Real exams and real work never label the problem for you.",
+              "modelAnswer": "Which kind of problem is this, and which method do I use?"
+            },
+            {
+              "id": "m0-u4-l1-s8",
+              "type": "recall",
+              "prompt": "Explain interleaving and its evidence, caveats included, without looking.",
+              "keyPoints": [
+                "Interleaving mixes problem types so you must choose the method",
+                "Practice scores: blocked 89%, interleaved 60%",
+                "One week later: interleaved 63%, blocked 20%",
+                "Small study; meta-analysis g = 0.42, smaller for maths",
+                "Interleave only after basic competence"
+              ]
+            }
+          ],
+          "cards": [
+            { "id": "m0-c-interleave-why", "kind": "why", "front": "Why does interleaving beat blocked practice on delayed tests?", "back": "Each problem makes you identify its type and choose a method, the skill a real test or job needs. Blocked practice lets you repeat a method without choosing it.", "source": "Rohrer & Taylor 2007; Make It Stick, ch. 3" },
+            { "id": "m0-c-interleave-when", "kind": "when", "front": "When should you start interleaving a topic?", "back": "Once you have basic competence with each item on its own. Kàyé keeps a lesson's own practice blocked until you pass it once.", "source": "Brunmair & Richter 2019" },
+            { "id": "m0-c-interleave-caveat", "kind": "what", "front": "How strong is the evidence for interleaving?", "back": "Rohrer & Taylor (2007): 63% vs 20% at a week, but a small study. Brunmair & Richter (2019) meta-analysis: moderate overall effect, g = 0.42, smaller for maths.", "source": "Rohrer & Taylor 2007; Brunmair & Richter 2019" }
+          ]
+        },
+        {
+          "id": "m0-u4-l2",
+          "title": "Desirable difficulty",
+          "minutes": 8,
+          "summary": "Aim for 80–90% success; worked examples first, then fade.",
+          "steps": [
+            {
+              "id": "m0-u4-l2-s1",
+              "type": "pretest",
+              "prompt": "Your practice accuracy is 98%. What does that most likely mean?",
+              "options": ["You've mastered it for good", "The work is too easy to build much long-term memory", "It's the perfect setting"],
+              "answer": 1,
+              "source": "Bjork & Bjork 2011"
+            },
+            {
+              "id": "m0-u4-l2-s2",
+              "type": "concept",
+              "title": "Some difficulty helps",
+              "body": "Bjork & Bjork (2011) call them **desirable difficulties**: conditions that slow practice down but improve long-term retention and transfer. Spacing, interleaving, testing and generating answers are all desirable.\n\nOther difficulties just block learning: material whose prerequisites you lack, or practice with no feedback.\n\nKa aims for **80–90% success**. It tracks your accuracy over the last 50 answers: above 92% it allows more new cards; 70–80% holds new cards at the minimum; below 70% it halves new cards and suggests a Review session.",
+              "source": "Bjork & Bjork 2011"
+            },
+            {
+              "id": "m0-u4-l2-s3",
+              "type": "sort",
+              "prompt": "Sort each difficulty.",
+              "categories": ["Desirable", "Undesirable"],
+              "items": [
+                { "text": "Spacing reviews out", "category": 0 },
+                { "text": "Mixing problem types", "category": 0 },
+                { "text": "Testing yourself before rereading", "category": 0 },
+                { "text": "Guessing an answer before being shown it", "category": 0 },
+                { "text": "A chapter that needs maths you haven't learned", "category": 1 },
+                { "text": "Practising with no feedback at all", "category": 1 },
+                { "text": "Studying while exhausted late at night", "category": 1 }
+              ],
+              "explanation": "A difficulty is desirable when you can overcome it with effort and it makes you retrieve or discriminate. Missing prerequisites, no feedback and exhaustion add struggle without that payoff.",
+              "source": "Bjork & Bjork 2011"
+            },
+            {
+              "id": "m0-u4-l2-s4",
+              "type": "concept",
+              "title": "Worked examples first, then fade",
+              "body": "For new technical material, studying a full worked example beats solving from scratch: you aren't overloaded while learning the method. As you improve, the support becomes redundant and can even get in the way. This is the **expertise reversal effect**.\n\nSo practice in Kàyé runs: a full worked example, then a partly worked (faded) one, then a problem on your own, and later mixed problems.",
+              "source": "Kalyuga, Ayres, Chandler & Sweller 2003"
+            },
+            {
+              "id": "m0-u4-l2-s5",
+              "type": "order",
+              "prompt": "Put Kàyé's practice steps for a new kind of problem in order.",
+              "items": [
+                "Study a full worked example",
+                "Finish a partly worked (faded) example",
+                "Solve a problem on your own",
+                "Solve mixed problems alongside older topics"
+              ],
+              "explanation": "Support fades as competence grows; mixing comes last, once each method works on its own."
+            },
+            {
+              "id": "m0-u4-l2-s6",
+              "type": "mcq",
+              "prompt": "Your rolling accuracy drops to 65%. What does Kàyé do?",
+              "options": [
+                "Adds more new cards",
+                "Locks the app",
+                "Halves new cards and suggests a Review session",
+                "Nothing"
+              ],
+              "answer": 2,
+              "explanation": "Below 70% the difficulty has stopped being desirable. Fewer new cards and more review bring you back to the 80–90% zone."
+            },
+            {
+              "id": "m0-u4-l2-s7",
+              "type": "mcq",
+              "prompt": "What is the expertise reversal effect?",
+              "options": [
+                "Experts forget faster than beginners",
+                "Support that helps beginners, like worked examples, stops helping or even hurts as you gain expertise",
+                "Beginners learn best by solving problems alone",
+                "Experts should reread more"
+              ],
+              "answer": 1,
+              "explanation": "Worked examples are ideal early on and redundant later. 'Beginners learn best alone' is the reverse of the finding.",
+              "source": "Kalyuga et al. 2003"
+            },
+            {
+              "id": "m0-u4-l2-s8",
+              "type": "recall",
+              "prompt": "Explain desirable difficulty and how Kàyé keeps your practice in the right zone.",
+              "keyPoints": [
+                "Desirable difficulties slow practice but help retention: spacing, interleaving, testing, generation",
+                "Undesirable: missing prerequisites, no feedback",
+                "Target 80–90% success",
+                "Kàyé adjusts new cards from your rolling accuracy over 50 answers",
+                "Worked example, then faded, then solo (expertise reversal)"
+              ]
+            }
+          ],
+          "cards": [
+            { "id": "m0-c-desirable", "kind": "why", "front": "Why can a harder practice session produce better long-term learning?", "back": "Effortful retrieval and discrimination (spacing, interleaving, testing, generation) strengthen memory and transfer, even though practice performance looks worse.", "source": "Bjork & Bjork 2011" },
+            { "id": "m0-c-target-zone", "kind": "what", "front": "What success rate does Kàyé aim for, and why?", "back": "80–90%: hard enough that retrieval takes effort, easy enough that you mostly succeed and the feedback is useful.", "source": "Bjork & Bjork 2011" },
+            { "id": "m0-c-fade", "kind": "when", "front": "When should you stop studying full worked examples?", "back": "Once you can follow the steps: fade to partly worked examples, then solve alone. Past that point full examples become redundant (expertise reversal).", "source": "Kalyuga et al. 2003" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m0-u5",
+      "title": "Making it meaningful",
+      "lessons": [
+        {
+          "id": "m0-u5-l1",
+          "title": "Elaborate and make it concrete",
+          "minutes": 8,
+          "summary": "Ask why; tie each idea to your boat, trash robot or Revu; add a sketch.",
+          "notebookTask": { "page": "A-4", "prompt": "One concept with an example and a sketch." },
+          "steps": [
+            {
+              "id": "m0-u5-l1-s1",
+              "type": "pretest",
+              "prompt": "Which question will deepen your understanding of a Kalman filter most?",
+              "options": ["What year was it invented?", "Why does the gain shrink as the estimate becomes more certain?", "Who wrote the textbook?"],
+              "answer": 1,
+              "source": "Dunlosky et al. 2013"
+            },
+            {
+              "id": "m0-u5-l1-s2",
+              "type": "concept",
+              "title": "Ask why, then make it concrete",
+              "body": "**Elaborative interrogation** means asking \"why is this true?\" and \"how does it connect to what I already know?\". Dunlosky et al. rated it moderate utility.\n\n**Make it concrete.** Tie each idea to one of your own projects, with real parts and numbers.\n\n**Add a sketch.** Words plus a picture give two routes back to the same memory (dual coding), and drawing forces you to work out how the parts relate.",
+              "example": "The forgetting curve is like dead-reckoning drift on the boat between GPS fixes: error grows until a fix pulls the estimate back, just as each review pulls recall back up.",
+              "source": "Dunlosky et al. 2013; Make It Stick, ch. 4"
+            },
+            {
+              "id": "m0-u5-l1-s3",
+              "type": "typed",
+              "prompt": "Why does interleaving help on a real job? Answer in one sentence, using one of your projects.",
+              "accept": [],
+              "keywords": ["choos|pick|decid|which|identif|select|recogni|tell apart|distinguish|diagnos"],
+              "explanation": "Any answer about having to identify the problem type or choose the method counts. Real faults and real problems don't arrive labelled.",
+              "modelAnswer": "On the boat a fault doesn't announce its type: I have to decide whether it's a sensor, control or power problem before I pick a fix, and interleaving trains that choice."
+            },
+            {
+              "id": "m0-u5-l1-s4",
+              "type": "mcq",
+              "prompt": "What makes an example concrete in Kàyé's sense?",
+              "options": [
+                "It's taken from the textbook",
+                "It's abstract and general",
+                "It comes from something you build or use, with specific parts or numbers",
+                "It's short"
+              ],
+              "answer": 2,
+              "explanation": "Your own projects give you rich existing knowledge to hook the idea onto. A textbook example is better than none, but it's someone else's context."
+            },
+            {
+              "id": "m0-u5-l1-s5",
+              "type": "multi",
+              "prompt": "Which of these are elaboration?",
+              "options": [
+                "Asking why a step in a derivation is valid",
+                "Linking spacing to how you schedule boat maintenance",
+                "Copying the definition out neatly",
+                "Comparing a PID controller to how you steer a car",
+                "Reading the paragraph again"
+              ],
+              "answers": [0, 1, 3],
+              "explanation": "Elaboration connects the new idea to reasons and to things you already know. Copying and rereading add no connections."
+            },
+            {
+              "id": "m0-u5-l1-s6",
+              "type": "mcq",
+              "prompt": "Why add a small sketch to each concept?",
+              "options": [
+                "Sketches replace the need for recall",
+                "It makes the notebook look better",
+                "Words and a picture give two routes back to the memory (dual coding)",
+                "Sketches are faster to review"
+              ],
+              "answer": 2,
+              "explanation": "Dual coding: verbal and visual versions of an idea reinforce each other. The sketch supports recall; it doesn't replace it."
+            },
+            {
+              "id": "m0-u5-l1-s7",
+              "type": "notebook",
+              "prompt": "On page A-4, pick one idea from this module. Write it in one sentence, give one concrete example from the boat, the trash robot or Revu, and draw a small sketch. Enter the page ID, then compare with the model.",
+              "page": "A-4",
+              "modelAnswer": "Spacing: review just as recall starts to slip, so each review takes effort and the gaps can grow. Example: the trash robot's daily brush check, then weekly, then monthly, as the brushes prove reliable. Sketch: a forgetting curve with three review points, each flatter than the last.",
+              "keyPoints": ["One clear sentence", "One example from my own projects", "One sketch"]
+            },
+            {
+              "id": "m0-u5-l1-s8",
+              "type": "recall",
+              "prompt": "List the three moves that make an idea meaningful, and why each helps.",
+              "keyPoints": [
+                "Ask why and how it connects (elaborative interrogation, moderate utility)",
+                "Tie it to one concrete example from my projects",
+                "Add one sketch per idea (dual coding: two routes back)"
+              ]
+            }
+          ],
+          "cards": [
+            { "id": "m0-c-elaboration", "kind": "how", "front": "How do you elaborate on a new idea?", "back": "Ask why it's true and how it connects to what you know, then tie it to one concrete example from your own work.", "source": "Dunlosky et al. 2013" },
+            { "id": "m0-c-dual-coding", "kind": "why", "front": "Why pair words with a sketch?", "back": "Dual coding: verbal and visual versions give two routes back to the memory, and drawing forces you to work out how the parts relate.", "source": "Make It Stick, ch. 4" }
+          ]
+        },
+        {
+          "id": "m0-u5-l2",
+          "title": "Teach it back",
+          "minutes": 7,
+          "summary": "Explain simply, find the gaps, fix them.",
+          "notebookTask": { "page": "A-5", "prompt": "Explain spacing to a 15-year-old." },
+          "steps": [
+            {
+              "id": "m0-u5-l2-s1",
+              "type": "pretest",
+              "prompt": "What's the quickest way to find the gaps in your understanding of a topic?",
+              "options": ["Reread the chapter", "Make a colourful mind map from the book", "Explain it simply, without notes, to someone else"],
+              "answer": 2
+            },
+            {
+              "id": "m0-u5-l2-s2",
+              "type": "concept",
+              "title": "The teach-back",
+              "body": "1. Pick one topic.\n2. Explain it in plain words to a smart 15-year-old, without notes.\n3. Wherever you stall, reach for jargon or wave your hands, you've found a gap.\n4. Go back to the source, fix it, and explain it again more simply.\n\nIn Phase 3, Kàyé's tutor will play the 15-year-old and then a sceptical expert. For now you mark yourself against the key points.",
+              "source": "Feynman technique"
+            },
+            {
+              "id": "m0-u5-l2-s3",
+              "type": "order",
+              "prompt": "Put a teach-back in order.",
+              "items": [
+                "Pick one topic",
+                "Explain it simply, without notes",
+                "Mark where you stall or use jargon",
+                "Go back to the source for those gaps",
+                "Explain it again, more simply",
+                "Turn each gap into a card"
+              ],
+              "explanation": "The explanation comes before the source: you're testing yourself, not summarising the book."
+            },
+            {
+              "id": "m0-u5-l2-s4",
+              "type": "mcq",
+              "prompt": "During a teach-back you hear yourself say \"the filter just kind of weights things\". What does that tell you?",
+              "options": [
+                "You've explained it well",
+                "You've hit a gap: hand-waving marks something you can't yet explain",
+                "Your listener is too young",
+                "You should use more technical terms"
+              ],
+              "answer": 1,
+              "explanation": "Vague phrases cover the part you can't explain. More jargon would hide the gap rather than close it."
+            },
+            {
+              "id": "m0-u5-l2-s5",
+              "type": "mcq",
+              "prompt": "Why does Kàyé turn every teach-back gap into a card?",
+              "options": [
+                "To earn XP",
+                "Cards replace teach-backs",
+                "So the gap gets spaced retrieval until it holds",
+                "To end the session sooner"
+              ],
+              "answer": 2,
+              "explanation": "A gap fixed once will reopen unless you retrieve it again. A card puts it on a spaced schedule."
+            },
+            {
+              "id": "m0-u5-l2-s6",
+              "type": "cloze",
+              "text": "In a teach-back, jargon and hand-waving are signs of a ___ in your understanding.",
+              "blanks": [["gap", "hole", "weakness", "weak spot"]],
+              "explanation": "If you can't say it simply, that's where to go back to the source."
+            },
+            {
+              "id": "m0-u5-l2-s7",
+              "type": "recall",
+              "prompt": "On page A-5, explain spacing to a 15-year-old in under 150 words. Then tick what you included.",
+              "page": "A-5",
+              "keyPoints": [
+                "Memory fades fast at first, then more slowly",
+                "Reviewing just as you start to forget makes it stick longer",
+                "Each review lets the next gap be longer",
+                "A concrete everyday example",
+                "No unexplained jargon"
+              ]
+            }
+          ],
+          "cards": [
+            { "id": "m0-c-feynman", "kind": "how", "front": "How does a teach-back find gaps?", "back": "Explain the topic simply without notes; wherever you stall, reach for jargon or hand-wave, you've found a gap to go back and fix.", "source": "Feynman technique" },
+            { "id": "m0-c-gap-card", "kind": "why", "front": "Why turn teach-back gaps into cards?", "back": "A gap found once will reopen unless it's retrieved again; a card puts it on a spaced schedule until it holds.", "source": "Kàyé method" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m0-u6",
+      "title": "Your system",
+      "lessons": [
+        {
+          "id": "m0-u6-l1",
+          "title": "Your notebooks",
+          "minutes": 8,
+          "summary": "Notebook A (Cornell), Notebook B (problems), the Error Log and page IDs.",
+          "notebookTask": { "page": "A-0, B-0", "prompt": "Set up both notebooks and their index pages." },
+          "steps": [
+            {
+              "id": "m0-u6-l1-s1",
+              "type": "pretest",
+              "prompt": "In Cornell notes, what goes in the narrow left-hand column?",
+              "options": ["A summary", "The date", "Cue questions that test the notes beside them"],
+              "answer": 2
+            },
+            {
+              "id": "m0-u6-l1-s2",
+              "type": "concept",
+              "title": "Notebook A: Cornell notes",
+              "body": "The **notes** column on the right is where you write while you read or learn. Afterwards you add **cue questions** in the left column, one beside each chunk of notes. To review, cover the notes and answer the cues. At the bottom goes a **3-line summary** written from memory. The page ID goes at the top.",
+              "diagram": { "widget": "cornell-page", "params": { "labels": true } },
+              "source": "Pauk, How to Study in College; Make It Stick, ch. 8"
+            },
+            {
+              "id": "m0-u6-l1-s3",
+              "type": "label",
+              "prompt": "Tap each part of the Cornell page.",
+              "diagram": { "widget": "cornell-page", "params": { "labels": false } },
+              "targets": [
+                { "ask": "Where do the cue questions go?", "region": "cue" },
+                { "ask": "Where do you write the 3-line summary from memory?", "region": "summary" },
+                { "ask": "Where do your notes go?", "region": "notes" },
+                { "ask": "Where does the page ID go?", "region": "header" }
+              ],
+              "explanation": "Cues left, notes right, summary at the bottom, page ID at the top. The cue column is what turns the page into a self-test."
+            },
+            {
+              "id": "m0-u6-l1-s4",
+              "type": "concept",
+              "title": "Notebook B, the Error Log and page IDs",
+              "body": "**Notebook B** holds numbered problems and derivations. A failed attempt is marked ✗ and re-attempted later.\n\nThe **Error Log** lives on the back pages of B and is mirrored in Kàyé. Every mistake gets a type (concept, method, algebra or units) and re-try dates at **+3 days** and **+2 weeks**.\n\nEvery page gets an **ID** like A-12 or B-47. You type it into Kàyé so cards and prompts can point to the page."
+            },
+            {
+              "id": "m0-u6-l1-s5",
+              "type": "match",
+              "prompt": "Match each part of the system to what it holds.",
+              "pairs": [
+                ["Notebook A", "Cornell notes from lessons and reading"],
+                ["Notebook B", "Numbered problems and derivations"],
+                ["Error Log", "Every mistake, with its type and re-try dates"],
+                ["Page ID", "A label like A-12 that links paper to Kàyé"]
+              ],
+              "explanation": "Paper is where you think; Kàyé is where the schedule lives. Page IDs connect them."
+            },
+            {
+              "id": "m0-u6-l1-s6",
+              "type": "mcq",
+              "prompt": "You fail problem B-14. What happens next?",
+              "options": [
+                "Copy the correct solution neatly underneath",
+                "Mark it ✗, log the error with its type, and re-attempt at +3 days and +2 weeks",
+                "Tear the page out",
+                "Move on; you'll remember next time"
+              ],
+              "answer": 1,
+              "explanation": "Copying the solution feels like fixing it but is rereading. The re-attempts are retrieval, spaced, on exactly the thing you got wrong."
+            },
+            {
+              "id": "m0-u6-l1-s7",
+              "type": "notebook",
+              "prompt": "Set up both notebooks. Label the first page of each A-0 and B-0 as index pages. Rule a Cornell layout from A-1 onwards. Keep the last 10 pages of B for the Error Log. Then add A-0 and B-0 in Kàyé's Notebook tab.",
+              "page": "A-0",
+              "modelAnswer": "A-0: index listing each page ID with its topic. B-0: index of problem numbers. A-1 onwards: page ID top right, a cue column about a third of the width on the left, notes on the right, a summary strip at the bottom. Back 10 pages of B headed 'Error Log', with columns for date, source page, error type, note, and re-try dates.",
+              "keyPoints": ["A-0 and B-0 index pages", "Cornell layout ruled", "Error Log pages reserved", "Pages added in Kàyé"]
+            },
+            {
+              "id": "m0-u6-l1-s8",
+              "type": "recall",
+              "prompt": "Describe your notebook system from memory.",
+              "keyPoints": [
+                "A = Cornell: notes right, cue questions left, 3-line summary from memory at the bottom",
+                "B = numbered problems and derivations; failed attempts marked ✗",
+                "Error Log at the back of B, mirrored in Kàyé; re-tries at +3 days and +2 weeks",
+                "Error types: concept, method, algebra, units",
+                "Page IDs like A-12 link paper to Kàyé"
+              ]
+            }
+          ],
+          "cards": [
+            { "id": "m0-c-cornell", "kind": "how", "front": "How do you review a Cornell page?", "back": "Cover the notes, answer each cue question, then uncover and check. Rewrite the 3-line summary from memory.", "source": "Make It Stick, ch. 8" },
+            { "id": "m0-c-error-log", "kind": "why", "front": "Why log every error with a type?", "back": "Errors show exactly what to retrieve next; types (concept, method, algebra, units) reveal patterns; scheduled re-tries make sure the fix sticks.", "source": "Kàyé method" },
+            { "id": "m0-c-error-types", "kind": "what", "front": "What are Kàyé's four error types?", "back": "Concept, wrong method, algebra, units.", "source": "Kàyé method" }
+          ]
+        },
+        {
+          "id": "m0-u6-l2",
+          "title": "Blocks and the daily routine",
+          "minutes": 8,
+          "summary": "50/10 Blocks; review first; a 2-hour day vs a full day.",
+          "notebookTask": { "page": "A-6", "prompt": "Plan next week's Blocks." },
+          "steps": [
+            {
+              "id": "m0-u6-l2-s1",
+              "type": "pretest",
+              "prompt": "On a 2-hour study day, what should come first?",
+              "options": ["New material while you're fresh", "Review of what's due", "An exam"],
+              "answer": 1
+            },
+            {
+              "id": "m0-u6-l2-s2",
+              "type": "concept",
+              "title": "Blocks",
+              "body": "A **Block** is 50 minutes of focus plus a 10-minute break. Review always comes first: due cards, Error Log re-tries, then yesterday's tomorrow questions.\n\nA **2-hour day**: Review 25, Practice 25, Learn 60.\nA **full day** (7 Blocks): Review, Learn, Learn, Practice, Learn, Practice (interleaved), a broad-module Learn, then a 10-minute evening recall.\n\nYour deep module gets about 70–75% of Blocks, the broad module the rest. Never more than one deep and one broad module at a time. Toggle the two days below.",
+              "diagram": { "widget": "block-day", "params": { "day": "full" } }
+            },
+            {
+              "id": "m0-u6-l2-s3",
+              "type": "order",
+              "prompt": "Order a full study day.",
+              "items": [
+                "Review",
+                "Learn (deep)",
+                "Learn (deep)",
+                "Practice",
+                "Learn (deep)",
+                "Practice (interleaved)",
+                "Learn (broad)",
+                "Evening recall, 10 minutes"
+              ],
+              "explanation": "Review first, a Practice Block after every two Learn Blocks, the broad module late, and a short recall to close the day."
+            },
+            {
+              "id": "m0-u6-l2-s4",
+              "type": "mcq",
+              "prompt": "Why do new lessons stay locked until due reviews are done, or 25 minutes have passed?",
+              "options": [
+                "New lessons are harder",
+                "To protect your streak",
+                "A review skipped now becomes relearning later; due memories are about to slip",
+                "Reviews are quicker"
+              ],
+              "answer": 2,
+              "explanation": "Due items are at the edge of being forgotten, so reviewing them now is cheap. The 25-minute rule stops a big backlog from blocking new learning for the whole day."
+            },
+            {
+              "id": "m0-u6-l2-s5",
+              "type": "mcq",
+              "prompt": "How are Blocks split between your deep and broad module?",
+              "options": ["50/50", "About 70–75% deep, 25–30% broad", "All deep", "All broad"],
+              "answer": 1,
+              "explanation": "The deep module is the year's main goal; the broad module keeps a second thread alive without stealing focus."
+            },
+            {
+              "id": "m0-u6-l2-s6",
+              "type": "cloze",
+              "text": "One Block is ___ minutes of focus plus a ___-minute break.",
+              "blanks": [["50", "fifty"], ["10", "ten"]],
+              "explanation": "50/10. A 2-hour day is 2 Blocks; a full day is 7."
+            },
+            {
+              "id": "m0-u6-l2-s7",
+              "type": "notebook",
+              "prompt": "On page A-6, plan next week's Blocks: for each day, how many Blocks you have, which module goes in each, and when the weekly exam falls (Sunday by default).",
+              "page": "A-6",
+              "modelAnswer": "Mon–Sat: 7 Blocks each in sprint mode (Review first; Learn and Practice for the deep module; one broad Block; evening recall). Sunday: Review, then the 90-minute weekly exam with a teach-back, then planning next week.",
+              "keyPoints": ["Blocks per day", "Review first every day", "Deep vs broad split", "Weekly exam day marked"]
+            },
+            {
+              "id": "m0-u6-l2-s8",
+              "type": "recall",
+              "prompt": "Describe a 2-hour day and a full day from memory.",
+              "keyPoints": [
+                "Block = 50 minutes focus + 10-minute break",
+                "Review always first",
+                "2-hour day: Review 25, Practice 25, Learn 60",
+                "Full day: Review, Learn, Learn, Practice, Learn, Practice, broad Learn, evening recall",
+                "Deep module gets about 70–75% of Blocks"
+              ]
+            }
+          ],
+          "cards": [
+            { "id": "m0-c-block", "kind": "what", "front": "What is a Block?", "back": "50 minutes of focus plus a 10-minute break. A 2-hour day is 2 Blocks; a full day is 7.", "source": "Kàyé method" },
+            { "id": "m0-c-review-first", "kind": "why", "front": "Why does review always take the first Block?", "back": "Due items are at the edge of being forgotten. Reviewing them now is cheap; skipping them means relearning later.", "source": "Kàyé method" },
+            { "id": "m0-c-full-day", "kind": "how", "front": "What is the order of a full study day?", "back": "Review, Learn, Learn, Practice, Learn, Practice (interleaved), broad-module Learn, then a 10-minute evening recall.", "source": "Kàyé method" }
+          ]
+        },
+        {
+          "id": "m0-u6-l3",
+          "title": "Weekly, monthly and Module Maps",
+          "minutes": 8,
+          "summary": "Weekly interleaved exam, monthly cumulative exam, Module Map rebuilds, sleep.",
+          "steps": [
+            {
+              "id": "m0-u6-l3-s1",
+              "type": "pretest",
+              "prompt": "When should you write a one-page Module Map?",
+              "options": ["At the start, copied from the contents page", "Never; cards are enough", "At the end of the module, from memory, then rebuild it later"],
+              "answer": 2
+            },
+            {
+              "id": "m0-u6-l3-s2",
+              "type": "concept",
+              "title": "The weekly and monthly rhythm",
+              "body": "**Weekly** (Sunday, 90 minutes): 10 interleaved notebook problems from every module so far, one teach-back, and next week's plan.\n\n**Monthly** (2 hours): a closed-book exam on every finished module. This is the +1-month and +3-month check.\n\nA module is **complete** when all its lessons are passed, its reading chunks are done, the module exam scores 80% or more, and you've written its **Module Map**: one page, from memory, of the main ideas and how they connect. Kàyé then schedules rebuilds at +1 week, +1 month, +3 months and +6 months."
+            },
+            {
+              "id": "m0-u6-l3-s3",
+              "type": "concept",
+              "title": "Protect sleep",
+              "body": "Sleep after learning supports consolidation: the memories you formed during the day are stabilised overnight. So full days end with a 10-minute evening recall and then stop, with no screens after. Studying late into the night costs sleep and adds little.",
+              "source": "Make It Stick, ch. 4"
+            },
+            {
+              "id": "m0-u6-l3-s4",
+              "type": "match",
+              "prompt": "Match each check to what it involves.",
+              "pairs": [
+                ["Weekly", "90-minute interleaved exam, a teach-back and planning"],
+                ["Monthly", "2-hour closed-book exam on finished modules"],
+                ["Module end", "Module Map from memory and a 20-question exam at 80%"],
+                ["Full-day evening", "10-minute recall, then stop"]
+              ],
+              "explanation": "Each check is retrieval at a longer gap: a week, a month, the whole module."
+            },
+            {
+              "id": "m0-u6-l3-s5",
+              "type": "order",
+              "prompt": "Put a Module Map's rebuild dates in order.",
+              "items": ["+1 week", "+1 month", "+3 months", "+6 months"],
+              "explanation": "Growing gaps again: each rebuild comes later than the last."
+            },
+            {
+              "id": "m0-u6-l3-s6",
+              "type": "multi",
+              "prompt": "What must be true for a module to count as complete?",
+              "options": [
+                "All lessons passed",
+                "Reading chunks marked done",
+                "Module exam at 80% or more",
+                "Module Map written",
+                "Every card at mastery 5"
+              ],
+              "answers": [0, 1, 2, 3],
+              "explanation": "Cards keep running on their own schedule after a module is complete; they aren't part of the completion test."
+            },
+            {
+              "id": "m0-u6-l3-s7",
+              "type": "mcq",
+              "prompt": "Why end a full day with a short recall and then stop?",
+              "options": [
+                "Evening is the best time for new material",
+                "To keep the streak going",
+                "Sleep consolidates what you just retrieved; late cramming costs sleep and adds little",
+                "Recall only works at night"
+              ],
+              "answer": 2,
+              "explanation": "The evening recall is one last retrieval of the day's material; sleep then does the consolidation."
+            },
+            {
+              "id": "m0-u6-l3-s8",
+              "type": "recall",
+              "prompt": "Describe the weekly and monthly checks, module completion and Module Maps from memory.",
+              "keyPoints": [
+                "Weekly: 90 minutes, 10 interleaved problems, a teach-back, planning",
+                "Monthly: 2-hour closed-book exam on finished modules",
+                "Complete = lessons passed + reading done + exam ≥ 80% + Module Map",
+                "Module Map rebuilt at +1 w, +1 m, +3 m, +6 m",
+                "End full days with a 10-minute recall, then sleep"
+              ]
+            }
+          ],
+          "cards": [
+            { "id": "m0-c-module-map", "kind": "why", "front": "Why rebuild a Module Map from memory at +1 week, +1 month, +3 months and +6 months?", "back": "Each rebuild is a spaced, whole-module retrieval: it shows how the ideas connect and which ones have faded.", "source": "Kàyé method" },
+            { "id": "m0-c-module-complete", "kind": "what", "front": "When is a module complete in Kàyé?", "back": "All lessons passed, reading chunks done, module exam at 80% or more, and Module Map written.", "source": "Kàyé method" },
+            { "id": "m0-c-sleep", "kind": "why", "front": "Why protect sleep during an intense study sprint?", "back": "Sleep consolidates what you learned during the day; cutting it to study more undermines retention.", "source": "Make It Stick, ch. 4" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "bookId": "make-it-stick",
+      "chapters": [
+        {
+          "id": "mis-ch1", "title": "1. Learning Is Misunderstood", "read": "F",
+          "chunks": [{
+            "id": "mis-ch1-a", "pages": "",
+            "preQuestions": ["Why might rereading and cramming feel effective even if they aren't?", "What do you think makes learning stick for years?"],
+            "cueQuestions": ["What is wrong with rereading as a main strategy?", "Why is massed practice (cramming) popular despite its weak results?", "What does 'learning is deeper when it's effortful' mean?", "What is retrieval practice?", "Why must some knowledge be memorised before you can reason with it?"],
+            "recallKeyPoints": ["Common study habits (rereading, massed practice) feel productive but are inefficient", "Effortful learning is deeper and lasts longer", "Retrieval practice strengthens memory", "Fluency and familiarity create false confidence", "Memorised knowledge is a foundation for higher-level thinking"]
+          }]
+        },
+        {
+          "id": "mis-ch2", "title": "2. To Learn, Retrieve", "read": "F",
+          "chunks": [{
+            "id": "mis-ch2-a", "pages": "",
+            "preQuestions": ["Does a test only measure learning, or can it cause it?", "How often should you quiz yourself on something?"],
+            "cueQuestions": ["What is the testing effect?", "Why does retrieval beat re-exposure?", "Why does spacing out retrieval help?", "What is the role of feedback after a test?", "Why do low-stakes quizzes work in classrooms?", "What is reflection, and why is it a form of retrieval?"],
+            "recallKeyPoints": ["Retrieval strengthens memory and slows forgetting (testing effect)", "Repeated, spaced retrieval works better than a single test", "Effortful retrieval helps more than easy retrieval", "Feedback after retrieval corrects errors", "Low-stakes quizzing helps in real classrooms", "Reflection is a form of retrieval practice"]
+          }]
+        },
+        {
+          "id": "mis-ch3", "title": "3. Mix Up Your Practice", "read": "F",
+          "chunks": [{
+            "id": "mis-ch3-a", "pages": "",
+            "preQuestions": ["Is it better to practise one skill until it's perfect before moving on?", "Why might mixed practice feel slower?"],
+            "cueQuestions": ["What is massed practice, and why does it feel effective?", "What is spaced practice?", "What is interleaving?", "What is varied practice?", "How do interleaving and variation build discrimination?", "Why do the gains of massed practice fade?"],
+            "recallKeyPoints": ["Massed practice gives fast but short-lived gains", "Spacing allows some forgetting, which makes retrieval effortful", "Interleaving builds the skill of choosing the right method", "Varied practice helps transfer to new situations", "Mixed practice feels slower but produces more durable learning"]
+          }]
+        },
+        {
+          "id": "mis-ch4", "title": "4. Embrace Difficulties", "read": "F",
+          "chunks": [{
+            "id": "mis-ch4-a", "pages": "",
+            "preQuestions": ["Can making learning harder make it better?", "What happens to a memory overnight?"],
+            "cueQuestions": ["What are desirable difficulties?", "What are encoding, consolidation and retrieval?", "Why does effortful retrieval strengthen memory?", "What is the generation effect?", "Why is making errors useful when you get feedback?", "What makes a difficulty undesirable?"],
+            "recallKeyPoints": ["Desirable difficulties slow learning but improve retention", "Memory goes through encoding, consolidation and retrieval", "Consolidation continues after study, including during sleep", "Trying to generate an answer before being shown helps", "Errors followed by correction aid learning", "Difficulties you can't overcome are not desirable"]
+          }]
+        },
+        {
+          "id": "mis-ch5", "title": "5. Avoid Illusions of Knowing", "read": "F",
+          "chunks": [{
+            "id": "mis-ch5-a", "pages": "",
+            "preQuestions": ["How do you know when you know something?", "Why are people often confident about things they've got wrong?"],
+            "cueQuestions": ["What are illusions of knowing?", "How do fluency and familiarity mislead us?", "How can memory be distorted?", "What is the curse of knowledge?", "What did Dunning and Kruger find about the least skilled?", "What tools help calibrate your judgement?"],
+            "recallKeyPoints": ["We judge our learning by feel, and feel is unreliable", "Fluency and familiarity create false confidence", "Memories can be distorted or constructed", "Experts underestimate how hard things are for beginners (curse of knowledge)", "Low performers tend to overrate themselves", "Testing and feedback are the cure: they calibrate judgement"]
+          }]
+        },
+        {
+          "id": "mis-ch6", "title": "6. Get Beyond Learning Styles", "read": "F",
+          "chunks": [{
+            "id": "mis-ch6-a", "pages": "",
+            "preQuestions": ["Do people learn better when teaching matches their preferred style?", "What actually differs between strong and weak learners?"],
+            "cueQuestions": ["What is the learning-styles hypothesis?", "What evidence would be needed to support it, and is there any?", "What is structure building?", "What separates rule learners from example learners?", "How should you match teaching to content instead of to style?"],
+            "recallKeyPoints": ["There is little evidence that matching teaching to a learning style helps", "Content, not style, should decide how something is taught", "Good learners extract the underlying structure and build mental models", "Learners who extract rules transfer better than those who memorise examples", "Everyone benefits from retrieval, spacing and interleaving"]
+          }]
+        },
+        {
+          "id": "mis-ch7", "title": "7. Increase Your Abilities", "read": "F",
+          "chunks": [{
+            "id": "mis-ch7-a", "pages": "",
+            "preQuestions": ["Is intelligence fixed?", "What separates experts from everyone else?"],
+            "cueQuestions": ["What is a growth mindset, and why does it matter?", "What is deliberate practice?", "How do memory cues and mnemonics help?", "What does neuroplasticity mean for learning?", "How does effortful practice change ability?"],
+            "recallKeyPoints": ["Ability can grow with effortful learning", "Believing ability can grow changes how people respond to difficulty", "Expertise comes from deliberate practice with feedback", "Mnemonic devices help organise and retrieve information", "The brain changes with practice"]
+          }]
+        },
+        {
+          "id": "mis-ch8", "title": "8. Make It Stick", "read": "F",
+          "chunks": [{
+            "id": "mis-ch8-a", "pages": "",
+            "preQuestions": ["Which techniques from this book would you put in a weekly routine?", "What would you tell a student about how to study?"],
+            "cueQuestions": ["What study tips does the book give to students?", "How should a lifelong learner apply retrieval and spacing?", "What advice does it give teachers?", "What advice does it give trainers and coaches?", "How do you schedule self-testing?"],
+            "recallKeyPoints": ["Make retrieval practice the main study strategy", "Space and interleave practice", "Elaborate, generate and reflect", "Calibrate judgement with tests, not feelings", "Build a routine of regular low-stakes quizzing"]
+          }]
+        }
+      ]
+    },
+    {
+      "bookId": "dunlosky-2013",
+      "chapters": [
+        {
+          "id": "dun-sum", "title": "Summary, practice testing, distributed practice", "read": "S",
+          "chunks": [{
+            "id": "dun-sum-a", "pages": "",
+            "preQuestions": ["How would you judge whether a study technique 'works'?", "Which two techniques do you expect to come out on top?"],
+            "cueQuestions": ["What four kinds of variable did the review use to judge generality?", "Why were practice testing and distributed practice rated high?", "Why was rereading rated low?", "Where is the evidence for interleaving still limited?", "What does 'utility' mean in this review?"],
+            "recallKeyPoints": ["Ten techniques rated high, moderate or low utility", "High: practice testing and distributed practice", "Moderate: elaborative interrogation, self-explanation, interleaving", "Low: summarisation, highlighting, keyword mnemonic, imagery for text, rereading", "Utility reflects how broadly benefits generalise across learners, materials and tasks"]
+          }]
+        }
+      ]
+    },
+    {
+      "bookId": "ultralearning",
+      "chapters": [
+        {
+          "id": "ul-direct", "title": "Principle: Directness", "read": "S",
+          "chunks": [{
+            "id": "ul-direct-a", "pages": "",
+            "preQuestions": ["Why might classroom learning fail to transfer to real work?"],
+            "cueQuestions": ["What is directness?", "What is the transfer problem?", "How can you learn by doing the real task?"],
+            "recallKeyPoints": ["Learn in the context where you'll use the skill", "Transfer from abstract study to real use is often weak", "Projects and immersion keep learning direct"]
+          }]
+        },
+        {
+          "id": "ul-drill", "title": "Principle: Drill", "read": "S",
+          "chunks": [{
+            "id": "ul-drill-a", "pages": "",
+            "preQuestions": ["What is the weakest link in a skill you're building now?"],
+            "cueQuestions": ["What is a drill?", "How do you find the rate-limiting step?", "How do you move between direct practice and drills?"],
+            "recallKeyPoints": ["Isolate the weakest component and practise it", "Drill, then return to the whole skill", "Alternate direct practice and drills"]
+          }]
+        },
+        {
+          "id": "ul-retrieve", "title": "Principle: Retrieval", "read": "S",
+          "chunks": [{
+            "id": "ul-retrieve-a", "pages": "",
+            "preQuestions": ["How do you know you've learned something rather than just read it?"],
+            "cueQuestions": ["Why does retrieval beat review?", "Which retrieval formats does Young suggest?", "Why make retrieval hard?"],
+            "recallKeyPoints": ["Test yourself rather than review", "Free recall, flashcards, self-generated challenges", "Harder retrieval builds stronger memory"]
+          }]
+        }
+      ]
+    },
+    {
+      "bookId": "fluent-forever",
+      "chapters": [
+        {
+          "id": "ff-srs", "title": "Spaced repetition and flashcard design", "read": "S",
+          "chunks": [{
+            "id": "ff-srs-a", "pages": "",
+            "preQuestions": ["What makes a flashcard good or bad?"],
+            "cueQuestions": ["Why should each card test one thing?", "Why use pictures and personal connections on cards?", "How does a spaced repetition system schedule cards?"],
+            "recallKeyPoints": ["One fact per card", "Personal connections and images make cards memorable", "SRS schedules reviews just before forgetting"]
+          }]
+        }
+      ]
+    },
+    {
+      "bookId": "nielsen-2018",
+      "chapters": [
+        {
+          "id": "nielsen-essay", "title": "Augmenting Long-term Memory", "read": "F",
+          "chunks": [{
+            "id": "nielsen-essay-a", "pages": "",
+            "preQuestions": ["Can flashcards help with deep technical understanding, not just facts?"],
+            "cueQuestions": ["How did Nielsen use Anki to read a research paper?", "Why make cards atomic?", "How do cards support understanding of technical material?", "What are the costs of a large deck, and how do you control them?"],
+            "recallKeyPoints": ["Spaced-repetition cards can build deep understanding of technical material", "Atomic cards: one small idea each", "Read papers in passes, adding cards as understanding grows", "Review time per card is small once intervals grow"]
+          }]
+        }
+      ]
+    }
+  ],
+  "problems": [
+    { "id": "m0-p1", "type": "notebook", "prompt": "A friend has 30 days before an exam and plans to reread their notes the night before. Using three M0 techniques, redesign their plan day by day.", "solution": "Turn notes into cue questions and cards in week 1; space retrieval sessions with growing gaps (e.g. days 1, 3, 7, 14, 21, 28); interleave topics in each session once each topic has been studied once; do a closed-book practice exam a week before; on the last night, a short brain dump, then sleep.", "tags": ["retrieval", "spacing", "interleaving"] },
+    { "id": "m0-p2", "type": "notebook", "prompt": "Take any page you highlighted in the past. Replace the highlights with 5 cue questions and a 3-line summary written from memory.", "solution": "Good cue questions ask why or how, not just what; each can be answered from the notes beside it. The summary is written with the page covered, then checked.", "tags": ["retrieval", "notebooks"] },
+    { "id": "m0-p3", "type": "notebook", "prompt": "Your rolling accuracy has been 95% for a week and you add 15 new cards a day. What should change, and why?", "solution": "Above 92% the work is too easy to be desirable. Allow more new cards (up to 20), drop worked examples sooner and interleave harder. Check that cards aren't too easy (e.g. recognition-only) and that Easy isn't being pressed on real struggles.", "tags": ["difficulty", "spacing"] },
+    { "id": "m0-p4", "type": "notebook", "prompt": "Plan your first two weeks of the 2027 sprint in Blocks: which module in each Block, where the review and practice Blocks fall, and when the weekly exams are.", "solution": "Week 1: M0, 7 Blocks a day, Review first each day. Week 2: Maths On-Ramp as the deep module (~70–75% of Blocks) and Food & Nutrition as the broad module; a Practice Block after every two Learn Blocks; Sundays: Review then the 90-minute weekly exam with a teach-back.", "tags": ["blocks", "routine"] },
+    { "id": "m0-p5", "type": "notebook", "prompt": "You get a card wrong that you rated confidence 5. Write what this tells you and the exact steps Kàyé and you take next.", "solution": "It's an illusion of knowing: fluency or familiarity inflated confidence. Kàyé logs it to the Error Log with a type, schedules an extra review within 48 hours and re-tries at +3 days and +2 weeks. You find the exact gap, re-learn it from the source, and consider a better card (a why or how question rather than a fact).", "tags": ["calibration", "error-log"] }
+  ],
+  "moduleMap": {
+    "prompt": "On one page, from memory: the main ideas of M0 and how they connect. Then tick what you included.",
+    "keyPoints": [
+      "Retrieval beats rereading (testing effect, fluency illusion)",
+      "Space reviews with growing gaps; FSRS at 0.90 retention",
+      "Interleave once basics are in",
+      "Desirable difficulty: aim for 80–90% success; worked examples, then fade",
+      "Elaborate: ask why, one concrete example, one sketch",
+      "Teach back to find gaps",
+      "Calibrate confidence; confident and wrong = illusion of knowing",
+      "Notebooks A and B, the Error Log and page IDs",
+      "Blocks: review first; 2-hour day vs full day",
+      "Weekly and monthly exams, Module Maps, protect sleep"
+    ]
+  },
+  "exam": { "passMark": 0.8, "draw": 20, "pool": [] },
+  "capstone": [
+    { "id": "m0-cap-exam", "title": "M0 exam", "prompt": "20 interleaved questions from every M0 lesson, closed-book. Pass at 80%." },
+    { "id": "m0-cap-map", "title": "First Module Map", "prompt": "Write the M0 Module Map on one page from memory, then check it against the key points.", "page": "A-7" },
+    { "id": "m0-cap-teach", "title": "First teach-back", "prompt": "Pick one M0 topic (spacing, retrieval or interleaving). Explain it aloud or on paper to an imagined smart 15-year-old, then to a sceptical expert. Mark every stall or hand-wave as a gap and turn each gap into a card.", "page": "A-8" }
+  ]
+}

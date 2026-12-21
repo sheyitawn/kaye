@@ -1,0 +1,21 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import { registerSW } from 'virtual:pwa-register'
+import { App } from './App'
+import { ensureSettings } from './db/actions'
+import '@fontsource-variable/nunito'
+import './styles.css'
+
+void ensureSettings()
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+
+// Offline support: the service worker caches the app; updates install on the next visit.
+registerSW({ immediate: true })
+
+// Ask the browser not to clear Kàyé's data under storage pressure (progress lives only here).
+void navigator.storage?.persist?.().catch(() => {})

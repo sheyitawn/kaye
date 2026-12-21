@@ -1,0 +1,51 @@
+import type { Diagram as DiagramSpec } from '../content/schema'
+import { Bars, type BarsParams } from './Bars'
+import { ForgettingCurve, type ForgettingParams } from './ForgettingCurve'
+import { Flow, type FlowParams } from './Flow'
+import { CornellPage, type CornellParams, type RegionMark } from './CornellPage'
+import { IntervalPreview } from './IntervalPreview'
+import { BlockDay, type BlockDayParams } from './BlockDay'
+
+/** Renders a diagram by widget name with its parameters from content. */
+export function Diagram({
+  spec,
+  interactive,
+  onRegion,
+  marks,
+}: {
+  spec: DiagramSpec
+  interactive?: boolean
+  onRegion?: (id: string) => void
+  marks?: Record<string, RegionMark>
+}) {
+  const p = spec.params as Record<string, unknown>
+  let body
+  switch (spec.widget) {
+    case 'bars':
+      body = <Bars params={p as BarsParams} />
+      break
+    case 'forgetting-curve':
+      body = <ForgettingCurve params={p as ForgettingParams} interactive={interactive} />
+      break
+    case 'flow':
+      body = <Flow params={p as FlowParams} />
+      break
+    case 'cornell-page':
+      body = <CornellPage params={p as CornellParams} onRegion={onRegion} marks={marks} />
+      break
+    case 'interval-preview':
+      body = <IntervalPreview />
+      break
+    case 'block-day':
+      body = <BlockDay params={p as BlockDayParams} />
+      break
+    default:
+      body = <div className="muted small center">The “{spec.widget}” diagram arrives in a later phase.</div>
+  }
+  return (
+    <figure className="diagram" style={{ margin: '16px 0 4px' }}>
+      {body}
+      {spec.caption && <figcaption className="caption">{spec.caption}</figcaption>}
+    </figure>
+  )
+}

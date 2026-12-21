@@ -1,0 +1,246 @@
+{
+  "planStart": "2027-01-04",
+  "modules": [
+    {
+      "id": "m0",
+      "order": 0,
+      "title": "Learning How to Learn",
+      "kind": "foundation",
+      "description": "The retention system every module runs on: retrieval, spacing, interleaving, notebooks and the daily routine.",
+      "hours": { "core": 20, "full": 20 },
+      "status": "live",
+      "weeks": [1, 1],
+      "books": [
+        { "title": "Make It Stick", "authors": "Brown, Roediger & McDaniel (2014)", "read": "F", "core": true },
+        { "title": "Improving Students' Learning With Effective Learning Techniques", "authors": "Dunlosky et al. (2013)", "read": "S" },
+        { "title": "Ultralearning", "authors": "Scott Young (2019)", "read": "S" },
+        { "title": "Fluent Forever (SRS chapters)", "authors": "Gabriel Wyner (2014)", "read": "S" },
+        { "title": "Augmenting Long-term Memory", "authors": "Michael Nielsen (2018)", "read": "F" }
+      ]
+    },
+    {
+      "id": "math",
+      "order": 1,
+      "title": "Maths On-Ramp",
+      "kind": "foundation",
+      "description": "Only the linear algebra and probability Autonomy needs: vectors, matrices, eigenvectors, Bayes and Gaussians.",
+      "hours": { "core": 35, "full": 35 },
+      "status": "coming-soon",
+      "weeks": [2, 2],
+      "books": [
+        { "title": "Essence of Linear Algebra (video series)", "authors": "3Blue1Brown", "read": "F", "core": true },
+        { "title": "Kalman and Bayesian Filters in Python, ch. 2–5", "authors": "Labbe", "read": "F", "core": true },
+        { "title": "Introduction to Probability, 2nd ed.", "authors": "Blitzstein & Hwang", "read": "S" },
+        { "title": "Introduction to Linear Algebra, 6th ed.", "authors": "Strang (2023)", "read": "K" }
+      ],
+      "project": "Derive the product of two 1-D Gaussians by hand, then the 2×2 covariance ellipse from its eigenvectors, and check both in NumPy."
+    },
+    {
+      "id": "m1",
+      "order": 2,
+      "title": "Autonomy & Robotics",
+      "kind": "deep",
+      "description": "Signals and Fourier, control, Kalman filtering, machine learning, and marine guidance, navigation and collision avoidance.",
+      "hours": { "core": 330, "full": 365 },
+      "status": "coming-soon",
+      "weeks": [3, 12],
+      "books": [
+        { "title": "MATLAB Tech Talks + The Scientist and Engineer's Guide to DSP", "authors": "Brian Douglas; Steven W. Smith", "read": "S", "core": true },
+        { "title": "Feedback Systems, 2nd ed.", "authors": "Åström & Murray (2021)", "read": "S", "core": true },
+        { "title": "Kalman and Bayesian Filters in Python, ch. 1–12", "authors": "Labbe", "read": "F", "core": true },
+        { "title": "State Estimation for Robotics, 2nd ed.", "authors": "Barfoot (2024)", "read": "S" },
+        { "title": "Probabilistic Robotics", "authors": "Thrun, Burgard & Fox (2005)", "read": "S" },
+        { "title": "Modern Robotics", "authors": "Lynch & Park (2017)", "read": "S" },
+        { "title": "Hands-On Machine Learning with Scikit-Learn and PyTorch", "authors": "Géron (2025)", "read": "S", "core": true },
+        { "title": "Deep Learning: Foundations and Concepts", "authors": "Bishop & Bishop (2024)", "read": "K" },
+        { "title": "Handbook of Marine Craft Hydrodynamics and Motion Control, 2nd ed.", "authors": "Fossen (2021)", "read": "S", "core": true },
+        { "title": "COLREGs Part B, Rules 4–19", "authors": "IMO (1972)", "read": "F" }
+      ],
+      "project": "Kalman filter for the boat, Nomoto model + PID heading + LOS guidance, COLREGs avoidance in MSS, and a floating-debris detector."
+    },
+    {
+      "id": "nutr",
+      "order": 3,
+      "title": "Food Science, Nutrition & Lifestyle",
+      "kind": "broad",
+      "description": "How food, ultra-processing, exercise, sleep and stress change the body, read through the evidence.",
+      "hours": { "core": 85, "full": 90 },
+      "status": "coming-soon",
+      "weeks": [2, 10],
+      "books": [
+        { "title": "Understanding Nutrition, 17th ed.", "authors": "Whitney, Rolfes & Maier (2025)", "read": "S", "core": true },
+        { "title": "Exercise Physiology, 9th ed.", "authors": "McArdle, Katch & Katch (2023)", "read": "S", "core": true },
+        { "title": "Ultra-processed diet trial, Cell Metabolism 30(1)", "authors": "Hall et al. (2019)", "read": "F" },
+        { "title": "Ultra-Processed People", "authors": "Chris van Tulleken (2023)", "read": "F" },
+        { "title": "Burn", "authors": "Herman Pontzer (2021)", "read": "F" },
+        { "title": "Why Zebras Don't Get Ulcers, 3rd ed.", "authors": "Robert Sapolsky (2004)", "read": "S" },
+        { "title": "Why We Sleep (with Guzey's critique)", "authors": "Matthew Walker (2017)", "read": "K" },
+        { "title": "Outlive", "authors": "Peter Attia (2023)", "read": "S" }
+      ],
+      "project": "A 4-week personal experiment: NOVA-sort a week of food, change diet and training, predict the deficit and compare."
+    },
+    {
+      "id": "m2",
+      "order": 4,
+      "title": "Building & Scaling Businesses",
+      "kind": "deep",
+      "description": "Offers, leads, sales, unit economics, SOPs, hiring and operations that scale.",
+      "hours": { "core": 100, "full": 110 },
+      "status": "coming-soon",
+      "weeks": [13, 21],
+      "books": [
+        { "title": "$100M Offers, $100M Leads, $100M Money Models", "authors": "Alex Hormozi", "read": "F", "core": true },
+        { "title": "High Output Management", "authors": "Andy Grove", "read": "F", "core": true },
+        { "title": "The Mom Test", "authors": "Rob Fitzpatrick", "read": "F" },
+        { "title": "SPIN Selling", "authors": "Neil Rackham", "read": "S" },
+        { "title": "Who", "authors": "Geoff Smart & Randy Street", "read": "S" },
+        { "title": "Traction", "authors": "Gino Wickman", "read": "S" }
+      ],
+      "project": "Rebuild and price the Revu offer, work out its unit economics, write 5 SOPs and run 10 Mom Test interviews."
+    },
+    {
+      "id": "rel",
+      "order": 5,
+      "title": "Relationships, Networking & Influence",
+      "kind": "broad",
+      "description": "Building useful relationships, giving value first, persuasion and negotiation.",
+      "hours": { "core": 25, "full": 25 },
+      "status": "coming-soon",
+      "weeks": [11, 17],
+      "books": [
+        { "title": "Influence, new and expanded ed.", "authors": "Robert Cialdini (2021)", "read": "F", "core": true },
+        { "title": "Never Split the Difference", "authors": "Chris Voss (2016)", "read": "S" },
+        { "title": "How to Win Friends and Influence People", "authors": "Dale Carnegie", "read": "K" }
+      ],
+      "project": "Before each investor or restaurant-owner meeting, plan the influence principles and questions; debrief afterwards."
+    },
+    {
+      "id": "m3",
+      "order": 6,
+      "title": "Systems Thinking",
+      "kind": "deep",
+      "description": "Stocks, flows, feedback loops, delays and leverage points: model a system before you change it.",
+      "hours": { "core": 40, "full": 70 },
+      "status": "coming-soon",
+      "weeks": [17, 21],
+      "books": [
+        { "title": "Thinking in Systems: A Primer", "authors": "Donella Meadows (2008)", "read": "F", "core": true },
+        { "title": "Business Dynamics", "authors": "John Sterman (2000)", "read": "S", "core": true }
+      ],
+      "project": "Causal-loop diagrams of waterway trash vs robot capacity and of Revu's adoption flywheel, plus one stock-and-flow simulation."
+    },
+    {
+      "id": "mat",
+      "order": 7,
+      "title": "Materials & Corrosion",
+      "kind": "broad",
+      "description": "Choosing materials with property charts and cost, and keeping metal alive in Lagos water.",
+      "hours": { "core": 50, "full": 60 },
+      "status": "coming-soon",
+      "weeks": [22, 25],
+      "books": [
+        { "title": "Materials Science and Engineering: An Introduction, 10th ed.", "authors": "Callister & Rethwisch", "read": "S", "core": true },
+        { "title": "Materials Selection in Mechanical Design, 6th ed.", "authors": "Ashby (2024)", "read": "S", "core": true },
+        { "title": "Principles and Prevention of Corrosion, 2nd ed.", "authors": "Denny A. Jones", "read": "S" }
+      ],
+      "project": "Ashby-style selection for the hull and robot frame, and a galvanic-compatibility table for the boat with anodes specified."
+    },
+    {
+      "id": "pol",
+      "order": 8,
+      "title": "Policy, Incentives & Behaviour",
+      "kind": "broad",
+      "description": "How rules, nudges and incentives shape what people actually do.",
+      "hours": { "core": 30, "full": 30 },
+      "status": "coming-soon",
+      "weeks": [26, 28],
+      "books": [
+        { "title": "Nudge: The Final Edition", "authors": "Thaler & Sunstein (2021)", "read": "F", "core": true },
+        { "title": "Poor Economics", "authors": "Banerjee & Duflo (2011)", "read": "S", "core": true }
+      ],
+      "project": "Three nudges for Revu diners or staff and one incentive scheme for community trash reporting, each with its failure mode."
+    },
+    {
+      "id": "gov",
+      "order": 9,
+      "title": "Digital Government & State Capacity",
+      "kind": "broad",
+      "description": "How Estonia, Singapore and Dubai automated government, and what it takes to copy them.",
+      "hours": { "core": 35, "full": 35 },
+      "status": "coming-soon",
+      "weeks": [29, 31],
+      "books": [
+        { "title": "e-Estonia: e-Governance in Practice, 3rd ed.", "authors": "e-Governance Academy (2019)", "read": "F", "core": true },
+        { "title": "Rebooting a Nation", "authors": "Joel Burke (2025)", "read": "S", "core": true },
+        { "title": "From Third World to First", "authors": "Lee Kuan Yew (2000)", "read": "S" },
+        { "title": "From Electronic Government to Smart City: Dubai", "authors": "Salem & Geray (Brookings 2021)", "read": "F" },
+        { "title": "Digital Nation", "authors": "Aldhaheri & Rajan (2019)", "read": "K" }
+      ],
+      "project": "Map one Lagos service onto Estonia's once-only principle and draw what blocks adoption."
+    },
+    {
+      "id": "city",
+      "order": 10,
+      "title": "Cities & Infrastructure",
+      "kind": "broad",
+      "description": "Urban economics, transport and utilities, with Lagos as the running case.",
+      "hours": { "core": 30, "full": 30 },
+      "status": "coming-soon",
+      "weeks": [32, 34],
+      "books": [
+        { "title": "Order Without Design", "authors": "Alain Bertaud (2018)", "read": "S", "core": true },
+        { "title": "Triumph of the City", "authors": "Edward Glaeser (2011)", "read": "S" },
+        { "title": "The Death and Life of Great American Cities", "authors": "Jane Jacobs", "read": "K" },
+        { "title": "Lagos State plans and LAMATA transport documents", "read": "K" }
+      ],
+      "project": "Estimate trash inflow to one Lagos waterway from catchment population, and size the robot fleet."
+    },
+    {
+      "id": "sus",
+      "order": 11,
+      "title": "Sustainability",
+      "kind": "broad",
+      "description": "Energy arithmetic, resilience, and what sustainable cities and countries actually do.",
+      "hours": { "core": 30, "full": 30 },
+      "status": "coming-soon",
+      "weeks": [35, 37],
+      "books": [
+        { "title": "Sustainable Energy — Without the Hot Air", "authors": "David MacKay (2009)", "read": "S", "core": true },
+        { "title": "Not the End of the World", "authors": "Hannah Ritchie (2024)", "read": "F" },
+        { "title": "Doughnut Economics", "authors": "Kate Raworth (2017)", "read": "K" }
+      ],
+      "project": "A kWh-per-day energy budget for the boat on solar charging in Lagos."
+    },
+    {
+      "id": "cult",
+      "order": 12,
+      "title": "Culture & Society Building",
+      "kind": "broad",
+      "description": "How culture forms, spreads and is kept alive as companies and nations grow.",
+      "hours": { "core": 30, "full": 30 },
+      "status": "coming-soon",
+      "weeks": [38, 40],
+      "books": [
+        { "title": "The Secret of Our Success", "authors": "Joseph Henrich (2015)", "read": "S", "core": true },
+        { "title": "Organizational Culture and Leadership", "authors": "Edgar Schein", "read": "S", "core": true },
+        { "title": "The Culture Map", "authors": "Erin Meyer (2014)", "read": "K" }
+      ],
+      "project": "Write your company's culture-embedding mechanisms, then teach back how a culture decays."
+    },
+    {
+      "id": "motiv",
+      "order": 13,
+      "title": "Motivation & Happiness",
+      "kind": "broad",
+      "description": "The science of wellbeing, and why people work hard for things they enjoy or believe in.",
+      "hours": { "core": 25, "full": 25 },
+      "status": "coming-soon",
+      "weeks": [41, 42],
+      "books": [
+        { "title": "The Happiness Hypothesis", "authors": "Jonathan Haidt (2006)", "read": "F", "core": true },
+        { "title": "Self-Determination Theory", "authors": "Ryan & Deci (2017)", "read": "S" }
+      ],
+      "project": "Audit your team's roles for autonomy, competence and relatedness, and redesign one role."
+    }
+  ]
+}
