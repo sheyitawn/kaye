@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { play } from '../ui/sound'
 import { isScored, type Step } from '../content/schema'
 import { checkAnswer, correctAnswerText, type CheckResult, type Response } from '../engine/answer'
 import { ERROR_TYPES, ERROR_TYPE_LABELS, type ErrorType } from '../engine/errors'
@@ -149,6 +150,7 @@ export function Player({
       }
       setResult(r)
       setRevealed(true)
+      if (feedbackTone(step, r) === 'good') play('correct')
       setCurrent(o)
       setOutcomes((prev) => [...prev, o])
     } finally {

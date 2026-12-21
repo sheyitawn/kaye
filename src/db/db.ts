@@ -29,6 +29,8 @@ export interface Settings {
   createdAt: number
   /** When you finished or skipped the first-run intro. */
   onboardedAt?: number
+  /** Chimes for correct answers and finished lessons; on unless set to false. */
+  sound?: boolean
 }
 
 export interface CardRow {

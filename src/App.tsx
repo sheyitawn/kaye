@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { setSoundEnabled } from './ui/sound'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { content } from './content'
 import { activeDays, dayStatus, getSettings } from './db/actions'
@@ -121,6 +122,8 @@ export function App() {
     const dark = t === 'dark' || (t === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches)
     meta?.setAttribute('content', dark ? '#17161c' : '#ffffff')
   }, [settings?.theme])
+
+  useEffect(() => setSoundEnabled(settings?.sound !== false), [settings?.sound])
 
   useEffect(() => setMenu(false), [route])
 

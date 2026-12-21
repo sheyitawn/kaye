@@ -11,8 +11,8 @@
   --line: #ebe7e5;
   --edge: #d9d3d0;
 
-  /* Reddish orange leads: buttons, progress, the path. Gold = streak, blue = correct and
-     freezes, crimson = mistakes, violet = broad modules and reading. */
+  /* Reddish orange leads: buttons, progress, the path. Green = correct answers, gold = streak,
+     blue = freezes and info, crimson = mistakes, violet = broad modules and reading. */
   --primary: #dc4118;
   --primary-edge: #a42e0e;
   --primary-ink: #ffffff;
@@ -20,6 +20,9 @@
   --blue: #1a9be0;
   --blue-edge: #1279b3;
   --blue-text: #0a70ad;
+  --green: #2e9a2c;
+  --green-edge: #22751f;
+  --green-text: #1f7a1a;
   --gold: #ffb300;
   --gold-text: #915f00;
   --red: #c81e56;
@@ -31,18 +34,19 @@
 
   --soft-primary: color-mix(in srgb, var(--primary) 11%, var(--surface));
   --soft-blue: color-mix(in srgb, var(--blue) 12%, var(--surface));
+  --soft-green: color-mix(in srgb, var(--green) 12%, var(--surface));
   --soft-gold: color-mix(in srgb, var(--gold) 18%, var(--surface));
   --soft-red: color-mix(in srgb, var(--red) 11%, var(--surface));
   --soft-violet: color-mix(in srgb, var(--violet) 13%, var(--surface));
 
   /* Older names the screens still use. */
   --accent: var(--gold);
-  --good: var(--blue-text);
+  --good: var(--green-text);
   --bad: var(--red-text);
   --info: var(--blue-text);
   --primary-soft: var(--soft-primary);
   --accent-soft: var(--soft-gold);
-  --good-soft: var(--soft-blue);
+  --good-soft: var(--soft-green);
   --bad-soft: var(--soft-red);
   --info-soft: var(--soft-blue);
   --deep: var(--blue);
@@ -78,6 +82,9 @@
     --blue: #2b9fe6;
     --blue-edge: #1a76b3;
     --blue-text: #78c8fa;
+    --green: #2f9a25;
+    --green-edge: #1f6d18;
+    --green-text: #8ee07f;
     --gold: #ffbd2e;
     --gold-text: #ffcb5c;
     --red: #d2265f;
@@ -106,6 +113,9 @@
   --blue: #2b9fe6;
   --blue-edge: #1a76b3;
   --blue-text: #78c8fa;
+  --green: #2f9a25;
+  --green-edge: #1f6d18;
+  --green-text: #8ee07f;
   --gold: #ffbd2e;
   --gold-text: #ffcb5c;
   --red: #d2265f;
@@ -636,6 +646,10 @@ a.card:active {
   background: var(--soft-blue);
   color: var(--blue-text);
 }
+.pill.correct {
+  background: var(--soft-green);
+  color: var(--green-text);
+}
 .pill.accent {
   background: var(--soft-gold);
   color: var(--gold-text);
@@ -825,6 +839,17 @@ input[type='range'] {
   border-color: var(--blue);
   box-shadow: 0 2px 0 var(--blue);
 }
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  font-weight: 800;
+}
+.setting-row .segmented {
+  flex: 0 0 168px;
+}
 .segmented {
   display: flex;
   background: var(--surface-2);
@@ -982,10 +1007,10 @@ kbd {
   box-shadow: 0 4px 0 var(--blue-edge);
 }
 .option.correct {
-  border-color: var(--blue);
-  background: var(--soft-blue);
-  color: var(--blue-text);
-  box-shadow: 0 4px 0 var(--blue-edge);
+  border-color: var(--green);
+  background: var(--soft-green);
+  color: var(--green-text);
+  box-shadow: 0 4px 0 var(--green-edge);
   animation: pop 0.4s var(--ease-spring);
 }
 .option.wrong {
@@ -1045,7 +1070,7 @@ kbd {
 }
 .feedback.good h3,
 .feedback.good .feedback-icon {
-  color: var(--blue-text);
+  color: var(--green-text);
 }
 .feedback.bad h3,
 .feedback.bad .feedback-icon {
@@ -1079,7 +1104,7 @@ kbd {
   animation: sheet-up 0.32s var(--ease-out);
 }
 .player-actions.sheet.good {
-  background: color-mix(in srgb, var(--blue) 14%, var(--bg));
+  background: color-mix(in srgb, var(--green) 14%, var(--bg));
 }
 .player-actions.sheet.bad {
   background: color-mix(in srgb, var(--red) 14%, var(--bg));
@@ -1088,9 +1113,9 @@ kbd {
   background: color-mix(in srgb, var(--violet) 12%, var(--bg));
 }
 .player-actions.sheet.good .btn.primary {
-  --edge-c: var(--blue-edge);
-  background: var(--blue);
-  border-color: var(--blue);
+  --edge-c: var(--green-edge);
+  background: var(--green);
+  border-color: var(--green);
   color: #fff;
 }
 .player-actions.sheet.bad .btn.primary {
@@ -1168,9 +1193,9 @@ kbd {
   font-weight: 800;
 }
 .cloze-text input.correct {
-  border-color: var(--blue);
-  background: var(--soft-blue);
-  color: var(--blue-text);
+  border-color: var(--green);
+  background: var(--soft-green);
+  color: var(--green-text);
 }
 .cloze-text input.wrong {
   border-color: var(--red);
@@ -1202,8 +1227,8 @@ kbd {
 .order-item.correct,
 .match-row.correct,
 .sort-item.correct {
-  border-color: var(--blue);
-  box-shadow: 0 3px 0 var(--blue-edge);
+  border-color: var(--green);
+  box-shadow: 0 3px 0 var(--green-edge);
 }
 .order-item.wrong,
 .match-row.wrong,

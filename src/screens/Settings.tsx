@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react'
+import { play, setSoundEnabled } from '../ui/sound'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { catalogEntries, content, isLive } from '../content'
 import { getSettings, updateSettings } from '../db/actions'
@@ -108,6 +109,24 @@ export function SettingsScreen() {
               {t[0].toUpperCase() + t.slice(1)}
             </button>
           ))}
+        </div>
+        <div className="setting-row">
+          <span>Sounds</span>
+          <div className="segmented" role="group" aria-label="Sounds">
+            {([true, false] as const).map((on) => (
+              <button
+                key={String(on)}
+                aria-pressed={(s.sound !== false) === on}
+                onClick={() => {
+                  set({ sound: on })
+                  setSoundEnabled(on)
+                  if (on) play('correct')
+                }}
+              >
+                {on ? 'On' : 'Off'}
+              </button>
+            ))}
+          </div>
         </div>
       </div>
 

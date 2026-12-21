@@ -283,7 +283,7 @@ function ExamReviewRow({ n, step, outcome }: { n: number; step: Step; outcome: O
   return (
     <li>
       <button className="row btn ghost block" style={{ justifyContent: 'flex-start', textAlign: 'left', height: 'auto', padding: '8px 4px' }} onClick={() => setOpen(!open)} aria-expanded={open}>
-        <span className={`pill ${outcome.correct ? 'good' : outcome.score > 0 ? 'accent' : 'bad'}`}>{outcome.correct ? '✓' : outcome.score > 0 ? '½' : '✗'}</span>
+        <span className={`pill ${outcome.correct ? 'correct' : outcome.score > 0 ? 'accent' : 'bad'}`}>{outcome.correct ? '✓' : outcome.score > 0 ? '½' : '✗'}</span>
         <span className="grow small">
           {n}. {promptOf(step).replace(/\*\*/g, '')}
         </span>

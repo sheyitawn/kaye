@@ -143,7 +143,7 @@ function RetentionBar({ value, target }: { value: number | null; target: number 
   return (
     <div style={{ position: 'relative', height: 36 }} aria-hidden>
       <div className="progress" style={{ position: 'absolute', left: 0, right: 0, top: 5, height: 8 }}>
-        {value !== null && <span style={{ width: pos(value), background: value < target - 0.03 ? 'var(--bad)' : 'var(--good)' }} />}
+        {value !== null && <span style={{ width: pos(value), background: value < target - 0.03 ? 'var(--bad)' : 'var(--info)' }} />}
       </div>
       <div style={{ position: 'absolute', left: pos(target), top: 0, height: 18, width: 2, background: 'var(--accent)' }} />
       <span className="tiny muted" style={{ position: 'absolute', left: 0, top: 18 }}>

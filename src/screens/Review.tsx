@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { play } from '../ui/sound'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { content, liveModules } from '../content'
 import { db, type CardRow, type TomorrowQRow } from '../db/db'
@@ -317,7 +318,13 @@ function ManualRetry({ entry, header, onDone }: { entry: ErrorEntry; header: Rea
           </button>
         ) : (
           <div className="row">
-            <button className="btn primary grow" onClick={() => onDone(true)}>
+            <button
+              className="btn primary grow"
+              onClick={() => {
+                play('correct')
+                onDone(true)
+              }}
+            >
               Got it right
             </button>
             <button className="btn grow" onClick={() => onDone(false)}>

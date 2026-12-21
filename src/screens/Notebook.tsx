@@ -348,7 +348,7 @@ function TomorrowTab() {
       <ul className="list">
         {qs.map((q) => (
           <li key={q.id} className="row small" style={{ alignItems: 'flex-start' }}>
-            <span className={`pill ${q.done ? (q.score === 1 ? 'good' : q.score === 0 ? 'bad' : 'accent') : 'info'}`}>
+            <span className={`pill ${q.done ? (q.score === 1 ? 'correct' : q.score === 0 ? 'bad' : 'accent') : 'info'}`}>
               {q.done ? (q.score === 1 ? 'got it' : q.score === 0 ? 'missed' : 'partly') : formatDate(q.due)}
             </span>
             <span className="grow">{q.question}</span>

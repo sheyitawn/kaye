@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Icon } from './Icon'
+import { play } from './sound'
 
 export interface Celebration {
   /** Confetti across the screen. */
@@ -78,13 +79,14 @@ function Toast({ icon, color, children }: { icon: string; color?: string; childr
   )
 }
 
-/** Fires a celebration once, when it first renders with one. */
+/** Fires a celebration once, when it first renders with one (end screens: confetti brings the finish chime). */
 export function Cheer({ c }: { c: Celebration | null }) {
   const fired = useRef(false)
   useEffect(() => {
     if (c && !fired.current) {
       fired.current = true
       celebrate(c)
+      if (c.confetti) play('finish')
     }
   }, [c])
   return null
