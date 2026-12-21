@@ -17,8 +17,10 @@ export default defineConfig({
         name: 'Kàyé',
         short_name: 'Kàyé',
         description: 'A retention-first learning app: recall, spacing and review first.',
-        theme_color: '#ffffff',
-        background_color: '#ffffff',
+        // Android colours the installed app's splash screen and system bars from these, before
+        // (and outside) the page, so they match the dark theme's background.
+        theme_color: '#17161c',
+        background_color: '#17161c',
         display: 'standalone',
         orientation: 'portrait',
         start_url: base,
