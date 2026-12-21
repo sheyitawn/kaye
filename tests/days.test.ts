@@ -134,8 +134,8 @@ describe('closing the day', () => {
     })
     await logMinutes('review', null, 45, WED)
     await db.stepResults.bulkAdd([
-      { stepId: 'a', lessonId: 'l', moduleId: 'm0', time: WED, scored: true, correct: true, score: 1, confidence: null, mode: 'lesson', illusion: false },
-      { stepId: 'b', lessonId: 'l', moduleId: 'm0', time: WED, scored: true, correct: false, score: 0, confidence: null, mode: 'lesson', illusion: false },
+      { id: 's1', stepId: 'a', lessonId: 'l', moduleId: 'm0', time: WED, scored: true, correct: true, score: 1, confidence: null, mode: 'lesson', illusion: false },
+      { id: 's2', stepId: 'b', lessonId: 'l', moduleId: 'm0', time: WED, scored: true, correct: false, score: 0, confidence: null, mode: 'lesson', illusion: false },
     ])
     const s = await daySummary(0, WED)
     expect(s).toMatchObject({ blocksDone: 1, minutes: 45, answers: 2, accuracy: 0.5, listenMinutes: 30 })

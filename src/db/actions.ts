@@ -1,4 +1,5 @@
-import { db, type Settings, type CardRow, type BlockType, type StepResultRow, type ExamRow, type ReadingRow } from './db'
+import { CLOUD_URL, db, type Settings, type CardRow, type BlockType, type StepResultRow, type ExamRow, type ReadingRow } from './db'
+import { newId } from './ids'
 import { content, liveModules, moduleLessons } from '../content'
 import type { Card } from '../content/schema'
 import { addDayKey, dayKey, startOfDay, endOfDay } from '../engine/dates'
@@ -31,9 +32,14 @@ export async function getSettings(): Promise<Settings> {
   return s ? { ...DEFAULT_SETTINGS, ...s } : { ...DEFAULT_SETTINGS }
 }
 
-/** Saves the default settings on first run (records when you started). */
+/**
+ * Saves the default settings on first run (records when you started). Not while signed in to
+ * sync: the account's settings may not have arrived yet, and defaults would overwrite them.
+ */
 export async function ensureSettings() {
-  if (!(await db.settings.get('main'))) await db.settings.put({ ...DEFAULT_SETTINGS, createdAt: Date.now() })
+  if (await db.settings.get('main')) return
+  if (CLOUD_URL && db.cloud.currentUserId && db.cloud.currentUserId !== 'unauthorized') return
+  await db.settings.put({ ...DEFAULT_SETTINGS, createdAt: Date.now() })
 }
 
 export async function updateSettings(patch: Partial<Settings>) {
@@ -46,7 +52,7 @@ export async function updateSettings(patch: Partial<Settings>) {
 /** Logs study minutes (fractions allowed) against a module and session type. */
 export async function logMinutes(type: BlockType, moduleId: string | null, minutes: number, now = Date.now()) {
   if (!(minutes > 0)) return
-  await db.blocks.add({ date: dayKey(now), time: now, moduleId, type, minutes })
+  await db.blocks.add({ id: newId(now), date: dayKey(now), time: now, moduleId, type, minutes })
 }
 
 export async function minutesToday(type?: BlockType, now = Date.now()): Promise<number> {
@@ -54,18 +60,33 @@ export async function minutesToday(type?: BlockType, now = Date.now()): Promise<
   return rows.filter((r) => !type || r.type === type).reduce((s, r) => s + r.minutes, 0)
 }
 
+/** A day needs this many Block minutes to count for the streak on minutes alone. */
+export const ACTIVE_DAY_MINUTES = 1
+
 /**
- * Counts active time: each call adds the gap since the last one, capped so a phone left on the
- * table doesn't count as study.
+ * Counts active time: each answer adds the gap since the last one, capped so a phone left on the
+ * table doesn't count as study. leave() adds the time since the last answer, but only if you
+ * answered something: opening a screen and backing out logs nothing.
  */
 export function makeActivityTimer(type: BlockType, moduleId: string | null, capMinutes = 3) {
   let last = Date.now()
-  return async (mod: string | null = moduleId) => {
-    const now = Date.now()
+  let answered = false
+  const take = (now: number) => {
     const mins = Math.min(capMinutes, (now - last) / 60_000)
     last = now
-    await logMinutes(type, mod, mins, now)
+    return mins
   }
+  const answer = async (mod: string | null = moduleId) => {
+    const now = Date.now()
+    answered = true
+    await logMinutes(type, mod, take(now), now)
+  }
+  const leave = async (mod: string | null = moduleId) => {
+    if (!answered) return
+    const now = Date.now()
+    await logMinutes(type, mod, take(now), now)
+  }
+  return Object.assign(answer, { leave })
 }
 
 // ---------- cards ----------
@@ -152,7 +173,7 @@ export async function rateCard(cardId: string, grade: Grade, now = Date.now()) {
   const out = await reviewFsrsCard(row.fsrs, grade, new Date(now), s.desiredRetention)
   await db.transaction('rw', db.cardState, db.reviewLog, async () => {
     await db.cardState.put({ ...row, fsrs: out.card, due: out.due, state: out.state })
-    await db.reviewLog.add({ cardId, moduleId: row.moduleId, time: now, ...out.log })
+    await db.reviewLog.add({ id: newId(now), cardId, moduleId: row.moduleId, time: now, ...out.log })
   })
   return out
 }
@@ -162,8 +183,8 @@ export async function rateCard(cardId: string, grade: Grade, now = Date.now()) {
 export async function recordStep(input: Omit<StepResultRow, 'id' | 'time' | 'illusion'> & { time?: number }) {
   const time = input.time ?? Date.now()
   const illusion = input.scored && isIllusion(input.confidence, input.correct)
-  const id = await db.stepResults.add({ ...input, time, illusion })
-  let errorId: number | undefined
+  const id = await db.stepResults.add({ ...input, id: newId(time), time, illusion })
+  let errorId: string | undefined
   if (input.scored && !input.correct && input.mode !== 'retry') {
     errorId = await logError({ moduleId: input.moduleId, source: 'step', refId: input.stepId, illusion, now: time })
   }
@@ -181,7 +202,7 @@ export async function logError(input: {
   prompt?: string
   illusion?: boolean
   now?: number
-}): Promise<number> {
+}): Promise<string> {
   const now = input.now ?? Date.now()
   if (input.refId) {
     const open = (await db.errorLog.where('refId').equals(input.refId).toArray()).find((e) => !e.resolved)
@@ -191,18 +212,18 @@ export async function logError(input: {
       return open.id
     }
   }
-  return db.errorLog.add(newErrorEntry({ ...input, now }))
+  return db.errorLog.add({ ...newErrorEntry({ ...input, now }), id: newId(now) })
 }
 
-export async function setErrorType(id: number, errorType: ErrorType) {
+export async function setErrorType(id: string, errorType: ErrorType) {
   await db.errorLog.update(id, { errorType })
 }
 
-export async function updateError(id: number, patch: Partial<ErrorEntry>) {
+export async function updateError(id: string, patch: Partial<ErrorEntry>) {
   await db.errorLog.update(id, patch)
 }
 
-export async function retryError(id: number, correct: boolean, now = Date.now()) {
+export async function retryError(id: string, correct: boolean, now = Date.now()) {
   const e = await db.errorLog.get(id)
   if (!e) return
   await db.errorLog.put(applyRetry(e, correct, now))
@@ -234,7 +255,7 @@ export async function addTomorrowQuestions(items: { question: string; keyPoints:
   const due = addDayKey(dayKey(now), 1)
   const existing = await db.tomorrowQs.where('due').equals(due).toArray()
   const fresh = items.filter((i) => !existing.some((e) => e.question === i.question))
-  await db.tomorrowQs.bulkAdd(fresh.map((i) => ({ ...i, due, createdAt: now, done: 0 as const })))
+  await db.tomorrowQs.bulkAdd(fresh.map((i) => ({ ...i, id: newId(now), due, createdAt: now, done: 0 as const })))
   return fresh.length
 }
 
@@ -242,8 +263,8 @@ export async function dueTomorrowQs(now = Date.now()) {
   return (await db.tomorrowQs.where('due').belowOrEqual(dayKey(now)).toArray()).filter((q) => !q.done)
 }
 
-export async function answerTomorrowQ(id: number, score: number) {
-  await db.tomorrowQs.update(id, { done: 1, score })
+export async function answerTomorrowQ(id: string, score: number, now = Date.now()) {
+  await db.tomorrowQs.update(id, { done: 1, score, answeredAt: now })
 }
 
 /** Three questions from a lesson's cards (or the given ones) for tomorrow's review. */
@@ -296,12 +317,21 @@ export async function dayStatus(now = Date.now()): Promise<DayStatus> {
   }
 }
 
+/**
+ * Days that count for the streak: you rated a card, answered a step or tomorrow question, sat an
+ * exam, or logged at least a minute of study (Block timer, reading, recall).
+ */
 export async function activeDays(): Promise<Set<string>> {
   const days = new Set<string>()
-  await db.blocks.each((b) => {
-    if (b.minutes > 0) days.add(b.date)
-  })
+  const minutes = new Map<string, number>()
+  await db.blocks.each((b) => minutes.set(b.date, (minutes.get(b.date) ?? 0) + b.minutes))
+  for (const [d, m] of minutes) if (m >= ACTIVE_DAY_MINUTES) days.add(d)
   await db.reviewLog.each((r) => days.add(dayKey(r.time)))
+  await db.stepResults.each((r) => days.add(dayKey(r.time)))
+  await db.exams.each((r) => days.add(r.date))
+  await db.tomorrowQs.where('done').equals(1).each((q) => {
+    if (q.answeredAt) days.add(dayKey(q.answeredAt))
+  })
   return days
 }
 
@@ -347,7 +377,7 @@ export async function rebuildModuleMap(moduleId: string, index: number, score: n
 }
 
 export async function recordExam(row: Omit<ExamRow, 'id' | 'date' | 'time'>, now = Date.now()) {
-  return db.exams.add({ ...row, time: now, date: dayKey(now) })
+  return db.exams.add({ ...row, id: newId(now), time: now, date: dayKey(now) })
 }
 
 export async function bestModuleExam(moduleId: string): Promise<number | null> {

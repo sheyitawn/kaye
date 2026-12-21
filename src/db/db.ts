@@ -1,4 +1,6 @@
 import Dexie, { type Table } from 'dexie'
+import dexieCloud from 'dexie-cloud-addon'
+import { idAt } from './ids'
 import type { FsrsCard } from '../engine/fsrs'
 import type { LessonProgress } from '../engine/lessons'
 import type { ErrorEntry } from '../engine/errors'
@@ -43,7 +45,7 @@ export interface CardRow {
 }
 
 export interface ReviewLogRow {
-  id?: number
+  id?: string
   cardId: string
   moduleId: string
   time: number
@@ -55,7 +57,7 @@ export interface ReviewLogRow {
 }
 
 export interface StepResultRow {
-  id?: number
+  id?: string
   stepId: string
   lessonId: string
   moduleId: string
@@ -84,7 +86,7 @@ export interface ReadingRow {
 export type BlockType = 'review' | 'learn' | 'practice' | 'quick' | 'read' | 'exam' | 'recall' | 'teachback'
 
 export interface BlockRow {
-  id?: number
+  id?: string
   date: string
   time: number
   moduleId: string | null
@@ -110,7 +112,7 @@ export interface ModuleMapRow {
 }
 
 export interface TomorrowQRow {
-  id?: number
+  id?: string
   question: string
   keyPoints: string[]
   /** YYYY-MM-DD */
@@ -120,10 +122,12 @@ export interface TomorrowQRow {
   /** 0 or 1 so it can be indexed. */
   done: 0 | 1
   score?: number
+  /** When you answered it (rows from before this was kept lack it). */
+  answeredAt?: number
 }
 
 export interface ExamRow {
-  id?: number
+  id?: string
   kind: 'module' | 'weekly' | 'monthly' | 'teachback'
   moduleId: string | null
   time: number
@@ -178,20 +182,20 @@ export interface DayRow {
 export class KaDB extends Dexie {
   settings!: Table<Settings, string>
   cardState!: Table<CardRow, string>
-  reviewLog!: Table<ReviewLogRow, number>
+  reviewLog!: Table<ReviewLogRow, string>
   lessonProgress!: Table<LessonProgress, string>
-  stepResults!: Table<StepResultRow, number>
-  errorLog!: Table<ErrorEntry, number>
+  stepResults!: Table<StepResultRow, string>
+  errorLog!: Table<ErrorEntry, string>
   readingProgress!: Table<ReadingRow, string>
-  blocks!: Table<BlockRow, number>
+  blocks!: Table<BlockRow, string>
   notebookPages!: Table<NotebookPageRow, string>
   moduleMaps!: Table<ModuleMapRow, string>
-  tomorrowQs!: Table<TomorrowQRow, number>
-  exams!: Table<ExamRow, number>
+  tomorrowQs!: Table<TomorrowQRow, string>
+  exams!: Table<ExamRow, string>
   days!: Table<DayRow, string>
 
-  constructor(name = 'ka') {
-    super(name)
+  constructor(name = 'ka', opts: { cloud?: string } = {}) {
+    super(name, opts.cloud ? { addons: [dexieCloud] } : undefined)
     this.version(1).stores({
       settings: 'id',
       cardState: 'id, due, moduleId, state, addedAt',
@@ -207,7 +211,72 @@ export class KaDB extends Dexie {
       exams: '++id, kind, moduleId, time',
     })
     this.version(2).stores({ days: 'date' })
+    // Sync needs keys that are unique across devices, so the auto-numbered log tables move to
+    // string IDs (ids.ts). IndexedDB can't change a table's key, so each table is copied out
+    // to a temporary one (v3) and back under its own name (v4), in one upgrade.
+    const tmp = (t: LogTable) => `tmp_${t}`
+    this.version(3)
+      .stores({
+        ...Object.fromEntries(LOG_TABLES.map((t) => [t, null])),
+        ...Object.fromEntries(LOG_TABLES.map((t) => [tmp(t), LOG_SCHEMA[t]])),
+      })
+      .upgrade(async (tx) => {
+        for (const t of LOG_TABLES) {
+          const rows = (await tx.table(t).toArray()) as Record<string, unknown>[]
+          await tx.table(tmp(t)).bulkAdd(rows.map((r) => withStringId(t, r)))
+        }
+      })
+    this.version(4)
+      .stores({
+        ...LOG_SCHEMA,
+        ...Object.fromEntries(LOG_TABLES.map((t) => [tmp(t), null])),
+      })
+      .upgrade(async (tx) => {
+        for (const t of LOG_TABLES) await tx.table(t).bulkAdd(await tx.table(tmp(t)).toArray())
+      })
+    if (opts.cloud) {
+      this.cloud.configure({
+        databaseUrl: opts.cloud,
+        // Works signed out; signing in turns sync on.
+        requireAuth: false,
+        // Keep the plain database name, so progress made before sync is the progress that syncs.
+        nameSuffix: false,
+        customLoginGui: true,
+        socialAuth: false,
+        unsyncedTables: LOG_TABLES.map(tmp),
+      })
+    }
   }
+}
+
+/** Tables whose keys were auto-numbered before sync (Phase 1 schema v1). */
+export const LOG_TABLES = ['reviewLog', 'stepResults', 'errorLog', 'blocks', 'tomorrowQs', 'exams'] as const
+export type LogTable = (typeof LOG_TABLES)[number]
+
+const LOG_SCHEMA: Record<LogTable, string> = {
+  reviewLog: 'id, cardId, moduleId, time',
+  stepResults: 'id, stepId, lessonId, moduleId, time',
+  errorLog: 'id, moduleId, refId, nextRetry, resolved',
+  blocks: 'id, date, moduleId, type',
+  tomorrowQs: 'id, due, done',
+  exams: 'id, kind, moduleId, time',
+}
+
+/** When each log row was made, for its time-ordered ID. */
+const MADE_AT: Record<LogTable, string> = {
+  reviewLog: 'time',
+  stepResults: 'time',
+  errorLog: 'createdAt',
+  blocks: 'time',
+  tomorrowQs: 'createdAt',
+  exams: 'time',
+}
+
+/** Gives an old auto-numbered row a string ID; rows that have one already keep it. */
+export function withStringId(table: LogTable, row: Record<string, unknown>): Record<string, unknown> {
+  if (typeof row.id === 'string') return row
+  const at = Number(row[MADE_AT[table]]) || 0
+  return { ...row, id: idAt(at, typeof row.id === 'number' ? row.id : 0) }
 }
 
 export const TABLES = [
@@ -227,7 +296,10 @@ export const TABLES = [
 ] as const
 export type TableName = (typeof TABLES)[number]
 
-export let db = new KaDB()
+/** Dexie Cloud database URL; unset (as in tests) means no sync. */
+export const CLOUD_URL: string | undefined = import.meta.env.VITE_DEXIE_CLOUD_URL || undefined
+
+export let db = new KaDB('ka', { cloud: CLOUD_URL })
 
 /** Tests swap in a fresh database. */
 export function useDatabase(next: KaDB) {

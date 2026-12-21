@@ -16,7 +16,7 @@ export const ILLUSION_RETRY_DAYS = [1, 3, 14]
 export type ErrorSource = 'step' | 'problem' | 'notebook' | 'card'
 
 export interface ErrorEntry {
-  id?: number
+  id?: string
   moduleId: string
   source: ErrorSource
   /** Step, problem or card ID; absent for free notebook entries. */

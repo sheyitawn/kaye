@@ -7,6 +7,8 @@ import { backupFileName, exportBackup, importBackup, parseBackup, resetAll } fro
 import { NEW_CARDS_MAX, NEW_CARDS_MIN } from '../engine/difficulty'
 import { PageHeader } from '../ui/common'
 import { Icon } from '../ui/Icon'
+import { SyncCard } from '../ui/Sync'
+import { SYNC_ON } from '../db/sync'
 
 const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
 
@@ -21,6 +23,7 @@ export function SettingsScreen() {
   return (
     <div>
       <PageHeader title="Settings" back="today" />
+      <SyncCard />
 
       <div className="section-title">Memory</div>
       <div className="card stack">
@@ -110,7 +113,9 @@ export function SettingsScreen() {
       <div className="section-title">Your data</div>
       <div className="card stack">
         <p className="small muted" style={{ margin: 0 }}>
-          Everything stays on this device. Export a backup now and then, and before switching phones.
+          {SYNC_ON
+            ? 'A backup is a copy of everything as one file, for safekeeping. Importing one replaces this device’s progress (and your account’s, when signed in).'
+            : 'Everything stays on this device. Export a backup now and then, and before switching phones.'}
         </p>
         <div className="row wrap">
           <button

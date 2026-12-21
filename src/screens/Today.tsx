@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { content, liveModules, moduleChunks, moduleLessons } from '../content'
 import { db, type DayRow, type Settings } from '../db/db'
-import { addTomorrowQuestions, dayStatus, getSettings, type DayStatus } from '../db/actions'
+import { ACTIVE_DAY_MINUTES, addTomorrowQuestions, dayStatus, getSettings, type DayStatus } from '../db/actions'
 import {
   checkInDefaults,
   examsDoneOn,
@@ -365,7 +365,7 @@ function DayPlan({ data, day }: { data: TodayData; day: DayRow }) {
 
   /** Done by hand, or worked out from what you did: review time logged, exam taken, Block finished, day closed. */
   const autoDone = (it: PlanItem): boolean => {
-    if (it.kind === 'review') return status.reviewMinutesToday > 0 && (status.reviewMinutesNeeded === 0 || status.reviewMinutesToday >= it.minutes)
+    if (it.kind === 'review') return status.reviewMinutesToday >= ACTIVE_DAY_MINUTES && (status.reviewMinutesNeeded === 0 || status.reviewMinutesToday >= it.minutes)
     if (it.kind === 'exam-weekly' || it.kind === 'exam-monthly') return data.examsDone.has(it.kind)
     if (it.kind === 'close') return !!day.closedAt
     return !singleBlock && (it.kind === 'learn' || it.kind === 'read' || it.kind === 'practice') && it.block <= timerBlocksDone

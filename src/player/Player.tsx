@@ -16,7 +16,7 @@ export interface PlayerItem {
   lessonId: string
   moduleId: string
   /** Error Log entry this item re-tries (retry mode). */
-  errorId?: number
+  errorId?: string
 }
 
 export interface Outcome {
@@ -27,7 +27,7 @@ export interface Outcome {
   score: number
   confidence: number | null
   illusion: boolean
-  errorId?: number
+  errorId?: string
   /** Recall and notebook steps the learner marked. */
   selfMarked: boolean
 }
@@ -87,7 +87,7 @@ export function Player({
   // Log active time while the player is open.
   useEffect(() => {
     const t = timer.current
-    return () => void t()
+    return () => void t.leave()
   }, [])
 
   const advance = useCallback(

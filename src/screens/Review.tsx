@@ -135,7 +135,7 @@ export function CardsSession() {
       setQueue([...q.due, ...q.fresh])
     })()
     const t = timer.current
-    return () => void t()
+    return () => void t.leave()
   }, [])
 
   const card = queue?.[pos]
@@ -244,7 +244,7 @@ export function ErrorsSession() {
   useEffect(() => {
     void dueErrors().then(setQueue)
     const t = timer.current
-    return () => void t()
+    return () => void t.leave()
   }, [])
   if (!queue) return null
   const e = queue[pos]
@@ -340,7 +340,7 @@ export function TomorrowSession() {
   useEffect(() => {
     void dueTomorrowQs().then(setQueue)
     const t = timer.current
-    return () => void t()
+    return () => void t.leave()
   }, [])
   if (!queue) return null
   const q = queue[pos]

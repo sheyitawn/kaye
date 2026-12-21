@@ -4,3 +4,6 @@ dev-dist
 *.local
 .DS_Store
 .claude/
+# Dexie Cloud CLI files (the .key file holds the database secret)
+dexie-cloud.json
+*.key

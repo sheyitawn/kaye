@@ -1,4 +1,4 @@
-import { db, TABLES, type TableName } from './db'
+import { db, LOG_TABLES, TABLES, withStringId, type LogTable, type TableName } from './db'
 import { rehydrate, type FsrsCard } from '../engine/fsrs'
 
 export const BACKUP_FORMAT = 'ka-backup'
@@ -14,7 +14,7 @@ export interface Backup {
 /** Every table as one JSON object. Dates inside FSRS cards become ISO strings. */
 export async function exportBackup(): Promise<Backup> {
   const tables: Backup['tables'] = {}
-  for (const name of TABLES) tables[name] = await db.table(name).toArray()
+  for (const name of TABLES) tables[name] = (await db.table(name).toArray()).map(withoutSyncFields)
   return { format: BACKUP_FORMAT, version: BACKUP_VERSION, exportedAt: new Date().toISOString(), tables }
 }
 
@@ -45,8 +45,13 @@ export async function importBackup(b: Backup): Promise<Record<string, number>> {
       const rows = (b.tables[name] ?? []) as Record<string, unknown>[]
       const table = db.table(name)
       await table.clear()
-      const fixed =
-        name === 'cardState' ? rows.map((r) => ({ ...r, fsrs: rehydrate(r.fsrs as FsrsCard) })) : rows
+      const fixed = rows.map((row) => {
+        const r = withoutSyncFields(row)
+        if (name === 'cardState') return { ...r, fsrs: rehydrate(r.fsrs as FsrsCard) }
+        // Backups from before sync have numbered IDs in the log tables.
+        if (isLogTable(name)) return withStringId(name, r)
+        return r
+      })
       if (fixed.length) await table.bulkPut(fixed)
       counts[name] = fixed.length
     }
@@ -58,4 +63,15 @@ export async function resetAll() {
   await db.transaction('rw', TABLES.map((t) => db.table(t)), async () => {
     for (const name of TABLES) await db.table(name).clear()
   })
+}
+
+function isLogTable(name: string): name is LogTable {
+  return (LOG_TABLES as readonly string[]).includes(name)
+}
+
+/** Sync adds who owns each row; a backup leaves that out, so it imports under whoever is signed in. */
+function withoutSyncFields(row: Record<string, unknown>): Record<string, unknown> {
+  if (!('owner' in row) && !('realmId' in row)) return row
+  const { owner: _o, realmId: _r, ...rest } = row
+  return rest
 }

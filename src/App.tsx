@@ -6,6 +6,7 @@ import { streakInfo, type StreakInfo } from './engine/streak'
 import { celebrate, Celebrations } from './ui/celebrate'
 import { href, useRoute, type Route } from './router'
 import { Icon } from './ui/Icon'
+import { SyncPrompt } from './ui/Sync'
 import { Empty } from './ui/common'
 import { formatClock, useBlockTimer } from './ui/timer'
 import { TodayScreen, TomorrowNewScreen } from './screens/Today'
@@ -165,6 +166,7 @@ export function App() {
       )}
       <StreakWatcher />
       <Celebrations />
+      <SyncPrompt />
       {menu && (
         <div className="menu-sheet" onClick={() => setMenu(false)} onKeyDown={(e) => e.key === 'Escape' && setMenu(false)}>
           <nav className="menu-panel" aria-label="More" onClick={(e) => e.stopPropagation()}>
@@ -196,7 +198,7 @@ export function App() {
               <Icon name="warning" /> Error Log
             </a>
             <a href={href('settings')}>
-              <Icon name="settings" /> Settings
+              <Icon name="settings" /> Settings & sync
             </a>
           </nav>
         </div>

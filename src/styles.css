@@ -730,10 +730,12 @@ a.card:active {
 }
 
 input[type='text'],
+input[type='email'],
 input[type='number'],
 input[type='date'],
 select,
 textarea {
+  display: block;
   width: 100%;
   min-height: 46px;
   padding: 10px 12px;
@@ -1949,6 +1951,9 @@ a.card.module-tile,
 .choice-grid.three {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
+.choice-grid.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
 @media (max-width: 420px) {
   .choice-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2525,4 +2530,58 @@ a.card.module-tile,
 }
 .review-row.none-due strong {
   color: var(--ink-2);
+}
+
+/* ---------- sync ---------- */
+.sync-ico {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: 14px;
+  background: var(--surface-2);
+  color: var(--ink-3);
+}
+.sync-ico.on {
+  background: var(--soft-blue);
+  color: var(--blue);
+}
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dialog-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 16px;
+  padding-bottom: calc(env(safe-area-inset-bottom) + 16px);
+  background: rgb(0 0 0 / 45%);
+  animation: fade-in 0.2s ease;
+}
+@media (min-width: 600px) {
+  .dialog-sheet {
+    align-items: center;
+  }
+}
+.dialog {
+  width: min(420px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 22px 20px 18px;
+  border-radius: 22px;
+  border: 2px solid var(--line);
+  background: var(--surface);
+  box-shadow: 0 6px 0 var(--line);
+  animation: sheet-up 0.3s var(--ease-out);
+}
+.dialog h2 {
+  margin: 0;
+  font-size: 1.3rem;
 }
