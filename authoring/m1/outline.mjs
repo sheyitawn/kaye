@@ -51,7 +51,7 @@ Arms, planning and grasping in one map | 12 | R | Know what the rest of Modern R
     why: 'Autonomy is no use on a boat that capsizes. This is the smallest amount of naval architecture that keeps the hull honest.',
     lessons: `
 Buoyancy and displacement | 12 | A | Find the draught of a loaded hull from Archimedes | WI 3.1 3.2 3.3 3.4 3.5 1.6~ 1.7~ 1.8~ 2.1~ 2.2~
-Metacentre and GM | 12 | A | Compute GM for a simple hull and judge its stability | WI 5.1 5.2~ 5.3 5.6~ 5.7~ 5.8 5.9 8.1 8.2 8.3~ 8.4~ 8.5~ 8.6~
+Metacentre and GM | 12 | A | Compute GM for a simple hull and judge its stability | WI 5.1 5.2~ 5.3 5.6~ 5.7~ 5.8 5.9 8.1 8.2 8.3~ 8.4~ 8.5~ 8.6~; G3
 Loading, trim and free surface | 12 | A | Predict what a battery, a full bin or loose water does to GM and trim | WI 2.3 2.4~ 2.5~ 2.6~ 2.7~ 2.8 2.9 5.4 5.5~ 7.1~ 7.2 7.3 7.4 7.5 7.6~ 7.7~ 8.7
 The righting lever at large angles | 12 | C | Read a GZ curve and say which change helps most | WI 9.1 9.2 9.3 10.1 10.2 10.3~ 10.4
 Measuring your own hull | 12 | A | Find volume by Simpson's rule and KG by an inclining test | WI 4.1~ 4.2 4.3 6.1 6.2 6.3~ 6.4~ 7.8
@@ -173,7 +173,7 @@ Deciding under uncertainty | 12 | U | Weigh the cost of a wrong decision, not on
   },
   {
     title: 'Guidance, navigation and control at sea',
-    why: 'Where control and estimation meet your hull. None of your uploaded books covers this, so it rests on gap fills.',
+    why: 'Where control and estimation meet your hull. None of the books here covers this, so it rests on Fossen’s handbook slides and other gap fills.',
     lessons: `
 Forces on a hull | 12 | U | Reduce six degrees of freedom to surge, sway and yaw, and name added mass and damping | G3
 The Nomoto model | 12 | A | Predict a turn from K and T | G3

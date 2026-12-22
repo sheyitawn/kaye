@@ -11,6 +11,7 @@ export function lineStarts(ep: Episode): number[] {
 }
 
 export function episodeLength(ep: Episode): number {
+  if (ep.seconds) return ep.seconds
   const starts = lineStarts(ep)
   const last = ep.transcript.length - 1
   return starts[last] + (wordCount(ep.transcript[last].text) / WORDS_PER_MINUTE) * 60

@@ -10,6 +10,9 @@ import { exportBackup, importBackup } from '../src/db/backup'
 const files = import.meta.glob('../content/episodes/*.json', { eager: true, import: 'default' }) as Record<string, unknown>
 const units = import.meta.glob('../content/modules/*/u*.json', { eager: true, import: 'default' }) as Record<string, { unit: { id: string } }>
 
+/** Only the names: recordings are never loaded here. */
+const recordings = Object.keys(import.meta.glob('../public/audio/*.mp3', { query: '?url' }))
+
 const ep = (id: string, minutes: number): Episode => ({
   id: `m1-ep-${id}`, moduleId: 'm1', type: 'primer', title: id, minutes, status: 'draft', preQuestion: 'Q?',
   chapters: [{ title: 'One', startLine: 0 }, { title: 'Two', startLine: 2 }],
@@ -28,7 +31,9 @@ describe('episode files', () => {
         expect(e.moduleId).toBe(name.replace('.json', ''))
         if (e.unitId) expect(known.has(e.unitId), e.unitId).toBe(true)
         const spoken = e.transcript.reduce((n, l) => n + wordCount(l.text), 0) / WORDS_PER_MINUTE
-        expect(Math.abs(spoken - e.minutes) / e.minutes, e.id).toBeLessThan(0.1)
+        const minutes = e.seconds ? e.seconds / 60 : spoken
+        expect(Math.abs(minutes - e.minutes) / e.minutes, e.id).toBeLessThan(0.1)
+        if (e.audioUrl) expect(recordings, e.id).toContain(`../public/${e.audioUrl}`)
         expect(e.chapters.length, e.id).toBeLessThanOrEqual(6)
       }
     })
@@ -44,7 +49,7 @@ describe('episode files', () => {
     expect(readEpisodes({}).errors).toHaveLength(1)
   })
   it('a recording needs a time on every line', () => {
-    expect(lintEpisode({ ...ep('x', 5), audioUrl: 'audio/x.mp3' }).join()).toMatch(/needs a time/)
+    expect(lintEpisode({ ...ep('x', 5), audioUrl: 'audio/x.mp3' }).join()).toMatch(/needs a time.*needs its length/)
   })
 })
 
@@ -52,6 +57,7 @@ describe('playing', () => {
   it('works out when each line starts, or uses the recording’s times', () => {
     expect(lineStarts(ep('x', 1))).toEqual([0, 2, 4])
     expect(episodeLength(ep('x', 1))).toBe(6)
+    expect(episodeLength({ ...ep('x', 1), seconds: 7.5 })).toBe(7.5)
     const timed = ep('x', 1)
     timed.transcript.forEach((l, i) => (l.time = i * 10))
     expect(lineStarts(timed)).toEqual([0, 10, 20])

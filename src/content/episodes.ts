@@ -34,6 +34,8 @@ export const Episode = z.object({
   sources: z.array(z.object({ title: z.string(), url: z.url().optional() })).min(1),
   /** The recording, relative to the app. Without one, the device's own voices read the transcript. */
   audioUrl: z.string().optional(),
+  /** How long the recording is. */
+  seconds: z.number().positive().optional(),
   /** Notes for whoever checks the draft. Not shown in the app. */
   reviewNotes: z.array(z.string()).default([]),
 })
@@ -54,6 +56,7 @@ export function lintEpisode(e: Episode): string[] {
   })
   const timed = e.transcript.filter((l) => l.time !== undefined).length
   if (e.audioUrl && timed !== e.transcript.length) out.push(`Episode ${e.id} has a recording, so every line needs a time`)
+  if (e.audioUrl && !(e.seconds && e.seconds > (e.transcript.at(-1)!.time ?? 0))) out.push(`Episode ${e.id} has a recording, so it needs its length in seconds`)
   if (e.transcript.some((l, i) => i > 0 && l.time !== undefined && l.time < (e.transcript[i - 1].time ?? 0))) out.push(`Episode ${e.id}: line times go backwards`)
   return out
 }

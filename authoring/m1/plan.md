@@ -30,7 +30,7 @@ Citations give the page of the edition named here.
 | Insaurralde, *Intelligent Autonomy for Unmanned Marine Vehicles* | 2015 | S | Units 1, 16 |
 | Ferreira & Dias, *Probabilistic Approaches for Robotic Perception* | 2014 | S | Units 2, 7, 11, 14, 16 |
 
-**Missing:** Fossen's *Handbook* (the spine of marine GNC), Smith's DSP guide and the COLREGs. The last two are free online and are treated as sources. Fossen is replaced by the free material in G3 to G5; the book would still make unit 12 better.
+**Missing:** Fossen's *Handbook* (the spine of marine GNC), Smith's DSP guide and the COLREGs. The last two are free online and are treated as sources. In place of Fossen's book the plan uses his free chapter slides, mapped to lessons under *Fossen's handbook* in section 3. The third edition is due from Wiley in 2027, so the second is not worth buying now.
 
 ## 2. What mastery looks like
 
@@ -62,9 +62,9 @@ Checked against three outside courses, so the module is not just whatever the bo
 |---|---|---|
 | G1 | Signals, sampling, Fourier and digital filters: no book here covers them | Smith, *The Scientist and Engineer's Guide to DSP*, ch. 2, 3, 5-12, 14-16, 19, 21: https://www.dspguide.com/pdfbook.htm |
 | G2 | Nonlinear filtering, unscented and particle filters, smoothing, least squares, filter evaluation | Labbe, current edition, ch. 7-13 and app. H (CC BY 4.0): https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python |
-| G3 | Hull forces, 3-DOF manoeuvring, Nomoto | Triantafyllou & Hover, *Maneuvering and Control of Marine Vehicles* (MIT OCW 2.154, CC BY-NC-SA); Fossen lecture slides ch. 2, 3, 6, 7, 10: https://github.com/cybergalactic/FossenHandbook |
-| G4 | Heading autopilot, reference models, LOS and integral LOS | Fossen slides ch. 12, 15; Fossen, Pettersen & Galeazzi 2015, *IEEE Trans. Control Systems Technology* |
-| G5 | A simulated small vessel | MSS (MIT, runs in Octave), `SIMotter.m`: https://github.com/cybergalactic/MSS · Python Vehicle Simulator (MIT), `otter.py`: https://github.com/cybergalactic/PythonVehicleSimulator |
+| G3 | Hull forces, 3-DOF manoeuvring, Nomoto | Triantafyllou & Hover, *Maneuvering and Control of Marine Vehicles* (MIT OCW 2.154, CC BY-NC-SA); Fossen lecture slides ch. 2, 3, 4, 6, 7, 9, 10: https://github.com/cybergalactic/FossenHandbook |
+| G4 | Heading autopilot, reference models, LOS and integral LOS | Fossen slides ch. 11, 12, 13, 15; Fossen, Pettersen & Galeazzi 2015, *IEEE Trans. Control Systems Technology* |
+| G5 | A simulated small vessel | MSS (MIT, runs in Octave), `SIMotter.m`: https://github.com/cybergalactic/MSS · Python Vehicle Simulator (MIT), `otter.py`: https://github.com/cybergalactic/PythonVehicleSimulator · Fossen's guides *How to build your own 6-DOF marine craft model with waves* and *How to simulate ocean waves in MSS* (both 24 November 2026) |
 | G6 | The collision rules | US Coast Pilot 4, app. A, Navigation Rules, 20 December 2026: international and inland text side by side. The lessons teach the **international** text: https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp4/CPB4_AppendixA_WEB.pdf |
 | G7 | Collision-avoidance research | Burmeister & Constapel 2021, *Frontiers in Robotics and AI*: https://pmc.ncbi.nlm.nih.gov/articles/PMC8481591/ · the 2022 review in *Journal of Automation and Intelligence* |
 | G8 | Rules for autonomous ships | IMO MASS Code, MSC.595(111), adopted 21 May 2026, and the IMO FAQ |
@@ -80,6 +80,31 @@ Checked against three outside courses, so the module is not just whatever the bo
 G14 and G16 were merged into G2 and the errata table.
 
 **Not read in full yet:** the papers in G4, G7, G10, G11 and G12 (so far only abstracts or search summaries), the DSP guide and MIT textbook (contents only), and Fossen's slides (list only). Each is read before its unit is written, and a source that does not hold up gets replaced.
+
+### Fossen's handbook
+
+https://github.com/cybergalactic/FossenHandbook, checked 22 December 2026. The page lists slides for all 16 chapters, two how-to guides, an errata sheet and the simulators in G5. It has no slides for appendices A to D.
+
+| Chapter | Slides | Feeds |
+|---|---|---|
+| 1 Introduction | 3rd ed., Nov 2026 | Unit 12, background |
+| 2 Kinematics | 3rd ed., Nov 2026 | Unit 2: Euler angles and quaternions; north-east-down, heading and course |
+| 3 Rigid-body kinetics | 3rd ed., Nov 2026 | Unit 12: forces on a hull |
+| 4 Hydrostatics | 3rd ed., Nov 2026 | Unit 3: a second source for buoyancy and GM, beside Wilson |
+| 5 Seakeeping | 3rd ed., Nov 2026 | Unit 12: wind and waves, overview only |
+| 6 Manoeuvring | 3rd ed., Aug 2026 | Unit 12: forces on a hull |
+| 7 Autopilot models | 2nd ed., Sep 2025 | Unit 12: the Nomoto model; finding K and T |
+| 8 Underwater vehicles | 2nd ed., Aug 2023 | Not used: the module is about surface craft |
+| 9 Control forces | 2nd ed., Mar 2023 | Unit 12: thrusters and control allocation |
+| 10 Wind, waves and current | 2nd ed., Aug 2024 | Unit 12: current and crab angle; wind and waves |
+| 11 Introduction to motion control | 2nd ed., Oct 2025 | Unit 12, background |
+| 12 Guidance | 2nd ed., Sep 2025 | Unit 12: reference models; line-of-sight guidance; integral action |
+| 13 Model-based navigation | 2nd ed., Nov 2022 | Unit 12: what not to chase (wave filtering); unit 9 as a second source |
+| 14 Inertial navigation | 2nd ed., Oct 2025 | Unit 9: a second source beside Barfoot (G13) |
+| 15 Motion control | 2nd ed., Sep 2023 | Unit 12: a heading autopilot |
+| 16 Advanced motion control | 2nd ed., Jun 2021 | Named in unit 12, not taught (section 2) |
+
+**What may be used.** The repository's MIT licence covers what is in the repository: the README and the cover picture. The slides are PDFs hosted elsewhere, with no licence stated on the page, so they are treated like the books: read, paraphrased and credited, figures redrawn, files never in this repo. The feeds above come from chapter titles; they are confirmed or changed when the slides are read, and a topic that turns out to deserve its own lesson gets one.
 
 ### Dated
 
@@ -156,7 +181,7 @@ Autonomy is no use on a boat that capsizes. This is the smallest amount of naval
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
 | 1. Buoyancy and displacement | 12 | Find the draught of a loaded hull from Archimedes | apply | WI 3.1 3.2 3.3 3.4 3.5 1.6~ 1.7~ 1.8~ 2.1~ 2.2~ |
-| 2. Metacentre and GM | 12 | Compute GM for a simple hull and judge its stability | apply | WI 5.1 5.2~ 5.3 5.6~ 5.7~ 5.8 5.9 8.1 8.2 8.3~ 8.4~ 8.5~ 8.6~ |
+| 2. Metacentre and GM | 12 | Compute GM for a simple hull and judge its stability | apply | WI 5.1 5.2~ 5.3 5.6~ 5.7~ 5.8 5.9 8.1 8.2 8.3~ 8.4~ 8.5~ 8.6~ · G3 |
 | 3. Loading, trim and free surface | 12 | Predict what a battery, a full bin or loose water does to GM and trim | apply | WI 2.3 2.4~ 2.5~ 2.6~ 2.7~ 2.8 2.9 5.4 5.5~ 7.1~ 7.2 7.3 7.4 7.5 7.6~ 7.7~ 8.7 |
 | 4. The righting lever at large angles | 12 | Read a GZ curve and say which change helps most | analyse or create | WI 9.1 9.2 9.3 10.1 10.2 10.3~ 10.4 |
 | 5. Measuring your own hull | 12 | Find volume by Simpson's rule and KG by an inclining test | apply | WI 4.1~ 4.2 4.3 6.1 6.2 6.3~ 6.4~ 7.8 |
@@ -294,7 +319,7 @@ GPS drops out under bridges and beside tall quays. This unit covers finding the 
 
 #### Unit 12: Guidance, navigation and control at sea
 
-Where control and estimation meet your hull. None of your uploaded books covers this, so it rests on gap fills. 11 lessons, 143 minutes.
+Where control and estimation meet your hull. None of the books here covers this, so it rests on Fossen’s handbook slides and other gap fills. 11 lessons, 143 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
@@ -426,6 +451,7 @@ Every unit gets at least one episode, so the module can also be followed by ear.
 - **In the app:** a Listen page, a small player above the tabs, speed, skip, sleep timer, chapters, a transcript that follows along, downloads for offline use, lock-screen controls, and "make a card from this".
 - **Before and after:** a question to think about first; one tap for "what stuck?" at the end. Listening is logged apart from study and earns no XP or streak.
 - **Sound:** an episode with a recording plays it. Without one, the app reads the transcript aloud with the voices on the phone, which works with no download but stops when the screen locks.
+- **Making a recording** (free, on this computer): `npm install kokoro-js@1.2.1` in a folder outside the repo, then `authoring/record.mjs` says every line (`speak`), checks them against what Windows' speech recognition hears (`cut`, `hear.ps1`, `compare`) and joins them (`join`); `authoring/to-mp3.ps1` makes the MP3 for `public/audio/`. Run `sounds` first: it shows words the voices would get wrong. The voices are Kokoro-82M (Apache 2.0) and the app says they are computer-made.
 - **Left out:** the private feed for other podcast apps and the paid voice service in the learning plan both need a server, and the app has none.
 
 ## 8. Size and hours
@@ -474,5 +500,5 @@ Downloaded to `sources/` on 22 December 2026. That folder never goes to GitHub.
 |---|---|---|
 | *State Estimation for Robotics*, 2nd ed. | the author's site, asrl.utias.utoronto.ca | Replaces the retired 1st edition; adds inertial navigation |
 | *Modern Robotics*, updated 1st ed. preprint | the authors' site, hades.mech.northwestern.edu | The edition the authors keep corrected |
-| *Maneuvering and Control of Marine Vehicles* | MIT OpenCourseWare | Main source for unit 12 while Fossen is missing |
+| *Maneuvering and Control of Marine Vehicles* | MIT OpenCourseWare | Main source for unit 12, with Fossen’s slides |
 | Labbe, current chapters 7-13 and app. H | the author's GitHub | Process noise, unscented and particle filters, smoothing, least squares |

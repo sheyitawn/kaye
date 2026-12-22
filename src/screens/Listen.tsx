@@ -232,6 +232,7 @@ export function EpisodeScreen({ id }: { id: string }) {
       {p?.phase === 'done' && logged && <Stuck row={logged} />}
       {!recorded(ep) && canRead && p?.phase !== 'done' && <p className="tiny muted center">Read by your device’s own voices. Keep the screen on: locking it stops them.</p>}
       {recorded(ep) && <Offline ep={ep} />}
+      {recorded(ep) && <p className="tiny muted center">Computer-made voices</p>}
 
       <div className="row between" style={{ marginTop: 20 }}>
         <div className="section-title" style={{ margin: 0 }}>

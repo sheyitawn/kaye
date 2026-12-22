@@ -18,6 +18,6 @@ One entry per unit: what was built, how the objectives are covered, and what to 
 
 **Numbers.** Every figure a lesson quotes for the simulated boat is checked against the plot model in `tests/plot.test.ts`. The boat is an illustration (first order, thrust and wind in the same units), not a measured hull.
 
-**Episode.** "Put a loop around it", 13 minutes, 5 chapters. Each fact's page is listed under `reviewNotes` in `content/episodes/m1.json`, with the invented illustrations marked as such.
+**Episode.** "Put a loop around it", 12 minutes, 5 chapters, recorded with two Kokoro voices (Puck and Heart). Nobody has listened to it yet: it was checked with Windows' speech recognition, which caught 81% of the words, with the misses mostly in very short lines. Each fact's page is listed under `reviewNotes` in `content/episodes/m1.json`, with the invented illustrations marked as such.
 
 **Worth judging.** Is the maths in lessons 3 and 6 at the right depth? Are the boat examples close enough to yours?
