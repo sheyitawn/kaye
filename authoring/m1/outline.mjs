@@ -42,6 +42,7 @@ Euler angles, gimbal lock and quaternions | 12 | U | Choose a rotation represent
 Homogeneous transforms | 12 | A | Chain transforms from camera to boat to world | LP 3.3; BF 6.3
 Twists and wrenches | 12 | U | Describe a motion and a force in one six-number form | LP 3.3 3.4 A~
 North-east-down, body, heading and course | 12 | A | Separate heading, course and sideslip when a current is running | G3 G4
+From latitude and longitude to metres | 12 | A | Turn a GPS fix into metres north and east of home, and say when a flat Earth stops being good enough | G3
 Wheels and odometry | 12 | A | Turn wheel counts into a pose and explain how the error grows | LP 13.1 13.2~ 13.3 13.4 13.5~
 Cameras, range sensors and inertial sensors | 12 | U | Write what each sensor measures as a function of the pose | BF 6.4; FD 2.1~ 2.2 2.3
 Arms, planning and grasping in one map | 12 | R | Know what the rest of Modern Robotics offers and when to open it | LP 4^ 5^ 6^ 7^ 8^ 9^ 10^ 11^ 12^ C^ D^`,
@@ -55,6 +56,7 @@ Metacentre and GM | 12 | A | Compute GM for a simple hull and judge its stabilit
 Loading, trim and free surface | 12 | A | Predict what a battery, a full bin or loose water does to GM and trim | WI 2.3 2.4~ 2.5~ 2.6~ 2.7~ 2.8 2.9 5.4 5.5~ 7.1~ 7.2 7.3 7.4 7.5 7.6~ 7.7~ 8.7
 The righting lever at large angles | 12 | C | Read a GZ curve and say which change helps most | WI 9.1 9.2 9.3 10.1 10.2 10.3~ 10.4
 Measuring your own hull | 12 | A | Find volume by Simpson's rule and KG by an inclining test | WI 4.1~ 4.2 4.3 6.1 6.2 6.3~ 6.4~ 7.8
+Roll period: stability with a stopwatch | 12 | A | Time how a hull rolls and say what a slower roll means for its GM | G3
 Flooding, launching and stability rules | 10 | R | Know what the damage and second-generation rules check, and that they are written for ships | WI 1.1^ 1.2^ 1.3^ 1.4^ 1.5^ 11^ 12^ 13^ 14^; G17`,
   },
   {
@@ -133,7 +135,7 @@ Batch, smoothing and the information form | 14 | U | Say when to look back over 
     lessons: `
 What a bend does to a Gaussian | 12 | U | Show why linear filters fail on range and bearing | LA 10.1 10.2 12.1 12.2; BF 4.1; G2
 The extended Kalman filter | 14 | A | Linearise a measurement and run one update | LA 10.3; TH 3.3; BF 4.2
-A heading and position filter for the boat | 15 | C | Fuse GNSS, compass and gyro, including the wrap at 360° | LA 12.3; G2 G12
+A heading and position filter for the boat | 15 | C | Fuse GNSS, compass and gyro, including the wrap at 360° | LA 12.3; G2 G3 G12
 The unscented filter | 12 | A | Pick sigma points and say what they buy you | LA 11.1 11.2 11.3~ 11.4; BF 4.2; G2
 The particle filter | 14 | A | Run predict, weight and resample, and spot particle starvation | TH 4.2 4.3~; BF 4.2; G2
 Choosing a nonlinear estimator | 12 | C | Defend a choice of filter for a sensor set and a computer | BF 4.3~ 4.4^
@@ -177,14 +179,15 @@ Deciding under uncertainty | 12 | U | Weigh the cost of a wrong decision, not on
     lessons: `
 Forces on a hull | 12 | U | Reduce six degrees of freedom to surge, sway and yaw, and name added mass and damping | G3
 The Nomoto model | 12 | A | Predict a turn from K and T | G3
-Finding K and T from a test | 14 | C | Fit K and T to a zigzag or turning test from your logs | G3 G5
+Finding K and T from a test | 14 | C | Fit K and T to a zigzag or turning test from your logs | G3 G4 G5
 A heading autopilot | 14 | C | Place the poles of a PID heading loop on the Nomoto model | G4; AM 11.2~
 Smooth turns: reference models | 12 | A | Shape a heading command the boat can follow | G4; AM 12.4~
 Line-of-sight guidance | 14 | A | Compute the desired course from cross-track error and lookahead | G4
+Waypoints: when to turn for the next one | 12 | A | Choose a switching distance from speed and turning radius | G4
 Current, crab angle and integral action | 14 | C | Explain the steady offset a current causes and remove it | G4 G15
-Thrusters and control allocation | 12 | A | Turn a surge force and a yaw moment into two thruster commands | G3 G5
+Thrusters and control allocation | 12 | A | Turn a surge force and a yaw moment into two thruster commands | G3 G4 G5
 Wind, waves and what not to chase | 12 | U | Say which motion to correct and which to filter out | G3 G4
-Heading, position and what happens when they fail | 12 | C | Choose sensors for a budget and plan for dropouts | G12
+Heading, position and what happens when they fail | 12 | C | Choose sensors for a budget and plan for dropouts | G4 G12
 The whole loop in simulation | 15 | C | Run guidance, control and a filter on a simulated Otter | G5`,
   },
   {

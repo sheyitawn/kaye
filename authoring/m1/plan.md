@@ -79,32 +79,36 @@ Checked against three outside courses, so the module is not just whatever the bo
 
 G14 and G16 were merged into G2 and the errata table.
 
-**Not read in full yet:** the papers in G4, G7, G10, G11 and G12 (so far only abstracts or search summaries), the DSP guide and MIT textbook (contents only), and Fossen's slides (list only). Each is read before its unit is written, and a source that does not hold up gets replaced.
+**Not read in full yet:** the papers in G4, G7, G10, G11 and G12 (so far only abstracts or search summaries), the DSP guide and MIT textbook (contents only), and Fossen's slides (titles and key parts). Each is read before its unit is written, and a source that does not hold up gets replaced.
 
 ### Fossen's handbook
 
-https://github.com/cybergalactic/FossenHandbook, checked 22 December 2026. The page lists slides for all 16 chapters, two how-to guides, an errata sheet and the simulators in G5. It has no slides for appendices A to D.
+https://github.com/cybergalactic/FossenHandbook. The slides for chapters 1 to 7, 9 to 15 and the two how-to guides were downloaded on 22 December 2026 (16 PDFs, 720 slides, local only). Slide numbers are PDF pages.
 
 | Chapter | Slides | Feeds |
 |---|---|---|
-| 1 Introduction | 3rd ed., Nov 2026 | Unit 12, background |
-| 2 Kinematics | 3rd ed., Nov 2026 | Unit 2: Euler angles and quaternions; north-east-down, heading and course |
-| 3 Rigid-body kinetics | 3rd ed., Nov 2026 | Unit 12: forces on a hull |
-| 4 Hydrostatics | 3rd ed., Nov 2026 | Unit 3: a second source for buoyancy and GM, beside Wilson |
-| 5 Seakeeping | 3rd ed., Nov 2026 | Unit 12: wind and waves, overview only |
-| 6 Manoeuvring | 3rd ed., Aug 2026 | Unit 12: forces on a hull |
-| 7 Autopilot models | 2nd ed., Sep 2025 | Unit 12: the Nomoto model; finding K and T |
-| 8 Underwater vehicles | 2nd ed., Aug 2023 | Not used: the module is about surface craft |
-| 9 Control forces | 2nd ed., Mar 2023 | Unit 12: thrusters and control allocation |
-| 10 Wind, waves and current | 2nd ed., Aug 2024 | Unit 12: current and crab angle; wind and waves |
-| 11 Introduction to motion control | 2nd ed., Oct 2025 | Unit 12, background |
-| 12 Guidance | 2nd ed., Sep 2025 | Unit 12: reference models; line-of-sight guidance; integral action |
-| 13 Model-based navigation | 2nd ed., Nov 2022 | Unit 12: what not to chase (wave filtering); unit 9 as a second source |
-| 14 Inertial navigation | 2nd ed., Oct 2025 | Unit 9: a second source beside Barfoot (G13) |
-| 15 Motion control | 2nd ed., Sep 2023 | Unit 12: a heading autopilot |
-| 16 Advanced motion control | 2nd ed., Jun 2021 | Named in unit 12, not taught (section 2) |
+| 1 Introduction | 3rd ed. | Background |
+| 2 Kinematics | 3rd ed. | Unit 2: frames (5-9), Euler angles and quaternions (13-24), wrapping an angle (26), crab angle, sideslip and course (27, 30, 31), **latitude and longitude to metres (33-40)** |
+| 3 Rigid-body kinetics | 3rd ed. | Unit 12: forces on a hull (4-19) |
+| 4 Hydrostatics | 3rd ed. | Unit 3: GM (16-17), free surface (25), hanging loads (26), **roll period (19-24)** |
+| 5 Seakeeping | 3rd ed. | Unit 12: wind and waves, overview only |
+| 6 Manoeuvring | 3rd ed. | Unit 12: added mass and damping (7-30), the 3-DOF model (39-43) |
+| 7 Autopilot models | 2nd ed. | Unit 12: course against heading (4-9), Nomoto (10-14), pivot point (15-16). Unit 9: speed and course from GPS positions (6-8) |
+| 9 Control forces | 2nd ed. | Unit 12: propellers and a small vessel's motors (3-11), thrusters (12-18) |
+| 10 Wind, waves and current | 2nd ed. | Unit 12: wind (4-17), waves (19-58), current (59-63) |
+| 11 Introduction to motion control | 2nd ed. | Unit 12: control allocation (8-10, 27-49) |
+| 12 Guidance | 2nd ed. | Unit 12: reference models (10-15), line of sight (25-27, 44-51), **waypoints (33-38)**, integral and adaptive line of sight (53-63) |
+| 13 Model-based navigation | 2nd ed. | Unit 12: heading and position sensors (6-11), wave filtering (12-24). Units 8 and 9: a second source for Kalman filters (31-47) |
+| 14 Inertial navigation | 2nd ed. | Unit 9: a second source beside Barfoot (G13): IMU errors (11-22), error-state filters (55-90) |
+| 15 Motion control | 2nd ed. | Unit 12: turning, zigzag and pull-out tests, K and T from a test (11-24), heading autopilot (25-28, 43-50) |
+| How to build a model; how to simulate waves | Nov 2026 | Unit 12: the whole loop in simulation |
+| 8 Underwater vehicles; 16 Advanced motion control | not downloaded | Outside this module: surface craft with two thrusters |
 
-**What may be used.** The repository's MIT licence covers what is in the repository: the README and the cover picture. The slides are PDFs hosted elsewhere, with no licence stated on the page, so they are treated like the books: read, paraphrased and credited, figures redrawn, files never in this repo. The feeds above come from chapter titles; they are confirmed or changed when the slides are read, and a topic that turns out to deserve its own lesson gets one.
+**Added because of the slides:** three lessons nothing else in the plan covered, in bold above. *From latitude and longitude to metres* (unit 2), *Roll period: stability with a stopwatch* (unit 3) and *Waypoints: when to turn for the next one* (unit 12).
+
+**How far they have been read.** All slide titles, and the text of the parts above that matter most (2, 4, 7, 9 to 13, 15). Equations are pictures, so each is read from the drawn page (`authoring/page.ps1`) when its lesson is written.
+
+**What may be used.** The repository's MIT licence covers only the README and cover picture. The slides state no licence, and some photos in them belong to others, so they are treated like the books: paraphrased and credited, figures redrawn, files never in this repo.
 
 ### Dated
 
@@ -158,7 +162,7 @@ The map for everything after it: what a boat has to sense, estimate, decide and 
 
 #### Unit 2: Frames, pose and motion
 
-Every later unit says where something is relative to something else. Get the frames wrong and nothing else works. 11 lessons, 128 minutes.
+Every later unit says where something is relative to something else. Get the frames wrong and nothing else works. 12 lessons, 140 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
@@ -170,13 +174,14 @@ Every later unit says where something is relative to something else. Get the fra
 | 6. Homogeneous transforms | 12 | Chain transforms from camera to boat to world | apply | LP 3.3 · BF 6.3 |
 | 7. Twists and wrenches | 12 | Describe a motion and a force in one six-number form | understand | LP 3.3 3.4 A~ |
 | 8. North-east-down, body, heading and course | 12 | Separate heading, course and sideslip when a current is running | apply | G3 G4 |
-| 9. Wheels and odometry | 12 | Turn wheel counts into a pose and explain how the error grows | apply | LP 13.1 13.2~ 13.3 13.4 13.5~ |
-| 10. Cameras, range sensors and inertial sensors | 12 | Write what each sensor measures as a function of the pose | understand | BF 6.4 · FD 2.1~ 2.2 2.3 |
-| 11. Arms, planning and grasping in one map | 12 | Know what the rest of Modern Robotics offers and when to open it | remember | LP 4^ 5^ 6^ 7^ 8^ 9^ 10^ 11^ 12^ C^ D^ |
+| 9. From latitude and longitude to metres | 12 | Turn a GPS fix into metres north and east of home, and say when a flat Earth stops being good enough | apply | G3 |
+| 10. Wheels and odometry | 12 | Turn wheel counts into a pose and explain how the error grows | apply | LP 13.1 13.2~ 13.3 13.4 13.5~ |
+| 11. Cameras, range sensors and inertial sensors | 12 | Write what each sensor measures as a function of the pose | understand | BF 6.4 · FD 2.1~ 2.2 2.3 |
+| 12. Arms, planning and grasping in one map | 12 | Know what the rest of Modern Robotics offers and when to open it | remember | LP 4^ 5^ 6^ 7^ 8^ 9^ 10^ 11^ 12^ C^ D^ |
 
 #### Unit 3: Staying upright
 
-Autonomy is no use on a boat that capsizes. This is the smallest amount of naval architecture that keeps the hull honest. 6 lessons, 70 minutes.
+Autonomy is no use on a boat that capsizes. This is the smallest amount of naval architecture that keeps the hull honest. 7 lessons, 82 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
@@ -185,7 +190,8 @@ Autonomy is no use on a boat that capsizes. This is the smallest amount of naval
 | 3. Loading, trim and free surface | 12 | Predict what a battery, a full bin or loose water does to GM and trim | apply | WI 2.3 2.4~ 2.5~ 2.6~ 2.7~ 2.8 2.9 5.4 5.5~ 7.1~ 7.2 7.3 7.4 7.5 7.6~ 7.7~ 8.7 |
 | 4. The righting lever at large angles | 12 | Read a GZ curve and say which change helps most | analyse or create | WI 9.1 9.2 9.3 10.1 10.2 10.3~ 10.4 |
 | 5. Measuring your own hull | 12 | Find volume by Simpson's rule and KG by an inclining test | apply | WI 4.1~ 4.2 4.3 6.1 6.2 6.3~ 6.4~ 7.8 |
-| 6. Flooding, launching and stability rules | 10 | Know what the damage and second-generation rules check, and that they are written for ships | remember | WI 1.1^ 1.2^ 1.3^ 1.4^ 1.5^ 11^ 12^ 13^ 14^ · G17 |
+| 6. Roll period: stability with a stopwatch | 12 | Time how a hull rolls and say what a slower roll means for its GM | apply | G3 |
+| 7. Flooding, launching and stability rules | 10 | Know what the damage and second-generation rules check, and that they are written for ships | remember | WI 1.1^ 1.2^ 1.3^ 1.4^ 1.5^ 11^ 12^ 13^ 14^ · G17 |
 
 #### Unit 4: Signals
 
@@ -275,7 +281,7 @@ Real sensors are nonlinear, biased and sometimes wrong. This unit builds the GPS
 |---|---|---|---|---|
 | 1. What a bend does to a Gaussian | 12 | Show why linear filters fail on range and bearing | understand | LA 10.1 10.2 12.1 12.2 · BF 4.1 · G2 |
 | 2. The extended Kalman filter | 14 | Linearise a measurement and run one update | apply | LA 10.3 · TH 3.3 · BF 4.2 |
-| 3. A heading and position filter for the boat | 15 | Fuse GNSS, compass and gyro, including the wrap at 360° | analyse or create | LA 12.3 · G2 G12 |
+| 3. A heading and position filter for the boat | 15 | Fuse GNSS, compass and gyro, including the wrap at 360° | analyse or create | LA 12.3 · G2 G3 G12 |
 | 4. The unscented filter | 12 | Pick sigma points and say what they buy you | apply | LA 11.1 11.2 11.3~ 11.4 · BF 4.2 · G2 |
 | 5. The particle filter | 14 | Run predict, weight and resample, and spot particle starvation | apply | TH 4.2 4.3~ · BF 4.2 · G2 |
 | 6. Choosing a nonlinear estimator | 12 | Defend a choice of filter for a sensor set and a computer | analyse or create | BF 4.3~ 4.4^ |
@@ -319,21 +325,22 @@ GPS drops out under bridges and beside tall quays. This unit covers finding the 
 
 #### Unit 12: Guidance, navigation and control at sea
 
-Where control and estimation meet your hull. None of the books here covers this, so it rests on Fossen’s handbook slides and other gap fills. 11 lessons, 143 minutes.
+Where control and estimation meet your hull. None of the books here covers this, so it rests on Fossen’s handbook slides and other gap fills. 12 lessons, 155 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
 | 1. Forces on a hull | 12 | Reduce six degrees of freedom to surge, sway and yaw, and name added mass and damping | understand | G3 |
 | 2. The Nomoto model | 12 | Predict a turn from K and T | apply | G3 |
-| 3. Finding K and T from a test | 14 | Fit K and T to a zigzag or turning test from your logs | analyse or create | G3 G5 |
+| 3. Finding K and T from a test | 14 | Fit K and T to a zigzag or turning test from your logs | analyse or create | G3 G4 G5 |
 | 4. A heading autopilot | 14 | Place the poles of a PID heading loop on the Nomoto model | analyse or create | G4 · AM 11.2~ |
 | 5. Smooth turns: reference models | 12 | Shape a heading command the boat can follow | apply | G4 · AM 12.4~ |
 | 6. Line-of-sight guidance | 14 | Compute the desired course from cross-track error and lookahead | apply | G4 |
-| 7. Current, crab angle and integral action | 14 | Explain the steady offset a current causes and remove it | analyse or create | G4 G15 |
-| 8. Thrusters and control allocation | 12 | Turn a surge force and a yaw moment into two thruster commands | apply | G3 G5 |
-| 9. Wind, waves and what not to chase | 12 | Say which motion to correct and which to filter out | understand | G3 G4 |
-| 10. Heading, position and what happens when they fail | 12 | Choose sensors for a budget and plan for dropouts | analyse or create | G12 |
-| 11. The whole loop in simulation | 15 | Run guidance, control and a filter on a simulated Otter | analyse or create | G5 |
+| 7. Waypoints: when to turn for the next one | 12 | Choose a switching distance from speed and turning radius | apply | G4 |
+| 8. Current, crab angle and integral action | 14 | Explain the steady offset a current causes and remove it | analyse or create | G4 G15 |
+| 9. Thrusters and control allocation | 12 | Turn a surge force and a yaw moment into two thruster commands | apply | G3 G4 G5 |
+| 10. Wind, waves and what not to chase | 12 | Say which motion to correct and which to filter out | understand | G3 G4 |
+| 11. Heading, position and what happens when they fail | 12 | Choose sensors for a budget and plan for dropouts | analyse or create | G4 G12 |
+| 12. The whole loop in simulation | 15 | Run guidance, control and a filter on a simulated Otter | analyse or create | G5 |
 
 #### Unit 13: Rules of the road
 
@@ -458,7 +465,7 @@ Every unit gets at least one episode, so the module can also be followed by ear.
 
 | | Estimate |
 |---|---|
-| Units, lessons | 16 units, 152 lessons, about 32 hours in the app |
+| Units, lessons | 16 units, 155 lessons, about 33 hours in the app |
 | Steps | about 1,400 |
 | Cards | about 600, or 9 a day over ten weeks; the app allows 15 |
 | Podcast episodes | at least 16, one per unit |
