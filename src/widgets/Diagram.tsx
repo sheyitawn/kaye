@@ -27,6 +27,14 @@ import { Four } from './Four'
 import type { FourSetup } from '../engine/solve'
 import { InOut, type InOutParams } from './InOut'
 import { Network, type NetworkParams } from './Network'
+import { Eigen } from './Eigen'
+import { Orbit, type OrbitParams } from './Orbit'
+import { Complex, type ComplexParams } from './Complex'
+import { Chain, type ChainParams } from './Chain'
+import { Energy, type EnergyParams } from './Energy'
+import { Svd } from './Svd'
+import { Pixels } from './Pixels'
+import type { EigenSetup, PixelsSetup, SvdSetup } from '../engine/stay'
 import { Fit, type FitParams } from './Fit'
 import { Shadow } from './Shadow'
 import { Fuse, type FuseParams } from './Fuse'
@@ -151,6 +159,27 @@ export function Diagram({
       break
     case 'corners':
       body = <Corners params={p as unknown as CornersParams} />
+      break
+    case 'eigen':
+      body = <Eigen params={p as unknown as EigenSetup} />
+      break
+    case 'orbit':
+      body = <Orbit params={p as unknown as OrbitParams} />
+      break
+    case 'complex':
+      body = <Complex params={p as unknown as ComplexParams} />
+      break
+    case 'chain':
+      body = <Chain params={p as unknown as ChainParams} />
+      break
+    case 'energy':
+      body = <Energy params={p as unknown as EnergyParams} />
+      break
+    case 'svd':
+      body = <Svd params={p as unknown as SvdSetup} />
+      break
+    case 'pixels':
+      body = <Pixels params={p as unknown as PixelsSetup} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

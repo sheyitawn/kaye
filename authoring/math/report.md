@@ -28,3 +28,14 @@
 - 738 texts drawn at phone width: no broken equation, nothing cut off. All 17 diagrams looked at, and every puzzle solved in the running app by dragging, sliding or tapping.
 - Labbe's chapter on least squares is only a heading that points elsewhere, so this unit rests on Strang.
 - Covariance beyond independent errors is named here and built in unit 9. Pseudoinverse and best axes come in unit 4.
+
+## Unit 4, Directions that stay
+14 lessons, 196 minutes, 63 cards, 12 problems, 13 reading chunks (2 of them videos), 27 diagrams.
+
+- New diagrams: `eigen` (turn an arrow until it stays on its line), `orbit` (the same move again and again, or all the time), `complex` (multiplying, powers and evenly spread arrows), `chain` (a crowd that moves between places), `energy` (the landscape of a symmetric matrix as rings, as a net and as an ellipse), `svd` (the pair that stays square, turn–stretch–turn, the main axis of a cloud), `pixels` (a picture rebuilt from its strongest pieces), and the curve of det(A − λI).
+- Every puzzle in a diagram is tested: it starts unsolved, and it can be solved with the settings the diagram allows. The engine behind them has its own tests.
+- 40 number answers and 368 numbers in explanations and solutions worked out a second time, apart from the app: eigenvalues by searching for sign changes, singular values by trying every direction. That found one wrong share (96 instead of 94%), now corrected.
+- 1067 texts drawn at phone width: no broken equation, nothing cut off. All 27 diagrams looked at, and every puzzle solved in the running app by dragging, sliding or tapping.
+- Fixed on the way: rings of equal height had small gaps where they pass exactly through a grid corner. This also mends the energy rings in robotics unit 5.
+- The outline had 13 lessons. The last one became two (similar matrices; the fast Fourier transform), because together they had more to explain than to do.
+- Covariance rings are shown here and built up in unit 9. Second derivatives come in unit 5.

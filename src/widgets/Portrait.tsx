@@ -27,7 +27,7 @@ const KEEP = 5
 const SAFE: Kind[] = ['sink', 'centre']
 
 /** Rings of equal height of a function, as one path. */
-function rings(f: (x: number, y: number) => number, levels: number[], x: (i: number) => number, y: (j: number) => number, n: number, m: number, px: (v: number) => number, py: (v: number) => number): string {
+export function rings(f: (x: number, y: number) => number, levels: number[], x: (i: number) => number, y: (j: number) => number, n: number, m: number, px: (v: number) => number, py: (v: number) => number): string {
   const v = Array.from({ length: n + 1 }, (_, i) => Array.from({ length: m + 1 }, (_, j) => f(x(i), y(j))))
   let d = ''
   for (const c of levels)
@@ -38,11 +38,12 @@ function rings(f: (x: number, y: number) => number, levels: number[], x: (i: num
         for (let k = 0; k < 4; k++) {
           const [a, b] = [corner[k], corner[(k + 1) % 4]]
           const [p, q] = [v[a[0]][a[1]] - c, v[b[0]][b[1]] - c]
-          if (p * q >= 0) continue
+          // A corner exactly on the ring counts as above it, or the ring would get a gap there.
+          if (p >= 0 === q >= 0) continue
           const s = p / (p - q)
           cut.push(`${px(x(a[0]) + s * (x(b[0]) - x(a[0]))).toFixed(1)},${py(y(a[1]) + s * (y(b[1]) - y(a[1]))).toFixed(1)}`)
         }
-        if (cut.length >= 2) d += `M${cut[0]}L${cut[1]}`
+        for (let k = 0; k + 1 < cut.length; k += 2) d += `M${cut[k]}L${cut[k + 1]}`
       }
   return d
 }

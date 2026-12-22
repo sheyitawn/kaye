@@ -70,7 +70,8 @@ Bowls, saddles and energy | 14 | A | Test whether a matrix is positive definite 
 An ellipse from a matrix | 13 | A | Draw the ellipse of a symmetric matrix from its eigenvectors | ST 6.5
 Every matrix is turn, stretch, turn | 14 | A | Find and read a singular value decomposition | ST 6.7
 What matters most | 14 | A | Use singular values to compress data and to solve what can’t be solved | ST 6.7 7.3
-Same machine, other clothes | 12 | U | Say what similar matrices share, and what unitary matrices and the FFT have to do with it | ST 6.6 10.2~ 10.3~`,
+Same machine, other clothes | 14 | U | Say what similar matrices share, and how computers find eigenvalues with them | ST 6.6 9.3~
+The fast Fourier transform | 14 | U | Say what Hermitian and unitary matrices are, and why the FFT is fast | ST 10.2 10.3`,
   },
   {
     title: 'Slopes, sums and areas',

@@ -6,6 +6,7 @@
 
 import { BOAT, gust as gustOn, gz, upright, type HullSpec } from './hull'
 import { MOTION_MODELS } from './motionPlots'
+import { STAY_MODELS } from './stayPlots'
 import { alias, convolve, correlate, decibels, gainAt, invert, normals, notch, recurse, sd, spectrum, windowedSinc } from './signals'
 
 export type Pt = [number, number]
@@ -500,7 +501,7 @@ export const blend: PlotModel = (input) => {
   }
 }
 
-export const MODELS = { loop, attenuation, spread, 'pid-error': pidError, odometry, 'flat-earth': flatEarth, stretch, gust: gustPlot, rolling, 'box-km': boxKm, alias: aliasPlot, average: averagePlot, steps: stepsPlot, filter: filterPlot, response: responsePlot, spectrum: spectrumPlot, match: matchPlot, echo: echoPlot, lagged, blend, ...MOTION_MODELS } as const
+export const MODELS = { loop, attenuation, spread, 'pid-error': pidError, odometry, 'flat-earth': flatEarth, stretch, gust: gustPlot, rolling, 'box-km': boxKm, alias: aliasPlot, average: averagePlot, steps: stepsPlot, filter: filterPlot, response: responsePlot, spectrum: spectrumPlot, match: matchPlot, echo: echoPlot, lagged, blend, ...MOTION_MODELS, ...STAY_MODELS } as const
 export type PlotModelName = keyof typeof MODELS
 
 /** Round numbers for axis ticks, about n of them. */

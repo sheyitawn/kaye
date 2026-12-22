@@ -9,6 +9,7 @@ import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
 import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
 import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
+import { eigenGoal, orbitGoal, complexGoal, chainGoal, energyGoal, svdGoal, pixelsGoal, type EigenSetup, type OrbitSetup, type ComplexSetup, type ChainSetup, type EnergySetup, type SvdSetup, type PixelsSetup } from '../src/engine/stay'
 import { axesGoal, cornersGoal, fitGoal, fuseGoal, shadowGoal, type AxesSetup, type CornersSetup, type FitSetup, type FuseSetup, type Part, type ShadowSetup } from '../src/engine/nearest'
 import { finished, fourGoal, inOutGoal, networkGoal, playOut, systemGoal, type EliminateSetup, type FourSetup, type InOutSetup, type NetworkSetup, type SystemSetup } from '../src/engine/solve'
 
@@ -158,6 +159,13 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'space') expect(spaceGoal(p as SpaceSetup), id).toBe('open')
       if (d.widget === 'system') expect(systemGoal(p as unknown as SystemSetup), id).toBe('open')
       if (d.widget === 'inout') expect(inOutGoal(p as unknown as InOutSetup), id).toBe('open')
+      if (d.widget === 'eigen' && p.goal) expect(eigenGoal(p as unknown as EigenSetup), id).toBe('open')
+      if (d.widget === 'orbit' && p.goal) expect(orbitGoal(p as unknown as OrbitSetup), id).toBe('open')
+      if (d.widget === 'complex' && p.goal) expect(complexGoal(p as unknown as ComplexSetup), id).toBe('open')
+      if (d.widget === 'chain' && p.goal) expect(chainGoal(p as unknown as ChainSetup), id).toBe('open')
+      if (d.widget === 'energy' && p.goal) expect(energyGoal(p as unknown as EnergySetup), id).toBe('open')
+      if (d.widget === 'svd' && p.goal) expect(svdGoal(p as unknown as SvdSetup), id).toBe('open')
+      if (d.widget === 'pixels' && p.goal) expect(pixelsGoal(p as unknown as PixelsSetup), id).toBe('open')
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
       if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')

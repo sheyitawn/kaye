@@ -92,7 +92,7 @@ Real measurements never agree. The best compromise is a shadow: the point of wha
 
 #### Unit 4: Directions that stay
 
-Every matrix turns most arrows. The few it only stretches tell you how it behaves in the long run. 13 lessons, 173 minutes.
+Every matrix turns most arrows. The few it only stretches tell you how it behaves in the long run. 14 lessons, 189 minutes.
 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
@@ -108,7 +108,8 @@ Every matrix turns most arrows. The few it only stretches tell you how it behave
 | 10. An ellipse from a matrix | 13 | Draw the ellipse of a symmetric matrix from its eigenvectors | apply | ST 6.5 |
 | 11. Every matrix is turn, stretch, turn | 14 | Find and read a singular value decomposition | apply | ST 6.7 |
 | 12. What matters most | 14 | Use singular values to compress data and to solve what can’t be solved | apply | ST 6.7 7.3 |
-| 13. Same machine, other clothes | 12 | Say what similar matrices share, and what unitary matrices and the FFT have to do with it | understand | ST 6.6 10.2~ 10.3~ |
+| 13. Same machine, other clothes | 14 | Say what similar matrices share, and how computers find eigenvalues with them | understand | ST 6.6 9.3~ |
+| 14. The fast Fourier transform | 14 | Say what Hermitian and unitary matrices are, and why the FFT is fast | understand | ST 10.2 10.3 |
 
 #### Unit 5: Slopes, sums and areas
 
