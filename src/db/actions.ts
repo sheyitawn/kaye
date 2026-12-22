@@ -389,13 +389,13 @@ export async function bestModuleExam(moduleId: string): Promise<number | null> {
 
 export async function addNotebookPage(id: string, moduleId: string, topic: string, now = Date.now()) {
   const clean = normalizePageId(id)
-  if (!clean) throw new Error('Page IDs look like A-12 or B-47.')
+  if (!clean) throw new Error('Page IDs look like A-12, B-47 or M-3.')
   await db.notebookPages.put({ id: clean, moduleId, topic: topic.trim(), date: dayKey(now) })
   return clean
 }
 
 export function normalizePageId(raw: string): string | null {
-  const m = raw.trim().toUpperCase().match(/^([AB])\s*-?\s*(\d{1,4})$/)
+  const m = raw.trim().toUpperCase().match(/^([ABM])\s*-?\s*(\d{1,4})$/)
   return m ? `${m[1]}-${Number(m[2])}` : null
 }
 

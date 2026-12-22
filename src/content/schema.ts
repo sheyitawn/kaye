@@ -24,6 +24,10 @@ export const WIDGETS = [
   'mixer',
   'portrait',
   'poles',
+  'arrows',
+  'grid',
+  'multiply',
+  'space',
   'causal-loop',
 ] as const
 export type WidgetName = (typeof WIDGETS)[number]

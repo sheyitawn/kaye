@@ -148,7 +148,7 @@ Lessons and problems use the corrected versions.
 
 Teaching order, not book order. Each unit ends with something that works on the boat or the robot. In the last column a plain section number is taught in full, `~` is short, `^` is overview only, and G numbers are the gap fills above. Book codes: AM Åström & Murray, LA Labbe, BF Barfoot, TH Thrun, LP Lynch & Park, GE Géron, BI Bishop, WI Wilson, IN Insaurralde, FD Ferreira & Dias.
 
-The Maths On-Ramp (`math`) comes before this module and is not built. M1 does not wait for it: units 5 and 7 teach the eigenvalues, Bayes' rule and Gaussians they need.
+The Maths On-Ramp (`math`) comes before this module and is being built unit by unit (see `authoring/math/`). Unit 5 was made before it, so it teaches the eigenvalues it needs. Units 7 to 9 can build on the maths units on belief and on the bell curve.
 
 <!-- outline:start -->
 
@@ -527,7 +527,7 @@ Over the catalog's ten weeks that is 38.5 hours a week, nearly all of a 40-hour 
 
 ## 9. Build order
 
-One unit per batch: features, lessons, cards, reading guide, problems, podcast episode, checks, commit, push. There is no draft stage: each unit goes live as soon as it is made and passes the checks. `node authoring/m1/coming.mjs` then takes it off the coming-soon list.
+One unit per batch: features, lessons, cards, reading guide, problems, podcast episode, checks, commit, push. There is no draft stage: each unit goes live as soon as it is made and passes the checks. `node authoring/coming.mjs m1` then takes it off the coming-soon list.
 
 1. **Batch 1:** features 1 to 5, `plot` and `block-diagram`, unit 1, then Listen with the unit 1 episode. Unit 1 is the sample to judge the rest by.
 2. **Batches 2 to 16:** one unit each, in order, with each diagram built in the unit that first uses it.

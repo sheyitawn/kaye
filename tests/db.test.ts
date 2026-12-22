@@ -125,6 +125,7 @@ describe('progress database', () => {
   it('normalises page IDs', () => {
     expect(normalizePageId('a12')).toBe('A-12')
     expect(normalizePageId(' b - 047 ')).toBe('B-47')
+    expect(normalizePageId('m3')).toBe('M-3')
     expect(normalizePageId('C-1')).toBeNull()
   })
 })

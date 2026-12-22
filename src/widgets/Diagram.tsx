@@ -18,6 +18,10 @@ import { Convolve, type ConvolveParams } from './Convolve'
 import { Mixer, type MixerParams } from './Mixer'
 import { Portrait, type PortraitParams } from './Portrait'
 import { Poles, type PolesParams } from './Poles'
+import { Arrows, type ArrowsParams } from './Arrows'
+import { Grid, type GridParams } from './Grid'
+import { Multiply, type MultiplyParams } from './Multiply'
+import { Space, type SpaceParams } from './Space'
 
 /** Renders a diagram by widget name with its parameters from content. */
 export function Diagram({
@@ -84,6 +88,18 @@ export function Diagram({
       break
     case 'poles':
       body = <Poles params={p as PolesParams} />
+      break
+    case 'arrows':
+      body = <Arrows params={p as unknown as ArrowsParams} />
+      break
+    case 'grid':
+      body = <Grid params={p as GridParams} />
+      break
+    case 'multiply':
+      body = <Multiply params={p as unknown as MultiplyParams} />
+      break
+    case 'space':
+      body = <Space params={p as unknown as SpaceParams} />
       break
     default:
       body = <div className="muted small center">The “{spec.widget}” diagram arrives in a later phase.</div>

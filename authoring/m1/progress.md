@@ -15,7 +15,7 @@
 - Episode 1, Put a loop around it (12 min, recorded with computer-made voices).
 
 ## Next
-1. Units 6 to 16, one batch each, each with an episode (`authoring/episode.sh` records it in about 2 minutes). Each goes live as soon as it is made: add `uN.json`, run `node authoring/m1/coming.mjs`, look at it with `authoring/look.js`, check, commit, push.
+1. Units 6 to 16, one batch each, each with an episode (`authoring/episode.sh` records it in about 2 minutes). Each goes live as soon as it is made: add `uN.json`, run `node authoring/coming.mjs m1`, look at it with `authoring/look.js`, check, commit, push.
 
 ## Unit status
 | Unit | Lessons | Cards | Problems | Episode | Status |

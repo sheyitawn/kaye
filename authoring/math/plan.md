@@ -1,0 +1,258 @@
+# Maths On-Ramp: build plan
+
+Files beside this one: [ledger.md](ledger.md) (every book section and where it is taught), [progress.md](progress.md) (where the work stands), [report.md](report.md) (what was checked, unit by unit). The lesson recipe, the mastery bar and the checks are those of [Autonomy & Robotics](../m1/plan.md); this page only says what is different.
+
+**Content comes before time.** Nothing is shortened to save hours: a topic that needs more room gets another lesson.
+
+## 1. Brief
+
+- **Module:** `math`, Maths On-Ramp, kind foundation, before Autonomy & Robotics in the catalog.
+- **Mastery means:** from a blank page I can say what a matrix does to the plane, solve and project, find eigenvectors and draw the ellipse of a covariance matrix; turn a word problem about chance into conditional probabilities and get it right; and derive the product of two bell curves, which is the update step of a Kalman filter.
+- **Budget:** 90 hours: about 30 of lessons, 30 of reading, 20 of problems, 10 of reviews, exam and project. The learning plan had set 35 hours, for the parts of the books that robotics leans on most. This is the full version.
+- **Examples come from:** the autonomous boat on the Lagos lagoon, the trash-collecting robot, and Revu where a table device fits better.
+- **Project:** derive the product of two one-dimensional Gaussians by hand, then the ellipse of a 2×2 covariance matrix from its eigenvectors, and check both in NumPy (unit 11, lesson 10).
+
+### Books
+
+| Book | Edition | Read | Used for |
+|---|---|---|---|
+| Strang, *Introduction to Linear Algebra* | 4th ed., 2009 | S | Units 1 to 4, parts of 9 |
+| Blitzstein & Hwang, *Introduction to Probability* | 2nd ed., 2019 | S | Units 5 to 10 |
+| Labbe, *Kalman and Bayesian Filters in Python* | Current edition, chapters 1 to 5 in full | F | Units 8, 9, 11 |
+| 3Blue1Brown, *Essence of Linear Algebra* | Videos with written versions | F | Units 1 to 4 |
+
+The learning plan named the sixth edition of Strang. The copy supplied is the fourth, and pages are cited from it. The order of topics is the same, except that the singular value decomposition comes earlier in the sixth.
+
+## 2. What is different from Autonomy & Robotics
+
+- **Notebook pages are M-1, M-2 and so on**, so they never collide with the robotics pages, whichever module is studied first.
+- **It stands on its own.** Lessons look back only to earlier maths units and to Learning How to Learn. Boat examples explain themselves.
+- **Every idea is drawn before it is written as a formula**, and most drawings can be dragged: `arrows` (sum, combination, dot product, length, area), `grid` (what a matrix does to the plane), and more with each unit.
+- **Robotics builds on it.** Autonomy & Robotics units 7 to 9 (belief, Kalman filters) take the same Labbe chapters further, and refer back here.
+
+## 3. Units
+
+<!-- outline:start -->
+
+#### Unit 1: Vectors and machines
+
+A boat’s position, a force, a photo: all are lists of numbers. A matrix is a machine that turns one list into another. 12 lessons, 155 minutes.
+
+| Lesson | Min | Objective | Level | Sources |
+|---|---|---|---|---|
+| 1. Arrows and lists | 12 | Read a vector as an arrow and as a list, and add and scale it both ways | understand | ST 1.1; EL 1 |
+| 2. Mixing two arrows | 13 | Reach a target as a combination of vectors, and say what a set of vectors can reach | apply | ST 1.1; EL 2 |
+| 3. How long, how far | 12 | Work out lengths, distances and unit vectors | apply | ST 1.2 |
+| 4. One number for "how much along" | 13 | Use the dot product to test right angles and to measure work and speed along a line | apply | ST 1.2; EL 9 |
+| 5. Angles between anything | 13 | Find the angle between two vectors in any number of dimensions | apply | ST 1.2 |
+| 6. A matrix is a machine | 13 | Work out a matrix times a vector by columns and by rows | understand | ST 1.3; EL 3 |
+| 7. Moving the whole plane | 14 | Read what a 2×2 matrix does from where it puts the two unit arrows, and write one for a wanted move | apply | ST 7.1 7.2~; EL 3 8^ |
+| 8. One machine after another | 14 | Multiply matrices and explain why the order matters | apply | ST 2.4; EL 4 5^ |
+| 9. Four ways to multiply | 13 | Choose the view of a matrix product that makes a problem easy, and use the transpose | apply | ST 2.4 2.7~ |
+| 10. How much it stretches: the determinant | 13 | Read the determinant as an area with a sign | apply | ST 5.1~ 5.3~; EL 6 |
+| 11. Three dimensions and the cross product | 13 | Use the cross product for torque, normals and areas | apply | ST 5.3; EL 5 10 11^ |
+| 12. Shifting with one more number | 12 | Write moves and turns as one matrix with an extra row | apply | ST 8.7; EL 8 |
+
+#### Unit 2: Solving for the unknown
+
+Four motors must add up to one force. Which thrusts do it? Sometimes one answer, sometimes none, sometimes endlessly many. 13 lessons, 171 minutes.
+
+| Lesson | Min | Objective | Level | Sources |
+|---|---|---|---|---|
+| 1. Two pictures of the same equations | 13 | See a system of equations as crossing lines and as a mix of columns | understand | ST 2.1 |
+| 2. Clearing the unknowns, one by one | 14 | Solve three equations by elimination and back substitution | apply | ST 2.2 |
+| 3. When it breaks | 12 | Tell a swap from a real breakdown, and none from endlessly many | apply | ST 2.2; EL 7~ |
+| 4. Elimination, written down | 14 | Factor a matrix into L and U and use it to solve twice as cheaply | apply | ST 2.3 2.6 2.7~ |
+| 5. Undoing a matrix | 13 | Find an inverse, and say when there is none and when not to compute it | apply | ST 2.5; EL 7 |
+| 6. What a matrix can reach | 13 | Test whether a target lies in the column space | understand | ST 3.1; EL 7 |
+| 7. What a matrix throws away | 14 | Find the null space and the rank from the reduced form | apply | ST 3.2 3.3; EL 7 |
+| 8. All the answers | 13 | Write the complete solution of Ax = b | apply | ST 3.4 |
+| 9. Just enough vectors | 13 | Test independence and find a basis and its dimension | apply | ST 3.5 |
+| 10. Four spaces, one picture | 13 | Place the four subspaces and their dimensions for any matrix | understand | ST 3.6 |
+| 11. Determinants by hand | 13 | Work out a determinant by pivots and by cofactors, and use it for volumes | apply | ST 5.1 5.2 5.3; EL 12~ |
+| 12. Pipes, wires and trusses | 13 | Set up the matrix of a network and read its balance laws | understand | ST 8.1~ 8.2 |
+| 13. When the numbers wobble | 13 | Use the condition number to say how far a solution can be trusted | apply | ST 9.1 9.2 9.3^ |
+
+#### Unit 3: The nearest answer
+
+Real measurements never agree. The best compromise is a shadow: the point of what you can reach that lies nearest to what you saw. 10 lessons, 131 minutes.
+
+| Lesson | Min | Objective | Level | Sources |
+|---|---|---|---|---|
+| 1. Spaces at right angles | 12 | Say which subspaces are perpendicular and why | understand | ST 4.1 |
+| 2. A shadow on a line | 13 | Project a vector onto a line and find the error | apply | ST 4.2 |
+| 3. A shadow on a plane | 14 | Derive the normal equations and the projection matrix | apply | ST 4.2 |
+| 4. More measurements than unknowns | 14 | Find the least squares answer of an overfull system | apply | ST 4.3; LA 4^ |
+| 5. Fitting your boat’s drag | 14 | Fit lines and curves to a log and read the errors | apply | ST 4.3 |
+| 6. Trust some more than others | 13 | Weight measurements by how good they are | apply | ST 8.6 |
+| 7. Unit arrows at right angles | 13 | Use orthonormal columns, and recognise rotations and reflections | apply | ST 4.4 |
+| 8. Making right angles: Gram-Schmidt | 13 | Turn a basis into an orthonormal one and factor A = QR | apply | ST 4.4 |
+| 9. Someone else’s axes | 13 | Change a vector and a matrix from one basis to another | apply | ST 7.2 7.3~; EL 13 |
+| 10. Waves as arrows | 12 | Read Fourier coefficients as shadows; see what linear programming adds | understand | ST 8.5 8.4^; EL 16^ |
+
+#### Unit 4: Directions that stay
+
+Every matrix turns most arrows. The few it only stretches tell you how it behaves in the long run. 13 lessons, 173 minutes.
+
+| Lesson | Min | Objective | Level | Sources |
+|---|---|---|---|---|
+| 1. Arrows that keep their line | 12 | Recognise an eigenvector and its eigenvalue | understand | ST 6.1; EL 14 |
+| 2. Finding them | 14 | Work out eigenvalues and eigenvectors of a 2×2 matrix, with trace and determinant as a check | apply | ST 6.1; EL 14 15~ |
+| 3. Numbers that turn | 14 | Calculate with complex numbers as lengths and angles | apply | ST 10.1 |
+| 4. When nothing keeps its line | 12 | Read a complex pair of eigenvalues as a turn and a stretch | understand | ST 6.1 10.1 |
+| 5. The hundredth step | 14 | Diagonalise a matrix and use it for powers | apply | ST 6.2 |
+| 6. Where the crowd ends up | 13 | Find the steady state of a Markov matrix | apply | ST 8.3 |
+| 7. Change without steps | 14 | Solve a linear differential equation with eigenvectors | apply | ST 6.3 |
+| 8. Symmetric matrices | 13 | State and use what is special about symmetric matrices | understand | ST 6.4 |
+| 9. Bowls, saddles and energy | 14 | Test whether a matrix is positive definite in four ways | apply | ST 6.5 |
+| 10. An ellipse from a matrix | 13 | Draw the ellipse of a symmetric matrix from its eigenvectors | apply | ST 6.5 |
+| 11. Every matrix is turn, stretch, turn | 14 | Find and read a singular value decomposition | apply | ST 6.7 |
+| 12. What matters most | 14 | Use singular values to compress data and to solve what can’t be solved | apply | ST 6.7 7.3 |
+| 13. Same machine, other clothes | 12 | Say what similar matrices share, and what unitary matrices and the FFT have to do with it | understand | ST 6.6 10.2~ 10.3~ |
+
+#### Unit 5: Slopes, sums and areas
+
+Speed is a slope. Distance is an area. With those two ideas and a few sums you can read every equation that follows. 10 lessons, 131 minutes.
+
+| Lesson | Min | Objective | Level | Sources |
+|---|---|---|---|---|
+| 1. Sets and functions | 12 | Read set notation and functions, and undo a function | understand | BH A.1 A.2 |
+| 2. Slopes | 14 | Work out a derivative and read it as a rate | apply | BH A.2~ |
+| 3. Rules for slopes | 14 | Differentiate products and chains, and find a highest or lowest point | apply | BH A.2~ A.9~ |
+| 4. Growth and logarithms | 13 | Use e and the logarithm to turn products into sums | apply | BH A.2 A.8~ |
+| 5. Adding many things | 13 | Work with sums, geometric series and the series of e | apply | BH A.8 |
+| 6. A curve seen from close by | 13 | Approximate a function by its Taylor polynomial | apply | BH A.8 |
+| 7. Areas | 14 | Work out an integral as an area and as the undoing of a slope | apply | BH A.7~ A.9 |
+| 8. Slopes in many directions | 14 | Find partial derivatives, the gradient and the Jacobian | apply | BH A.6 8.1~ |
+| 9. Areas over a plane | 12 | Set up a double integral, and change its variables | apply | BH A.7 A.3~ |
+| 10. Step by step, or smoothly | 12 | Solve a simple difference and a simple differential equation, and check an answer | apply | BH A.4 A.5 A.10 |
+
+#### Unit 6: Counting and belief
+
+How sure should you be, before and after you have looked? Probability is the arithmetic of that. 14 lessons, 185 minutes.
+
+| Lesson | Min | Objective | Level | Sources |
+|---|---|---|---|---|
+| 1. Pebbles | 12 | Describe an experiment by its outcomes and events | understand | BH 1.1 1.2 |
+| 2. Equally likely? | 12 | Use the naive definition, and say when it fails | apply | BH 1.3 |
+| 3. How to count | 14 | Count with the multiplication rule, with and without order | apply | BH 1.4 |
+| 4. Choosing k from n | 13 | Use binomial coefficients and prove an identity with a story | apply | BH 1.4 1.5 |
+| 5. Same birthday | 13 | Work out the chance of a coincidence | apply | BH 1.4 1.8~ |
+| 6. The rules of the game | 13 | Derive results from the axioms, with inclusion-exclusion | apply | BH 1.6 1.7~ |
+| 7. After you have looked | 14 | Work out a conditional probability | apply | BH 2.1 2.2 |
+| 8. Bayes’ rule | 14 | Turn a conditional probability round | apply | BH 2.3 |
+| 9. Split it into cases | 13 | Use the law of total probability | apply | BH 2.3 |
+| 10. The alarm that cries wolf | 13 | Judge a detector by its base rate, with odds | create or judge | BH 2.3 |
+| 11. Two readings, one belief | 13 | Update again and again, in any order | apply | BH 2.4 2.6 |
+| 12. Independent, or not | 14 | Tell independence from conditional independence | apply | BH 2.5 |
+| 13. Condition on what you wish you knew | 14 | Solve Monty Hall and a random walk by conditioning on the first step | apply | BH 2.7 2.10~ |
+| 14. Traps | 13 | Spot the prosecutor’s fallacy and Simpson’s paradox | create or judge | BH 2.8 2.9~ |
+
+#### Unit 7: Numbers from chance
+
+Turn outcomes into numbers, and you can ask what to expect and how far off you will be. 12 lessons, 158 minutes.
+
+| Lesson | Min | Objective | Level | Sources |
+|---|---|---|---|---|
+| 1. A number that isn’t decided yet | 12 | Say what a random variable is and what its distribution is | understand | BH 3.1 3.2 |
+| 2. Yes or no, n times | 14 | Use the binomial distribution | apply | BH 3.3 |
+| 3. Drawing without putting back | 12 | Choose between binomial, hypergeometric and uniform | apply | BH 3.4 3.5 3.9 |
+| 4. How much lies below | 13 | Use a cumulative distribution function | apply | BH 3.6 |
+| 5. Functions of a random number | 13 | Find the distribution of a function of a random variable | apply | BH 3.7 |
+| 6. Independent numbers | 13 | Tell "same distribution" from "same number", and use i.i.d. | understand | BH 3.8 3.10~ |
+| 7. What to expect | 13 | Work out an expectation and use its linearity | apply | BH 4.1 4.2 |
+| 8. How long until it works | 13 | Use the geometric and negative binomial distributions | apply | BH 4.3 |
+| 9. Count with ones and zeros | 14 | Solve hard expectations with indicators | apply | BH 4.4 4.9^ |
+| 10. How far off | 14 | Work out a variance and use its rules | apply | BH 4.5 4.6 |
+| 11. Rare things, many chances | 14 | Use the Poisson distribution, and say when it fits | apply | BH 4.7 4.8 |
+| 12. Let the computer roll | 13 | Check an answer by simulation in Python | apply | BH 3.11~ 4.10~ 4.11~ |
+
+#### Unit 8: The bell curve and its neighbours
+
+Position, time and voltage can take any value. Then chance is an area, and one shape turns up more than any other. 13 lessons, 168 minutes.
+
+| Lesson | Min | Objective | Level | Sources |
+|---|---|---|---|---|
+| 1. Chance as an area | 13 | Work with a density | apply | BH 5.1 |
+| 2. Anywhere, equally | 12 | Use the uniform distribution, shift it and scale it | apply | BH 5.2 |
+| 3. Every distribution from one | 13 | Make any distribution from a uniform one | apply | BH 5.3 |
+| 4. The bell curve | 14 | Use the normal distribution by standardising | apply | BH 5.4; LA 5.1^ 5.2 5.3 |
+| 5. One, two, three sigma | 13 | Turn a spread into a chance and back, by hand and in Python | apply | BH 5.4; LA 5.4~ 5.5 5.6 5.7~ |
+| 6. Waiting, with no memory | 13 | Use the exponential distribution | apply | BH 5.5 |
+| 7. Events in time | 14 | Move between counts and waiting times in a Poisson process | apply | BH 5.6 13.1 |
+| 8. Who comes first | 11 | Use symmetry instead of an integral | apply | BH 5.7 5.8~ |
+| 9. Mean, median, mode | 12 | Choose the centre that fits the question | understand | BH 6.1 |
+| 10. Lopsided and heavy | 13 | Read skewness and kurtosis, and say when the bell is the wrong shape | apply | BH 6.2 |
+| 11. From a sample to the truth | 13 | Estimate moments from data, and explain the n − 1 | apply | BH 6.3 |
+| 12. A fingerprint of a distribution | 14 | Use moment generating functions | apply | BH 6.4 6.5 |
+| 13. Adding independent numbers | 13 | Show why normals add up to a normal, and Poissons to a Poisson | apply | BH 6.6 6.7~ 6.8~ |
+
+#### Unit 9: Several at once
+
+Position and speed are never wrong independently. Knowing how two errors hang together is what lets one sensor correct another. 17 lessons, 224 minutes.
+
+| Lesson | Min | Objective | Level | Sources |
+|---|---|---|---|---|
+| 1. Two numbers at a time | 14 | Move between joint, marginal and conditional distributions | apply | BH 7.1 |
+| 2. Bayes for things you measure | 14 | Update a density with a measurement | apply | BH 7.1 |
+| 3. How far apart, on average | 12 | Work out expectations of two variables | apply | BH 7.2 |
+| 4. Moving together | 14 | Work out covariance and correlation | apply | BH 7.3 |
+| 5. What correlation doesn’t see | 12 | Say what a correlation does and does not tell you | create or judge | BH 7.3 |
+| 6. Several kinds of outcome | 12 | Use the multinomial distribution | apply | BH 7.4 |
+| 7. The covariance matrix | 14 | Push a covariance through a matrix | apply | ST 8.6; LA 7.2 |
+| 8. The bell in two dimensions | 14 | Use the multivariate normal, its margins and its slices | apply | BH 7.5; LA 7.1^ 7.2 |
+| 9. The error ellipse | 14 | Draw the ellipse of a covariance matrix, and count how often the truth lies inside | apply | LA 7.2; ST 6.5~ |
+| 10. Stretching a density | 13 | Change variables with a Jacobian | apply | BH 8.1 |
+| 11. Adding is smearing | 13 | Find the density of a sum by convolution | apply | BH 8.2 |
+| 12. A belief about a chance | 14 | Learn a success rate with the Beta distribution | apply | BH 8.3 |
+| 13. Waiting for the nth | 13 | Use the Gamma distribution and its link with the Beta | apply | BH 8.4 8.5 |
+| 14. First, middle, last | 11 | Find the distribution of a minimum and a maximum | apply | BH 8.6 8.7~ |
+| 15. The average, given what you know | 14 | Work out conditional expectations | apply | BH 9.1 9.2 |
+| 16. Two laws to take apart | 14 | Split a mean and a variance by cases | apply | BH 9.3 9.5 9.6 9.7~ |
+| 17. The best guess is a shadow | 12 | See the conditional expectation as a projection | understand | BH 9.4 9.3~; ST 4.2~ |
+
+#### Unit 10: In the long run
+
+One toss says nothing. A million say a great deal. Here is how much, and what happens when each step depends on the last. 10 lessons, 136 minutes.
+
+| Lesson | Min | Objective | Level | Sources |
+|---|---|---|---|---|
+| 1. Limits without details | 13 | Bound a chance from a mean and a variance | apply | BH 10.1 |
+| 2. Averages settle down | 13 | State the law of large numbers and what it does not say | apply | BH 10.2 |
+| 3. Why the bell is everywhere | 14 | Use the central limit theorem | apply | BH 10.3 |
+| 4. Judging by a few readings | 14 | Use the chi-square and Student-t distributions | apply | BH 10.4 10.5~ |
+| 5. One step remembers one step | 14 | Model a system as a Markov chain | apply | BH 11.1 11.2 |
+| 6. Settling into a pattern | 14 | Find and interpret a stationary distribution | apply | BH 11.3 |
+| 7. Backwards looks the same | 13 | Use reversibility; explain how pages are ranked | apply | BH 11.4 11.5~ |
+| 8. Answers by wandering | 14 | Sample from a distribution with Metropolis-Hastings | apply | BH 12.1 |
+| 9. One coordinate at a time | 13 | Sample with Gibbs | apply | BH 12.2 12.3~ |
+| 10. Events in time and space | 14 | Split, merge and condition Poisson processes | apply | BH 13.1 13.2 13.3 13.4~ |
+
+#### Unit 11: A belief that learns
+
+Everything comes together: predict with a matrix, spread with a covariance, correct with Bayes. That is a Kalman filter. 10 lessons, 139 minutes.
+
+| Lesson | Min | Objective | Level | Sources |
+|---|---|---|---|---|
+| 1. Between a guess and a reading | 14 | Blend a prediction with a measurement in a g-h filter | apply | LA 2.1 2.2 2.3 |
+| 2. How far to believe | 13 | Choose g and h, and foresee what goes wrong | create or judge | LA 2.4 2.5~ 2.6 2.7 2.8 2.9 2.10 2.11~ |
+| 3. A belief on a grid | 14 | Update a histogram of positions with a noisy reading | apply | LA 3.1 3.2 3.3 |
+| 4. Moving makes it blurry | 13 | Predict by convolution | apply | LA 3.4 3.5 |
+| 5. Predict, update, repeat | 14 | Run a discrete Bayes filter and judge it | apply | LA 3.6 3.7 3.8 3.9~ 3.10~ |
+| 6. Two bells make a narrower one | 15 | Derive the product of two Gaussians | apply | LA 6.3 |
+| 7. Your first Kalman filter | 14 | Run predict and update by hand | apply | LA 6.1^ 6.2 6.3 6.4 6.5 |
+| 8. What the gain is telling you | 13 | Predict what a change of noise does to the filter | create or judge | LA 6.6~ 6.7 6.8~ 6.9~ 6.10^ 6.11~ |
+| 9. Speed out of nowhere | 14 | Explain how a covariance lets a filter estimate what nobody measures | apply | LA 7.1 7.2 7.3 |
+| 10. The whole thing in NumPy | 15 | Build and check the module’s project | create or judge | LA 7.4^ 7.5^ 8.1^ |
+
+<!-- outline:end -->
+
+## 4. Capstone
+
+The project of the catalog, done as three pages of the notebook and one short program:
+
+1. The product of two Gaussians, derived with every step, and checked against numbers.
+2. The ellipse of a 2×2 covariance matrix, drawn from its eigenvectors, with the share of points inside it counted.
+3. A Kalman filter for one number and then for position and speed, and one page that says what the gain means.
+
+**Rubric:** each derivation starts from a definition; each result is checked in NumPy; the drawing agrees with the numbers; the last page could be read by somebody who has not done the module.

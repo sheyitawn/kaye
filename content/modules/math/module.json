@@ -1,0 +1,75 @@
+{
+  "id": "math",
+  "title": "Maths On-Ramp",
+  "kind": "foundation",
+  "summary": "From two arrows to a filter that learns: the linear algebra and probability underneath every robot, with everything drawn, dragged and worked out by hand.",
+  "hours": {
+    "core": 90,
+    "full": 90
+  },
+  "books": [
+    {
+      "id": "strang",
+      "title": "Introduction to Linear Algebra",
+      "authors": "Strang",
+      "year": 2009,
+      "role": "spine",
+      "read": "S",
+      "notes": "Fourth edition. Pages are the printed ones."
+    },
+    {
+      "id": "blitzstein-hwang",
+      "title": "Introduction to Probability",
+      "authors": "Blitzstein & Hwang",
+      "year": 2019,
+      "role": "spine",
+      "read": "S",
+      "notes": "Second edition. Free to read at probabilitybook.net."
+    },
+    {
+      "id": "essence-linear-algebra",
+      "title": "Essence of Linear Algebra",
+      "authors": "3Blue1Brown",
+      "year": 2016,
+      "role": "support",
+      "read": "F",
+      "notes": "Free videos, each with a written version."
+    },
+    {
+      "id": "kalman-bayesian-filters",
+      "title": "Kalman and Bayesian Filters in Python",
+      "authors": "Labbe",
+      "year": 2020,
+      "role": "support",
+      "read": "F"
+    }
+  ],
+  "moduleMap": {
+    "prompt": "On one page, from memory: how do arrows, matrices and chance become a filter that knows where a robot is?",
+    "keyPoints": [
+      "A vector is an arrow and a list; a matrix is a machine that moves arrows",
+      "Solve what can be solved, and project when it can’t",
+      "Eigenvectors: the directions a matrix only stretches",
+      "Bayes: belief after is belief before times how well it explains the reading",
+      "Two bell curves multiply into a narrower one"
+    ]
+  },
+  "exam": {
+    "passMark": 0.8,
+    "draw": 20,
+    "pool": []
+  },
+  "capstone": [],
+  "coming": [
+    "Solving for the unknown",
+    "The nearest answer",
+    "Directions that stay",
+    "Slopes, sums and areas",
+    "Counting and belief",
+    "Numbers from chance",
+    "The bell curve and its neighbours",
+    "Several at once",
+    "In the long run",
+    "A belief that learns"
+  ]
+}

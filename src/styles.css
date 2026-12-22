@@ -3982,3 +3982,91 @@ a.card.module-tile,
   align-items: center;
   gap: 8px;
 }
+
+/* Boards with arrows and grids you can drag. Only the tips catch a finger, so the page still scrolls. */
+.board-handle {
+  touch-action: none;
+  cursor: grab;
+}
+.board-handle:active {
+  cursor: grabbing;
+}
+.board-handle:focus,
+.board-handle:focus-visible {
+  outline: none;
+}
+.board-handle:focus-visible circle:last-child {
+  stroke: var(--ink);
+  stroke-width: 3;
+}
+.grid2-read {
+  align-items: center;
+}
+.grid2-read > span:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.matrix {
+  display: inline-grid;
+  grid-template-columns: auto auto;
+  gap: 2px 14px;
+  padding: 4px 10px;
+  border: 2px solid var(--ink-3);
+  border-width: 0 2px;
+  border-radius: 6px;
+  text-align: right;
+}
+
+/* A product with B above and A to the left, so that row and column meet at their answer. */
+.mul-board {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+}
+.mul-name {
+  justify-self: end;
+  align-self: end;
+  padding: 4px 8px;
+  font-weight: 800;
+  color: var(--ink-2);
+}
+.mul-table {
+  display: inline-grid;
+  gap: 3px;
+  padding: 4px 6px;
+  border: 2px solid var(--ink-3);
+  border-width: 0 2px;
+  border-radius: 6px;
+  justify-self: start;
+}
+.mul-cell {
+  min-width: 38px;
+  min-height: 34px;
+  padding: 0 6px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.mul-table.answer .mul-cell {
+  background: var(--surface-2, var(--edge));
+  cursor: pointer;
+  min-height: 40px;
+}
+.mul-say {
+  min-height: 3.2em;
+  margin: 10px 0 0;
+  text-align: center;
+}
+.space-hint {
+  margin: 0;
+  text-align: center;
+}

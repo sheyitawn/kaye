@@ -8,11 +8,11 @@ describe('content files', () => {
     expect(content.errors).toEqual([])
   })
 
-  it('catalog lists 14 modules in order with only m0 live', () => {
+  it('catalog lists 14 modules in order and marks the ones that are open', () => {
     expect(content.catalog.modules).toHaveLength(14)
     const orders = content.catalog.modules.map((m) => m.order)
     expect(orders).toEqual([...orders].sort((a, b) => a - b))
-    expect(content.catalog.modules.filter((m) => m.status === 'live').map((m) => m.id)).toEqual(['m0', 'm1'])
+    expect(content.catalog.modules.filter((m) => m.status === 'live').map((m) => m.id)).toEqual(['m0', 'math', 'm1'])
   })
 
   it('M0 has 6 units, 13 lessons and about 35 cards', () => {

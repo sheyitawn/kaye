@@ -23,15 +23,15 @@
       "order": 1,
       "title": "Maths On-Ramp",
       "kind": "foundation",
-      "description": "Only the linear algebra and probability Autonomy needs: vectors, matrices, eigenvectors, Bayes and Gaussians.",
-      "hours": { "core": 35, "full": 35 },
-      "status": "coming-soon",
+      "description": "The linear algebra and probability that robots run on, from two arrows to a Kalman filter you build yourself.",
+      "hours": { "core": 90, "full": 90 },
+      "status": "live",
       "weeks": [2, 2],
       "books": [
+        { "title": "Introduction to Linear Algebra, 4th ed.", "authors": "Strang (2009)", "read": "S", "core": true },
+        { "title": "Introduction to Probability, 2nd ed.", "authors": "Blitzstein & Hwang (2019)", "read": "S", "core": true },
         { "title": "Essence of Linear Algebra (video series)", "authors": "3Blue1Brown", "read": "F", "core": true },
-        { "title": "Kalman and Bayesian Filters in Python, ch. 2–5", "authors": "Labbe", "read": "F", "core": true },
-        { "title": "Introduction to Probability, 2nd ed.", "authors": "Blitzstein & Hwang", "read": "S" },
-        { "title": "Introduction to Linear Algebra, 6th ed.", "authors": "Strang (2023)", "read": "K" }
+        { "title": "Kalman and Bayesian Filters in Python, ch. 1–5", "authors": "Labbe", "read": "F", "core": true }
       ],
       "project": "Derive the product of two 1-D Gaussians by hand, then the 2×2 covariance ellipse from its eigenvectors, and check both in NumPy."
     },

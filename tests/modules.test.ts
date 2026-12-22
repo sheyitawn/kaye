@@ -7,13 +7,14 @@ import { checkAnswer } from '../src/engine/answer'
 import { MODELS } from '../src/engine/plotModels'
 import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
+import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
+import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
 
-const files = import.meta.glob('../content/modules/m1/*.json', { eager: true, import: 'default' }) as Record<string, unknown>
-const index = buildIndex(catalog, { 'content/modules/m1': joinModule(files) })
-const outline = import.meta.glob('../authoring/m1/outline.mjs', { eager: true, import: 'units' }) as Record<string, { title: string }[]>
-const m1 = index.modules.get('m1')!
-const lessons = m1 ? moduleLessons(m1) : []
-const steps = lessons.flatMap((l) => l.steps)
+/** Every module that is written from books, unit by unit: the ones with an outline in authoring/. */
+const outlines = import.meta.glob('../authoring/*/outline.mjs', { eager: true, import: 'units' }) as Record<string, { title: string }[]>
+const files = import.meta.glob('../content/modules/*/*.json', { eager: true, import: 'default' }) as Record<string, unknown>
+const ids = Object.keys(outlines).map((path) => path.split('/')[2])
+const filesOf = (id: string) => Object.fromEntries(Object.entries(files).filter(([path]) => path.split('/')[3] === id))
 
 /** Every piece of text in a value, with where it was found. */
 function texts(v: unknown, path = ''): [string, string][] {
@@ -23,18 +24,23 @@ function texts(v: unknown, path = ''): [string, string][] {
   return []
 }
 
-describe('M1 content', () => {
+describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content', (id) => {
+  const index = buildIndex(catalog, { [`content/modules/${id}`]: joinModule(filesOf(id)) })
+  const module = index.modules.get(id)!
+  const lessons = module ? moduleLessons(module) : []
+  const steps = lessons.flatMap((l) => l.steps)
+
   it('joins and loads without errors', () => {
     expect(index.errors).toEqual([])
   })
 
   it('lists every unit that is still to come, so it cannot be finished early', () => {
-    expect([...m1.units.map((u) => u.title), ...m1.coming]).toEqual(Object.values(outline)[0].map((u) => u.title))
+    expect([...module.units.map((u) => u.title), ...module.coming]).toEqual(outlines[`../authoring/${id}/outline.mjs`].map((u) => u.title))
   })
 
   it('has no equation KaTeX cannot draw', () => {
     const bad: string[] = []
-    for (const [path, text] of texts(m1))
+    for (const [path, text] of texts(module))
       for (const { tex, display } of equationsIn(text)) {
         try {
           katex.renderToString(tex, { displayMode: display, throwOnError: true, strict: 'error' })
@@ -46,7 +52,7 @@ describe('M1 content', () => {
   })
 
   it('leaves no stray dollar signs or empty text', () => {
-    for (const [path, text] of texts(m1)) {
+    for (const [path, text] of texts(module)) {
       expect(text.trim(), path).not.toBe('')
       const left = equationsIn(text).reduce((t, e) => t.replace(e.tex, ''), text).replace(/\$\$\s*\$\$|\$\$/g, '')
       expect((left.match(/\$/g) ?? []).length % 2, `${path}: ${text}`).toBe(0)
@@ -98,7 +104,6 @@ describe('M1 content', () => {
 
   it('plots name real models, sliders that do something, and at most three curves', () => {
     const plots = steps.flatMap((s) => ('diagram' in s && s.diagram?.widget === 'plot' ? [{ id: s.id, p: s.diagram.params as Record<string, any> }] : []))
-    expect(plots.length).toBeGreaterThan(5)
     for (const { id, p } of plots) {
       const model = MODELS[p.model as keyof typeof MODELS]
       expect(model, id).toBeTypeOf('function')
@@ -134,6 +139,16 @@ describe('M1 content', () => {
     }
     for (const { id, p } of shown.filter((x) => x.d.widget === 'drive'))
       expect(p.best, id).toBe(fewestTaps(p.vehicle as Vehicle, { x: p.goal.x, y: p.goal.y, phi: ((p.goal.turn ?? 0) * Math.PI) / 180 }))
+  })
+
+  it('puzzles on the boards start unsolved and can be solved', () => {
+    for (const { id, d } of steps.flatMap((s) => ('diagram' in s && s.diagram ? [{ id: s.id, d: s.diagram }] : []))) {
+      const p = d.params as Record<string, any>
+      if (!p?.goal) continue
+      if (d.widget === 'arrows') expect(arrowGoal(p as ArrowGoal), id).toBe('open')
+      if (d.widget === 'grid') expect(gridGoal(p), id).toBe('open')
+      if (d.widget === 'space') expect(spaceGoal(p as SpaceSetup), id).toBe('open')
+    }
   })
 
   it('option lists have no repeats', () => {

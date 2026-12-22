@@ -112,7 +112,7 @@ export interface BlockRow {
 }
 
 export interface NotebookPageRow {
-  /** A-12, B-47 */
+  /** A-12, B-47; M-3 for the maths notes, which have their own numbers. */
   id: string
   moduleId: string
   topic: string
