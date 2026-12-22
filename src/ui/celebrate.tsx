@@ -24,7 +24,7 @@ export function celebrate(c: Celebration) {
 
 const COLOURS = ['var(--primary)', 'var(--gold)', 'var(--blue)', 'var(--violet)', 'var(--pink)']
 
-function Confetti() {
+export function Confetti() {
   const [pieces] = useState(() =>
     Array.from({ length: 46 }, (_, i) => ({
       x: `${Math.random() * 100}%`,

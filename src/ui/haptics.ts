@@ -19,7 +19,12 @@ const PATTERNS: Record<Cue, number[] | null> = {
   goal: [20, 50, 20, 50, 60],
   streak: [12, 30, 20, 30, 30, 30, 70],
   finish: [20, 70, 20, 70, 20, 70, 80],
-  chest: [10, 40, 14, 40, 18, 40, 24, 60, 100],
+  knock: [22],
+  upgrade: [14, 30, 14, 30, 60],
+  // Beats that get longer and closer together until it bursts (about 0.6 s).
+  strain: [14, 60, 18, 52, 24, 44, 32, 36, 42, 28, 56, 20, 80],
+  chest: [110, 50, 30, 40, 30, 40, 50],
+  prize: [24, 50, 24, 50, 90],
   close: [30, 130, 40],
   // Counting up already ticks; buzzing it too would cut off the finish.
   xp: null,
@@ -36,9 +41,14 @@ export function setHapticsEnabled(on: boolean) {
   enabled = on
 }
 
-/** The vibration for a cue. Answers in a row (`level` 3 and up) end on a stronger beat. */
+/**
+ * The vibration for a cue. Answers in a row (`level` 3 and up) end on a stronger beat, each
+ * knock on a chest hits harder, and better chests burst for longer.
+ */
 export function patternFor(cue: Cue, level = 0): number[] | null {
   const p = PATTERNS[cue]
+  if (cue === 'knock') return [14 + level * 10]
+  if (cue === 'chest') return [...PATTERNS.chest!, ...Array.from({ length: level }, () => [40, 70]).flat()]
   if (!p || cue !== 'correct' || level < 3) return p
   return [...p, 45, Math.min(60, 30 + (level - 3) * 8)]
 }

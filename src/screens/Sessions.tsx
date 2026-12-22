@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { CountUp, GoalBar } from '../ui/Quests'
+import { GoalBar, XpEarned } from '../ui/Quests'
 import { Speakable } from '../ui/Speak'
 import { Cheer } from '../ui/celebrate'
 import { content, type Step } from '../content'
@@ -52,7 +52,7 @@ export function QuickScreen({ minutes, moduleId }: { minutes: number; moduleId?:
         <div className="card stats">
           <div className="stat">
             <b>
-              <CountUp to={xpOf(outcomes)} prefix="+" />
+              <XpEarned xp={xpOf(outcomes)} />
             </b>
             <span>XP</span>
           </div>

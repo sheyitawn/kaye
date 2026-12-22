@@ -4,6 +4,10 @@ https://creativecommons.org/publicdomain/zero/1.0/
 flip.ogg    RPG Audio: bookFlip2.ogg
 slide.ogg   Casino Audio: card-slide-1.ogg
 open.ogg    Casino Audio: cards-pack-open-1.ogg
+knock.ogg   RPG Audio: chop.ogg
+latch.ogg   RPG Audio: metalLatch.ogg
+creak.ogg   RPG Audio: creak2.ogg
+coins.ogg   RPG Audio: handleCoins.ogg
 select.ogg  Interface Sounds: select_001.ogg
 tap.ogg     Interface Sounds: click_002.ogg
 toggle.ogg  Interface Sounds: toggle_001.ogg

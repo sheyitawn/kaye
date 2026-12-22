@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { QuestsCard } from '../ui/Quests'
-import { WeekCard } from '../ui/Chests'
+import { ChestWaiting } from '../ui/Chests'
+import { WeekCard } from '../ui/Week'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { content, liveModules, moduleChunks, moduleLessons } from '../content'
 import { db, type DayRow, type Settings } from '../db/db'
@@ -143,6 +144,7 @@ export function TodayScreen() {
       </div>
 
       <WeekCard />
+      <ChestWaiting />
 
       {data.sprintOver && (
         <div className="notice warn" style={{ marginBottom: 12 }}>

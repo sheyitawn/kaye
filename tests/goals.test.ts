@@ -2,9 +2,9 @@ import 'fake-indexeddb/auto'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { db, KaDB, useDatabase, type StepResultRow } from '../src/db/db'
 import { newId } from '../src/db/ids'
-import { chestShelf, currentStreak, dailyQuests, dayStats, earnChest, openChest } from '../src/db/goals'
+import { chestToOpen, currentStreak, dailyQuests, dayStats, earnChest, openChest, ownedFlames, peekPrize, waitingChests } from '../src/db/goals'
 import { addDayKey, dayKey, parseDay } from '../src/engine/dates'
-import { bestRunOf, chestFor, questDone, questProgress, questsFor, seeded, stepXp, EMPTY_STATS } from '../src/engine/goals'
+import { bestRunOf, chestFor, FLAMES, questDone, questProgress, questsFor, seeded, stepXp, EMPTY_STATS } from '../src/engine/goals'
 import { MAX_FREEZES, streakInfo } from '../src/engine/streak'
 
 let n = 0
@@ -19,6 +19,9 @@ const at = (h: number, m = 0) => new Date(2027, 0, 12, h, m).getTime()
 function step(stepId: string, time: number, correct: boolean, scored = true): StepResultRow {
   return { id: newId(time), stepId, lessonId: 'm0-u1-l1', moduleId: 'm0', time, scored, correct, score: correct ? 1 : 0, confidence: null, mode: 'lesson', illusion: false }
 }
+
+/** Nothing yet, for drawing chests. */
+const have = { freezes: 0, maxFreezes: 2, flames: new Set<string>(), doubled: false, first: false }
 
 describe('quests', () => {
   const opts = { goal: 60, hasCards: true, hasRecalls: true }
@@ -52,16 +55,36 @@ describe('quests', () => {
     expect(questDone(xp, { ...EMPTY_STATS, xp: 90 })).toBe(true)
   })
 
-  it('chests hold 15–30 XP, and a freeze in roughly a quarter of them', () => {
-    let freezes = 0
-    for (let i = 0; i < 400; i++) {
-      const c = chestFor(addDayKey(DAY, i))
-      expect(c.xp).toBeGreaterThanOrEqual(15)
-      expect(c.xp).toBeLessThanOrEqual(30)
-      if (c.freeze) freezes++
+  const many = (ctx: Partial<typeof have> = {}) => Array.from({ length: 2000 }, (_, i) => chestFor(addDayKey(DAY, i), { ...have, ...ctx }))
+
+  it('mixes what chests hold: mostly XP, often a flame or double XP, rarely a freeze', () => {
+    const all = many()
+    const share = (f: (p: (typeof all)[number]) => boolean) => all.filter(f).length / all.length
+    expect(share((p) => p.tier === 'wood')).toBeCloseTo(0.48, 1)
+    expect(share((p) => p.extra === 'flame')).toBeCloseTo(0.19, 1)
+    expect(share((p) => p.extra === 'double')).toBeCloseTo(0.19, 1)
+    expect(share((p) => p.extra === 'jackpot')).toBeCloseTo(0.08, 1)
+    expect(share((p) => p.extra === 'freeze')).toBeGreaterThan(0.03)
+    expect(share((p) => p.extra === 'freeze')).toBeLessThan(0.09)
+    for (const p of all) {
+      expect(p.xp).toBeGreaterThanOrEqual(20)
+      expect(p.xp).toBeLessThanOrEqual(150)
+      expect(!!p.flame).toBe(p.extra === 'flame')
     }
-    expect(freezes).toBeGreaterThan(60)
-    expect(freezes).toBeLessThan(160)
+  })
+
+  it('never holds something you can’t use', () => {
+    expect(many({ freezes: 2 }).some((p) => p.extra === 'freeze')).toBe(false)
+    const owned = new Set(FLAMES.slice(1).map((f) => f.id as string))
+    expect(new Set(many({ flames: owned }).flatMap((p) => p.flame ?? []))).toEqual(new Set([FLAMES[0].id]))
+    const every = new Set(FLAMES.map((f) => f.id as string))
+    expect(many({ flames: every }).some((p) => p.extra === 'flame')).toBe(false)
+    expect(many({ doubled: true }).some((p) => p.extra === 'double')).toBe(false)
+    expect(many({ doubled: true, flames: every }).every((p) => p.xp >= 20)).toBe(true)
+  })
+
+  it('makes the first one a flame', () => {
+    expect(many({ first: true }).every((p) => p.extra === 'flame')).toBe(true)
   })
 
   it('seeded draws repeat for the same seed', () => {
@@ -145,19 +168,23 @@ describe('a day of study', () => {
   it('keeps an earned chest until you open it, on a later day too', async () => {
     await earnChest(DAY)
     expect(await db.chests.get(DAY)).toMatchObject({ openedAt: 0, xp: 0, freeze: false })
-    expect((await chestShelf(1, '2027-01-14')).waiting).toEqual([DAY])
+    expect(await waitingChests()).toEqual([DAY])
     const chest = await openChest(DAY, at(12) + 2 * 86_400_000)
-    expect(chest!.xp).toBeGreaterThanOrEqual(15)
+    expect(chest!.xp).toBeGreaterThanOrEqual(20)
+    // Its XP lands on the day you open it.
+    expect((await dayStats(DAY)).xp).toBe(0)
+    expect((await dayStats(addDayKey(DAY, 2))).xp).toBe(chest!.xp)
     // Earning it again never closes or refills it.
     await earnChest(DAY)
     expect(await db.chests.get(DAY)).toEqual(chest)
-    const shelf = await chestShelf(1, '2027-01-14')
-    expect(shelf).toMatchObject({ waiting: [], opened: 1, xp: chest!.xp })
+    expect(await waitingChests()).toEqual([])
   })
 
   it('counts a freeze from the day the chest is opened, so a late one saves no ended streak', async () => {
     let day = DAY
-    while (!chestFor(day).freeze) day = addDayKey(day, 1)
+    while (chestFor(day, have).extra !== 'freeze') day = addDayKey(day, 1)
+    // Not the first chest, which is always a flame.
+    await db.chests.put({ date: '2026-01-01', openedAt: 1, xp: 20, freeze: false, tier: 'wood', extra: null })
     const noon = (d: string) => parseDay(d).getTime() + 12 * 3_600_000
     // Studied on the chest's day and two days later, with a missed day between.
     await db.stepResults.bulkAdd([step('m0-u1-l1-s5', noon(day), true), step('m0-u1-l1-s5', noon(addDayKey(day, 2)), true)])
@@ -169,13 +196,25 @@ describe('a day of study', () => {
     expect(s.freezes).toBe(1)
   })
 
-  it('lays chests out by week, Monday first, ending with this week', async () => {
+  it('doubles what you earn the day after a double XP chest, but not the chest itself', async () => {
+    const before = addDayKey(DAY, -1)
+    await db.chests.put({ date: before, openedAt: parseDay(before).getTime() + 20 * 3_600_000, xp: 25, freeze: false, tier: 'silver', extra: 'double' })
     await db.stepResults.add(step('m0-u1-l1-s5', at(10), true))
-    await db.chests.put({ date: DAY, openedAt: at(11), xp: 20, freeze: false })
-    const { weeks } = await chestShelf(3, '2027-01-14')
-    expect(weeks.map((w) => w[0].date)).toEqual(['2026-12-28', '2027-01-04', '2027-01-11'])
-    expect(weeks[2][1]).toMatchObject({ date: DAY, chest: 'opened', state: 'done', xp: 20 })
-    expect(weeks[2][3]).toMatchObject({ date: '2027-01-14', chest: null, state: 'today' })
+    await db.chests.put({ date: DAY, openedAt: at(11), xp: 30, freeze: false, tier: 'wood', extra: null })
+    expect(await dayStats(DAY)).toMatchObject({ doubled: true, xp: 10 * 2 + 30 })
+    expect((await dayStats(before)).doubled).toBe(false)
+    expect((await dayStats(addDayKey(DAY, 1))).doubled).toBe(false)
+  })
+
+  it('shows the prize you then get, once, and keeps the flame', async () => {
+    expect(await chestToOpen(DAY)).toEqual({ row: null, prize: null })
+    await earnChest(DAY)
+    const { prize } = await chestToOpen(DAY)
+    const row = await openChest(DAY)
+    expect(row).toMatchObject({ tier: prize!.tier, xp: prize!.xp, extra: 'flame', flame: prize!.flame })
+    expect(await ownedFlames()).toEqual(new Set([prize!.flame]))
+    expect((await chestToOpen(DAY)).prize).toBeNull()
+    expect((await peekPrize(addDayKey(DAY, 1))).flame).not.toBe(prize!.flame)
   })
 
   it('reads chest freezes into the current streak', async () => {

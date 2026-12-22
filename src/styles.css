@@ -244,8 +244,8 @@ s {
   opacity: 0.75;
 }
 .stat-chip.streak.on svg {
-  color: var(--gold);
-  animation: flicker 2.4s ease-in-out infinite;
+  color: var(--flame);
+  animation: flicker 2.4s ease-in-out infinite, var(--flame-anim);
   transform-origin: 50% 90%;
 }
 main {
@@ -2070,14 +2070,14 @@ a.card.module-tile,
 .flame-big {
   display: inline-grid;
   place-items: center;
-  color: var(--gold);
+  color: var(--flame);
   animation: pop-in 0.6s var(--ease-spring);
 }
 .flame-big.off {
   color: var(--surface-3);
 }
 .flame-big svg {
-  animation: flicker 2.4s ease-in-out infinite;
+  animation: flicker 2.4s ease-in-out infinite, var(--flame-anim);
   transform-origin: 50% 90%;
 }
 .flame-big.off svg {
@@ -2626,47 +2626,34 @@ a.card.module-tile,
   background: var(--soft-gold);
   color: var(--gold-text);
 }
-.chest-ico.opening {
-  animation: chest-open 0.65s var(--ease-spring) !important;
-}
 @keyframes chest-wiggle {
   0%, 70%, 100% { transform: rotate(0) scale(1); }
   76% { transform: rotate(-9deg) scale(1.06); }
   84% { transform: rotate(8deg) scale(1.06); }
   92% { transform: rotate(-4deg) scale(1.03); }
 }
-@keyframes chest-open {
-  0% { transform: scale(1); }
-  30% { transform: scale(0.85) rotate(-6deg); }
-  60% { transform: scale(1.3) rotate(4deg); }
-  100% { transform: scale(1); }
-}
 
-/* This week on Today, and the chest calendar */
+/* The streak and week on Today */
 .week-card {
+  display: block;
   padding: 14px 16px 16px;
   margin-bottom: 14px;
-}
-.week-card-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 12px;
+  color: var(--ink);
+  text-decoration: none;
 }
 .week-streak {
   display: flex;
   align-items: center;
   gap: 8px;
-  min-height: 44px;
-  color: var(--ink);
-  text-decoration: none;
+  margin-bottom: 12px;
 }
 .week-streak svg {
-  color: var(--primary);
+  color: var(--flame);
+  animation: var(--flame-anim);
 }
 .week-streak.off svg {
   color: var(--ink-3);
+  animation: none;
 }
 .week-streak b {
   display: block;
@@ -2677,77 +2664,6 @@ a.card.module-tile,
   font-size: 0.8rem;
   font-weight: 700;
   color: var(--ink-3);
-}
-.chest-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 44px;
-  padding: 0 10px 0 12px;
-  border-radius: 14px;
-  background: var(--soft-gold);
-  color: var(--gold-text);
-  font-weight: 900;
-  text-decoration: none;
-}
-.day-row {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 4px;
-}
-.day-row + .day-row {
-  margin-top: 10px;
-}
-.day-row.letters {
-  text-align: center;
-  font-size: 0.75rem;
-  font-weight: 900;
-  color: var(--ink-3);
-}
-.day-spot {
-  display: grid;
-  justify-items: center;
-  gap: 5px;
-  font-size: 0.75rem;
-  font-weight: 800;
-  color: var(--ink-3);
-}
-.day-spot.is-today > span {
-  color: var(--primary-text);
-}
-.day-spot i {
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 12px;
-  background: var(--surface-2);
-  color: var(--ink-3);
-}
-.day-spot.done i {
-  background: var(--soft-primary);
-  color: var(--primary-text);
-}
-.day-spot.frozen i {
-  background: var(--soft-blue);
-  color: var(--blue-text);
-}
-.day-spot.opened i {
-  background: var(--gold);
-  color: #3a2600;
-}
-.day-spot.waiting i {
-  background: var(--soft-gold);
-  color: var(--gold-text);
-  box-shadow: inset 0 0 0 2px var(--gold);
-  animation: chest-wiggle 1.6s ease-in-out infinite;
-}
-.day-spot.today i {
-  background: transparent;
-  border: 2px dashed var(--ink-3);
-}
-.day-spot.future i {
-  opacity: 0.5;
 }
 .chest-waiting {
   display: flex;
@@ -2761,37 +2677,450 @@ a.card.module-tile,
   color: var(--gold-text);
   animation: chest-wiggle 1.6s ease-in-out infinite;
 }
-.chest-hero {
+.x2 {
+  margin-left: 4px;
+  font-size: 0.85rem;
+  color: var(--gold-text);
+}
+
+/* Flame colours, found in chests */
+:root,
+[data-flame='ember'] {
+  --flame: var(--gold);
+  --flame-anim: none;
+}
+[data-flame='ocean'] {
+  --flame: #2f8dff;
+}
+[data-flame='violet'] {
+  --flame: #9a5cff;
+}
+[data-flame='rose'] {
+  --flame: #ff5fa8;
+}
+[data-flame='ice'] {
+  --flame: #5ccbee;
+}
+[data-flame='ruby'] {
+  --flame: #e0213f;
+}
+[data-flame='prism'] {
+  --flame: #c264ff;
+  --flame-anim: prism 5s linear infinite;
+}
+[data-flame]:not([data-flame='prism']) {
+  --flame-anim: none;
+}
+@keyframes prism {
+  0%, 100% { color: #ff8a3d; }
+  25% { color: #ff5fa8; }
+  50% { color: #9a5cff; }
+  75% { color: #2f8dff; }
+}
+.flame-picker {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.flame-picker button {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 2px;
+  min-height: 72px;
+  padding: 6px 2px;
+  border: 2px solid transparent;
+  border-radius: 14px;
+  background: var(--surface-2);
+  color: var(--ink-2);
+  font: inherit;
+  cursor: pointer;
+}
+.flame-picker button:not(:disabled) svg {
+  color: var(--flame);
+  animation: var(--flame-anim);
+}
+.flame-picker button[aria-pressed='true'] {
+  border-color: var(--flame);
+  background: transparent;
+}
+.flame-picker button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.flame-picker small {
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+.flame-picker p {
+  grid-column: 1 / -1;
+  margin: 6px 0 0;
+}
+
+/* Opening a chest: its own dark stage, whatever the theme */
+.chest-stage {
+  --glow: #ffc247;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  grid-template-rows: 1fr auto minmax(150px, auto);
+  justify-items: center;
+  padding: calc(env(safe-area-inset-top) + 16px) 20px calc(env(safe-area-inset-bottom) + 20px);
+  overflow: hidden;
+  color: #fff;
+  text-align: center;
+  background: radial-gradient(circle at 50% 58%, color-mix(in srgb, var(--glow) 26%, #17161c) 0, #17161c 62%);
+  transition: background 0.3s;
+}
+.chest-stage.silver {
+  --glow: #9fd0ff;
+}
+.chest-stage.gold {
+  --glow: #ffd84a;
+}
+.chest-stage h1 {
+  margin: 0;
+  color: #fff;
+}
+.chest-close {
+  position: absolute;
+  top: calc(env(safe-area-inset-top) + 12px);
+  left: 12px;
+  z-index: 2;
+  color: #b9b4ad;
+}
+.chest-prizes {
+  align-self: center;
+  z-index: 2;
   display: grid;
   justify-items: center;
   gap: 18px;
-  padding: 24px 16px;
-}
-.chest-hero .chest-ico {
-  width: 96px;
-  height: 96px;
-  border-radius: 28px;
-}
-.chest-hero .chest-ico.on {
-  background: var(--soft-gold);
-  color: var(--gold-text);
-}
-.chest-totals {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
   width: 100%;
-  text-align: center;
+  max-width: 380px;
 }
-.chest-key {
+.chest-spot {
+  position: relative;
+  width: min(68vw, 36dvh, 320px);
+}
+.chest-tap {
+  display: block;
+  position: relative;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transform-origin: 50% 95%;
+}
+.chest-tap:disabled {
+  cursor: default;
+}
+.chest-tap:focus-visible {
+  outline: 3px solid var(--glow);
+  outline-offset: 8px;
+  border-radius: 24px;
+}
+.chest-tap > span {
+  display: block;
+  transform-origin: 50% 95%;
+}
+.chest-tap.idle > span {
+  animation: chest-idle 1.8s ease-in-out infinite;
+}
+.chest-turn {
+  animation: chest-turn 0.45s var(--ease-spring);
+}
+.chest-stage.strain .chest-tap > span {
+  animation: chest-strain 0.62s linear;
+}
+.chest-stage.open .chest-tap > span {
+  animation: chest-burst 0.55s var(--ease-out);
+}
+.chest-art {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  --c1: #b8703a;
+  --c2: #8f5227;
+  --line: #6e3b19;
+  --m1: #e3b14c;
+  --m2: #ad7c24;
+}
+.chest-art.silver {
+  --c1: #6f86a6;
+  --c2: #526785;
+  --line: #3c4d67;
+  --m1: #eef4fb;
+  --m2: #a5b5c9;
+}
+.chest-art.gold {
+  --c1: #ffb92b;
+  --c2: #e08f0d;
+  --line: #b56c05;
+  --m1: #fff2c2;
+  --m2: #e2471c;
+}
+.c-wood { fill: var(--c1); }
+.c-wood-dark { fill: var(--c2); }
+.c-metal { fill: var(--m1); }
+.c-metal-dark { fill: var(--m2); }
+.c-shadow { fill: rgb(0 0 0 / 0.4); }
+.c-line { fill: none; stroke: var(--line); stroke-width: 4; stroke-linecap: round; opacity: 0.55; }
+.c-rivet { fill: none; stroke: var(--m2); stroke-width: 8; stroke-linecap: round; }
+.c-shine { fill: none; stroke: #fff; stroke-width: 6; stroke-linecap: round; opacity: 0.35; }
+.c-key { fill: none; stroke: #2a1a0c; stroke-width: 6; stroke-linecap: round; }
+/* Light leaks out along the lid, brighter with every tap. */
+.c-seam {
+  fill: #fff7d8;
+  opacity: var(--light);
+  filter: drop-shadow(0 0 calc(var(--light) * 16px) var(--glow));
+  transition: opacity 0.2s;
+}
+.c-beam,
+.c-lid-open {
+  opacity: 0;
+}
+.is-open .c-beam {
+  opacity: 1;
+  animation: beam-in 0.5s var(--ease-out);
+}
+.is-open .c-lid-open {
+  opacity: 1;
+}
+.is-open .c-lid,
+.is-open .c-lock,
+.is-open .c-seam {
+  opacity: 0;
+}
+.is-open .c-lock {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: lock-off 0.7s ease-in;
+}
+.chest-rays {
+  position: absolute;
+  left: 50%;
+  top: 45%;
+  width: 190vmax;
+  height: 190vmax;
+  margin: -95vmax 0 0 -95vmax;
+  pointer-events: none;
+  opacity: 0;
+  background: repeating-conic-gradient(color-mix(in srgb, var(--glow) 22%, transparent) 0 9deg, transparent 9deg 24deg);
+  -webkit-mask: radial-gradient(circle, #000 0, transparent 34%);
+  mask: radial-gradient(circle, #000 0, transparent 34%);
+  transition: opacity 0.4s;
+}
+.chest-stage:is(.open, .extra, .done) .chest-rays {
+  opacity: 1;
+  animation: rays-turn 40s linear infinite;
+}
+.chest-flash {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background: #fff6dc;
+  opacity: 0;
+  animation: chest-flash 0.45s ease-out;
+}
+.chest-flies {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  pointer-events: none;
+}
+.chest-flies i {
+  position: absolute;
+  opacity: 0;
+}
+.chest-flies .spark {
+  width: 9px;
+  height: 9px;
+  margin: -4px;
+  border-radius: 50%;
+  background: var(--glow);
+  animation: spark-out var(--dur) ease-out;
+}
+.chest-flies .coin {
+  width: 22px;
+  height: 22px;
+  margin: -11px;
+  border-radius: 50%;
+  background: #ffc93c;
+  box-shadow: inset 0 0 0 4px #e59a10;
+  animation: coin-out var(--dur) linear;
+}
+.prize-xp {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 16px;
-  margin: 16px 0 0;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0 10px;
+  font-weight: 900;
+  text-shadow: 0 3px 0 rgb(0 0 0 / 0.35);
+  animation: prize-up 0.7s var(--ease-spring);
 }
-.chest-key span {
-  display: inline-flex;
+.prize-xp small {
+  flex-basis: 100%;
+  font-size: 1.5rem;
+  color: var(--glow);
+}
+.prize-xp b {
+  font-size: 5rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.prize-xp span {
+  font-size: 1.8rem;
+  color: var(--glow);
+}
+.prize-card {
+  --tint: #ffc93c;
+  display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 14px;
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid var(--tint);
+  border-radius: 20px;
+  background: #23212a;
+  box-shadow: 0 0 40px color-mix(in srgb, var(--tint) 45%, transparent);
+  text-align: left;
+  animation: prize-card 0.75s var(--ease-spring);
+}
+.prize-card.freeze {
+  --tint: #5cc4ff;
+}
+.prize-card.flame {
+  --tint: var(--flame);
+}
+.prize-ico {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  border-radius: 18px;
+  color: var(--tint);
+  background: color-mix(in srgb, var(--tint) 20%, #17161c);
+}
+.prize-card.flame svg {
+  animation: var(--flame-anim);
+}
+.prize-card b {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 900;
+}
+.prize-card div span {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #c9c4bd;
+}
+.chest-foot {
+  align-self: end;
+  z-index: 2;
+  width: 100%;
+  max-width: 420px;
+}
+.chest-hint {
+  margin: 0 0 16px;
+  font-size: 1.25rem;
+  font-weight: 900;
+  animation: pop-in 0.3s var(--ease-spring);
+}
+.chest-pips {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+.chest-pips i {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #3a3742;
+  transition: background 0.15s, transform 0.25s var(--ease-spring);
+}
+.chest-pips i.on {
+  background: var(--glow);
+  transform: scale(1.25);
+}
+.chest-actions {
+  animation: rise 0.35s var(--ease-out);
+}
+.chest-actions .btn.ghost {
+  margin-top: 8px;
+  color: #c9c4bd;
+}
+.chest-actions .btn.ghost:hover {
+  background: #23212a;
+}
+@keyframes chest-idle {
+  0%, 60%, 100% { transform: scale(1) rotate(0); }
+  68% { transform: scale(1.05, 0.95) rotate(0); }
+  76% { transform: scale(0.97, 1.05) rotate(-3deg) translateY(-8px); }
+  84% { transform: scale(1.02, 0.98) rotate(3deg); }
+}
+@keyframes chest-turn {
+  0% { transform: scale(0.82); filter: brightness(2.6); }
+  100% { transform: scale(1); filter: brightness(1); }
+}
+@keyframes chest-strain {
+  0% { transform: scale(1); }
+  12% { transform: scale(1.04, 0.94) rotate(-2deg); }
+  24% { transform: scale(1.02, 0.96) rotate(2deg); }
+  36% { transform: scale(1.06, 0.92) rotate(-3deg); }
+  48% { transform: scale(1.04, 0.92) rotate(3deg); }
+  60% { transform: scale(1.09, 0.88) rotate(-4deg); }
+  72% { transform: scale(1.08, 0.87) rotate(4deg); }
+  84% { transform: scale(1.13, 0.82) rotate(-3deg); filter: brightness(1.3); }
+  100% { transform: scale(1.16, 0.78) rotate(0); filter: brightness(1.7); }
+}
+@keyframes chest-burst {
+  0% { transform: scale(1.16, 0.78); }
+  30% { transform: scale(0.9, 1.18) translateY(-14px); }
+  60% { transform: scale(1.06, 0.95); }
+  100% { transform: scale(1); }
+}
+@keyframes beam-in {
+  from { opacity: 0; }
+}
+@keyframes lock-off {
+  0% { opacity: 1; transform: translate(0, 0) rotate(0); }
+  35% { opacity: 1; transform: translate(50px, -90px) rotate(160deg); }
+  100% { opacity: 0; transform: translate(110px, 150px) rotate(420deg); }
+}
+@keyframes rays-turn {
+  to { transform: rotate(360deg); }
+}
+@keyframes chest-flash {
+  0% { opacity: 0.85; }
+  100% { opacity: 0; }
+}
+@keyframes spark-out {
+  0% { opacity: 1; transform: translate(0, 0) scale(1); }
+  100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(0.2); }
+}
+@keyframes coin-out {
+  0% { opacity: 1; transform: translate(0, 0) rotate(0); animation-timing-function: cubic-bezier(0.15, 0.7, 0.5, 1); }
+  45% { opacity: 1; transform: translate(calc(var(--dx) * 0.7), calc(var(--dy) * 1.35)) rotate(calc(var(--spin) / 2)); animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.5); }
+  100% { opacity: 0; transform: translate(var(--dx), 60vh) rotate(var(--spin)); }
+}
+@keyframes prize-up {
+  0% { opacity: 0; transform: translateY(34vh) scale(0.15); }
+  35% { opacity: 1; }
+  100% { transform: translateY(0) scale(1); }
+}
+@keyframes prize-card {
+  0% { opacity: 0; transform: translateY(26vh) scale(0.2) rotate(-14deg); }
+  35% { opacity: 1; }
+  100% { transform: translateY(0) scale(1) rotate(0); }
 }
 
 /* Answers in a row */

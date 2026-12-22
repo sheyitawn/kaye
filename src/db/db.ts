@@ -1,4 +1,5 @@
 import Dexie, { type Table } from 'dexie'
+import type { ChestExtra, ChestTier } from '../engine/goals'
 import dexieCloud from 'dexie-cloud-addon'
 import { idAt } from './ids'
 import type { FsrsCard } from '../engine/fsrs'
@@ -33,6 +34,8 @@ export interface Settings {
   sound?: boolean
   /** Small vibrations with each sound cue (Android); on unless set to false. */
   haptics?: boolean
+  /** The streak flame's colour, from a chest; the usual one when unset. */
+  flame?: string
   /** Daily XP goal (30, 60, 100 or 150); 60 when unset. */
   dailyGoal?: number
   /** Hide the phone's status and navigation bars; on by default for the installed app on Android. */
@@ -149,6 +152,11 @@ export interface ChestRow {
   xp: number
   /** It held a streak freeze. */
   freeze: boolean
+  /** How good it was, and what it held besides XP (missing on chests from before these existed). */
+  tier?: ChestTier
+  extra?: ChestExtra | null
+  /** The flame colour it held. */
+  flame?: string
 }
 
 export interface ExamRow {

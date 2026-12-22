@@ -10,7 +10,7 @@ import { content } from './content'
 import { dayStatus, getSettings } from './db/actions'
 import { type StreakInfo } from './engine/streak'
 import { celebrate, Celebrations } from './ui/celebrate'
-import { go, href, useRoute, type Route } from './router'
+import { go, href, parseHash, useRoute, type Route } from './router'
 import { Icon } from './ui/Icon'
 import { SyncPrompt, useSyncUserId } from './ui/Sync'
 import { Empty } from './ui/common'
@@ -19,7 +19,7 @@ import { TodayScreen, TomorrowNewScreen } from './screens/Today'
 import { CloseDayScreen } from './screens/CloseDay'
 import { ModuleScreen, ModulesScreen, PathScreen } from './screens/Path'
 import { StreakScreen } from './screens/Streak'
-import { ChestsScreen } from './screens/Chests'
+import { OpenChestScreen } from './screens/OpenChest'
 import { LessonScreen } from './screens/Lesson'
 import { ExamScreen, QuickScreen } from './screens/Sessions'
 import { BrainDump, CardsSession, ErrorsSession, NewCardScreen, ReviewScreen, TomorrowSession } from './screens/Review'
@@ -34,7 +34,7 @@ import { ModuleMapScreen, TeachBackScreen } from './screens/Capstone'
 
 /** Screens that take over the page: no tab bar while you work. */
 function isFocus(r: Route): boolean {
-  return ['lesson', 'quick', 'exam', 'recall', 'welcome'].includes(r.name) || (r.name === 'review' && r.params.length > 0 && r.params[0] !== '')
+  return ['lesson', 'quick', 'exam', 'recall', 'welcome', 'open'].includes(r.name) || (r.name === 'review' && r.params.length > 0 && r.params[0] !== '')
 }
 
 function screen(r: Route): ReactNode {
@@ -86,8 +86,8 @@ function screen(r: Route): ReactNode {
       return <ProgressScreen />
     case 'library':
       return <LibraryScreen />
-    case 'chests':
-      return <ChestsScreen />
+    case 'open':
+      return <OpenChestScreen key={a} day={a ?? ''} />
     case 'settings':
       return <SettingsScreen />
     case 'welcome':
@@ -98,7 +98,7 @@ function screen(r: Route): ReactNode {
 }
 
 const TABS = [
-  { name: 'today', label: 'Today', icon: 'today', match: ['today', 'tomorrow', 'close', 'streak', 'chests'] },
+  { name: 'today', label: 'Today', icon: 'today', match: ['today', 'tomorrow', 'close', 'streak'] },
   { name: 'path', label: 'Path', icon: 'path', match: ['path', 'module', 'modules', 'map', 'teach'] },
   { name: 'review', label: 'Review', icon: 'review', match: ['review', 'card'] },
   { name: 'read', label: 'Read', icon: 'read', match: ['read', 'chunk'] },
@@ -132,6 +132,10 @@ export function App() {
   }, [settings?.theme])
 
   useEffect(() => setSoundEnabled(settings?.sound !== false), [settings?.sound])
+  useEffect(() => {
+    if (settings?.flame) document.documentElement.dataset.flame = settings.flame
+    else delete document.documentElement.dataset.flame
+  }, [settings?.flame])
   useEffect(() => setHapticsEnabled(settings?.haptics !== false), [settings?.haptics])
   useEffect(() => setFullscreenWanted(settings?.fullscreen ?? fullscreenDefault()), [settings?.fullscreen])
 
@@ -194,7 +198,8 @@ export function App() {
       <StreakWatcher />
       <GoalWatcher />
       <ReminderNote />
-      <Celebrations />
+      {/* A chest puts on its own show; no pop-ups over it. */}
+      {route.name !== 'open' && <Celebrations />}
       <SyncPrompt />
       {menu && (
         <div className="menu-sheet" onClick={() => setMenu(false)} onKeyDown={(e) => e.key === 'Escape' && setMenu(false)}>
@@ -210,9 +215,6 @@ export function App() {
             </a>
             <a href={href('streak')}>
               <Icon name="flame" /> Streak
-            </a>
-            <a href={href('chests')}>
-              <Icon name="chest" /> Chests
             </a>
             <a href={href('progress')}>
               <Icon name="chart" /> Progress
@@ -291,8 +293,9 @@ function StreakWatcher() {
     prev.current = s
     if (!s || !p) return
     if (!p.todayDone && s.todayDone)
-      celebrate({ title: `${s.current} day streak!`, sub: s.current === 1 ? 'Day one. Come back tomorrow.' : 'Come back tomorrow to keep it going.', icon: 'flame', color: 'var(--gold)', sound: 'streak' })
-    if (s.freezes > p.freezes) setTimeout(() => celebrate({ title: 'Streak freeze earned', sub: 'It covers a day you miss.', icon: 'snowflake', color: 'var(--blue)', sound: 'quest' }), 1600)
+      celebrate({ title: `${s.current} day streak!`, sub: s.current === 1 ? 'Day one. Come back tomorrow.' : 'Come back tomorrow to keep it going.', icon: 'flame', color: 'var(--flame)', sound: 'streak' })
+    // A freeze from a chest has just been shown on the chest's own screen.
+    if (s.freezes > p.freezes && parseHash(window.location.hash).name !== 'open') setTimeout(() => celebrate({ title: 'Streak freeze earned', sub: 'It covers a day you miss.', icon: 'snowflake', color: 'var(--blue)', sound: 'quest' }), 1600)
   }, [s])
   return null
 }

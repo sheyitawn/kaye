@@ -5,7 +5,7 @@ import { addDayKey, dayKey } from '../engine/dates'
 import { questDone, questProgress } from '../engine/goals'
 import { href } from '../router'
 import { celebrate } from './celebrate'
-import { useOpenChest } from './Chests'
+import { ChestWaiting } from './Chests'
 import { Icon } from './Icon'
 import { play } from './sound'
 
@@ -46,6 +46,7 @@ export function GoalBar() {
   const share = Math.min(1, q.stats.xp / q.goal)
   const done = q.quests.filter((x) => questDone(x, q.stats)).length
   return (
+    <>
     <a className="card goal-bar" href={href('today')}>
       <div className="row-between">
         <b>{share >= 1 ? 'Daily goal met' : 'Daily goal'}</b>
@@ -57,13 +58,14 @@ export function GoalBar() {
         <span style={{ width: `${Math.round(share * 100)}%` }} />
       </div>
     </a>
+    <ChestWaiting />
+    </>
   )
 }
 
 /** Today's three quests and the chest for finishing them. */
 export function QuestsCard() {
   const q = useDailyQuests()
-  const { opening, open } = useOpenChest()
   if (!q) return null
   const opened = q.chest?.openedAt ? q.chest : null
   const ready = !opened && (q.allDone || !!q.chest)
@@ -71,7 +73,7 @@ export function QuestsCard() {
     <>
       <div className="section-title-row">
         <div className="section-title">Daily quests</div>
-        <span className="small muted">{hoursLeft()}h left</span>
+        {q.stats.doubled ? <span className="pill accent">Double XP today</span> : <span className="small muted">{hoursLeft()}h left</span>}
       </div>
       <div className="card quests">
         {q.quests.map((quest) => {
@@ -97,26 +99,17 @@ export function QuestsCard() {
           )
         })}
         <div className={`chest-row ${opened ? 'opened' : ready ? 'ready' : ''}`}>
-          <span className={`chest-ico ${opening ? 'opening' : ''}`}>
+          <span className="chest-ico">
             <Icon name="chest" size={28} />
           </span>
           {opened ? (
-            <span className="small">
-              Chest opened: <b>+{opened.xp} XP</b>
-              {opened.freeze && (
-                <>
-                  {' '}
-                  and <b>a streak freeze</b>
-                </>
-              )}
-              . New quests tomorrow.
-            </span>
+            <span className="small muted">All done. New quests tomorrow.</span>
           ) : ready ? (
-            <button className="btn primary grow" onClick={() => void open(q.day)} disabled={!!opening} data-sound="none">
+            <a className="btn primary grow" href={href('open', q.day)}>
               Open the chest
-            </button>
+            </a>
           ) : (
-            <span className="small muted">Finish all three to open today’s chest. It might hold a streak freeze.</span>
+            <span className="small muted">Finish all three for a chest: XP, a flame colour, double XP or, rarely, a streak freeze.</span>
           )}
         </div>
       </div>
@@ -158,6 +151,18 @@ export function GoalWatcher() {
     cheers.forEach((c, i) => pending.current.push(setTimeout(() => celebrate(c), 900 + i * 1500)))
   }, [q])
   return null
+}
+
+/** XP earned on an end screen, doubled on a double XP day. */
+export function XpEarned({ xp }: { xp: number }) {
+  const q = useDailyQuests()
+  if (!q) return <>+0</>
+  return (
+    <>
+      <CountUp to={xp * (q.stats.doubled ? 2 : 1)} prefix="+" />
+      {q.stats.doubled && <small className="x2">2×</small>}
+    </>
+  )
 }
 
 /** A number that counts up from zero with soft ticks, for XP on end screens. */

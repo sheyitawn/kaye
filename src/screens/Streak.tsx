@@ -4,6 +4,8 @@ import { activeDays } from '../db/actions'
 import { FREEZE_EVERY, MAX_FREEZES, streakInfo, streakWeek } from '../engine/streak'
 import { Icon } from '../ui/Icon'
 import { PageHeader } from '../ui/common'
+import { WeekStrip } from '../ui/Week'
+import { FlamePicker } from '../ui/FlamePicker'
 import { href } from '../router'
 
 export function StreakScreen() {
@@ -30,15 +32,10 @@ export function StreakScreen() {
           </div>
         </div>
 
-        <div className="week-strip" aria-label="This week">
-          {week.map((d) => (
-            <div key={d.date} className={`week-day ${d.state}`} title={`${d.date}: ${d.state}`}>
-              <span>{d.label}</span>
-              <i>{d.state === 'done' ? <Icon name="check" size={18} /> : d.state === 'frozen' ? <Icon name="snowflake" size={18} /> : null}</i>
-            </div>
-          ))}
-        </div>
+        <WeekStrip week={week} />
       </div>
+
+      <FlamePicker />
 
       <div className="section-title">Streak freezes</div>
       <div className="card">

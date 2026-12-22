@@ -17,6 +17,15 @@ describe('haptics', () => {
     expect(patternFor('tap', 5)).toEqual(patternFor('tap'))
   })
 
+  it('knocks harder with each tap on a chest, and bursts longer for better ones', () => {
+    const knocks = [1, 2, 3].map((n) => total(patternFor('knock', n)))
+    expect(knocks).toEqual([...knocks].sort((a, b) => a - b))
+    expect(new Set(knocks).size).toBe(3)
+    expect(total(patternFor('chest', 2))).toBeGreaterThan(total(patternFor('chest', 0)))
+    // The build-up fits the time the chest strains.
+    expect(total(patternFor('strain'))).toBeLessThanOrEqual(620)
+  })
+
   it('does nothing for the XP count-up, or where there is no vibration', () => {
     expect(patternFor('xp')).toBeNull()
     expect(hapticsAvailable()).toBe(false)

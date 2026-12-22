@@ -2,12 +2,13 @@ import { db, type ChestRow } from './db'
 import { activeDays, getSettings } from './actions'
 import { content } from '../content'
 import { addDayKey, dayKey, parseDay } from '../engine/dates'
-import { MAX_FREEZES, streakInfo, streakWeek, type StreakInfo, type WeekDayState } from '../engine/streak'
+import { MAX_FREEZES, streakInfo, type StreakInfo } from '../engine/streak'
 import {
   DEFAULT_GOAL,
   REVIEW_XP,
   bestRunOf,
   chestFor,
+  type Prize,
   questDone,
   questsFor,
   stepXp,
@@ -19,19 +20,33 @@ function bounds(day: string): [number, number] {
   return [parseDay(day).getTime(), parseDay(addDayKey(day, 1)).getTime()]
 }
 
+/** Whether a chest opened the day before made this a double XP day. */
+export async function isDoubleDay(day: string): Promise<boolean> {
+  const [from, to] = bounds(addDayKey(day, -1))
+  return (await db.chests.filter((c) => c.extra === 'double' && c.openedAt >= from && c.openedAt < to).count()) > 0
+}
+
+/** Flame colours you've found in chests. */
+export async function ownedFlames(): Promise<Set<string>> {
+  const rows = await db.chests.filter((c) => !!c.flame).toArray()
+  return new Set(rows.map((c) => c.flame!))
+}
+
 /** XP, answers, reviews, lessons, minutes and recalls for one day. */
 export async function dayStats(day = dayKey()): Promise<DayStats> {
   const [start, end] = bounds(day)
-  const [steps, reviews, blocks, answered, lessons, chest] = await Promise.all([
+  const [doubled, steps, reviews, blocks, answered, lessons, opened] = await Promise.all([
+    isDoubleDay(day),
     db.stepResults.where('time').between(start, end, true, false).toArray(),
     db.reviewLog.where('time').between(start, end, true, false).count(),
     db.blocks.where('date').equals(day).toArray(),
     db.tomorrowQs.where('done').equals(1).filter((q) => (q.answeredAt ?? 0) >= start && (q.answeredAt ?? 0) < end).toArray(),
     db.lessonProgress.filter((p) => p.lastDone >= start && p.lastDone < end).count(),
-    db.chests.get(day),
+    // A chest's XP counts on the day you open it, whenever you earned it.
+    db.chests.filter((c) => c.openedAt >= start && c.openedAt < end).toArray(),
   ])
   const typeOf = (stepId: string) => content.steps.get(stepId)?.step.type
-  let xp = reviews * REVIEW_XP + (chest?.xp ?? 0)
+  let xp = reviews * REVIEW_XP
   let recalls = answered.length
   for (const r of steps) {
     const type = typeOf(r.stepId)
@@ -40,7 +55,9 @@ export async function dayStats(day = dayKey()): Promise<DayStats> {
   }
   for (const q of answered) xp += 10 * (q.score ?? 0)
   return {
-    xp: Math.round(xp),
+    // A double XP day doubles what you earn, not what the chest itself holds.
+    xp: Math.round(xp * (doubled ? 2 : 1)) + opened.reduce((a, c) => a + c.xp, 0),
+    doubled,
     correct: steps.filter((r) => r.scored && r.correct).length,
     bestRun: bestRunOf(steps),
     reviews,
@@ -99,62 +116,39 @@ export async function earnChest(day: string): Promise<void> {
   })
 }
 
-/**
- * Opens a day's chest, once: one already earned, or today's as soon as its quests are done. A
- * freeze only goes in when there's a free slot; otherwise the chest holds 10 more XP instead.
- */
+/** What a day's chest will hold if you open it now. */
+export async function peekPrize(day: string, now = Date.now()): Promise<Prize> {
+  const today = dayKey(now)
+  const [streak, flames, doubled, before] = await Promise.all([
+    currentStreak(today),
+    ownedFlames(),
+    isDoubleDay(addDayKey(today, 1)),
+    db.chests.filter((c) => !!c.tier).count(),
+  ])
+  return chestFor(day, { freezes: streak.freezes, maxFreezes: MAX_FREEZES, flames, doubled, first: before === 0 })
+}
+
+/** A day's chest for the opening screen: ready to open, opened before, or not earned. */
+export async function chestToOpen(day: string): Promise<{ row: ChestRow | null; prize: Prize | null }> {
+  const row = (await db.chests.get(day)) ?? null
+  if (row?.openedAt) return { row, prize: null }
+  if (!row && !(await dailyQuests(day)).allDone) return { row: null, prize: null }
+  return { row, prize: await peekPrize(day) }
+}
+
+/** Opens a day's chest, once: one already earned, or today's as soon as its quests are done. */
 export async function openChest(day = dayKey(), now = Date.now()): Promise<ChestRow | null> {
   const kept = await db.chests.get(day)
   if (kept?.openedAt) return kept
   if (!kept && !(await dailyQuests(day)).allDone) return null
-  const prize = chestFor(day)
-  const streak = await currentStreak(dayKey(new Date(now)))
-  const freeze = prize.freeze && streak.freezes < MAX_FREEZES
-  const row: ChestRow = { date: day, openedAt: now, xp: prize.xp + (prize.freeze && !freeze ? 10 : 0), freeze }
+  const { tier, xp, extra, flame } = await peekPrize(day, now)
+  const row: ChestRow = { date: day, openedAt: now, xp, freeze: extra === 'freeze', tier, extra, ...(flame ? { flame } : {}) }
   await db.chests.put(row)
   return row
 }
 
-/** One day in the chest strips and calendar. */
-export interface ChestDay {
-  date: string
-  state: WeekDayState
-  chest: 'opened' | 'waiting' | null
-  xp: number
-  freeze: boolean
-}
-
-export interface ChestShelf {
-  /** Weeks of seven days, Monday first, oldest first; the last one holds today. */
-  weeks: ChestDay[][]
-  opened: number
-  xp: number
-  freezes: number
-  /** Earned and not opened yet, oldest first. */
-  waiting: string[]
-}
-
-/** Your chests: the last few weeks day by day, and totals over all time. */
-export async function chestShelf(weeks = 1, today = dayKey()): Promise<ChestShelf> {
-  const [active, rows, bonus] = await Promise.all([activeDays(), db.chests.toArray(), chestFreezeDays()])
-  const byDay = new Map(rows.map((r) => [r.date, r]))
-  const { frozen } = streakInfo(active, today, bonus)
-  const opened = rows.filter((r) => r.openedAt)
-  // Each week as its own strip; earlier weeks are asked for by a day inside them.
-  const strips = Array.from({ length: weeks }, (_, i) => streakWeek(active, frozen, today, i - weeks + 1))
-  return {
-    weeks: strips.map((week) =>
-      week.map(({ date, state }) => {
-        const r = byDay.get(date)
-        return { date, state, chest: r ? (r.openedAt ? 'opened' : 'waiting') : null, xp: r?.xp ?? 0, freeze: !!r?.freeze }
-      }),
-    ),
-    opened: opened.length,
-    xp: opened.reduce((a, r) => a + r.xp, 0),
-    freezes: opened.filter((r) => r.freeze).length,
-    waiting: rows
-      .filter((r) => !r.openedAt)
-      .map((r) => r.date)
-      .sort(),
-  }
+/** Days whose chest you've earned and not opened yet, oldest first. */
+export async function waitingChests(): Promise<string[]> {
+  const rows = await db.chests.filter((c) => !c.openedAt).toArray()
+  return rows.map((c) => c.date).sort()
 }

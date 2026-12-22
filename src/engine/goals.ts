@@ -29,9 +29,11 @@ export interface DayStats {
   minutes: number
   /** Answers from memory: tomorrow questions and recall steps. */
   recalls: number
+  /** A chest made this a double XP day (already counted in `xp`). */
+  doubled: boolean
 }
 
-export const EMPTY_STATS: DayStats = { xp: 0, correct: 0, bestRun: 0, reviews: 0, lessons: 0, minutes: 0, recalls: 0 }
+export const EMPTY_STATS: DayStats = { xp: 0, correct: 0, bestRun: 0, reviews: 0, lessons: 0, minutes: 0, recalls: 0, doubled: false }
 
 export type QuestKind = 'xp' | 'correct' | 'run' | 'reviews' | 'lesson' | 'minutes' | 'recall'
 
@@ -81,7 +83,7 @@ export function questsFor(day: string, o: QuestOptions): Quest[] {
   return [{ kind: 'xp', target: o.goal, title: `Earn ${o.goal} XP`, icon: 'star' }, ...picked]
 }
 
-const STAT: Record<QuestKind, keyof DayStats> = {
+const STAT: Record<QuestKind, Exclude<keyof DayStats, 'doubled'>> = {
   xp: 'xp',
   correct: 'correct',
   run: 'bestRun',
@@ -99,11 +101,65 @@ export function questDone(q: Quest, s: DayStats): boolean {
   return questProgress(q, s) >= q.target
 }
 
-/** What a day's chest holds: 15–30 XP, and about one chest in four also has a streak freeze. */
-export function chestFor(day: string): { xp: number; freeze: boolean } {
+/** How good a chest is; its looks give it away as you tap it open. */
+export type ChestTier = 'wood' | 'silver' | 'gold'
+/** What a chest can hold besides XP. */
+export type ChestExtra = 'double' | 'flame' | 'freeze' | 'jackpot'
+
+/** Streak flame colours to collect from chests. */
+export const FLAMES = [
+  { id: 'ocean', name: 'Ocean' },
+  { id: 'violet', name: 'Violet' },
+  { id: 'rose', name: 'Rose' },
+  { id: 'ice', name: 'Ice' },
+  { id: 'ruby', name: 'Ruby' },
+  { id: 'prism', name: 'Prism' },
+] as const
+export const flameName = (id?: string): string => FLAMES.find((f) => f.id === id)?.name ?? 'Ember'
+
+export interface Prize {
+  tier: ChestTier
+  xp: number
+  extra: ChestExtra | null
+  flame?: string
+}
+
+/** What you already have, so a chest never holds something you can't use. */
+export interface PrizeContext {
+  freezes: number
+  maxFreezes: number
+  flames: Set<string>
+  /** Tomorrow is already a double XP day. */
+  doubled: boolean
+  /** The first chest of this kind you open: always a flame. */
+  first: boolean
+}
+
+/**
+ * A day's chest, the same however often you look. About half are wooden (20–40 XP), four in ten
+ * silver (a new flame colour, or double XP tomorrow) and one in seven gold (a 100–150 XP
+ * jackpot, or a streak freeze, about one chest in seventeen).
+ */
+export function chestFor(day: string, have: PrizeContext): Prize {
   const rnd = seeded(`chest:${day}`)
-  const xp = 15 + Math.floor(rnd() * 4) * 5
-  return { xp, freeze: rnd() < 0.27 }
+  const roll = rnd()
+  const small = 20 + Math.floor(rnd() * 5) * 5
+  const big = 100 + Math.floor(rnd() * 6) * 10
+  const left = FLAMES.filter((f) => !have.flames.has(f.id))
+  const pick = left[Math.floor(rnd() * left.length)]
+  const flame = (): Prize => ({ tier: 'silver', xp: small, extra: 'flame', flame: pick.id })
+  const double = (): Prize => ({ tier: 'silver', xp: small, extra: 'double' })
+
+  if (have.first && pick) return flame()
+  if (roll < 0.06 && have.freezes < have.maxFreezes) return { tier: 'gold', xp: 50, extra: 'freeze' }
+  if (roll < 0.14) return { tier: 'gold', xp: big, extra: 'jackpot' }
+  if (roll < 0.52) {
+    const wantsFlame = roll < 0.33
+    if (pick && (wantsFlame || have.doubled)) return flame()
+    if (!have.doubled) return double()
+    return { tier: 'silver', xp: 60, extra: null }
+  }
+  return { tier: 'wood', xp: small, extra: null }
 }
 
 /** XP for one answered step: 10 per right answer (partial credit counts), 5 per self-marked recall or notebook step. */

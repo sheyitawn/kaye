@@ -20,13 +20,18 @@ export type Cue =
   | 'goal'
   | 'quest'
   | 'streak'
+  // the chest, in the order it opens: a knock per tap, turning silver or gold, straining, open, then each prize
+  | 'knock'
+  | 'upgrade'
+  | 'strain'
   | 'chest'
+  | 'prize'
   | 'xp'
   | 'close'
 
-const SAMPLES = ['flip', 'slide', 'select', 'tap', 'toggle', 'open'] as const
+const SAMPLES = ['flip', 'slide', 'select', 'tap', 'toggle', 'open', 'knock', 'latch', 'creak', 'coins'] as const
 type Sample = (typeof SAMPLES)[number]
-const SAMPLE_GAIN: Record<Sample, number> = { flip: 0.9, slide: 0.8, select: 0.45, tap: 0.35, toggle: 0.45, open: 0.9 }
+const SAMPLE_GAIN: Record<Sample, number> = { flip: 0.9, slide: 0.8, select: 0.45, tap: 0.35, toggle: 0.45, open: 0.9, knock: 0.7, latch: 0.5, creak: 1.4, coins: 0.7 }
 
 let ctx: AudioContext | null = null
 let enabled = true
@@ -102,7 +107,8 @@ if (typeof window !== 'undefined') {
   })
 }
 
-function sample(ac: AudioContext, name: Sample, at = 0, rate = 1) {
+/** Plays a recording `at` seconds from now, from `skip` seconds into it. */
+function sample(ac: AudioContext, name: Sample, at = 0, rate = 1, skip = 0) {
   const buf = buffers.get(name)
   if (!buf) {
     void loadSamples(ac)
@@ -114,7 +120,7 @@ function sample(ac: AudioContext, name: Sample, at = 0, rate = 1) {
   const g = ac.createGain()
   g.gain.value = SAMPLE_GAIN[name]
   src.connect(g).connect(ac.destination)
-  src.start(ac.currentTime + at)
+  src.start(ac.currentTime + at, skip)
 }
 
 /** One bell-like note: a sine with a quiet octave above, fast attack, soft decay. */
@@ -163,6 +169,19 @@ function whoosh(ac: AudioContext, out: AudioNode, at: number, dur: number, vol: 
   src.stop(at + dur + 0.05)
 }
 
+/** A low drum hit that drops in pitch, for weight under the chest's knocks and burst. */
+function thump(ac: AudioContext, out: AudioNode, at: number, from: number, vol: number) {
+  const o = ac.createOscillator()
+  const g = ac.createGain()
+  o.frequency.setValueAtTime(from, at)
+  o.frequency.exponentialRampToValueAtTime(from * 0.4, at + 0.18)
+  g.gain.setValueAtTime(vol, at)
+  g.gain.exponentialRampToValueAtTime(0.0001, at + 0.24)
+  o.connect(g).connect(out)
+  o.start(at)
+  o.stop(at + 0.28)
+}
+
 const N = {
   C5: 523.25,
   E5: 659.25,
@@ -179,8 +198,9 @@ const N = {
 }
 
 /**
- * Plays a cue. `level` lifts the right-answer chime for answers in a row (3, 4, 5…) and
- * pitches the XP ticks as they count up.
+ * Plays a cue. `level` lifts the right-answer chime for answers in a row (3, 4, 5…), pitches
+ * the XP ticks as they count up, raises each knock on a chest (1, 2, 3), and makes silver (1)
+ * and gold (2) chests sound bigger.
  */
 export function play(cue: Cue, opts: { level?: number } = {}) {
   const now = performance.now()
@@ -242,9 +262,39 @@ export function play(cue: Cue, opts: { level?: number } = {}) {
       bell(ac, out, N.C6, t + 0.32, 0.5, 0.36)
       bell(ac, out, N.G6, t + 0.4, 0.7, 0.3)
       break
-    case 'chest':
-      sample(ac, 'open')
-      ;[N.C6, N.E6, N.G6, N.C7, N.G6, N.C7].forEach((f, i) => bell(ac, out, f, t + 0.25 + i * 0.06, 0.4, 0.22))
+    case 'knock':
+      sample(ac, 'knock', 0, 0.85 + level * 0.12)
+      thump(ac, out, t, 130 + level * 25, 0.8)
+      bell(ac, out, [N.C5, N.E5, N.G5][Math.min(2, Math.max(0, level - 1))], t + 0.03, 0.35, 0.16)
+      break
+    case 'upgrade':
+      whoosh(ac, out, t, 0.3, 0.4)
+      ;(level >= 2 ? [N.E6, N.G6, N.B6, N.E6 * 2] : [N.C6, N.E6, N.G6]).forEach((f, i) => bell(ac, out, f, t + 0.1 + i * 0.05, 0.5, 0.26))
+      break
+    case 'strain':
+      sample(ac, 'creak', 0, 1.1)
+      whoosh(ac, out, t, 0.6, 0.6)
+      for (let i = 0; i < 6; i++) thump(ac, out, t + i * 0.09, 90 + i * 14, 0.25 + i * 0.08)
+      break
+    case 'chest': {
+      sample(ac, 'latch')
+      sample(ac, 'open', 0.04, 1, 0.34)
+      sample(ac, 'coins', 0.1)
+      thump(ac, out, t, 170, 1)
+      const run = [N.C6, N.E6, N.G6, N.C7]
+      run.forEach((f, i) => bell(ac, out, f, t + 0.1 + i * 0.06, 0.5, 0.26))
+      const land = t + 0.36
+      for (const f of level >= 1 ? [N.G5, N.C6, N.E6, N.G6] : [N.C6, N.G6]) bell(ac, out, f, land, 1.2, 0.2)
+      // Gold: a second, higher run on top.
+      if (level >= 2) [N.E6, N.G6, N.C7, N.E6 * 2, N.G6 * 2].forEach((f, i) => bell(ac, out, f, land + 0.16 + i * 0.07, 0.6, 0.18))
+      break
+    }
+    case 'prize':
+      whoosh(ac, out, t, 0.25, 0.3)
+      bell(ac, out, N.G5, t + 0.12, 0.4, 0.36)
+      bell(ac, out, N.D6, t + 0.2, 0.5, 0.36)
+      bell(ac, out, N.G6, t + 0.28, 0.9, 0.34)
+      if (level >= 2) for (const f of [N.B6, N.D6 * 2]) bell(ac, out, f, t + 0.42, 1, 0.16)
       break
     case 'xp':
       bell(ac, out, 1200 + Math.min(level, 12) * 60, t, 0.06, 0.12)
