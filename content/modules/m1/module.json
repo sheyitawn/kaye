@@ -1,0 +1,111 @@
+{
+  "id": "m1",
+  "title": "Autonomy & Robotics",
+  "kind": "deep",
+  "status": "draft",
+  "summary": "From one feedback loop to a boat you can trust: signals, control, estimation, frames, localisation, marine guidance, the rules of the road and machine learning that holds up.",
+  "hours": {
+    "core": 385,
+    "full": 385
+  },
+  "books": [
+    {
+      "id": "feedback-systems",
+      "title": "Feedback Systems",
+      "authors": "Åström & Murray",
+      "year": 2021,
+      "role": "spine",
+      "read": "S",
+      "notes": "Second edition. Free from the authors. Pages are numbered by chapter."
+    },
+    {
+      "id": "kalman-bayesian-filters",
+      "title": "Kalman and Bayesian Filters in Python",
+      "authors": "Labbe",
+      "year": 2020,
+      "role": "spine",
+      "read": "F"
+    },
+    {
+      "id": "state-estimation",
+      "title": "State Estimation for Robotics",
+      "authors": "Barfoot",
+      "year": 2024,
+      "role": "support",
+      "read": "S",
+      "notes": "Second edition."
+    },
+    {
+      "id": "probabilistic-robotics",
+      "title": "Probabilistic Robotics",
+      "authors": "Thrun, Burgard & Fox",
+      "year": 2000,
+      "role": "spine",
+      "read": "S",
+      "notes": "Pages are those of the early draft."
+    },
+    {
+      "id": "modern-robotics",
+      "title": "Modern Robotics",
+      "authors": "Lynch & Park",
+      "year": 2017,
+      "role": "support",
+      "read": "S"
+    },
+    {
+      "id": "hands-on-ml",
+      "title": "Hands-On Machine Learning with Scikit-Learn and PyTorch",
+      "authors": "Géron",
+      "year": 2025,
+      "role": "spine",
+      "read": "S"
+    },
+    {
+      "id": "deep-learning-bishop",
+      "title": "Deep Learning: Foundations and Concepts",
+      "authors": "Bishop & Bishop",
+      "year": 2024,
+      "role": "reference",
+      "read": "K"
+    },
+    {
+      "id": "ship-stability",
+      "title": "Basic Naval Architecture: Ship Stability",
+      "authors": "Wilson",
+      "year": 2018,
+      "role": "support",
+      "read": "S"
+    },
+    {
+      "id": "intelligent-autonomy",
+      "title": "Intelligent Autonomy for Unmanned Marine Vehicles",
+      "authors": "Insaurralde",
+      "year": 2015,
+      "role": "support",
+      "read": "S"
+    },
+    {
+      "id": "robotic-perception",
+      "title": "Probabilistic Approaches for Robotic Perception",
+      "authors": "Ferreira & Dias",
+      "year": 2014,
+      "role": "support",
+      "read": "S"
+    }
+  ],
+  "moduleMap": {
+    "prompt": "On one page, from memory: how does an autonomous boat work, from its sensors to its thrusters?",
+    "keyPoints": [
+      "Sense, estimate, decide, act, in layers with a supervisor",
+      "Feedback divides disturbances and modelling errors by 1 + L",
+      "Delay, noise and wrong signs are what feedback costs",
+      "P leaves an error, I removes it, D looks ahead"
+    ]
+  },
+  "exam": {
+    "passMark": 0.8,
+    "draw": 20,
+    "pool": []
+  },
+  "capstone": []
+}

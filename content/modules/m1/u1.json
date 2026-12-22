@@ -1,0 +1,2953 @@
+{
+  "unit": {
+    "id": "m1-u1",
+    "title": "The autonomy loop",
+    "lessons": [
+      {
+        "id": "m1-u1-l1",
+        "title": "What makes a boat autonomous",
+        "minutes": 14,
+        "summary": "Follow one decision of the boat from its sensors to its thrusters, and see where doubt gets in.",
+        "notebookTask": {
+          "page": "A-8",
+          "prompt": "Trace one decision of your boat: sense, estimate, decide, act, with one doubt at each."
+        },
+        "steps": [
+          {
+            "id": "m1-u1-l1-s1",
+            "type": "pretest",
+            "prompt": "Boat 1 copies your joystick perfectly. Boat 2 is told \"hold 090°\" and keeps correcting itself as the wind pushes it. Which one is autonomous?",
+            "options": [
+              "Boat 2: it senses the push and corrects without you",
+              "Boat 1: it does exactly what it is told",
+              "Both: each one runs software",
+              "Neither: a person gave each an order"
+            ],
+            "answer": 0,
+            "explanation": "Autonomy is about who closes the loop. On boat 1 you do the sensing and correcting; on boat 2 the boat does.",
+            "source": "Åström & Murray, Feedback Systems, §1.3, p. 1-5"
+          },
+          {
+            "id": "m1-u1-l1-s2",
+            "type": "pretest",
+            "prompt": "The GNSS reports one exact position. What should the boat’s software take it to be?",
+            "options": [
+              "The true position",
+              "Evidence about the position, with some error",
+              "Useless until it is averaged for a minute"
+            ],
+            "answer": 1,
+            "explanation": "Every sensor is limited and noisy. A good estimate treats a reading as evidence and keeps track of how unsure it still is.",
+            "source": "Thrun, Burgard & Fox, Probabilistic Robotics (draft), §1.1, p. 2"
+          },
+          {
+            "id": "m1-u1-l1-s3",
+            "type": "concept",
+            "title": "One loop, four jobs",
+            "body": "Take away the pilot and four jobs are left, over and over:\n\n1. **Sense**: read the cameras, GNSS and compass.\n2. **Estimate**: turn raw readings into \"I am here, that drum is there, and I’m this sure\".\n3. **Decide**: compare with what is wanted and choose a correction.\n4. **Act**: send thrust.\n\nThe water answers, the readings change, and it starts again. Control engineers call this basic loop of sensing, computing and acting the heart of control.",
+            "diagram": {
+              "widget": "block-diagram",
+              "caption": "After Fig. 1.4, Åström & Murray ch. 1.",
+              "params": {
+                "height": 176,
+                "nodes": [
+                  {
+                    "id": "sense",
+                    "label": "Sense",
+                    "x": 62,
+                    "y": 40,
+                    "w": 84
+                  },
+                  {
+                    "id": "est",
+                    "label": "Estimate",
+                    "x": 170,
+                    "y": 40,
+                    "w": 84
+                  },
+                  {
+                    "id": "dec",
+                    "label": "Decide",
+                    "x": 278,
+                    "y": 40,
+                    "w": 84
+                  },
+                  {
+                    "id": "act",
+                    "label": "Act",
+                    "x": 278,
+                    "y": 134,
+                    "w": 84
+                  },
+                  {
+                    "id": "boat",
+                    "label": "Boat and\nlagoon",
+                    "x": 116,
+                    "y": 134,
+                    "w": 96,
+                    "h": 50
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "sense",
+                    "to": "est",
+                    "id": "z"
+                  },
+                  {
+                    "from": "est",
+                    "to": "dec",
+                    "id": "x"
+                  },
+                  {
+                    "from": "dec",
+                    "to": "act",
+                    "id": "u"
+                  },
+                  {
+                    "from": "act",
+                    "to": "boat",
+                    "id": "f"
+                  },
+                  {
+                    "from": "boat",
+                    "to": "sense",
+                    "id": "m",
+                    "via": [
+                      [
+                        62,
+                        134
+                      ]
+                    ]
+                  }
+                ],
+                "trace": [
+                  {
+                    "at": [
+                      "sense"
+                    ],
+                    "note": "The camera sees a dark shape 20 m ahead. The compass says 090°."
+                  },
+                  {
+                    "at": [
+                      "z",
+                      "est"
+                    ],
+                    "note": "Software works out: a floating drum, about 18 to 22 m off, slightly to the right."
+                  },
+                  {
+                    "at": [
+                      "x",
+                      "dec"
+                    ],
+                    "note": "We want to keep 5 m clear of anything solid, so: turn 15° left."
+                  },
+                  {
+                    "at": [
+                      "u",
+                      "act"
+                    ],
+                    "note": "More thrust on the right side, less on the left."
+                  },
+                  {
+                    "at": [
+                      "f",
+                      "boat"
+                    ],
+                    "note": "The boat swings, the wind pushes back, and the next picture is different. Round again."
+                  }
+                ]
+              }
+            },
+            "source": "Åström & Murray, Feedback Systems, §1.3, p. 1-5 to 1-6"
+          },
+          {
+            "id": "m1-u1-l1-s4",
+            "type": "order",
+            "prompt": "Put one pass of the loop in order, starting from the readings.",
+            "items": [
+              "Camera and compass give new readings",
+              "Software estimates where the boat and the drum are, and how sure it is",
+              "The planner compares that with \"stay 5 m clear\" and picks a course",
+              "The controller sets left and right thrust",
+              "The boat turns, so the next readings change"
+            ],
+            "explanation": "Estimating comes before deciding: the planner needs \"where is the drum\", not raw pixels. Many people jump from sensor to decision, and then one bad reading becomes one bad turn.",
+            "source": "Åström & Murray, Feedback Systems, §1.3, p. 1-5"
+          },
+          {
+            "id": "m1-u1-l1-s5",
+            "type": "concept",
+            "title": "Doubt gets in at five places",
+            "body": "Probabilistic Robotics lists five sources of uncertainty:\n\n- **Environment**: the world does things nobody predicted.\n- **Sensors**: limited range and resolution, plus noise.\n- **Robot**: motors don’t do exactly what they’re told, and they wear.\n- **Models**: every equation leaves something out.\n- **Computation**: there is only so much time, so answers are approximate.\n\nA factory floor hides most of this. A lagoon doesn’t.",
+            "example": "A trash robot loses a bottle in the glare (sensor), because the wind pushed it (environment) harder than its motion model allowed for (model).",
+            "source": "Thrun, Burgard & Fox, Probabilistic Robotics (draft), §1.1, p. 2"
+          },
+          {
+            "id": "m1-u1-l1-s6",
+            "type": "sort",
+            "prompt": "Which source of doubt is each of these?",
+            "categories": [
+              "Environment",
+              "Sensors",
+              "Robot",
+              "Models",
+              "Computation"
+            ],
+            "items": [
+              {
+                "text": "A canoe cuts across without warning",
+                "category": 0
+              },
+              {
+                "text": "Glare hides a bottle from the camera",
+                "category": 1
+              },
+              {
+                "text": "Weeds on the propeller cut its thrust",
+                "category": 2
+              },
+              {
+                "text": "Your simulation leaves out the current",
+                "category": 3
+              },
+              {
+                "text": "Images are shrunk so detection finishes in time",
+                "category": 4
+              }
+            ],
+            "explanation": "Weeds are the tempting trap: they come from outside, but what changes is how well the robot’s own actuator obeys. The missing current is a model error, because the water is fine; the equations left it out.",
+            "source": "Thrun, Burgard & Fox, Probabilistic Robotics (draft), §1.1, p. 2"
+          },
+          {
+            "id": "m1-u1-l1-s7",
+            "type": "mcq",
+            "prompt": "The boat has just been switched on and has no GNSS. It sees a channel marker, and the map shows two identical ones 300 m apart. What should its estimate be?",
+            "options": [
+              "Halfway between the two markers",
+              "The marker nearest the jetty, until proven wrong",
+              "Two likely places, each with a probability",
+              "No estimate until GNSS returns"
+            ],
+            "answer": 2,
+            "explanation": "Keep both hypotheses and let the next observation separate them. The halfway point is the one place the boat almost certainly is not, and a single guess hides the doubt from the planner.",
+            "source": "Thrun, Burgard & Fox, Probabilistic Robotics (draft), §1.2, p. 3 to 5"
+          },
+          {
+            "id": "m1-u1-l1-s8",
+            "type": "typed",
+            "prompt": "In a sentence: why is a robot that knows how unsure it is better than one that only has a best guess?",
+            "keywords": [
+              "unsure|uncertain|doubt|confiden|sure|probab|risk",
+              "act|decid|decision|slow|careful|stop|check|look|safe|recover|robust|plan|wait|avoid"
+            ],
+            "modelAnswer": "Because it can act on its doubt: slow down, look again or keep further off when unsure, and recover when a guess turns out wrong.",
+            "explanation": "That is the book’s central bet: a robot that carries a notion of its own uncertainty and acts accordingly beats one that doesn’t. The price is more computing, and approximation.",
+            "source": "Thrun, Burgard & Fox, Probabilistic Robotics (draft), §1.3, p. 5"
+          },
+          {
+            "id": "m1-u1-l1-s9",
+            "type": "concept",
+            "title": "Slow thinking on top, fast reflexes below",
+            "body": "One loop isn’t enough. Real systems stack them in layers. The top decides rarely and looks far ahead; the bottom runs many times a second.\n\nCaltech’s self-driving car Alice worked this way: a mission planner, a traffic planner, a path planner, then the control loops that follow the path. Beside them sat a supervisor for failures, such as a dead sensor.\n\nEach layer only hands a goal to the one below, so you can replace one without rewriting the rest.",
+            "diagram": {
+              "widget": "block-diagram",
+              "caption": "After Fig. 1.23, Åström & Murray ch. 1, with a boat’s names.",
+              "params": {
+                "height": 222,
+                "nodes": [
+                  {
+                    "id": "mission",
+                    "label": "Mission",
+                    "x": 92,
+                    "y": 26,
+                    "w": 120,
+                    "h": 36
+                  },
+                  {
+                    "id": "path",
+                    "label": "Path",
+                    "x": 92,
+                    "y": 82,
+                    "w": 120,
+                    "h": 36
+                  },
+                  {
+                    "id": "ctrl",
+                    "label": "Control",
+                    "x": 92,
+                    "y": 138,
+                    "w": 120,
+                    "h": 36
+                  },
+                  {
+                    "id": "boat",
+                    "label": "Boat",
+                    "x": 92,
+                    "y": 194,
+                    "w": 120,
+                    "h": 36
+                  },
+                  {
+                    "id": "est",
+                    "label": "State\nestimate",
+                    "x": 268,
+                    "y": 110,
+                    "w": 104,
+                    "h": 80
+                  },
+                  {
+                    "id": "sup",
+                    "label": "Supervisor",
+                    "x": 268,
+                    "y": 26,
+                    "w": 104,
+                    "h": 36
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "mission",
+                    "to": "path",
+                    "label": "goal"
+                  },
+                  {
+                    "from": "path",
+                    "to": "ctrl",
+                    "label": "course"
+                  },
+                  {
+                    "from": "ctrl",
+                    "to": "boat",
+                    "label": "thrust"
+                  },
+                  {
+                    "from": "boat",
+                    "to": "est",
+                    "via": [
+                      [
+                        268,
+                        194
+                      ]
+                    ],
+                    "label": "sensors",
+                    "labelAt": [
+                      212,
+                      188
+                    ]
+                  },
+                  {
+                    "from": "est",
+                    "to": "path"
+                  },
+                  {
+                    "from": "est",
+                    "to": "ctrl"
+                  },
+                  {
+                    "from": "sup",
+                    "to": "mission"
+                  }
+                ]
+              }
+            },
+            "source": "Åström & Murray, Feedback Systems, §1.8, p. 1-25 to 1-27"
+          },
+          {
+            "id": "m1-u1-l1-s10",
+            "type": "match",
+            "prompt": "Match each layer to the question it answers.",
+            "pairs": [
+              [
+                "Mission",
+                "Which stretch of shore do we clean next?"
+              ],
+              [
+                "Path",
+                "Which way round the moored boats?"
+              ],
+              [
+                "Control",
+                "How much thrust on each side to hold 090°?"
+              ],
+              [
+                "Supervisor",
+                "The compass stopped answering. What now?"
+              ]
+            ],
+            "explanation": "The higher the layer, the longer it looks ahead. \"How much thrust\" can’t wait for the mission planner, and the mission planner shouldn’t care about thrust.",
+            "source": "Åström & Murray, Feedback Systems, §1.8, p. 1-26"
+          },
+          {
+            "id": "m1-u1-l1-s11",
+            "type": "multi",
+            "prompt": "Remotely operated underwater vehicles work well. Which reasons does Insaurralde give for taking the pilot out of the loop?",
+            "options": [
+              "They need an expensive support ship with a heavy crane",
+              "Steering one is tiring, physically and mentally",
+              "They can only stay down for a few hours",
+              "The cable can’t carry enough data"
+            ],
+            "answers": [
+              0,
+              1
+            ],
+            "explanation": "Cost and fatigue. The few-hours limit belongs to crewed submersibles, and a cable is exactly where bandwidth is not a problem. The same logic puts autonomy on a small boat: someone has to watch the joystick all day otherwise.",
+            "source": "Insaurralde, Intelligent Autonomy, §1.2, p. 2"
+          },
+          {
+            "id": "m1-u1-l1-s12",
+            "type": "mcq",
+            "prompt": "Insaurralde calls one ability critical for working with little help from an operator. Which?",
+            "options": [
+              "Coping with its own faults and with changes around it",
+              "Following a planned route very precisely",
+              "Sending live video all the time"
+            ],
+            "answer": 0,
+            "explanation": "A route is only right until something breaks or moves. Precision helps on a good day; handling faults and change is what lets the operator look away.",
+            "source": "Insaurralde, Intelligent Autonomy, §1.3, p. 2"
+          },
+          {
+            "id": "m1-u1-l1-s13",
+            "type": "recall",
+            "prompt": "Close the notes. What are the four jobs, where does doubt come in, and how are the layers stacked?",
+            "page": "A-8",
+            "keyPoints": [
+              "Sense, estimate, decide, act, then round again",
+              "Autonomous means the machine closes the loop, not the person",
+              "Five sources of doubt: environment, sensors, robot, models, computation",
+              "Carry a belief with its uncertainty, not one best guess",
+              "Layers: mission, path, control, with a supervisor for faults",
+              "High layers look far and act rarely; low layers are fast"
+            ],
+            "source": "Unit 1, lesson 1"
+          }
+        ],
+        "cards": [
+          {
+            "id": "m1-c-four-jobs",
+            "kind": "how",
+            "front": "Trace one pass of an autonomous boat’s loop.",
+            "back": "**Sense** (readings), **estimate** (where am I, what is there, how sure), **decide** (compare with what is wanted), **act** (thrust). The water responds and it repeats.",
+            "source": "Åström & Murray, Feedback Systems, §1.3, p. 1-5"
+          },
+          {
+            "id": "m1-c-estimate-first",
+            "kind": "why",
+            "front": "Why does a robot estimate before it decides, instead of acting on the raw reading?",
+            "back": "A reading is limited and noisy. The planner needs \"where is it, and how sure are we\", or one bad reading becomes one bad turn.",
+            "source": "Thrun, Burgard & Fox, Probabilistic Robotics (draft), §1.1, p. 2"
+          },
+          {
+            "id": "m1-c-five-doubts",
+            "kind": "what",
+            "front": "Name the five sources of uncertainty for a robot.",
+            "back": "Environment, sensors, the robot’s own actuators, models, and limited computation.",
+            "source": "Thrun, Burgard & Fox, Probabilistic Robotics (draft), §1.1, p. 2"
+          },
+          {
+            "id": "m1-c-keep-both",
+            "kind": "why",
+            "front": "Two places on the map fit what the robot sees. Why not use the point halfway between?",
+            "back": "It is almost certainly in neither place. Keep both hypotheses with probabilities; the next observation separates them.",
+            "source": "Thrun, Burgard & Fox, Probabilistic Robotics (draft), §1.2, p. 3 to 5"
+          },
+          {
+            "id": "m1-c-layers",
+            "kind": "why",
+            "front": "Why are autonomy systems built in layers?",
+            "back": "Decisions differ in speed and reach: missions rarely and far ahead, control many times a second. Each layer hands the next a goal, so one can change without the others.",
+            "source": "Åström & Murray, Feedback Systems, §1.8, p. 1-25 to 1-27"
+          }
+        ]
+      },
+      {
+        "id": "m1-u1-l2",
+        "title": "Feedback and feedforward",
+        "minutes": 15,
+        "summary": "Two ways to deal with a headwind: react to the error, or act before it appears.",
+        "steps": [
+          {
+            "id": "m1-u1-l2-s1",
+            "type": "pretest",
+            "prompt": "A headwind hits. The boat only adds thrust once its speed has dropped. What is it using?",
+            "options": [
+              "Feedback",
+              "Feedforward",
+              "Neither: that is just a delay"
+            ],
+            "answer": 0,
+            "explanation": "It waits for an error in the result, then corrects. Feedforward would measure the wind and act before the speed changed.",
+            "source": "Åström & Murray, Feedback Systems, §1.2, p. 1-3"
+          },
+          {
+            "id": "m1-u1-l2-s2",
+            "type": "pretest",
+            "prompt": "You could also measure the wind and add thrust straight away. What would that need most?",
+            "options": [
+              "A very fast computer",
+              "A second GNSS",
+              "A good model of what wind does to the boat"
+            ],
+            "answer": 2,
+            "explanation": "You are trying to cancel one effect with another, so you must know how big it is. With a poor model the correction is the wrong size or comes at the wrong time.",
+            "source": "Åström & Murray, Feedback Systems, §1.2, p. 1-4"
+          },
+          {
+            "id": "m1-u1-l2-s3",
+            "type": "concept",
+            "title": "Closing the loop",
+            "body": "In a **closed loop**, two systems each influence the other. The controller changes the boat; the boat’s speed changes the controller. Cut one link and it is **open loop**.\n\nThe letters used everywhere:\n\n- $r$: the target\n- $y$: what we measure\n- $e = r - y$: the **error**\n- $u$: what the controller sends\n- $v$: a disturbance, such as wind\n\n**Negative feedback** pushes against the error. Watt’s governor did it with spinning balls: engine too fast, balls fly out, steam closes.",
+            "diagram": {
+              "widget": "block-diagram",
+              "params": {
+                "height": 146,
+                "nodes": [
+                  {
+                    "id": "r",
+                    "label": "r",
+                    "x": 14,
+                    "y": 56,
+                    "kind": "signal",
+                    "name": "target r"
+                  },
+                  {
+                    "id": "sum",
+                    "label": "Σ",
+                    "x": 62,
+                    "y": 56,
+                    "kind": "sum",
+                    "name": "the comparison"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Controller",
+                    "x": 132,
+                    "y": 56,
+                    "w": 74
+                  },
+                  {
+                    "id": "add",
+                    "label": "Σ",
+                    "x": 206,
+                    "y": 56,
+                    "kind": "sum",
+                    "name": "where the push comes in"
+                  },
+                  {
+                    "id": "v",
+                    "label": "v",
+                    "x": 206,
+                    "y": 14,
+                    "kind": "signal",
+                    "name": "disturbance v"
+                  },
+                  {
+                    "id": "p",
+                    "label": "Boat",
+                    "x": 262,
+                    "y": 56,
+                    "w": 54
+                  },
+                  {
+                    "id": "y",
+                    "label": "y",
+                    "x": 327,
+                    "y": 56,
+                    "kind": "signal",
+                    "name": "output y"
+                  },
+                  {
+                    "id": "s",
+                    "label": "Sensor",
+                    "x": 170,
+                    "y": 122,
+                    "w": 70,
+                    "h": 34,
+                    "loop": true
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "r",
+                    "to": "sum",
+                    "sign": "+"
+                  },
+                  {
+                    "from": "sum",
+                    "to": "c",
+                    "id": "e",
+                    "label": "e",
+                    "name": "error e"
+                  },
+                  {
+                    "from": "c",
+                    "to": "add",
+                    "id": "u",
+                    "label": "u",
+                    "name": "control u"
+                  },
+                  {
+                    "from": "v",
+                    "to": "add"
+                  },
+                  {
+                    "from": "add",
+                    "to": "p"
+                  },
+                  {
+                    "from": "p",
+                    "to": "y"
+                  },
+                  {
+                    "from": "p",
+                    "to": "s",
+                    "via": [
+                      [
+                        304,
+                        56
+                      ],
+                      [
+                        304,
+                        122
+                      ]
+                    ],
+                    "loop": true
+                  },
+                  {
+                    "from": "s",
+                    "to": "sum",
+                    "via": [
+                      [
+                        62,
+                        122
+                      ]
+                    ],
+                    "sign": "−",
+                    "loop": true
+                  }
+                ],
+                "toggle": {
+                  "closed": "The measured speed comes back and is taken away from the target.",
+                  "open": "No way back: the controller never finds out about the wind."
+                }
+              }
+            },
+            "source": "Åström & Murray, Feedback Systems, §1.1, p. 1-1 to 1-2"
+          },
+          {
+            "id": "m1-u1-l2-s4",
+            "type": "label",
+            "prompt": "Tap the part of the loop that fits.",
+            "diagram": {
+              "widget": "block-diagram",
+              "params": {
+                "height": 146,
+                "nodes": [
+                  {
+                    "id": "r",
+                    "label": "r",
+                    "x": 14,
+                    "y": 56,
+                    "kind": "signal"
+                  },
+                  {
+                    "id": "sum",
+                    "label": "Σ",
+                    "x": 62,
+                    "y": 56,
+                    "kind": "sum",
+                    "name": "the comparison"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Controller",
+                    "x": 132,
+                    "y": 56,
+                    "w": 74
+                  },
+                  {
+                    "id": "add",
+                    "label": "Σ",
+                    "x": 206,
+                    "y": 56,
+                    "kind": "sum",
+                    "name": "where the push comes in"
+                  },
+                  {
+                    "id": "v",
+                    "label": "v",
+                    "x": 206,
+                    "y": 14,
+                    "kind": "signal"
+                  },
+                  {
+                    "id": "p",
+                    "label": "Boat",
+                    "x": 262,
+                    "y": 56,
+                    "w": 54
+                  },
+                  {
+                    "id": "y",
+                    "label": "y",
+                    "x": 327,
+                    "y": 56,
+                    "kind": "signal"
+                  },
+                  {
+                    "id": "s",
+                    "label": "Sensor",
+                    "x": 170,
+                    "y": 122,
+                    "w": 70,
+                    "h": 34,
+                    "loop": true
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "r",
+                    "to": "sum",
+                    "sign": "+"
+                  },
+                  {
+                    "from": "sum",
+                    "to": "c",
+                    "id": "e",
+                    "label": "e"
+                  },
+                  {
+                    "from": "c",
+                    "to": "add",
+                    "id": "u",
+                    "label": "u"
+                  },
+                  {
+                    "from": "v",
+                    "to": "add"
+                  },
+                  {
+                    "from": "add",
+                    "to": "p"
+                  },
+                  {
+                    "from": "p",
+                    "to": "y"
+                  },
+                  {
+                    "from": "p",
+                    "to": "s",
+                    "via": [
+                      [
+                        304,
+                        56
+                      ],
+                      [
+                        304,
+                        122
+                      ]
+                    ],
+                    "loop": true
+                  },
+                  {
+                    "from": "s",
+                    "to": "sum",
+                    "via": [
+                      [
+                        62,
+                        122
+                      ]
+                    ],
+                    "sign": "−",
+                    "loop": true
+                  }
+                ]
+              }
+            },
+            "targets": [
+              {
+                "ask": "The gust of wind",
+                "region": "v"
+              },
+              {
+                "ask": "What the controller works from: target minus measured speed",
+                "region": "e"
+              },
+              {
+                "ask": "The thrust command",
+                "region": "u"
+              },
+              {
+                "ask": "How fast the boat really goes",
+                "region": "y"
+              }
+            ],
+            "explanation": "e and u are easy to swap: e is what is wrong, u is what we do about it. The wind enters after the controller, which is why the controller can only learn of it through y.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-1 to 2-2"
+          },
+          {
+            "id": "m1-u1-l2-s5",
+            "type": "predict",
+            "prompt": "Both boats cruise at 1.0 m/s. At 10 s a headwind arrives. One has fixed thrust, one has feedback on its speed. What does the feedback boat do?",
+            "options": [
+              "It dips, then climbs back to 1.0",
+              "Its speed never changes",
+              "It drops as far as the other boat, just later"
+            ],
+            "answer": 0,
+            "diagram": {
+              "widget": "plot",
+              "params": {
+                "model": "loop",
+                "set": {
+                  "d": -0.5,
+                  "td": 10,
+                  "T": 25
+                },
+                "curves": [
+                  {
+                    "label": "fixed thrust",
+                    "set": {
+                      "kff": 1
+                    }
+                  },
+                  {
+                    "label": "feedback",
+                    "set": {
+                      "kp": 3,
+                      "ki": 1.5
+                    }
+                  }
+                ],
+                "x": {
+                  "label": "time, s"
+                },
+                "y": {
+                  "label": "speed, m/s",
+                  "min": 0,
+                  "max": 1.2
+                },
+                "sliders": [
+                  {
+                    "param": "d",
+                    "label": "Push from the wind",
+                    "min": -0.8,
+                    "max": 0.4,
+                    "step": 0.1,
+                    "value": -0.5
+                  }
+                ],
+                "read": [
+                  {
+                    "out": "settled",
+                    "label": "m/s at the end"
+                  }
+                ]
+              },
+              "caption": "A simple boat: it settles in a few seconds, with thrust and wind in the same units."
+            },
+            "check": "Turn the wind round so it pushes from behind. Which boat notices?",
+            "explanation": "Feedback needs an error before it can act, so there is always a dip. \"Never changes\" would need the wind to be seen before it does anything. The fixed boat has no way back from its lower speed.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-13 to 1-14"
+          },
+          {
+            "id": "m1-u1-l2-s6",
+            "type": "concept",
+            "title": "Act before the error",
+            "body": "**Feedforward** measures the disturbance, or knows the command in advance, and sends a correction before anything has gone wrong. It acts on plans; feedback acts on deviations.\n\nIts weakness: it never looks at the result. It matches one signal against another, so it needs a good model. With a wrong model the correction is the wrong size, and nobody notices.\n\nCommands are where it shines. The boat always knows its next turn before it starts.",
+            "example": "Revu’s table device could warm up its reader when a booking is due (feedforward), and still check the reader’s temperature (feedback).",
+            "source": "Åström & Murray, Feedback Systems, §1.2, p. 1-3 to 1-4"
+          },
+          {
+            "id": "m1-u1-l2-s7",
+            "type": "sort",
+            "prompt": "Whose property is it?",
+            "categories": [
+              "Feedback",
+              "Feedforward"
+            ],
+            "items": [
+              {
+                "text": "Acts on deviations",
+                "category": 0
+              },
+              {
+                "text": "Acts on plans",
+                "category": 1
+              },
+              {
+                "text": "Copes with a poor model of the boat",
+                "category": 0
+              },
+              {
+                "text": "Can make a calm boat start to swing",
+                "category": 0
+              },
+              {
+                "text": "Can act before the speed has changed",
+                "category": 1
+              },
+              {
+                "text": "Goes wrong quietly when the model is off",
+                "category": 1
+              }
+            ],
+            "explanation": "The surprise is the swinging. Only a loop can feed on itself, so only feedback brings a risk of instability. Feedforward is open loop: it can be wrong, but it can’t run away.",
+            "source": "Åström & Murray, Feedback Systems, §1.2, p. 1-4"
+          },
+          {
+            "id": "m1-u1-l2-s8",
+            "type": "predict",
+            "prompt": "Weeds cut the boat to 80% of the thrust you planned for. Feedforward alone measures the wind perfectly and asks for 1.0 m/s. Where does the speed settle?",
+            "options": [
+              "1.0 m/s",
+              "0.8 m/s",
+              "0.5 m/s"
+            ],
+            "answer": 1,
+            "diagram": {
+              "widget": "plot",
+              "params": {
+                "model": "loop",
+                "set": {
+                  "d": -0.5,
+                  "td": 10,
+                  "T": 25,
+                  "seen": 1
+                },
+                "curves": [
+                  {
+                    "label": "feedforward",
+                    "set": {
+                      "kff": 1
+                    }
+                  },
+                  {
+                    "label": "feedback",
+                    "set": {
+                      "kp": 3,
+                      "ki": 1.5,
+                      "seen": 0
+                    }
+                  },
+                  {
+                    "label": "both",
+                    "set": {
+                      "kff": 1,
+                      "kp": 3,
+                      "ki": 1.5
+                    }
+                  }
+                ],
+                "x": {
+                  "label": "time, s"
+                },
+                "y": {
+                  "label": "speed, m/s",
+                  "min": 0,
+                  "max": 1.2
+                },
+                "sliders": [
+                  {
+                    "param": "g",
+                    "label": "Thrust you really get",
+                    "min": 0.5,
+                    "max": 1.2,
+                    "step": 0.1,
+                    "value": 0.8
+                  }
+                ],
+                "read": [
+                  {
+                    "out": "settled",
+                    "label": "m/s at the end"
+                  }
+                ]
+              }
+            },
+            "check": "Set the thrust to 1.0, the boat you planned for. Now which one handles the wind best?",
+            "explanation": "Feedforward cancels the wind’s effect exactly, and still ends 20% slow, because its idea of the boat is 20% off and it never checks. Feedback gets to 1.0 without knowing about the weeds. Together: no dip, and the right speed.",
+            "source": "Åström & Murray, Feedback Systems, §1.2, p. 1-4"
+          },
+          {
+            "id": "m1-u1-l2-s9",
+            "type": "mcq",
+            "prompt": "The trash robot gets heavier through the day as it fills up. Nothing measures the load. How do you keep its speed right?",
+            "options": [
+              "Feedforward from a table of typical loads",
+              "Feedback on the measured speed",
+              "Fixed thrust, set for a half-full bin"
+            ],
+            "answer": 1,
+            "explanation": "You can’t feed forward what you don’t measure, and a table is only right on a typical day. Feedback sees the effect of the load without knowing the load. Åström & Murray’s car holds its speed with masses from 1,200 to 2,000 kg.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-13 to 1-14"
+          },
+          {
+            "id": "m1-u1-l2-s10",
+            "type": "multi",
+            "prompt": "When is feedforward worth adding?",
+            "options": [
+              "You can measure the disturbance before it bites",
+              "You know well how the boat responds to it",
+              "The command is planned ahead, like a waypoint turn",
+              "You have no idea what will disturb the boat"
+            ],
+            "answers": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "Early knowledge plus a good model. Unknown disturbances are feedback’s job, which is why most real controllers use both.",
+            "source": "Åström & Murray, Feedback Systems, §1.2, p. 1-3 to 1-4"
+          },
+          {
+            "id": "m1-u1-l2-s11",
+            "type": "concept",
+            "title": "Feedback can change a machine’s nature",
+            "body": "Rejecting wind is one use. Another is **designing the dynamics**: making a sluggish thing quick, or an unstable thing steady.\n\nThe Wright Flyer of 1903 was unstable on purpose. That made it manoeuvrable, and the pilot had to correct it all the time. Sperry then built an autopilot: a gyro sensed which way was up, and a mechanism moved the stick against any tilt. It won a safety prize in Paris in 1914.\n\nSame aircraft, plus a loop: a different aircraft to fly.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-15"
+          },
+          {
+            "id": "m1-u1-l2-s12",
+            "type": "cloze",
+            "text": "The Wright brothers accepted an aircraft that was ___ in exchange for manoeuvrability. Sperry’s autopilot made such a machine steady by adding ___.",
+            "blanks": [
+              [
+                "unstable",
+                "not stable",
+                "instable"
+              ],
+              [
+                "feedback",
+                "a feedback loop",
+                "a loop",
+                "negative feedback"
+              ]
+            ],
+            "explanation": "Instability isn’t always a fault to design out. With a fast enough loop you can keep the agility and let the controller do the balancing.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-15"
+          },
+          {
+            "id": "m1-u1-l2-s13",
+            "type": "concept",
+            "title": "Loops inside loops",
+            "body": "Feedback also makes parts replaceable. A motor drive usually has three loops, one inside the other:\n\n- **current**, the fastest, inside\n- **velocity**, around it\n- **position**, on the outside\n\nEach outer loop just gives the inner one its target. To the velocity loop, a good current loop looks like a motor that simply obeys.\n\nSo you tune from the inside out, and a change inside stays inside.",
+            "diagram": {
+              "widget": "block-diagram",
+              "caption": "After Fig. 1.13, Åström & Murray ch. 1.",
+              "params": {
+                "height": 176,
+                "nodes": [
+                  {
+                    "id": "pc",
+                    "label": "Position\ncontrol",
+                    "x": 46,
+                    "y": 40,
+                    "w": 70
+                  },
+                  {
+                    "id": "vc",
+                    "label": "Velocity\ncontrol",
+                    "x": 138,
+                    "y": 40,
+                    "w": 70
+                  },
+                  {
+                    "id": "cc",
+                    "label": "Current\ncontrol",
+                    "x": 230,
+                    "y": 40,
+                    "w": 70
+                  },
+                  {
+                    "id": "m",
+                    "label": "Motor",
+                    "x": 308,
+                    "y": 40,
+                    "w": 52
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "pc",
+                    "to": "vc"
+                  },
+                  {
+                    "from": "vc",
+                    "to": "cc"
+                  },
+                  {
+                    "from": "cc",
+                    "to": "m"
+                  },
+                  {
+                    "from": "m",
+                    "to": "cc",
+                    "via": [
+                      [
+                        300,
+                        88
+                      ],
+                      [
+                        230,
+                        88
+                      ]
+                    ],
+                    "label": "current",
+                    "labelAt": [
+                      266,
+                      82
+                    ],
+                    "id": "i"
+                  },
+                  {
+                    "from": "m",
+                    "to": "vc",
+                    "via": [
+                      [
+                        308,
+                        122
+                      ],
+                      [
+                        138,
+                        122
+                      ]
+                    ],
+                    "label": "velocity",
+                    "labelAt": [
+                      222,
+                      116
+                    ],
+                    "id": "w"
+                  },
+                  {
+                    "from": "m",
+                    "to": "pc",
+                    "via": [
+                      [
+                        316,
+                        156
+                      ],
+                      [
+                        46,
+                        156
+                      ]
+                    ],
+                    "label": "position",
+                    "labelAt": [
+                      180,
+                      150
+                    ],
+                    "id": "x"
+                  }
+                ]
+              }
+            },
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-15 to 1-17"
+          },
+          {
+            "id": "m1-u1-l2-s14",
+            "type": "mcq",
+            "prompt": "You fit a different motor to the boat’s rudder drive. Position, velocity and current loops are all tuned. What must you retune first, and perhaps only?",
+            "options": [
+              "The position loop, because position is what matters",
+              "All three, from the outside in",
+              "The current loop, until it behaves as before"
+            ],
+            "answer": 2,
+            "explanation": "Make the inner loop act the same and the outer ones never notice the new motor. Starting outside is the classic mistake: you would be tuning on top of a layer that is still wrong.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-17"
+          },
+          {
+            "id": "m1-u1-l2-s15",
+            "type": "recall",
+            "prompt": "From memory: compare feedback and feedforward. What does each see, need and risk?",
+            "page": "A-9",
+            "keyPoints": [
+              "Feedback acts on the error, so some error always comes first",
+              "Feedback copes with a poor model and unknown disturbances",
+              "Only feedback can make a system unstable",
+              "Feedforward acts early, on a measured disturbance or a planned command",
+              "Feedforward needs a good model and never checks the result",
+              "Best together",
+              "Feedback can also change the dynamics and make parts replaceable (loops in loops)"
+            ],
+            "source": "Unit 1, lesson 2"
+          }
+        ],
+        "cards": [
+          {
+            "id": "m1-c-fb-dip",
+            "kind": "why",
+            "front": "Why does feedback always let a disturbance through for a moment?",
+            "back": "It only acts on an error, and there is no error until the disturbance has already moved the output.",
+            "source": "Åström & Murray, Feedback Systems, §1.2, p. 1-3"
+          },
+          {
+            "id": "m1-c-ff-model",
+            "kind": "why",
+            "front": "Why does feedforward need a good model when feedback doesn’t?",
+            "back": "It cancels one effect with another and never looks at the result. If the model is wrong, the correction is the wrong size and nothing notices.",
+            "source": "Åström & Murray, Feedback Systems, §1.2, p. 1-4"
+          },
+          {
+            "id": "m1-c-ff-stable",
+            "kind": "why",
+            "front": "Why can feedback make a system unstable, but feedforward can’t?",
+            "back": "Feedback is a loop, so its own output comes back as input and can build up. Feedforward has no way back.",
+            "source": "Åström & Murray, Feedback Systems, §1.2, p. 1-4"
+          },
+          {
+            "id": "m1-c-which-ff",
+            "kind": "when",
+            "front": "When is feedforward worth adding to feedback?",
+            "back": "When you know something early (a measurable disturbance, a planned command) and you know well how the system responds to it.",
+            "source": "Åström & Murray, Feedback Systems, §1.2, p. 1-3 to 1-4"
+          },
+          {
+            "id": "m1-c-inner-first",
+            "kind": "how",
+            "front": "In what order do you tune loops inside loops, and why?",
+            "back": "Inside out. A well-behaved inner loop looks like a simple part to the outer one, so later changes inside stay inside.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-17"
+          }
+        ]
+      },
+      {
+        "id": "m1-u1-l3",
+        "title": "Why feedback works",
+        "minutes": 15,
+        "summary": "One number, the loop gain, tells you how much wind and how much modelling error is left.",
+        "notebookTask": {
+          "page": "A-10",
+          "prompt": "Derive how a loop shrinks a disturbance, from the block diagram."
+        },
+        "steps": [
+          {
+            "id": "m1-u1-l3-s1",
+            "type": "pretest",
+            "prompt": "In the 1920s, telephone amplifiers used vacuum tubes whose gain drifted all the time. How did Harold Black get a steady amplifier out of them?",
+            "options": [
+              "He gave up most of the gain and fed the output back",
+              "He selected only the best tubes",
+              "He used many tubes and averaged them"
+            ],
+            "answer": 0,
+            "explanation": "Negative feedback trades gain, which was plentiful, for steadiness, which was not. This lesson shows how much you get for the trade.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-14"
+          },
+          {
+            "id": "m1-u1-l3-s2",
+            "type": "pretest",
+            "prompt": "Without feedback a headwind costs the boat 0.5 m/s. With feedback at \"loop gain 4\", what is your guess for what is left?",
+            "options": [
+              "Nothing",
+              "0.1 m/s",
+              "0.125 m/s",
+              "0.4 m/s"
+            ],
+            "answer": 1,
+            "explanation": "One fifth: 0.5 / (1 + 4). The tempting 0.125 divides by 4 and forgets the 1. You are about to derive it.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-5"
+          },
+          {
+            "id": "m1-u1-l3-s3",
+            "type": "concept",
+            "title": "Loop gain",
+            "body": "Keep it simple: ignore time, and say the boat gives $y = u + v$ (thrust plus wind push). The controller gives $u = k(r - y)$. Put one into the other:\n\n$$y = k(r - y) + v$$\n\nCollect the $y$ terms:\n\n$$y = \\frac{k}{1+k}\\,r + \\frac{1}{1+k}\\,v$$\n\nThe gain once around the loop is the **loop gain** $L$, here just $k$. Two things happen as it grows: $y$ gets closer to $r$, and the wind’s share shrinks to $1/(1+L)$.",
+            "example": "With $L = 4$: the boat reaches $4/5 = 80\\%$ of its target and lets through $1/5 = 20\\%$ of the wind.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-2 to 2-5"
+          },
+          {
+            "id": "m1-u1-l3-s4",
+            "type": "typed",
+            "prompt": "Without feedback a headwind costs 0.5 m/s. With loop gain $L = 9$, how much speed does it cost?",
+            "number": {
+              "value": 0.05,
+              "tolerance": 0.001,
+              "unit": "m/s"
+            },
+            "modelAnswer": "$0.5 \\times \\frac{1}{1+9} = 0.05$ m/s",
+            "explanation": "Divide by 1 + L, so by 10. If you got 0.056 you divided by 9: the 1 is the wind’s own direct path to the speed, which is there with or without a controller.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-5"
+          },
+          {
+            "id": "m1-u1-l3-s5",
+            "type": "predict",
+            "prompt": "At $L = 9$ a tenth of the wind gets through. What loop gain cuts that in half again, to 5%?",
+            "options": [
+              "14",
+              "18",
+              "19",
+              "90"
+            ],
+            "answer": 2,
+            "diagram": {
+              "widget": "plot",
+              "params": {
+                "model": "attenuation",
+                "set": {
+                  "max": 40
+                },
+                "x": {
+                  "label": "loop gain L"
+                },
+                "y": {
+                  "label": "disturbance left, %",
+                  "min": 0,
+                  "max": 100
+                },
+                "sliders": [
+                  {
+                    "param": "L",
+                    "label": "Loop gain",
+                    "min": 0,
+                    "max": 40,
+                    "step": 1,
+                    "value": 9
+                  }
+                ],
+                "read": [
+                  {
+                    "out": "left",
+                    "label": "of the disturbance left",
+                    "unit": "%",
+                    "digits": 1
+                  }
+                ]
+              }
+            },
+            "check": "Go from 0 to 4, then from 20 to 24. Which four steps bought you more?",
+            "explanation": "$1/(1+L) = 0.05$ gives $1 + L = 20$, so $L = 19$. Doubling 9 to 18 looks right but halves the wrong thing: it is $1 + L$ that has to double. The first bit of gain buys the most.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-5"
+          },
+          {
+            "id": "m1-u1-l3-s6",
+            "type": "typed",
+            "prompt": "You can live with 4% of a disturbance getting through. What is the smallest loop gain that does it?",
+            "number": {
+              "value": 24,
+              "tolerance": 0.05
+            },
+            "modelAnswer": "$\\frac{1}{1+L} = 0.04$, so $1 + L = 25$ and $L = 24$",
+            "explanation": "Work backwards from what you can tolerate: turn it upside down (25) and take off 1. This is how a requirement becomes a gain.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-5"
+          },
+          {
+            "id": "m1-u1-l3-s7",
+            "type": "concept",
+            "title": "The same trick shrinks your ignorance",
+            "body": "Your model of the boat is wrong by some amount. Without feedback, a 10% change in gain is a 10% change in speed. With feedback, small relative changes shrink by the same factor:\n\n$$\\frac{\\Delta y}{y} \\approx \\frac{1}{1+L}\\,\\frac{\\Delta k}{k}$$\n\nAt $L = 100$, a 10% change moves the output by less than 0.1%. That was Black’s discovery: precise systems from imprecise parts. The recipe is to put the loop **around** whatever is unreliable.",
+            "example": "A boat that swims through weeds, takes on a load or has a tired battery is a drifting vacuum tube. The loop doesn’t care which.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-3 to 2-4"
+          },
+          {
+            "id": "m1-u1-l3-s8",
+            "type": "typed",
+            "prompt": "The propeller loses 10% of its thrust. With $L = 4$, about how many percent does the speed fall?",
+            "number": {
+              "value": 2.1,
+              "tolerance": 0.2,
+              "unit": "%"
+            },
+            "modelAnswer": "About $\\frac{10}{1+4} = 2\\%$. Exactly: $L$ drops to 3.6, and $\\frac{3.6/4.6}{4/5} = 0.978$, so 2.2%.",
+            "explanation": "The rule of thumb gives 2, the exact sum 2.2. Either way the loop hides four fifths of the damage. It also hides it from you, so log the thrust: a slow rise there is how you find the weeds.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-3"
+          },
+          {
+            "id": "m1-u1-l3-s9",
+            "type": "predict",
+            "prompt": "Now a big change: at $L = 9$ the boat loses **half** its gain. The rule of thumb says the output falls 5%. What really happens?",
+            "options": [
+              "Exactly 5%",
+              "About 9%",
+              "50%",
+              "Nothing at all"
+            ],
+            "answer": 1,
+            "diagram": {
+              "widget": "plot",
+              "params": {
+                "model": "spread",
+                "curves": [
+                  {
+                    "label": "no feedback",
+                    "set": {
+                      "L": 0
+                    }
+                  },
+                  {
+                    "label": "with feedback"
+                  }
+                ],
+                "x": {
+                  "label": "change in the boat’s gain, %"
+                },
+                "y": {
+                  "label": "change in speed, %",
+                  "min": -50,
+                  "max": 50
+                },
+                "sliders": [
+                  {
+                    "param": "L",
+                    "label": "Loop gain",
+                    "min": 1,
+                    "max": 30,
+                    "step": 1,
+                    "value": 9
+                  },
+                  {
+                    "param": "off",
+                    "label": "Change in the boat",
+                    "min": -50,
+                    "max": 50,
+                    "step": 5,
+                    "value": -50,
+                    "unit": "%"
+                  }
+                ],
+                "read": [
+                  {
+                    "out": "change",
+                    "label": "change in speed",
+                    "unit": "%",
+                    "digits": 1
+                  }
+                ]
+              }
+            },
+            "check": "Compare −10% and −50% at the same loop gain. Where does the rule of thumb hold?",
+            "explanation": "$L$ falls from 9 to 4.5, so the output goes from $0.9$ to $4.5/5.5 = 0.82$: about 9% lower. The $1/(1+L)$ rule is a slope, so it is only exact for small changes. Losing gain also costs you some of the protection.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-3"
+          },
+          {
+            "id": "m1-u1-l3-s10",
+            "type": "concept",
+            "title": "Now with time in it",
+            "body": "A real boat takes time to respond. A good simple model is\n\n$$\\frac{dy}{dt} = -a\\,y + b\\,(u + v)$$\n\nWith $u = -k_p\\,y$ (target zero), a steady push $v_0$ settles at\n\n$$y_0 = \\frac{b\\,v_0}{a + b\\,k_p}, \\qquad T = \\frac{1}{a + b\\,k_p}$$\n\n$T$ is the time constant, about the time to get 63% of the way. More gain gives a smaller error **and** a faster boat.",
+            "example": "$a = b = 0.5$, no control: $y_0 = v_0$, $T = 2$ s. With $k_p = 3$: $y_0 = v_0/4$, $T = 0.5$ s. The loop gain is $b\\,k_p/a = 3$, so the static rule $1/(1+L)$ still holds.",
+            "source": "Åström & Murray, Feedback Systems, §2.3, p. 2-13 to 2-14"
+          },
+          {
+            "id": "m1-u1-l3-s11",
+            "type": "typed",
+            "prompt": "Your turn. $a = 0.2$, $b = 0.1$, $k_p = 8$, and a steady push $v_0 = 0.5$. Where does $y$ settle?",
+            "number": {
+              "value": 0.05,
+              "tolerance": 0.001,
+              "unit": "m/s"
+            },
+            "modelAnswer": "$y_0 = \\frac{0.1 \\times 0.5}{0.2 + 0.1 \\times 8} = \\frac{0.05}{1.0} = 0.05$ m/s. Without control: $0.05/0.2 = 0.25$ m/s.",
+            "explanation": "Check it with the loop gain: $L = 0.8/0.2 = 4$, so a fifth of 0.25 is left, which is 0.05. Two routes to one number is a good habit.",
+            "source": "Åström & Murray, Feedback Systems, §2.3, p. 2-14"
+          },
+          {
+            "id": "m1-u1-l3-s12",
+            "type": "typed",
+            "prompt": "Same boat and gain. What is the time constant now? (Without control it was 5 s.)",
+            "number": {
+              "value": 1,
+              "tolerance": 0.02,
+              "unit": "s"
+            },
+            "modelAnswer": "$T = \\frac{1}{0.2 + 0.8} = 1$ s",
+            "explanation": "Five times less error and five times faster: both come from the same 1 + L. It looks free. The next lesson is about the bill.",
+            "source": "Åström & Murray, Feedback Systems, §2.3, p. 2-14"
+          },
+          {
+            "id": "m1-u1-l3-s13",
+            "type": "match",
+            "prompt": "What did feedback buy each of them?",
+            "pairs": [
+              [
+                "Watt’s governor",
+                "Steady engine speed as the load changes"
+              ],
+              [
+                "Black’s amplifier",
+                "Steady gain from tubes that drift"
+              ],
+              [
+                "Sperry’s autopilot",
+                "Level flight of an unstable aircraft"
+              ],
+              [
+                "The pancreas",
+                "Steady blood sugar after a meal"
+              ]
+            ],
+            "explanation": "Load, drift, instability, food: four different problems, one trick. Measure the result and push against the error.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-2, 1-14 to 1-15"
+          },
+          {
+            "id": "m1-u1-l3-s14",
+            "type": "notebook",
+            "prompt": "On paper, start from the diagram: $y = P(u + v)$ and $u = C(r - y)$, with $P$ and $C$ plain numbers. Derive $y$ in terms of $r$ and $v$. Then say in words what happens to each part when $L = PC$ is large.",
+            "page": "A-10",
+            "modelAnswer": "Substitute $u$:\n\n$$y = PC(r - y) + Pv$$\n\n$$y(1 + PC) = PC\\,r + P\\,v$$\n\n$$y = \\frac{L}{1+L}\\,r + \\frac{P}{1+L}\\,v, \\qquad L = PC$$\n\nWhen $L$ is large, $\\frac{L}{1+L} \\to 1$, so the output follows the target **whatever $P$ is**. The disturbance, which would have given $Pv$ on its own, is divided by $1 + L$.",
+            "keyPoints": [
+              "Substituted $u$ and collected the $y$ terms",
+              "Target part $\\frac{L}{1+L}$, goes to 1",
+              "Disturbance part divided by $1+L$",
+              "Said why the boat’s own gain stops mattering"
+            ],
+            "source": "Åström & Murray, Feedback Systems, §2.3, p. 2-13"
+          },
+          {
+            "id": "m1-u1-l3-s15",
+            "type": "recall",
+            "prompt": "From memory: what does loop gain do to a disturbance, to a modelling error and to the speed of response?",
+            "page": "A-10",
+            "keyPoints": [
+              "Loop gain $L$: the gain once around the loop",
+              "A disturbance is cut to $1/(1+L)$ of what it was",
+              "A small relative change in the boat is cut by the same $1+L$",
+              "The time constant shrinks too: $T = 1/(a + b k_p)$",
+              "The first bit of gain buys the most",
+              "For big changes the rule is only a rough guide"
+            ],
+            "source": "Unit 1, lesson 3"
+          }
+        ],
+        "cards": [
+          {
+            "id": "m1-c-one-plus-l",
+            "kind": "derive",
+            "front": "From $y = u + v$ and $u = k(r - y)$, derive what is left of a disturbance $v$.",
+            "back": "$y = k(r-y) + v \\Rightarrow y(1+k) = kr + v$, so $v$ appears as $\\frac{v}{1+k}$. In general: divided by $1 + L$.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-5"
+          },
+          {
+            "id": "m1-c-gain-needed",
+            "kind": "how",
+            "front": "You can accept 2% of a disturbance. How do you find the loop gain?",
+            "back": "$1/(1+L) = 0.02 \\Rightarrow 1 + L = 50$, so $L = 49$. Turn the fraction upside down and subtract 1.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-5"
+          },
+          {
+            "id": "m1-c-imprecise-parts",
+            "kind": "why",
+            "front": "Why can a loop turn drifting parts into a precise system?",
+            "back": "With high loop gain $y \\approx r$ whatever the parts do: a small change in them is divided by $1 + L$. Precision then rests on the sensor and the comparison.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-3 to 2-4"
+          },
+          {
+            "id": "m1-c-faster-too",
+            "kind": "why",
+            "front": "Why does more proportional gain also make a first-order boat respond faster?",
+            "back": "$T = \\frac{1}{a + b k_p}$: the gain adds to the natural rate $a$ at which it settles.",
+            "source": "Åström & Murray, Feedback Systems, §2.3, p. 2-14"
+          },
+          {
+            "id": "m1-c-hidden-damage",
+            "kind": "why",
+            "front": "A loop hides a failing propeller. Why is that a danger, and what do you log?",
+            "back": "The speed looks fine while the controller works harder. Log the control signal: a slow rise shows the fault.",
+            "source": "Follows from Åström & Murray, Feedback Systems, §2.1, p. 2-3"
+          }
+        ]
+      },
+      {
+        "id": "m1-u1-l4",
+        "title": "What feedback costs",
+        "minutes": 14,
+        "summary": "Late readings, noisy readings and a loop with the wrong sign: how good control turns bad.",
+        "steps": [
+          {
+            "id": "m1-u1-l4-s1",
+            "type": "pretest",
+            "prompt": "Loop gain 8 beats loop gain 4 against wind. So why not use 1,000?",
+            "options": [
+              "The thruster would draw too much current, that’s all",
+              "Corrections arrive late, and strong late corrections make it swing",
+              "Above about 10 there is nothing left to gain"
+            ],
+            "answer": 1,
+            "explanation": "Thruster limits are real too, but the deeper limit is time. A strong correction based on an old reading pushes when it should already be easing off.",
+            "source": "Åström & Murray, Feedback Systems, §2.3, p. 2-16"
+          },
+          {
+            "id": "m1-u1-l4-s2",
+            "type": "concept",
+            "title": "Old news",
+            "body": "You know this from a slow shower: turn the tap, nothing, turn more, then it scalds. The water you feel is old news.\n\nEvery loop has some of that. The sensor filters, the computer takes a moment, the thruster needs time to spin up. Your simple model leaves these out, so they are called **unmodelled dynamics**.\n\nWith gentle gain it doesn’t matter. With high gain the boat is fast, and a fixed delay is suddenly a big part of its response. It corrects for a speed it no longer has.",
+            "example": "Speed from GNSS arrives 0.6 s late. For a boat that settles in 2 s that’s a nuisance. For one tuned to settle in 0.2 s it is three lifetimes ago.",
+            "source": "Åström & Murray, Feedback Systems, §2.3, p. 2-16 to 2-17"
+          },
+          {
+            "id": "m1-u1-l4-s3",
+            "type": "predict",
+            "prompt": "The speed reading is 0.6 s late. With gain 4 the boat wobbles, then settles. What does gain 8 do?",
+            "options": [
+              "Settles faster and closer to the target",
+              "Settles, but with a bigger error",
+              "Keeps swinging and never settles"
+            ],
+            "answer": 2,
+            "diagram": {
+              "widget": "plot",
+              "params": {
+                "model": "loop",
+                "set": {
+                  "umax": 3,
+                  "T": 15
+                },
+                "curves": [
+                  {
+                    "label": "speed"
+                  }
+                ],
+                "x": {
+                  "label": "time, s"
+                },
+                "y": {
+                  "label": "speed, m/s",
+                  "min": 0,
+                  "max": 1.6
+                },
+                "sliders": [
+                  {
+                    "param": "kp",
+                    "label": "Gain",
+                    "min": 1,
+                    "max": 10,
+                    "step": 1,
+                    "value": 8
+                  },
+                  {
+                    "param": "delay",
+                    "label": "Delay",
+                    "min": 0,
+                    "max": 1,
+                    "step": 0.1,
+                    "value": 0.6,
+                    "unit": "s"
+                  }
+                ],
+                "read": [
+                  {
+                    "out": "swing",
+                    "label": "m/s of swing at the end"
+                  },
+                  {
+                    "out": "error",
+                    "label": "m/s average error"
+                  }
+                ]
+              }
+            },
+            "check": "Take the delay to 0: gain 8 is excellent. Then keep gain 4 and find the delay that breaks it.",
+            "explanation": "Without delay, gain 8 is better in every way, which is what makes this trap so good. With 0.6 s of delay each push arrives when the boat has already passed the target. Only the thruster’s limit stops the swings growing.",
+            "source": "Åström & Murray, Feedback Systems, §2.3, p. 2-16"
+          },
+          {
+            "id": "m1-u1-l4-s4",
+            "type": "mcq",
+            "prompt": "On the lagoon the boat weaves steadily left and right around its course, in calm water. What do you try first?",
+            "options": [
+              "Lower the gain, then look for delay in the loop",
+              "Raise the gain, so it holds on tighter",
+              "Average the compass over 2 s to calm it down"
+            ],
+            "answer": 0,
+            "explanation": "A steady weave in calm water is the loop chasing its own old news. More gain feeds it. Heavy averaging looks soothing, but it adds delay, which is the disease.",
+            "source": "Åström & Murray, Feedback Systems, §2.3, p. 2-16"
+          },
+          {
+            "id": "m1-u1-l4-s5",
+            "type": "concept",
+            "title": "The sensor’s noise becomes your thrust",
+            "body": "The controller can’t tell a real error from a noisy reading. If the sensor adds noise $n$, the command is\n\n$$u = k\\,(r - y - n)$$\n\nso the noise goes to the thruster multiplied by $k$. High gain doesn’t just hold the boat tightly; it also shakes the motor.\n\nThe usual cure is a filter on the reading. But a filter works by looking at the recent past, so its output is late. You trade noise for delay, and delay costs you gain.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-17"
+          },
+          {
+            "id": "m1-u1-l4-s6",
+            "type": "typed",
+            "prompt": "The speed reading jumps about by ±0.1 m/s and the gain is $k = 6$. How much does the thrust command jump about, plus or minus?",
+            "number": {
+              "value": 0.6,
+              "tolerance": 0.01
+            },
+            "modelAnswer": "$k \\times n = 6 \\times 0.1 = \\pm 0.6$",
+            "explanation": "The noise is multiplied by the gain, and the boat did nothing to deserve it. If full thrust is 2, almost a third of the range is spent on nonsense.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-17"
+          },
+          {
+            "id": "m1-u1-l4-s7",
+            "type": "predict",
+            "prompt": "Same noisy sensor, gain 2 and gain 8. You watch the boat’s **speed** and its **thrust**. Where does the noise show most?",
+            "options": [
+              "In the speed: it shakes about as much as the reading",
+              "In the thrust, and far more at gain 8",
+              "In both equally"
+            ],
+            "answer": 1,
+            "diagram": {
+              "widget": "plot",
+              "params": {
+                "model": "loop",
+                "set": {
+                  "noise": 0.1,
+                  "T": 10
+                },
+                "curves": [
+                  {
+                    "label": "gain 2",
+                    "set": {
+                      "kp": 2
+                    }
+                  },
+                  {
+                    "label": "gain 8",
+                    "set": {
+                      "kp": 8
+                    }
+                  }
+                ],
+                "x": {
+                  "label": "time, s"
+                },
+                "y": {
+                  "label": "speed, m/s",
+                  "min": 0,
+                  "max": 1.2
+                },
+                "second": {
+                  "label": "thrust command",
+                  "min": 0,
+                  "max": 8
+                },
+                "sliders": [
+                  {
+                    "param": "noise",
+                    "label": "Sensor noise",
+                    "min": 0,
+                    "max": 0.2,
+                    "step": 0.05,
+                    "value": 0.1,
+                    "unit": "m/s"
+                  }
+                ]
+              }
+            },
+            "check": "Turn the noise to zero, then back up. Watch the lower panel.",
+            "explanation": "The boat is heavy, so it smooths out quick pushes and its speed looks calm. The motor feels every one of them: heat, wear and a flat battery. Always plot the control signal too.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-17"
+          },
+          {
+            "id": "m1-u1-l4-s8",
+            "type": "cloze",
+            "text": "A filter on the reading takes out ___, but it adds ___, and that is what makes a high-gain loop swing.",
+            "blanks": [
+              [
+                "noise",
+                "the noise",
+                "sensor noise",
+                "jitter"
+              ],
+              [
+                "delay",
+                "lag",
+                "a delay",
+                "time delay",
+                "latency"
+              ]
+            ],
+            "explanation": "There is no free filter: to tell noise from signal it has to wait and see. Unit 4 puts numbers on the trade.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-17"
+          },
+          {
+            "id": "m1-u1-l4-s9",
+            "type": "concept",
+            "title": "When the loop pushes the wrong way",
+            "body": "Flip one sign and the loop pushes **with** the error. That is **positive feedback**: a microphone too close to its speaker, a run on a bank, a stampede. Growth feeds growth until something runs out.\n\nBelow the tipping point it is an amplifier. With gain $k$ around the loop, the closed-loop gain is\n\n$$\\frac{k}{1-k}$$\n\nArmstrong built a radio on this in 1914. At $k = 0.999$ the gain is 999. At $k = 0.99$ it is 99. A change of under 1% costs you 90% of the gain: the exact opposite of Black’s amplifier.",
+            "example": "Above the tipping point with a limit on the output, it snaps to one side and stays there. That is a switch with memory, and it is how a noisy signal gets turned into a clean on or off.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, 2.6, p. 2-4, 2-23 to 2-27"
+          },
+          {
+            "id": "m1-u1-l4-s10",
+            "type": "typed",
+            "prompt": "A loop has positive feedback with $k = 0.95$. What is its closed-loop gain?",
+            "number": {
+              "value": 19,
+              "tolerance": 0.1
+            },
+            "modelAnswer": "$\\frac{0.95}{1 - 0.95} = 19$",
+            "explanation": "Compare negative feedback with the same $k$: $0.95/1.95 = 0.49$. One sign turns a calm loop into an amplifier that is one twentieth away from running off.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-4"
+          },
+          {
+            "id": "m1-u1-l4-s11",
+            "type": "sort",
+            "prompt": "Which kind of feedback is it?",
+            "categories": [
+              "Negative: fights the change",
+              "Positive: feeds the change"
+            ],
+            "items": [
+              {
+                "text": "An engine speeds up and its governor closes the steam",
+                "category": 0
+              },
+              {
+                "text": "A microphone hears its own loudspeaker",
+                "category": 1
+              },
+              {
+                "text": "You get hot and start to sweat",
+                "category": 0
+              },
+              {
+                "text": "People queue at a bank because others are queuing",
+                "category": 1
+              },
+              {
+                "text": "The compass is wired backwards, so each correction turns the boat further off",
+                "category": 1
+              }
+            ],
+            "explanation": "Positive doesn’t mean good. The backwards compass is the one to remember: the code is perfect and the boat still spins, because one sign turned the loop around. Check signs on the bench by turning the boat by hand.",
+            "source": "Åström & Murray, Feedback Systems, §1.1, 2.6, p. 1-3, 2-23"
+          },
+          {
+            "id": "m1-u1-l4-s12",
+            "type": "typed",
+            "prompt": "Your heading loop is steady on the bench. You move the software to a laptop on shore, over slow Wi-Fi, and the boat starts to weave. Explain why, in a sentence or two.",
+            "keywords": [
+              "delay|late|lag|latency|slow|old|stale",
+              "swing|weav|oscillat|unstable|overshoot|past|wrong way|instab|too far|too late"
+            ],
+            "modelAnswer": "The link adds delay, so each correction is based on an old heading. At this gain the push arrives after the boat has already swung past, so it overshoots one way, then the other. Bring the loop back on board, or lower the gain.",
+            "explanation": "Nothing in the control law changed; the time in the loop did. That is why fast loops live on the boat and only goals go over the radio.",
+            "source": "Åström & Murray, Feedback Systems, §2.3, p. 2-16"
+          },
+          {
+            "id": "m1-u1-l4-s13",
+            "type": "recall",
+            "prompt": "From memory: three ways feedback can hurt you, and what you would look at for each.",
+            "page": "A-11",
+            "keyPoints": [
+              "Delay plus high gain: corrections arrive late, the loop swings",
+              "Lower the gain or remove delay; don’t raise the gain",
+              "Noise is multiplied by the gain and lands on the actuator",
+              "Filtering trades noise for delay",
+              "Positive feedback feeds the error until something limits it",
+              "A wrong sign is enough: test signs by hand",
+              "Always plot the control signal, not only the output"
+            ],
+            "source": "Unit 1, lesson 4"
+          }
+        ],
+        "cards": [
+          {
+            "id": "m1-c-delay-swing",
+            "kind": "why",
+            "front": "Why does delay make a high-gain loop swing?",
+            "back": "The correction is based on where the boat was. By the time it lands, the boat has passed the target, so the push adds to the swing.",
+            "source": "Åström & Murray, Feedback Systems, §2.3, p. 2-16"
+          },
+          {
+            "id": "m1-c-weave-first",
+            "kind": "what",
+            "front": "The boat weaves steadily in calm water. What do you try first, and what do you not do?",
+            "back": "Lower the gain, then look for delay. Don’t raise the gain or add heavy averaging: averaging adds delay.",
+            "source": "Åström & Murray, Feedback Systems, §2.3, p. 2-16"
+          },
+          {
+            "id": "m1-c-noise-gain",
+            "kind": "why",
+            "front": "Why does high gain wear out a thruster when the boat’s speed looks smooth?",
+            "back": "Sensor noise reaches the command multiplied by $k$. The heavy boat smooths it out; the motor feels all of it.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-17"
+          },
+          {
+            "id": "m1-c-filter-price",
+            "kind": "why",
+            "front": "What is the price of filtering a sensor inside a loop?",
+            "back": "Delay. A filter must look at the recent past, and delay limits how much gain the loop can take.",
+            "source": "Åström & Murray, Feedback Systems, §1.5, p. 1-17"
+          },
+          {
+            "id": "m1-c-positive-gain",
+            "kind": "derive",
+            "front": "Why is an amplifier with positive feedback so touchy near $k = 1$?",
+            "back": "Its gain is $\\frac{k}{1-k}$: 999 at $k = 0.999$, 99 at $k = 0.99$. A tiny change in $k$ is a huge change in $1 - k$.",
+            "source": "Åström & Murray, Feedback Systems, §2.1, p. 2-4"
+          }
+        ]
+      },
+      {
+        "id": "m1-u1-l5",
+        "title": "On-off, P, PI and PID",
+        "minutes": 15,
+        "summary": "The simplest controllers that work, and the error each one leaves behind.",
+        "steps": [
+          {
+            "id": "m1-u1-l5-s1",
+            "type": "pretest",
+            "prompt": "A controller sends thrust in proportion to the error: twice the error, twice the thrust. The boat needs steady thrust to hold 1 m/s. Where does it settle?",
+            "options": [
+              "Exactly at 1 m/s",
+              "A bit above 1 m/s",
+              "A bit below 1 m/s"
+            ],
+            "answer": 2,
+            "explanation": "At exactly 1 m/s the error is zero, so the thrust would be zero, and the boat would slow down. It needs some error to keep pushing.",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-19"
+          },
+          {
+            "id": "m1-u1-l5-s2",
+            "type": "concept",
+            "title": "On-off control",
+            "body": "The simplest rule of all: full power when too slow, none when too fast.\n\n$$u = \\begin{cases} u_{\\max} & e > 0 \\\\ u_{\\min} & e < 0 \\end{cases}$$\n\nNothing to tune, and it holds a room or a fridge well enough. But a tiny change in error flips the output across its full range, so it overreacts and the result **swings** around the target.\n\nTo stop it chattering, add **hysteresis**: switch on a little below the target and off a little above.",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-18"
+          },
+          {
+            "id": "m1-u1-l5-s3",
+            "type": "predict",
+            "prompt": "You widen the hysteresis band of an on-off speed controller. What happens to the swings?",
+            "options": [
+              "Smaller and faster",
+              "Bigger and slower",
+              "They stop"
+            ],
+            "answer": 1,
+            "diagram": {
+              "widget": "plot",
+              "params": {
+                "model": "loop",
+                "set": {
+                  "mode": 1,
+                  "umax": 2,
+                  "T": 15
+                },
+                "curves": [
+                  {
+                    "label": "speed"
+                  }
+                ],
+                "x": {
+                  "label": "time, s"
+                },
+                "y": {
+                  "label": "speed, m/s",
+                  "min": 0,
+                  "max": 1.4
+                },
+                "second": {
+                  "label": "thrust",
+                  "min": 0,
+                  "max": 2.4
+                },
+                "sliders": [
+                  {
+                    "param": "band",
+                    "label": "Hysteresis band",
+                    "min": 0.05,
+                    "max": 0.5,
+                    "step": 0.05,
+                    "value": 0.3,
+                    "unit": "m/s"
+                  }
+                ],
+                "read": [
+                  {
+                    "out": "swing",
+                    "label": "m/s of swing"
+                  }
+                ]
+              }
+            },
+            "check": "Try 0.05. The speed is lovely; now look at what the thruster has to do.",
+            "explanation": "The band sets how far the speed may wander before the controller reacts, so a wide band means wide, slow swings and few switches. You are choosing between a steady boat and a relay that lasts.",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-18"
+          },
+          {
+            "id": "m1-u1-l5-s4",
+            "type": "concept",
+            "title": "Proportional: gentler, but always short",
+            "body": "**Proportional** control pushes in proportion to the error:\n\n$$u = k_p\\,e$$\n\nSmall error, small push, so no more slamming back and forth. But if holding the target takes steady thrust, there must be a steady error to produce it. The leftover is the $1/(1+L)$ from lesson 3:\n\n$$e_{ss} = \\frac{r}{1 + L}$$\n\nMore gain shrinks it and never removes it, and lesson 4 told you why you can’t just keep going.",
+            "example": "Target 1 m/s, $L = 4$: it settles at 0.8 m/s. The error of 0.2, times 4, is exactly the 0.8 of thrust it takes to do 0.8 m/s.",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-18 to 1-19"
+          },
+          {
+            "id": "m1-u1-l5-s5",
+            "type": "typed",
+            "prompt": "Proportional control, loop gain 9, target 2.0 m/s. What steady error is left?",
+            "number": {
+              "value": 0.2,
+              "tolerance": 0.005,
+              "unit": "m/s"
+            },
+            "modelAnswer": "$e_{ss} = \\frac{2.0}{1 + 9} = 0.2$ m/s, so it holds 1.8 m/s",
+            "explanation": "If you got 0.22 you divided by 9. Check: an error of 0.2 times 9 gives 1.8, which is the thrust that holds 1.8 m/s.",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-19"
+          },
+          {
+            "id": "m1-u1-l5-s6",
+            "type": "concept",
+            "title": "Integral: remember the shortfall",
+            "body": "**Integral** control adds the error up over time:\n\n$$u = k_p\\,e + k_i \\int e\\,dt$$\n\nWhile any error remains, the sum keeps growing and so does the push. It can only stop when $e = 0$. By then the sum holds just the thrust you need, wind included, with no error left to pay for it.\n\nThe proof takes one line: at rest $u$ is constant, so the sum isn’t changing, so $e = 0$. The catch is \"at rest\". Too much $k_i$ and it never gets there; it swings.",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-19; Ex. 1.5"
+          },
+          {
+            "id": "m1-u1-l5-s7",
+            "type": "predict",
+            "prompt": "P and PI control, same proportional gain. A headwind arrives at 8 s. Which describes the end of the plot?",
+            "options": [
+              "PI is back on target; P is even further below than before",
+              "Both end a little low",
+              "P recovers fully; PI ends a little low"
+            ],
+            "answer": 0,
+            "diagram": {
+              "widget": "plot",
+              "params": {
+                "model": "loop",
+                "set": {
+                  "kp": 4,
+                  "d": -0.5,
+                  "td": 8,
+                  "T": 20
+                },
+                "curves": [
+                  {
+                    "label": "P",
+                    "set": {
+                      "ki": 0
+                    }
+                  },
+                  {
+                    "label": "PI"
+                  }
+                ],
+                "x": {
+                  "label": "time, s"
+                },
+                "y": {
+                  "label": "speed, m/s",
+                  "min": 0,
+                  "max": 1.3
+                },
+                "second": {
+                  "label": "thrust",
+                  "min": 0,
+                  "max": 4
+                },
+                "sliders": [
+                  {
+                    "param": "ki",
+                    "label": "Integral gain",
+                    "min": 0.5,
+                    "max": 20,
+                    "step": 0.5,
+                    "value": 3
+                  }
+                ],
+                "read": [
+                  {
+                    "out": "error",
+                    "label": "m/s error at the end"
+                  }
+                ]
+              }
+            },
+            "check": "Find the thrust each one ends at. Then push the integral gain up and watch it start to ring.",
+            "explanation": "P has to pay for the wind with extra error: from 0.2 to 0.3. PI’s sum quietly grows until it covers the wind. The surprise is how gently: integral action is patient, not strong.",
+            "source": "Åström & Murray, Feedback Systems, §2.3, p. 2-14 to 2-16"
+          },
+          {
+            "id": "m1-u1-l5-s8",
+            "type": "typed",
+            "prompt": "Why can a controller with integral action only settle where the error is zero?",
+            "keywords": [
+              "grow|chang|add|accumul|sum|increas|integra|build|wind",
+              "zero|constant|stop|no error|settle|steady|stops"
+            ],
+            "modelAnswer": "While there is any error, the integral keeps changing, so the thrust keeps changing and the boat isn’t settled. It can only be at rest when the error is zero.",
+            "explanation": "Notice what this doesn’t promise: that it will settle at all. Integral action removes steady error if the loop is stable.",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-19; Ex. 1.5"
+          },
+          {
+            "id": "m1-u1-l5-s9",
+            "type": "concept",
+            "title": "Past, present, future",
+            "body": "Add one more term and you have **PID**:\n\n$$u = k_p\\,e + k_i\\int e\\,dt + k_d\\,\\frac{de}{dt}$$\n\n- **P** acts on the error **now**.\n- **I** acts on the error **so far**.\n- **D** acts on where the error is **heading**: it extends the current slope a little into the future.\n\nIt is by far the most used controller in industry, and many are really PI, with D left out. D reads slopes, and noise is nothing but steep little slopes.",
+            "diagram": {
+              "widget": "plot",
+              "caption": "After Fig. 1.15, Åström & Murray ch. 1.",
+              "params": {
+                "model": "pid-error",
+                "x": {
+                  "label": "time, s"
+                },
+                "y": {
+                  "label": "error",
+                  "min": -1.5,
+                  "max": 1.8
+                },
+                "sliders": [
+                  {
+                    "param": "t",
+                    "label": "Now",
+                    "min": 0.5,
+                    "max": 8,
+                    "step": 0.5,
+                    "value": 1.5,
+                    "unit": "s"
+                  }
+                ],
+                "read": [
+                  {
+                    "out": "now",
+                    "label": "P sees"
+                  },
+                  {
+                    "out": "past",
+                    "label": "I sees"
+                  },
+                  {
+                    "out": "ahead",
+                    "label": "D sees"
+                  }
+                ]
+              }
+            },
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-19 to 1-20"
+          },
+          {
+            "id": "m1-u1-l5-s10",
+            "type": "mcq",
+            "prompt": "At the \"now\" of a falling error curve, the error is still positive but dropping fast. What does each term want?",
+            "options": [
+              "P, I and D all push harder",
+              "P pulls back; D pushes harder",
+              "P still pushes; D pulls back, because the error is about to be gone"
+            ],
+            "answer": 2,
+            "explanation": "P only sees that the error is above zero. D sees the slope, which is negative, so it eases off early. That is how D damps a swing before it happens. \"All push\" forgets that a slope has a sign.",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-19 to 1-20"
+          },
+          {
+            "id": "m1-u1-l5-s11",
+            "type": "match",
+            "prompt": "Match each controller to what it reacts to.",
+            "pairs": [
+              [
+                "On-off",
+                "Only which side of the target you are on"
+              ],
+              [
+                "P",
+                "How big the error is now"
+              ],
+              [
+                "I",
+                "How much error has piled up"
+              ],
+              [
+                "D",
+                "How fast the error is changing"
+              ]
+            ],
+            "explanation": "P and D are easy to mix up on a moving boat: P cares that you are 10° off, D that you are closing at 5° a second and should ease off.",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-18 to 1-20"
+          },
+          {
+            "id": "m1-u1-l5-s12",
+            "type": "sort",
+            "prompt": "What would you use?",
+            "categories": [
+              "On-off",
+              "P is enough",
+              "PI"
+            ],
+            "items": [
+              {
+                "text": "Bilge pump: keep the water below a mark",
+                "category": 0
+              },
+              {
+                "text": "Hold exactly 1 m/s for a survey, in changing wind",
+                "category": 2
+              },
+              {
+                "text": "Inner loop whose small steady error the outer loop will correct",
+                "category": 1
+              },
+              {
+                "text": "Fan that keeps the electronics box from overheating",
+                "category": 0
+              }
+            ],
+            "explanation": "Start from what error you can live with. A bilge pump doesn’t need finesse, a survey needs no steady error, and an inner loop can be a little short if something above it corrects the target.",
+            "source": "Uses Åström & Murray, Feedback Systems, §1.6, p. 1-18 to 1-20"
+          },
+          {
+            "id": "m1-u1-l5-s13",
+            "type": "recall",
+            "prompt": "From memory: on-off, P, I and D. What does each react to, and what is its weakness?",
+            "page": "A-12",
+            "keyPoints": [
+              "On-off: simple, but it swings; hysteresis trades swing size for switching",
+              "P: smooth, but leaves $e = r/(1+L)$ when steady thrust is needed",
+              "I: removes steady error, because the sum only rests at zero error",
+              "Too much I makes the loop swing",
+              "D: acts on the slope, looks ahead, hates noise",
+              "P is now, I is the past, D is the future"
+            ],
+            "source": "Unit 1, lesson 5"
+          }
+        ],
+        "cards": [
+          {
+            "id": "m1-c-p-short",
+            "kind": "why",
+            "front": "Why does proportional control stop short of the target?",
+            "back": "Holding the target takes steady thrust, and P only gives thrust when there is error. The leftover is $r/(1+L)$.",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-19"
+          },
+          {
+            "id": "m1-c-i-zero",
+            "kind": "derive",
+            "front": "Show in one line why integral action gives zero steady error.",
+            "back": "At rest $u$ is constant, so $\\int e\\,dt$ isn’t changing, so $e = 0$. (Only if the loop settles at all.)",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-19; Ex. 1.5"
+          },
+          {
+            "id": "m1-c-pid-time",
+            "kind": "what",
+            "front": "Past, present, future: which part of PID is which?",
+            "back": "P: the error now. I: the error added up so far. D: where the error is heading, from its slope.",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-19"
+          },
+          {
+            "id": "m1-c-hysteresis",
+            "kind": "why",
+            "front": "What does hysteresis buy an on-off controller, and what does it cost?",
+            "back": "Fewer switches, so relays and motors last. The cost is bigger, slower swings: the output wanders across the whole band.",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-18"
+          },
+          {
+            "id": "m1-c-d-noise",
+            "kind": "why",
+            "front": "Why do so many \"PID\" controllers leave out the D?",
+            "back": "D reacts to slope, and sensor noise is full of steep slopes, so it shakes the actuator. PI is often good enough.",
+            "source": "Åström & Murray, Feedback Systems, §1.6, p. 1-19 to 1-20; noise from §1.5"
+          }
+        ]
+      },
+      {
+        "id": "m1-u1-l6",
+        "title": "Follow a target, switch modes",
+        "minutes": 15,
+        "summary": "Turn \"how fast, how smooth\" into gains, then add the logic that decides when to use them.",
+        "notebookTask": {
+          "page": "A-13",
+          "prompt": "Draw the modes of the trash robot and what moves it between them."
+        },
+        "steps": [
+          {
+            "id": "m1-u1-l6-s1",
+            "type": "pretest",
+            "prompt": "Cruise control is on and you brake. A good system should...",
+            "options": [
+              "Stop controlling, but remember the set speed",
+              "Stop controlling and forget the set speed",
+              "Fight the brake to hold the set speed"
+            ],
+            "answer": 0,
+            "explanation": "Control laws hold a value; logic decides whether they should. Remembering the target is what makes \"resume\" possible.",
+            "source": "Åström & Murray, Feedback Systems, §1.7, p. 1-20 to 1-21"
+          },
+          {
+            "id": "m1-u1-l6-s2",
+            "type": "concept",
+            "title": "Choose the behaviour, then the gains",
+            "body": "Guessing gains is slow. Instead, say how the loop should behave and solve for them. Take our boat with PI control:\n\n$\\frac{dy}{dt} = -a\\,y + b\\,u$\n\nWrite $s$ for \"take the time derivative\" (unit 6 explains why that works). The closed loop then boils down to one polynomial:\n\n$s^2 + (a + b k_p)\\,s + b k_i$\n\nA well-behaved loop looks like $s^2 + 2\\zeta\\omega\\,s + \\omega^2$. Here $\\omega$ sets the **speed** and $\\zeta$ (damping) how little it **overshoots**. Match the terms:\n\n$$k_p = \\frac{2\\zeta\\omega - a}{b}, \\qquad k_i = \\frac{\\omega^2}{b}$$",
+            "example": "$a = b = 0.5$, $\\zeta = 0.7$, $\\omega = 1$: $k_p = (1.4 - 0.5)/0.5 = 1.8$ and $k_i = 1/0.5 = 2$.",
+            "source": "Åström & Murray, Feedback Systems, §2.4, p. 2-17"
+          },
+          {
+            "id": "m1-u1-l6-s3",
+            "type": "typed",
+            "prompt": "Same boat, $a = b = 0.5$, but twice as fast: $\\omega = 2$, $\\zeta = 0.7$. What is $k_p$?",
+            "number": {
+              "value": 4.6,
+              "tolerance": 0.02
+            },
+            "modelAnswer": "$k_p = \\frac{2 \\times 0.7 \\times 2 - 0.5}{0.5} = \\frac{2.3}{0.5} = 4.6$",
+            "explanation": "Don’t forget to take off $a$: it is the damping the water already gives you for free.",
+            "source": "Åström & Murray, Feedback Systems, §2.4, p. 2-17"
+          },
+          {
+            "id": "m1-u1-l6-s4",
+            "type": "typed",
+            "prompt": "And $k_i$, still with $\\omega = 2$ and $b = 0.5$?",
+            "number": {
+              "value": 8,
+              "tolerance": 0.02
+            },
+            "modelAnswer": "$k_i = \\frac{\\omega^2}{b} = \\frac{4}{0.5} = 8$",
+            "explanation": "Twice as fast needs four times the integral gain, because it grows with the square of ω. Speed is expensive.",
+            "source": "Åström & Murray, Feedback Systems, §2.4, p. 2-17"
+          },
+          {
+            "id": "m1-u1-l6-s5",
+            "type": "predict",
+            "prompt": "You ask for the faster design. Apart from the speed, what changes most at the moment the target steps up?",
+            "options": [
+              "The steady error",
+              "The first burst of thrust",
+              "Nothing else"
+            ],
+            "answer": 1,
+            "diagram": {
+              "widget": "plot",
+              "params": {
+                "model": "loop",
+                "set": {
+                  "T": 10
+                },
+                "curves": [
+                  {
+                    "label": "ω = 1",
+                    "set": {
+                      "kp": 1.8,
+                      "ki": 2
+                    }
+                  },
+                  {
+                    "label": "ω = 2",
+                    "set": {
+                      "kp": 4.6,
+                      "ki": 8
+                    }
+                  }
+                ],
+                "x": {
+                  "label": "time, s"
+                },
+                "y": {
+                  "label": "speed, m/s",
+                  "min": 0,
+                  "max": 1.4
+                },
+                "second": {
+                  "label": "thrust",
+                  "min": 0,
+                  "max": 5
+                },
+                "sliders": [
+                  {
+                    "param": "umax",
+                    "label": "Thruster limit",
+                    "min": 1.2,
+                    "max": 5,
+                    "step": 0.2,
+                    "value": 5
+                  }
+                ],
+                "read": [
+                  {
+                    "out": "peak",
+                    "label": "m/s highest speed"
+                  }
+                ]
+              }
+            },
+            "check": "Bring the thruster limit down to 1.6. How much of the fast design is left?",
+            "explanation": "The first push is $k_p$ times the step: 1.8 against 4.6. If the thruster can’t give 4.6, you have a fast design on paper only. Both end with zero error, because both have integral action.",
+            "source": "Åström & Murray, Feedback Systems, §2.4, p. 2-17 to 2-18"
+          },
+          {
+            "id": "m1-u1-l6-s6",
+            "type": "concept",
+            "title": "Two knobs: following and resisting",
+            "body": "A step in the target makes P kick hard, and the kick causes overshoot. But you may want that gain for the wind. So let P see only part of the target:\n\n$$u = k_p(\\beta r - y) + k_i\\int (r - y)\\,dt$$\n\nWith $\\beta = 1$ it is ordinary PI. With $\\beta = 0$, P only resists movement and the integral does the following. The wind enters through $y$, which hasn’t changed, so **resisting wind stays exactly the same**.\n\nThat is a controller with **two degrees of freedom**. It needs $r$ and $y$ separately, not just their difference.",
+            "source": "Åström & Murray, Feedback Systems, §2.4, p. 2-18 to 2-20"
+          },
+          {
+            "id": "m1-u1-l6-s7",
+            "type": "predict",
+            "prompt": "You lower $\\beta$ from 1 to 0. The target steps up at 0 s, the wind hits at 9 s. What changes?",
+            "options": [
+              "Both responses get gentler",
+              "Only the response to the target",
+              "Only the response to the wind"
+            ],
+            "answer": 1,
+            "diagram": {
+              "widget": "plot",
+              "params": {
+                "model": "loop",
+                "set": {
+                  "kp": 1.8,
+                  "ki": 2,
+                  "d": -0.5,
+                  "td": 9,
+                  "T": 16
+                },
+                "curves": [
+                  {
+                    "label": "ordinary PI",
+                    "set": {
+                      "beta": 1
+                    }
+                  },
+                  {
+                    "label": "yours"
+                  }
+                ],
+                "x": {
+                  "label": "time, s"
+                },
+                "y": {
+                  "label": "speed, m/s",
+                  "min": 0,
+                  "max": 1.3
+                },
+                "second": {
+                  "label": "thrust",
+                  "min": 0,
+                  "max": 2.4
+                },
+                "sliders": [
+                  {
+                    "param": "beta",
+                    "label": "β",
+                    "min": 0,
+                    "max": 1,
+                    "step": 0.1,
+                    "value": 0
+                  }
+                ],
+                "read": [
+                  {
+                    "out": "peak",
+                    "label": "m/s highest speed"
+                  }
+                ]
+              }
+            },
+            "check": "Move β and look only at the part after 9 s.",
+            "explanation": "$\\beta$ multiplies $r$ and nothing else. After 9 s the target is constant and the two curves are the same. You get a gentle start without giving up any grip on the wind.",
+            "source": "Åström & Murray, Feedback Systems, §2.4, p. 2-19"
+          },
+          {
+            "id": "m1-u1-l6-s8",
+            "type": "concept",
+            "title": "Logic decides which law is running",
+            "body": "A control law answers \"how much\". Something else must answer \"should I be doing this at all?\" That is a **state machine**: a few named modes, and the events that move you between them.\n\nIn **Hold** the controller is off but the set speed is kept. In **Standby** you have to set a speed first.\n\nA boat needs the same: idle, manual, cruise, station-keeping, return home.",
+            "diagram": {
+              "widget": "block-diagram",
+              "caption": "Cruise control, after Fig. 1.16, Åström & Murray ch. 1. The off button leads back to Off from every mode.",
+              "params": {
+                "height": 176,
+                "nodes": [
+                  {
+                    "id": "off",
+                    "label": "Off",
+                    "x": 40,
+                    "y": 60,
+                    "w": 56
+                  },
+                  {
+                    "id": "standby",
+                    "label": "Standby",
+                    "x": 152,
+                    "y": 60,
+                    "w": 74
+                  },
+                  {
+                    "id": "cruise",
+                    "label": "Cruise",
+                    "x": 268,
+                    "y": 60,
+                    "w": 74
+                  },
+                  {
+                    "id": "hold",
+                    "label": "Hold",
+                    "x": 268,
+                    "y": 150,
+                    "w": 74
+                  }
+                ],
+                "edges": [
+                  {
+                    "from": "off",
+                    "to": "standby",
+                    "id": "on",
+                    "label": "on"
+                  },
+                  {
+                    "from": "standby",
+                    "to": "cruise",
+                    "id": "set",
+                    "label": "set"
+                  },
+                  {
+                    "from": "cruise",
+                    "to": "standby",
+                    "id": "cancel",
+                    "label": "cancel",
+                    "via": [
+                      [
+                        268,
+                        20
+                      ],
+                      [
+                        152,
+                        20
+                      ]
+                    ],
+                    "labelAt": [
+                      210,
+                      14
+                    ]
+                  },
+                  {
+                    "from": "cruise",
+                    "to": "hold",
+                    "id": "brake",
+                    "label": "brake",
+                    "via": [
+                      [
+                        252,
+                        105
+                      ]
+                    ],
+                    "labelAt": [
+                      226,
+                      109
+                    ]
+                  },
+                  {
+                    "from": "hold",
+                    "to": "cruise",
+                    "id": "resume",
+                    "label": "resume",
+                    "via": [
+                      [
+                        284,
+                        105
+                      ]
+                    ],
+                    "labelAt": [
+                      312,
+                      109
+                    ]
+                  }
+                ],
+                "trace": [
+                  {
+                    "at": [
+                      "on",
+                      "standby"
+                    ],
+                    "note": "Ready, but there is no target yet, so nothing is controlled."
+                  },
+                  {
+                    "at": [
+                      "set",
+                      "cruise"
+                    ],
+                    "note": "The speed you have now becomes the target. PI control starts."
+                  },
+                  {
+                    "at": [
+                      "brake",
+                      "hold"
+                    ],
+                    "note": "Control stops at once. The target is kept."
+                  },
+                  {
+                    "at": [
+                      "resume",
+                      "cruise"
+                    ],
+                    "note": "Back to the old target."
+                  }
+                ]
+              }
+            },
+            "source": "Åström & Murray, Feedback Systems, §1.7, p. 1-20 to 1-21"
+          },
+          {
+            "id": "m1-u1-l6-s9",
+            "type": "mcq",
+            "prompt": "Starting from Off you press **on**, **set**, brake, then press **resume**, then **cancel**. Which mode are you in?",
+            "options": [
+              "Cruise",
+              "Hold",
+              "Standby",
+              "Off"
+            ],
+            "answer": 2,
+            "explanation": "Off → Standby → Cruise → Hold → Cruise → Standby. Cancel and brake both stop control, but only braking goes to Hold, ready to resume.",
+            "source": "Åström & Murray, Feedback Systems, §1.7, p. 1-20 to 1-21"
+          },
+          {
+            "id": "m1-u1-l6-s10",
+            "type": "concept",
+            "title": "Selectors: small logic, big safety",
+            "body": "Some logic needs no modes at all.\n\nA **minimum selector** passes on the smallest of its inputs, a **maximum selector** the largest. Ship boilers use a pair of them so that air always leads fuel, whether power goes up or down. No black smoke in harbour, and no \"if\" statements about which way it is changing.\n\nThe same idea guards sensors. Fit three and only trust a value that two agree on: one can fail and you carry on.",
+            "example": "Thrust = min(what the controller wants, what the battery allows, what is safe near people). One line, always on.",
+            "source": "Åström & Murray, Feedback Systems, §1.7, p. 1-22 to 1-23"
+          },
+          {
+            "id": "m1-u1-l6-s11",
+            "type": "typed",
+            "prompt": "Three compasses read 091°, 093° and 141°. You only trust values that two agree on, to within 5°, and use their average. What heading do you use?",
+            "number": {
+              "value": 92,
+              "tolerance": 0.5,
+              "unit": "°"
+            },
+            "modelAnswer": "(091 + 093) / 2 = 092°",
+            "explanation": "Averaging all three gives 108°, which none of them measured. One bad sensor should cost you nothing, not a third of its error.",
+            "source": "Åström & Murray, Feedback Systems, §1.7, p. 1-22"
+          },
+          {
+            "id": "m1-u1-l6-s12",
+            "type": "notebook",
+            "prompt": "Draw a state machine for the trash robot. Use at least: Idle, Search, Approach, Collect, Return, Stopped. Label each arrow with the event that causes it. Which arrow can start from any mode, and what must the robot remember when it takes it?",
+            "page": "A-13",
+            "modelAnswer": "One good version:\n\n- Idle → Search: start button\n- Search → Approach: litter seen, and sure enough\n- Approach → Search: lost sight of it for 5 s\n- Approach → Collect: within reach\n- Collect → Search: item in the bin\n- Search or Collect → Return: bin full or battery low\n- Return → Idle: docked\n- **Any mode → Stopped**: emergency stop, person too close, or sensor fault\n\nBefore stopping it must store the mode it was in and its goal, as Hold keeps the set speed. Leaving Stopped should need a person, not just the fault going away.",
+            "keyPoints": [
+              "Every mode has a way out, including when something fails",
+              "Every arrow names an event you can detect",
+              "A stop that works from every mode",
+              "The goal is remembered through the stop",
+              "Losing sight of the target is handled"
+            ],
+            "source": "Builds on Åström & Murray, Feedback Systems, §1.7, p. 1-20 to 1-21; Ex. 1.6"
+          },
+          {
+            "id": "m1-u1-l6-s13",
+            "type": "recall",
+            "prompt": "From memory: how do you get from \"how fast, how smooth\" to gains, and what does logic add around the controller?",
+            "page": "A-13",
+            "keyPoints": [
+              "Pick $\\omega$ (speed) and $\\zeta$ (damping), then match terms",
+              "$k_p = (2\\zeta\\omega - a)/b$ and $k_i = \\omega^2/b$",
+              "A faster design needs a bigger first push; the thruster may not have it",
+              "$\\beta$ softens the response to the target and leaves the response to wind alone",
+              "State machine: modes, and the events between them",
+              "Hold remembers the target",
+              "Selectors: min, max, and two-out-of-three voting"
+            ],
+            "source": "Unit 1, lesson 6"
+          }
+        ],
+        "cards": [
+          {
+            "id": "m1-c-pi-gains",
+            "kind": "derive",
+            "front": "Boat $\\dot y = -ay + bu$ with PI control. How do you get $k_p$ and $k_i$ from $\\omega$ and $\\zeta$?",
+            "back": "Match $s^2 + (a + bk_p)s + bk_i$ with $s^2 + 2\\zeta\\omega s + \\omega^2$:\n\n$$k_p = \\frac{2\\zeta\\omega - a}{b}, \\quad k_i = \\frac{\\omega^2}{b}$$",
+            "source": "Åström & Murray, Feedback Systems, §2.4, p. 2-17"
+          },
+          {
+            "id": "m1-c-speed-costs",
+            "kind": "why",
+            "front": "Why may a design that is twice as fast on paper be no faster on the water?",
+            "back": "Its first push is $k_p$ times the step, and $k_i$ grows with $\\omega^2$. If the thruster is at its limit, the extra gain does nothing.",
+            "source": "Åström & Murray, Feedback Systems, §2.4, p. 2-18"
+          },
+          {
+            "id": "m1-c-beta",
+            "kind": "why",
+            "front": "Why does lowering $\\beta$ soften the start but not weaken the grip on the wind?",
+            "back": "$\\beta$ only multiplies the target $r$. Wind shows up in $y$, and the gains on $y$ haven’t changed.",
+            "source": "Åström & Murray, Feedback Systems, §2.4, p. 2-19"
+          },
+          {
+            "id": "m1-c-hold-mode",
+            "kind": "why",
+            "front": "In a cruise controller, why are Hold and Standby different modes?",
+            "back": "Both stop control. Hold keeps the target, so you can resume; Standby has none, so you must set one first.",
+            "source": "Åström & Murray, Feedback Systems, §1.7, p. 1-20 to 1-21"
+          },
+          {
+            "id": "m1-c-vote",
+            "kind": "how",
+            "front": "Three sensors disagree. Why vote instead of averaging?",
+            "back": "An average carries a third of a broken sensor’s error. Voting (trust what two agree on) carries none of it, as long as only one fails.",
+            "source": "Åström & Murray, Feedback Systems, §1.7, p. 1-22"
+          }
+        ]
+      }
+    ]
+  },
+  "reading": [
+    {
+      "bookId": "feedback-systems",
+      "chapters": [
+        {
+          "id": "fbs-ch1",
+          "title": "1. Introduction",
+          "read": "S",
+          "chunks": [
+            {
+              "id": "fbs-ch1-a",
+              "title": "1.1 to 1.4: feedback, feedforward, control",
+              "pages": "1-1 to 1-13",
+              "preQuestions": [
+                "Why is it hard to say what causes what in a feedback loop?",
+                "Where did engineers first need feedback?"
+              ],
+              "cueQuestions": [
+                "What makes a system closed loop rather than open loop?",
+                "What does Table 1.1 say about model uncertainty?",
+                "What are the parts of the computer-controlled system in Fig. 1.4, and where does noise get in?",
+                "Why does a power grid need control at all?",
+                "How does force feedback make an accelerometer better than its own sensor?"
+              ],
+              "recallKeyPoints": [
+                "Two systems that influence each other form a loop; simple cause and effect breaks down",
+                "Negative feedback fights change, positive feeds it",
+                "Feedforward acts on plans and needs a model; feedback acts on deviations",
+                "Control is algorithms plus feedback: sense, compute, actuate",
+                "Uses: power, telephone amplifiers, flight, instruments, biology"
+              ]
+            },
+            {
+              "id": "fbs-ch1-b",
+              "title": "1.5 to 1.8: properties, simple controllers, logic, layers",
+              "pages": "1-13 to 1-27",
+              "preQuestions": [
+                "What can go wrong when you add feedback?",
+                "What do you expect each letter of PID to do?"
+              ],
+              "cueQuestions": [
+                "What do the three curves in Fig. 1.11 show about robustness?",
+                "Why was the Wright Flyer built unstable?",
+                "How do the three loops in Fig. 1.13 make design easier?",
+                "Why does proportional control leave an error?",
+                "What are the four modes in Fig. 1.16, and what does Hold remember?",
+                "How do the selectors in Fig. 1.18 keep air ahead of fuel?",
+                "How are the layers of Alice in Fig. 1.23 split up?"
+              ],
+              "recallKeyPoints": [
+                "Feedback gives robustness, new dynamics and modular parts",
+                "It can also cause instability, inject noise and add complexity",
+                "On-off, P, PI and PID: what each reacts to and leaves behind",
+                "Logic (state machines, selectors) surrounds the control law",
+                "Large systems are layered, with a supervisor for faults"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fbs-ch2",
+          "title": "2. Feedback Principles",
+          "read": "S",
+          "chunks": [
+            {
+              "id": "fbs-ch2-a",
+              "title": "2.1: static models",
+              "pages": "2-1 to 2-5",
+              "preQuestions": [
+                "If a controller has gain k, how much of a disturbance would you guess gets through?"
+              ],
+              "cueQuestions": [
+                "What does saturation do to the loop in Fig. 2.1?",
+                "By what factor does feedback widen the linear range?",
+                "Derive eq. (2.7). What does it say when k = 100?",
+                "Why is the superregenerative amplifier so sensitive?"
+              ],
+              "recallKeyPoints": [
+                "Closed loop gain is k/(k+1)",
+                "Disturbances and small gain errors are both divided by k+1",
+                "The linear range gets wider by the same factor",
+                "Positive feedback does the opposite: gain k/(1−k), touchy near 1"
+              ]
+            },
+            {
+              "id": "fbs-ch2-c",
+              "title": "2.3 and 2.4: disturbances and tracking",
+              "pages": "2-12 to 2-20",
+              "preQuestions": [
+                "How would you choose two gains if you knew how fast the loop should be?"
+              ],
+              "cueQuestions": [
+                "What is a regulation problem, and what is a servo problem?",
+                "Compare the two columns of Fig. 2.8. What does the integral term change?",
+                "How do ω and ζ turn into gains?",
+                "What are unmodelled dynamics, and how do they limit ω?",
+                "What does β change in Fig. 2.11, and what does it leave alone?"
+              ],
+              "recallKeyPoints": [
+                "P control: error b·v0/(a + b·kp), faster with more gain",
+                "PI removes the steady error",
+                "Match the characteristic polynomial to choose gains",
+                "Unmodelled dynamics put a ceiling on speed",
+                "Two degrees of freedom separate following from resisting"
+              ]
+            },
+            {
+              "id": "fbs-ch2-d",
+              "title": "2.5 and 2.6: robustness and positive feedback",
+              "pages": "2-20 to 2-27",
+              "preQuestions": [
+                "How could you build a clean amplifier from parts that distort?"
+              ],
+              "cueQuestions": [
+                "What does Fig. 2.14 show that Fig. 2.12 doesn’t?",
+                "What limits how large the integral gain can be?",
+                "How did Hewlett use both kinds of feedback in one circuit?",
+                "How does positive feedback with saturation give a circuit memory?"
+              ],
+              "recallKeyPoints": [
+                "Put the loop around the unreliable part",
+                "The fastest usable gain is set by dynamics you left out",
+                "Positive feedback plus a limit gives oscillators, switches and memory",
+                "Hysteresis: the output depends on where it came from"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bookId": "probabilistic-robotics",
+      "chapters": [
+        {
+          "id": "prob-ch1",
+          "title": "1. Introduction",
+          "read": "F",
+          "chunks": [
+            {
+              "id": "prob-ch1-a",
+              "title": "Whole chapter",
+              "pages": "1 to 8",
+              "preQuestions": [
+                "Where does a robot’s uncertainty come from?",
+                "What would a robot do differently if it knew how unsure it was?"
+              ],
+              "cueQuestions": [
+                "What are the five sources of uncertainty?",
+                "Follow Fig. 1.1: why does the belief have three peaks after the first door?",
+                "Why does moving blur the belief?",
+                "What two prices do probabilistic methods pay?",
+                "What is the kidnapped robot problem?"
+              ],
+              "recallKeyPoints": [
+                "Uncertainty: environment, sensors, robot, models, computation",
+                "Belief is a distribution over all places, not one guess",
+                "Sensing sharpens the belief; moving shifts and blurs it",
+                "Costs: more computing, and approximation",
+                "A robot that knows its own uncertainty copes better"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bookId": "intelligent-autonomy",
+      "chapters": [
+        {
+          "id": "ia-ch1",
+          "title": "1. Introduction",
+          "read": "S",
+          "chunks": [
+            {
+              "id": "ia-ch1-a",
+              "title": "Whole chapter",
+              "pages": "1 to 5",
+              "preQuestions": [
+                "Why would anyone replace a remotely operated vehicle that works?"
+              ],
+              "cueQuestions": [
+                "What are the drawbacks of crewed and of remotely operated vehicles?",
+                "What does the book say a team of marine vehicles must cope with on its own?",
+                "What does a surface craft add to an underwater vehicle?"
+              ],
+              "recallKeyPoints": [
+                "Remote operation is costly: ship, crane, tired pilots",
+                "Autonomy means handling internal faults and a changing environment",
+                "A surface craft can track, relay and supervise an underwater one"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ia-ch2",
+          "title": "2. Existing Robotic Control Architectures",
+          "read": "K",
+          "chunks": [
+            {
+              "id": "ia-ch2-a",
+              "title": "Skim",
+              "pages": "7 to 10",
+              "preQuestions": [
+                "One program that does everything, or many small ones?"
+              ],
+              "cueQuestions": [
+                "What is gained and lost with many agents per vehicle?",
+                "What can the book’s architecture do that the ones it reviews can’t?"
+              ],
+              "recallKeyPoints": [
+                "Many agents: simpler parts, more communication",
+                "One agent: less communication, more computing in one place",
+                "Goal: plan, monitor health and re-plan on board"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "id": "m1-p1",
+      "type": "notebook",
+      "prompt": "Your boat follows $\\frac{dv}{dt} = -0.25\\,v + 0.5\\,(u + w)$, with speed $v$ in m/s, thrust command $u$ and wind push $w$.\n\na) With no control, what does a steady push $w = -0.4$ do to the speed?\nb) Choose a proportional gain so that at most 20% of that effect is left.\nc) What are the time constants before and after?",
+      "solution": "**a)** At rest $0 = -0.25v + 0.5w$, so $v = 2w = -0.8$ m/s.\n\n**b)** We need $\\frac{1}{1+L} \\le 0.2$, so $L \\ge 4$. Here $L = \\frac{b k_p}{a} = \\frac{0.5\\,k_p}{0.25} = 2k_p$, so $k_p \\ge 2$. Check: $v = \\frac{0.5 \\times (-0.4)}{0.25 + 0.5 \\times 2} = -0.16$ m/s, which is 20% of 0.8.\n\n**c)** Before: $1/0.25 = 4$ s. After: $1/(0.25 + 1) = 0.8$ s, five times faster, because $1 + L = 5$.\n\n**Common slip:** using $L = k_p$. The boat’s own gain $b/a = 2$ is part of the loop.",
+      "tags": [
+        "disturbance",
+        "loop-gain",
+        "feedback-systems-2.3"
+      ]
+    },
+    {
+      "id": "m1-p2",
+      "type": "notebook",
+      "prompt": "Same boat ($a = 0.25$, $b = 0.5$), now with PI control. You want $\\omega = 0.8$ rad/s and $\\zeta = 0.9$.\n\na) Find $k_p$ and $k_i$.\nb) The target jumps by 1 m/s. What is the first thrust command, and does a thruster with a limit of 2 cope?\nc) The thruster can only give 2. Suggest two different ways out.",
+      "solution": "**a)** $k_p = \\frac{2 \\times 0.9 \\times 0.8 - 0.25}{0.5} = \\frac{1.19}{0.5} = 2.38$ and $k_i = \\frac{0.64}{0.5} = 1.28$.\n\n**b)** The first push is $k_p \\times 1 = 2.38$. That is over the limit, so the thruster saturates and the integral starts to wind up.\n\n**c)** Either ask for less ($\\omega = 0.6$ gives $k_p = 1.66$), or use two degrees of freedom: with $\\beta = 0.8$ the first push is $0.8 \\times 2.38 = 1.9$, and the grip on the wind is unchanged. Ramping the target instead of stepping it also works.\n\n**Based on** Feedback Systems Ex. 2.6, with a boat in place of the car.",
+      "tags": [
+        "pi-design",
+        "saturation",
+        "feedback-systems-2.4"
+      ]
+    },
+    {
+      "id": "m1-p3",
+      "type": "notebook",
+      "prompt": "An amplifier in Revu has gain 200, but across devices and temperatures it varies by ±15%. You want the final gain steady to within ±1%.\n\na) How large must the loop gain be, using the rule for small changes?\nb) If the loop gain is set by feeding back a fraction $f$ of the output, so $L = 200f$, what is $f$ and what is the final gain?\nc) What did you pay?",
+      "solution": "**a)** $\\frac{15}{1+L} \\le 1$, so $1 + L \\ge 15$ and $L = 14$. Leave a margin, because 15% is not a very small change. Exactly: 15% less gain gives $L = 11.9$, and the closed-loop gain falls by $1 - \\frac{0.85 \\times 15}{12.9} = 1.2\\%$. So take $L = 18$: then it falls by $1 - \\frac{0.85 \\times 19}{16.3} = 0.9\\%$.\n\n**b)** $f = 18/200 = 0.09$. Final gain $= \\frac{200}{1 + 18} = 10.5$, close to $1/f = 11.1$.\n\n**c)** Gain: from 200 down to about 10. That is Black’s trade: plenty of rough gain for a little steady gain.",
+      "tags": [
+        "robustness",
+        "loop-gain",
+        "feedback-systems-2.5"
+      ]
+    },
+    {
+      "id": "m1-p4",
+      "type": "notebook",
+      "prompt": "A proportional speed loop on the trash robot has loop gain 6. The speed sensor adds noise of ±0.05 m/s and the controller gain is 12 (the robot’s own gain is 0.5).\n\na) What share of a slope’s effect is left?\nb) How big are the thrust jitters caused by noise?\nc) A colleague doubles the controller gain \"to be safe\". Work out both numbers again and say what else you would check first.",
+      "solution": "**a)** $\\frac{1}{1+6} = 14\\%$.\n\n**b)** $12 \\times 0.05 = \\pm 0.6$.\n\n**c)** $L = 12$: the slope’s effect falls to $\\frac{1}{13} = 7.7\\%$, and the jitter doubles to $\\pm 1.2$. Before accepting that, check the delay in the loop: a gain that is fine without delay can swing with it. Then look at the thrust, not only the speed, on a real run.\n\n**Common slip:** multiplying the noise by the loop gain. The jitter in the command comes from the **controller** gain; the robot isn’t in that path.",
+      "tags": [
+        "noise",
+        "delay",
+        "feedback-systems-1.5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+// The M1 outline as data. build-plan.mjs turns it into ledger.md and figures.md and checks that nothing is missing.
+//
+// Lesson line:  title | minutes | level | objective | what it covers
+// Levels:       R remember, U understand, A apply, C analyse or create
+// Coverage:     "AM 1.1 1.2~ 4.3^"  = book, then sections. No mark: taught in full. ~ short. ^ overview only.
+//               "AM 12^" covers a whole chapter. G1..G18 are the gap fills listed in plan.md.
+
+export const books = {
+  AM: 'Åström & Murray, Feedback Systems',
+  LA: 'Labbe, Kalman and Bayesian Filters in Python',
+  BF: 'Barfoot, State Estimation for Robotics',
+  TH: 'Thrun, Burgard & Fox, Probabilistic Robotics',
+  LP: 'Lynch & Park, Modern Robotics',
+  GE: 'Géron, Hands-On Machine Learning',
+  BI: 'Bishop & Bishop, Deep Learning',
+  WI: 'Wilson, Basic Naval Architecture: Ship Stability',
+  IN: 'Insaurralde, Intelligent Autonomy for Unmanned Marine Vehicles',
+  FD: 'Ferreira & Dias, Probabilistic Approaches for Robotic Perception',
+}
+
+export const units = [
+  {
+    title: 'The autonomy loop',
+    why: 'The map for everything after it: what a boat has to sense, estimate, decide and do, and why feedback is the trick.',
+    lessons: `
+What makes a boat autonomous | 14 | U | Trace one decision of the boat through sense, estimate, decide and act | AM 1.3 1.8~; TH 1.1 1.2 1.3~ 1.4~; IN 1.1 1.2~ 1.3~ 2.1~
+Feedback and feedforward | 15 | U | Say what each can and cannot fix, and pick one for a given disturbance | AM 1.1 1.2 1.5
+Why feedback works | 15 | A | Compute how loop gain shrinks a disturbance and a modelling error | AM 2.1 2.3 2.5 1.4~
+What feedback costs | 14 | U | Explain how delay, noise and high gain turn feedback against you | AM 1.5 2.6
+On-off, P, PI and PID | 15 | U | Predict the steady error and the response of each simple controller | AM 1.6 2.3
+Follow a target, switch modes | 15 | A | Turn a wanted speed and damping into PI gains, and draw the logic that switches controllers | AM 1.7 2.4`,
+  },
+  {
+    title: 'Frames, pose and motion',
+    why: 'Every later unit says where something is relative to something else. Get the frames wrong and nothing else works.',
+    lessons: `
+Configurations and degrees of freedom | 10 | A | Count the degrees of freedom of a boat, a gripper and a wheeled robot | LP 1~ 2.1 2.2 2.3
+What a vehicle cannot do | 10 | U | Tell a position constraint from a velocity constraint, and spot an underactuated vehicle | LP 2.4 2.5
+Rotating a frame in the plane | 12 | A | Move a sensor reading from the boat frame to the world frame | LP 3.1; BF 6.1
+Rotation matrices in 3-D | 12 | A | Build, check, combine and invert rotation matrices | LP 3.2; BF 6.2
+Euler angles, gimbal lock and quaternions | 12 | U | Choose a rotation representation and say what it costs | LP B; G3
+Homogeneous transforms | 12 | A | Chain transforms from camera to boat to world | LP 3.3; BF 6.3
+Twists and wrenches | 12 | U | Describe a motion and a force in one six-number form | LP 3.3 3.4 A~
+North-east-down, body, heading and course | 12 | A | Separate heading, course and sideslip when a current is running | G3 G4
+Wheels and odometry | 12 | A | Turn wheel counts into a pose and explain how the error grows | LP 13.1 13.2~ 13.3 13.4 13.5~
+Cameras, range sensors and inertial sensors | 12 | U | Write what each sensor measures as a function of the pose | BF 6.4; FD 2.1~ 2.2 2.3
+Arms, planning and grasping in one map | 12 | R | Know what the rest of Modern Robotics offers and when to open it | LP 4^ 5^ 6^ 7^ 8^ 9^ 10^ 11^ 12^ C^ D^`,
+  },
+  {
+    title: 'Staying upright',
+    why: 'Autonomy is no use on a boat that capsizes. This is the smallest amount of naval architecture that keeps the hull honest.',
+    lessons: `
+Buoyancy and displacement | 12 | A | Find the draught of a loaded hull from Archimedes | WI 3.1 3.2 3.3 3.4 3.5 1.6~ 1.7~ 1.8~ 2.1~ 2.2~
+Metacentre and GM | 12 | A | Compute GM for a simple hull and judge its stability | WI 5.1 5.2~ 5.3 5.6~ 5.7~ 5.8 5.9 8.1 8.2 8.3~ 8.4~ 8.5~ 8.6~
+Loading, trim and free surface | 12 | A | Predict what a battery, a full bin or loose water does to GM and trim | WI 2.3 2.4~ 2.5~ 2.6~ 2.7~ 2.8 2.9 5.4 5.5~ 7.1~ 7.2 7.3 7.4 7.5 7.6~ 7.7~ 8.7
+The righting lever at large angles | 12 | C | Read a GZ curve and say which change helps most | WI 9.1 9.2 9.3 10.1 10.2 10.3~ 10.4
+Measuring your own hull | 12 | A | Find volume by Simpson's rule and KG by an inclining test | WI 4.1~ 4.2 4.3 6.1 6.2 6.3~ 6.4~ 7.8
+Flooding, launching and stability rules | 10 | R | Know what the damage and second-generation rules check, and that they are written for ships | WI 1.1^ 1.2^ 1.3^ 1.4^ 1.5^ 11^ 12^ 13^ 14^; G17`,
+  },
+  {
+    title: 'Signals',
+    why: 'Every sensor on the boat is a sampled, noisy signal. Filters fix some of that and charge you in delay.',
+    lessons: `
+Sampling and aliasing | 12 | A | Choose a sample rate and predict the false frequency when it is too low | G1
+Noise, precision and quantisation | 10 | A | Separate noise from bias and work out what averaging buys | G1
+Linear systems and convolution | 12 | A | Convolve two short signals by hand and explain superposition | G1
+What a spectrum tells you | 12 | U | Explain the DFT as matching against sines and read its axes | G1
+Reading an FFT without fooling yourself | 12 | C | Spot leakage and poor resolution, and fix them with a window or more data | G1
+Moving averages and windowed-sinc filters | 12 | A | Pick a filter for smoothing or for separating frequencies | G1
+Recursive filters and the cost of delay | 12 | C | Design a one-pole low-pass for the gyro and state its lag | G1; AM 9.6~`,
+  },
+  {
+    title: 'Models that move',
+    why: 'Control and filtering both need a model. This unit builds one, tests whether it is stable and makes it linear.',
+    lessons: `
+State, input, output | 12 | A | Write a boat or a tank as a state-space model | AM 3.1 3.2
+Building a model you can trust | 12 | A | Turn physics and data into a model and list what it leaves out | AM 3.3 3.4~ 4.1 4.2~
+The same maths in other worlds | 10 | R | Recognise feedback in circuits, computers, medicine and populations | AM 4.3^ 4.4^ 4.5^ 4.6^ 4.7^
+Phase portraits and equilibria | 12 | U | Read a phase portrait and find where a system can rest | AM 5.1 5.2
+Stability | 12 | A | Decide local stability from eigenvalues | AM 5.3
+Lyapunov: stability without solving | 12 | A | Use an energy-like function to prove stability | AM 5.4 5.5~
+Modes and the matrix exponential | 14 | A | Predict a linear system's motion from its eigenvalues | AM 6.1 6.2
+Step and frequency response | 12 | A | Read rise time, overshoot, gain and phase from a response | AM 2.2 6.3
+Linearising the boat | 12 | A | Linearise a nonlinear model about a cruising speed and say where it breaks | AM 6.4`,
+  },
+  {
+    title: 'Frequency and PID',
+    why: 'PID runs most of the world, including your heading autopilot. This is how to design it instead of guessing.',
+    lessons: `
+Transfer functions | 12 | A | Go between a differential equation and a transfer function | AM 9.1 9.2 9.3
+Block diagrams, poles and zeros | 12 | A | Reduce a loop to one transfer function and read its poles | AM 9.4 9.5
+Bode plots | 14 | A | Sketch and read a Bode plot | AM 9.6
+Nyquist: will the loop be stable? | 14 | A | Judge closed-loop stability from the open loop | AM 10.1 10.2
+Margins and delay | 12 | C | Find the gain, phase and delay margins, and why the numbers can mislead | AM 10.3 10.4 10.5~
+What P, I and D each do | 12 | U | Predict how each term changes the response | AM 11.1
+PID by placing poles | 12 | A | Choose gains for a first- or second-order boat model | AM 11.2
+Tuning on the water | 12 | C | Tune from a step or relay test and check the margins afterwards | AM 11.3
+Integral windup | 10 | A | Explain windup and add anti-windup | AM 11.4
+PID in code | 12 | A | Write a discrete PID with filtered derivative, limits and smooth switching | AM 11.5
+Loop shaping, robustness and hard limits | 14 | U | Say what no controller can achieve, and why | AM 12.1~ 12.2~ 12.3~ 12.5^ 12.6^ 13^ 14^`,
+  },
+  {
+    title: 'Belief',
+    why: 'A sensor never tells you the truth, only evidence. This unit turns evidence into a belief you can compute.',
+    lessons: `
+Blend a guess with a measurement | 12 | A | Run a g-h filter by hand | LA 1^ 2.1 2.2 2.3 2.4
+Choosing g and h | 10 | C | Predict lag and noise from the gains | LA 2.5~ 2.6~ 2.7~ 2.8 2.9 2.10 2.11~ 2.12~
+Probability for robots | 12 | A | Apply total probability and Bayes' rule to a sensor | TH 2.1~ 2.2; FD 1.1 1.2~ 1.3; BF 2.1 1^
+The discrete Bayes filter | 14 | A | Track a position on a grid through noisy moves and readings | LA 3.1 3.2 3.3 3.4 3.5 3.6; TH 4.1
+Predict, update, repeat | 12 | U | State the Bayes filter and the assumption it rests on | TH 2.3 2.4 2.5; LA 3.7 3.8 3.9; FD 3.1~ 3.2~ 1.5~
+Gaussians | 12 | A | Read mean and variance, and say when a Gaussian is the wrong shape | LA 5.1 5.2 5.3 5.4~ 5.5 5.6~ 5.7~; BF 2.2
+Multiplying and adding Gaussians | 14 | A | Derive the product of two Gaussians | LA 6.3; BF 2.2
+Covariance and the error ellipse | 14 | A | Draw the ellipse of a 2×2 covariance from its eigenvectors | LA 7.1~ 7.2; BF 2.2 2.3~`,
+  },
+  {
+    title: 'The Kalman filter',
+    why: 'The centre of the module. You should be able to derive it on a blank page and code it from nothing.',
+    lessons: `
+The one-dimensional Kalman filter | 14 | A | Run predict and update by hand with Gaussians | LA 6.1 6.2 6.4 6.5
+The gain, and tuning by thinking | 12 | C | Predict what changing Q or R does to the estimate | LA 6.6~ 6.7 6.8 6.9 6.10 6.11~
+Velocity for free | 12 | U | Explain how a filter estimates something nobody measured | LA 7.3 7.4
+The matrix equations | 14 | R | Write the five equations and say what each term is for | LA 7.5 8.1~ 8.2 8.3 B~; TH 3.1~ 3.2
+Deriving the Kalman gain | 15 | C | Derive the gain two ways | TH 3.2; BF 3.3; AM 8.4
+Designing F, H, Q and R | 14 | A | Build the four matrices for a constant-velocity boat | LA 8.4 9.1 9.2; G2
+A Kalman filter from scratch | 15 | C | Code the filter in NumPy and check it against FilterPy | LA 7.6 7.7~ 7.8 7.9~ 7.14~ 9.3 A~
+Is my filter lying? | 14 | C | Test a filter's confidence against its actual errors | LA 7.10 7.11 7.12 7.13~; G2
+Tracking a ball, bad readings and all | 12 | A | Extend the model with control input and reject outliers | LA 9.4 9.5
+Batch, smoothing and the information form | 14 | U | Say when to look back over all the data instead of filtering forward | LA 4^; BF 3.1 3.2 3.4~; TH 3.4 3.5~; G2`,
+  },
+  {
+    title: 'Nonlinear fusion on the boat',
+    why: 'Real sensors are nonlinear, biased and sometimes wrong. This unit builds the GPS, compass and gyro filter for your boat.',
+    lessons: `
+What a bend does to a Gaussian | 12 | U | Show why linear filters fail on range and bearing | LA 10.1 10.2 12.1 12.2; BF 4.1; G2
+The extended Kalman filter | 14 | A | Linearise a measurement and run one update | LA 10.3; TH 3.3; BF 4.2
+A heading and position filter for the boat | 15 | C | Fuse GNSS, compass and gyro, including the wrap at 360° | LA 12.3; G2 G12
+The unscented filter | 12 | A | Pick sigma points and say what they buy you | LA 11.1 11.2 11.3~ 11.4; BF 4.2; G2
+The particle filter | 14 | A | Run predict, weight and resample, and spot particle starvation | TH 4.2 4.3~; BF 4.2; G2
+Choosing a nonlinear estimator | 12 | C | Defend a choice of filter for a sensor set and a computer | BF 4.3~ 4.4^
+Biases | 12 | C | Add a gyro bias to the state and check it can be observed | BF 5.1
+Wrong matches and outliers | 12 | A | Gate a measurement and compare robust methods | BF 5.2 5.3
+Rotations inside a filter | 14 | U | Explain why angles need special care and what an error-state filter does | BF 7.1~ 7.2~ 7.3~; G13
+Lie groups in practice | 15 | A | Use the exponential map to perturb and average rotations | BF 7.1 7.2 7.3; G13
+Point clouds, bundle adjustment and trajectories | 12 | R | Know which problem each large estimation method solves | BF 8^ 9^ 10^ A^`,
+  },
+  {
+    title: 'State feedback and observers',
+    why: 'When one PID per output is not enough: use the whole state, estimate what you cannot measure, and make the trade-off explicit.',
+    lessons: `
+What can you steer? | 12 | A | Test reachability of a model | AM 7.1
+Placing the poles | 14 | A | Compute a state-feedback gain and judge the response | AM 7.2 7.3
+Integral action in state feedback | 10 | A | Remove a steady error caused by a current | AM 7.4
+Linear quadratic regulators | 14 | C | Choose Q and R from what you care about | AM 7.5
+Observers | 14 | A | Test observability and design an observer | AM 8.1 8.2
+Estimate, then control | 12 | U | Combine an observer or Kalman filter with feedback and say what can go wrong | AM 8.3 8.4~
+Feedforward, two degrees of freedom and scheduling | 12 | C | Split tracking from disturbance rejection, and schedule gains with speed | AM 8.5 12.4`,
+  },
+  {
+    title: 'Where am I? Localisation and maps',
+    why: 'GPS drops out under bridges and beside tall quays. This unit covers finding the pose from sensors and a map.',
+    lessons: `
+Motion models | 12 | A | Sample where a robot might be after a noisy move | TH 5.1~ 5.2 5.3
+Odometry and maps | 10 | U | Compare the odometry and velocity models | TH 5.4 5.5; LP 13.4~
+Beam models of a range sensor | 12 | U | Break a range reading into its four causes | TH 6.1 6.2 6.3; FD 2.5
+Likelihood fields and landmarks | 12 | A | Score a scan or a landmark against a map | TH 6.4 6.5~ 6.6 6.7; FD 2.6~
+Markov localisation | 12 | U | Classify a localisation problem and follow the belief through it | TH 7.1~ 7.2 7.3 7.4
+EKF localisation and matching landmarks | 14 | A | Localise from buoys, with and without knowing which is which | TH 7.5 7.6 7.7~ 7.8
+Monte Carlo localisation | 14 | A | Run MCL and choose the particle count | TH 8.1~ 8.2 8.3
+Getting lost and recovering | 12 | C | Detect a wrong belief and recover from it | TH 8.3 8.4 8.5
+Occupancy grids | 14 | A | Update a grid cell in log odds | TH 9.1 9.2 9.3~ 9.4~; FD 2.4 3.3~ 3.4
+SLAM | 14 | U | Explain why mapping and localising must be solved together | TH 10.1 10.2 10.3 11^ 12^ 13^ 14^
+Deciding under uncertainty | 12 | U | Weigh the cost of a wrong decision, not only its probability | TH 15^ 16^; FD 5.1~ 5.2 5.3~ 5.4^ 5.5^`,
+  },
+  {
+    title: 'Guidance, navigation and control at sea',
+    why: 'Where control and estimation meet your hull. None of your uploaded books covers this, so it rests on gap fills.',
+    lessons: `
+Forces on a hull | 12 | U | Reduce six degrees of freedom to surge, sway and yaw, and name added mass and damping | G3
+The Nomoto model | 12 | A | Predict a turn from K and T | G3
+Finding K and T from a test | 14 | C | Fit K and T to a zigzag or turning test from your logs | G3 G5
+A heading autopilot | 14 | C | Place the poles of a PID heading loop on the Nomoto model | G4; AM 11.2~
+Smooth turns: reference models | 12 | A | Shape a heading command the boat can follow | G4; AM 12.4~
+Line-of-sight guidance | 14 | A | Compute the desired course from cross-track error and lookahead | G4
+Current, crab angle and integral action | 14 | C | Explain the steady offset a current causes and remove it | G4 G15
+Thrusters and control allocation | 12 | A | Turn a surge force and a yaw moment into two thruster commands | G3 G5
+Wind, waves and what not to chase | 12 | U | Say which motion to correct and which to filter out | G3 G4
+Heading, position and what happens when they fail | 12 | C | Choose sensors for a budget and plan for dropouts | G12
+The whole loop in simulation | 15 | C | Run guidance, control and a filter on a simulated Otter | G5`,
+  },
+  {
+    title: 'Rules of the road',
+    why: 'The boat shares the water with ferries, fishing boats and tankers. These rules decide who moves, and code has to respect them.',
+    lessons: `
+Look-out and safe speed | 12 | U | Apply Rules 4 to 6 to a boat whose look-out is a camera | G6
+Risk of collision | 14 | A | Compute closest approach and use the constant-bearing test | G6
+Action to avoid collision | 12 | A | Judge whether a manoeuvre is early, large and clear enough | G6
+Narrow channels and traffic lanes | 12 | A | Say who must keep clear in Rules 9 and 10 | G6 G15
+Overtaking, head-on and crossing | 14 | A | Classify an encounter from relative bearing | G6
+Give way or stand on | 14 | C | Decide the action for each vessel, including when to stop standing on | G6
+Who yields to whom, and restricted visibility | 12 | R | Order vessels by Rule 18 and apply Rule 19 | G6
+From rule to code | 15 | C | Turn the encounter classes into velocity-obstacle constraints | G6 G7
+What the research has not solved | 12 | C | Judge a claim that a system is COLREGs-compliant | G7`,
+  },
+  {
+    title: 'Machine learning that holds up',
+    why: 'The habits that separate a model that works on your laptop from one that works on the lagoon.',
+    lessons: `
+What learning from data means | 12 | U | Match a problem to supervised, unsupervised or reinforcement learning | GE 1.1 1.2 1.3 1.4
+How models fail | 12 | C | Name the failure from its symptoms and split data to catch it | GE 1.5 1.6
+Framing a project | 12 | C | Turn a wish into a metric, a baseline and a test set | GE 2.1 2.2 2.3 2.4
+Preparing data | 12 | A | Build a pipeline that cannot leak the test set | GE 2.5
+Train, tune, ship, watch | 12 | A | Compare models by cross-validation and plan for drift | GE 2.6 2.7 2.8 2.9~
+Precision, recall and thresholds | 14 | C | Choose a threshold from the cost of each mistake | GE 3.1~ 3.2 3.3
+More than two classes | 10 | A | Read a confusion matrix and act on it | GE 3.4 3.5 3.6~ 3.7~
+Linear regression and gradient descent | 14 | A | Take gradient steps by hand and fix a bad learning rate | GE 4.1 4.2
+Overfitting, learning curves and regularisation | 14 | C | Diagnose bias or variance and choose the remedy | GE 4.3 4.4 4.5
+Logistic and softmax regression | 12 | A | Turn scores into probabilities and a loss | GE 4.6
+Decision trees | 12 | A | Compute an impurity split and limit a tree | GE 5.1 5.2 5.3 5.4 5.5~ 5.6 5.7 5.8 5.9~ 5.10
+Forests and boosting | 12 | U | Explain why many weak models beat one | GE 6.1 6.2 6.3 6.4 6.5~
+Fewer dimensions | 12 | A | Use PCA and say what it throws away | GE 7.1 7.2 7.3 7.4~ 7.5~ 7.6~
+Clusters and mixtures | 14 | A | Cluster data, choose k and flag anomalies | GE 8.1 8.2; FD 6.1~ 6.2~ 6.3 6.4 6.5 6.6^ 6.7^ 6.8~`,
+  },
+  {
+    title: 'Vision for floating debris',
+    why: 'From one neuron to a detector that finds trash on the water, with a test plan written before the code.',
+    lessons: `
+From a neuron to a network | 12 | U | Explain what hidden layers add | GE 9.1
+Backpropagation | 15 | A | Push gradients through a small network by hand | GE 9.1 A
+A training loop in PyTorch | 14 | A | Write the loop and find the missing line | GE 10.1 10.2 10.3 10.4 10.5
+Building and keeping a classifier | 12 | A | Build, tune, save and reload an image classifier | GE 9.2~ 9.3 10.6 10.7 10.8 10.9 10.10~
+Why deep networks were hard to train | 12 | U | Connect vanishing gradients to initialisation, activation and normalisation | GE 11.1
+Optimisers and learning rates | 12 | C | Read a loss curve and choose the next change | GE 11.3 11.4
+Borrowed features and regularisation | 12 | A | Fine-tune a pretrained model on a small dataset | GE 11.2 11.5 11.6 12.8
+Convolution on images | 14 | A | Compute output size and parameters of a convolution layer | GE 12.1 12.2 12.3 12.4
+Architectures worth knowing | 12 | U | Say what each design fixed | GE 12.5 12.6~ 12.7
+Finding objects | 14 | A | Compute IoU, apply non-max suppression and read mAP | GE 12.9 12.10; G11
+Tracking and segmentation | 12 | U | Combine a detector with a Kalman filter to follow an object | GE 12.11 12.12
+A debris detector, planned first | 15 | C | Write the data, split and test plan for the trash robot | G10 G11
+Sequences, transformers and generative models | 12 | R | Know which family fits which problem | GE 13^ 14^ 15^ 16^ 17^ 18^ 19^ B^
+Deep learning, the reference | 12 | R | Find your way around Bishop and know when to open it | BI 1^ 2^ 3^ 4^ 5^ 6^ 7^ 8^ 9^ 10^ 11^ 12^ 13^ 14^ 15^ 16^ 17^ 18^ 19^ 20^ A^ B^ C^`,
+  },
+  {
+    title: 'A boat you can trust',
+    why: 'Algorithms do not make a system. This unit is architecture, faults, testing and the law.',
+    lessons: `
+Architecture | 12 | C | Split the boat into layers and say what each owns | IN 2.1~ 2.2~ 2.3~ 3.1 3.2 3.3~ 3.4~ 3.5~ 3.6~; AM 15.1 15.2 15.3 15.4
+From requirement to test | 12 | A | Write a requirement that can fail and the test for it | IN 1.4~ 1.5^ 1.6^ 4.1 4.2~ 4.3~ 4.4^ 6.1 6.2
+ROS 2 in one lesson | 12 | A | Lay the boat out as nodes, topics and services | IN 5.1; G9
+Faults and fallbacks | 14 | C | Give every sensor and actuator failure a safe response | IN 3.2 6.3; AM 15.5
+Simulation, dock, lagoon | 12 | A | Plan the steps from simulator to open water | IN 5.2 5.3 5.4 6.3 6.4 7^ A^ B^ C^ D^ E^ F^
+What the law says | 12 | U | Say what the MASS Code covers, what it does not, and what to ask NIMASA and NIWA | G8 G18
+Adaptation, perception and open questions | 12 | R | Know where Bayesian perception and adaptive control go next | AM 15.6^ 15.7^; FD 1.4^ 4^ 7^ 8^ 9^ A^`,
+  },
+]

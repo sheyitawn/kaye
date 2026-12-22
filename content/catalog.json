@@ -41,7 +41,7 @@
       "title": "Autonomy & Robotics",
       "kind": "deep",
       "description": "Signals and Fourier, control, Kalman filtering, machine learning, and marine guidance, navigation and collision avoidance.",
-      "hours": { "core": 330, "full": 365 },
+      "hours": { "core": 385, "full": 385 },
       "status": "coming-soon",
       "weeks": [3, 12],
       "books": [
