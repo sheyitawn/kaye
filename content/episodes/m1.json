@@ -871,5 +871,434 @@
     ],
     "audioUrl": "audio/m1-ep-whose-left.mp3",
     "seconds": 745.3
+  },
+  {
+    "id": "m1-ep-thirty-men-running",
+    "moduleId": "m1",
+    "unitId": "m1-u3",
+    "type": "primer",
+    "title": "Thirty men running",
+    "minutes": 11,
+    "preQuestion": "A gust leans your boat over, and it comes back up by itself. What pushed it back?",
+    "chapters": [
+      {
+        "title": "Two gusts",
+        "startLine": 0
+      },
+      {
+        "title": "The rocking chair",
+        "startLine": 10
+      },
+      {
+        "title": "Things that move",
+        "startLine": 26
+      },
+      {
+        "title": "Why the second push is worse",
+        "startLine": 42
+      },
+      {
+        "title": "Thirty men running",
+        "startLine": 50
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 66
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "A gust of wind leans your boat over. A moment later, it’s upright again. Nobody touched it. So what was it, exactly, that brought it back up?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Hold on to that question, because in sixteen twenty eight, some very clever people got the answer wrong. Stockholm, a summer afternoon in August. The king’s new warship, the Vasa, sets out on her first voyage. Only four of her ten sails are up. A gust comes. She leans over. And she stands up again.",
+        "time": 10.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "So far, so good.",
+        "time": 31.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then a second gust, a little stronger. She leans further. She’s just fired a salute, and her lower gun ports are still open. The water finds them. And down she goes, in front of everybody, after barely a kilometre. Around thirty people died.",
+        "time": 33.05
+      },
+      {
+        "speaker": "HOST",
+        "text": "Barely a kilometre. So was it the wind?",
+        "time": 50.24
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It was wind that any ship should laugh at. No, she was lost before she left the quay. And the strangest part is that somebody had tested her. They’d seen it. We’ll come back to that.",
+        "time": 53.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "You can’t just leave that there.",
+        "time": 65.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I can, because first you need to know what they were looking at. So. You’re on the boat, it leans to the right. What pushes it back?",
+        "time": 68.55
+      },
+      {
+        "speaker": "HOST",
+        "text": "The weight at the bottom. The keel, the battery, whatever’s heavy. It pulls the boat upright, like one of those toys that you can’t knock over.",
+        "time": 78.74
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what nearly everybody says. And for most boats, it’s wrong. Take a flat trash boat, the kind you’d build for the lagoon. The middle of all its weight is above the water. Not below. By your rule, it should fall straight over. And it floats there, perfectly happy.",
+        "time": 87.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then what’s holding it?",
+        "time": 106.24
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Think of a rocking chair. You lean back. What happens to the spot where it touches the floor?",
+        "time": 107.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "It moves back as well. It rolls along the curve.",
+        "time": 115.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the floor pushes up exactly there. So now you’ve got your weight pulling down in one place, and the floor pushing up in another, a bit further back than you are. The two of them turn you forward again. Nothing heavy at the bottom. The support simply moved further than you did.",
+        "time": 119.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the water does the same?",
+        "time": 136.39
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The very same. When the boat leans to the right, more of it goes under on the right, and some comes out on the left. So the water’s push moves over to the right. If it moves further than your weight does, the boat gets turned back. The boat stands up because the water runs to the low side to catch it.",
+        "time": 139.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it’s a race. The weight moves over a bit, the push moves over a bit, and I want the push to win.",
+        "time": 162.26
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the whole of it. Now climb up, and stand on the seat of the rocking chair.",
+        "time": 171.03
+      },
+      {
+        "speaker": "HOST",
+        "text": "No, thank you.",
+        "time": 177.58
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Why not? The curve is the same. The floor’s the same.",
+        "time": 179.03
+      },
+      {
+        "speaker": "HOST",
+        "text": "Because I’m too high. I lean a little, and I’m already past the point that’s holding me.",
+        "time": 182.77
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So there’s a height where it stops working. Below it, you rock. Above it, you fall. Every boat has a height like that. It has a Greek name, the metacentre, but you can think of it as a ceiling. Keep the middle of your weight under the ceiling, and the boat comes back. The gap between the two is the most important number that your boat has.",
+        "time": 188.27
+      },
+      {
+        "speaker": "HOST",
+        "text": "And what sets how high the ceiling is?",
+        "time": 210.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Mostly, how wide you are where the hull meets the water. And width counts three times over. Make the same hull a fifth wider, and that part of the grip goes up by nearly three quarters.",
+        "time": 213.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "So that’s why there are catamarans.",
+        "time": 225.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s why. Two thin hulls, set well apart. The water has a long way to run, so it catches you early. If you’re going to put a tall bin and a camera mast on a small boat, two hulls forgive you a lot.",
+        "time": 228.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "Right. Then I know what to do. Everything heavy goes on the floor, and I’m done.",
+        "time": 243.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’re nearly done. What did you do about the rain?",
+        "time": 249.37
+      },
+      {
+        "speaker": "HOST",
+        "text": "The rain?",
+        "time": 253.39
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s July in Lagos. A bucket’s worth gets into the hull overnight. It’s low down, it’s not much, and it even adds weight at the bottom. Good or bad?",
+        "time": 254.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "By everything you’ve told me, good. It’s under the ceiling.",
+        "time": 265.58
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Carry a tray of water across the room. Tip it slightly to the right, and tell me what the water does.",
+        "time": 269.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "It runs to the right. Oh. It goes to the low side as well. It’s on the wrong team.",
+        "time": 277.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s on the wrong team. The water outside runs over to catch you. The water inside runs over to push you. And here’s what surprises people. It hardly matters how much there is. What matters is how wide it can run. In the little test boat from the lessons, one single litre, spread across the floor, is enough to make it unable to stand.",
+        "time": 284.59
+      },
+      {
+        "speaker": "HOST",
+        "text": "One litre? The boat weighs sixty kilos.",
+        "time": 307.79
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And one litre does it. Now put a wall down the middle, so that the water can only run half as far. You’d think you’ve halved the trouble. You’ve got a quarter of it left. With two walls, a ninth.",
+        "time": 310.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "So walls are cheap, and rain is expensive.",
+        "time": 323.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Foam’s even better, because then there’s no room for the water at all. And the same goes for a bin of bottles with water at the bottom. Drill holes in it.",
+        "time": 326.32
+      },
+      {
+        "speaker": "HOST",
+        "text": "Is there anything else that joins the wrong team?",
+        "time": 336.91
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Whatever hangs. Your boat has a little crane, and it lifts a bag of litter off the deck. In which moment is it in the most danger?",
+        "time": 340.66
+      },
+      {
+        "speaker": "HOST",
+        "text": "When the bag’s right up at the top.",
+        "time": 349.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No, at the very first moment. While it’s on the deck, its weight is on the deck. When it swings free, its weight pulls at the hook, wherever the hook is, however short the way it’s gone up. So it’s as if you’d thrown the bag to the top of the crane in an instant. Lifting it higher after that changes nothing.",
+        "time": 352.38
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let’s go back to the gusts. If I know how hard the wind blows, I know how far it leans. Don’t I?",
+        "time": 372.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "If the wind builds up slowly, yes. If it hits you all at once, it’s about twice as far.",
+        "time": 381.64
+      },
+      {
+        "speaker": "HOST",
+        "text": "Twice? For the same wind?",
+        "time": 387.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Hang a bag of shopping on a spring. Lower it gently, and it settles. Now hold it at the top, and let go. It drops right past that point, about as far again, before it comes back. A boat does that sideways. When it gets to the angle where the wind and the water are equal, it’s moving. So it carries on.",
+        "time": 390.04
+      },
+      {
+        "speaker": "HOST",
+        "text": "And on the way there, is there anything that I’d rather keep dry?",
+        "time": 410.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the question that sank the Vasa. A curve on paper may say that your boat can come back from fifty degrees. But if there’s a hatch that goes under at thirty, then thirty is the end. After that, you’re not leaning any more. You’re filling.",
+        "time": 415.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "And her gun ports were open.",
+        "time": 431.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The museum in Stockholm calls that a fatal decision. With them shut, no water would have come in there. For your boat, it’s the vent for the electronics, or the lid that someone didn’t screw down. Go and look at how high it is.",
+        "time": 434.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "You promised me a test.",
+        "time": 450.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Weeks before she sails, she’s lying at the quay. And her captain has his doubts. So he does something clever. He has about thirty men run across the deck together, from one side to the other, and back.",
+        "time": 453.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "To see how far she leans.",
+        "time": 466.59
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And after just a few trips, she’s heeling so badly that it looks as if she’ll go over right there, tied to the quay. So they stop. A vice admiral was standing there, watching. And according to the ship’s master, he was heard to wish that the king were at home.",
+        "time": 469.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then?",
+        "time": 485.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And then she sailed.",
+        "time": 486.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nobody said anything?",
+        "time": 488.17
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It only came out at the inquest. The officers were all asked, and they said that they hadn’t known of any fault. Then the master told them about the thirty men. In the end, nobody was punished. Most of the blame landed on the shipbuilder, who’d died the year before.",
+        "time": 489.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "What gets me is that the test was right.",
+        "time": 507.7
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The test was excellent. We still do it. A new passenger ship today gets weights moved across the deck, and somebody measures the lean. Two or three degrees is plenty. From that, you can work out how high the middle of the weight is, without ever seeing it. What they didn’t have was the next step. A number to compare it with, and a rule that says, below this, you don’t sail.",
+        "time": 511.27
+      },
+      {
+        "speaker": "HOST",
+        "text": "Can I do that? With my boat?",
+        "time": 535.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "With a kitchen scale, a ruler, and your phone for a level. Move a kilo by twenty centimetres, and read the angle. Ten minutes. And here’s an even quicker one. Push one side down, let go, and time how long it takes to rock.",
+        "time": 538.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "Slow and gentle would be good, I suppose. Quick and jerky sounds like trouble.",
+        "time": 554.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Everybody’s stomach agrees with you, and everybody’s stomach is wrong. Quick means that the water has a firm grip. Slow means that it’s letting go. If your boat has always rocked in a second and a half, and today it takes two, something has changed. There’s water inside, or somebody bolted something on up high.",
+        "time": 559.55
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the boat that feels the calmest might be the one about to go.",
+        "time": 580.48
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Fishing crews in icy seas are told to watch for exactly this. Ice builds up on deck, up high, and the roll gets slower. If it’s getting clearly slower, they have to act at once. Your boat has a motion sensor. It can listen to its own rocking, on every trip, and tell you before you’d ever notice.",
+        "time": 586.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "Three things for the way home. First. It isn’t the weight at the bottom that saves you. It’s the water, running to the low side to catch you, and it can only do that if your weight stays under the ceiling.",
+        "time": 607.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Second. Watch whatever moves. A litre of loose water, or a bag that’s just left the deck. They join the wrong team at the worst moment.",
+        "time": 623.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "And third. Test it, write the number down, and decide beforehand what number means that you stay at home.",
+        "time": 633.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because by the time that you’re standing on the quay, with everybody watching, you’ll find a reason to go.",
+        "time": 639.54
+      },
+      {
+        "speaker": "HOST",
+        "text": "In unit three you can tip a boat over yourself, and load one until it just about stands. And next time?",
+        "time": 645.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time, a small mystery. In old films, the wheels of a car sometimes seem to turn backwards. The camera isn’t broken. So what did it miss? And is your boat missing it, too?",
+        "time": 652.87
+      }
+    ],
+    "takeaways": [
+      "A boat stands up because the water’s push runs to the low side and catches it. That works only while your weight stays under the metacentre.",
+      "Watch whatever moves: loose water and hanging loads join the wrong team.",
+      "Test the boat, write the number down, and decide beforehand which number means you stay at home."
+    ],
+    "showNotes": "Goes with unit 3, Staying upright. The story is the warship Vasa, Stockholm 1628. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Vasa Museum, The accident",
+        "url": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-accident"
+      },
+      {
+        "title": "Vasa Museum, The inquest",
+        "url": "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/the-inquest"
+      },
+      {
+        "title": "Wilson, Basic Naval Architecture: Ship Stability, chapters 3, 7, 8 and 10"
+      },
+      {
+        "title": "IMO, International Code on Intact Stability, 2008 (MSC.267(85)), part B, chapter 8 and annex 2"
+      }
+    ],
+    "reviewNotes": [
+      "Vasa: 10 August 1628, four of ten sails, two gusts, open lower gun ports, a salute, around thirty dead: museum, The accident. \"Barely a kilometre\", the thirty men (probably 8 or 9 July), the vice admiral’s remark as told by the master, nobody punished, the late shipbuilder blamed: museum, The inquest. The museum’s pages differ on how long she sailed, so no time is given.",
+      "The museum says that the ports were open and that a salute was fired. It gives no reason for leaving them open, and neither does the script.",
+      "Metacentre and width cubed: Wilson §8.1 and §5.8 (1.2 cubed is 1.73). Loose water: §8.7 (a quarter with one wall, a ninth with two). Hanging loads: §8.7. Sudden push about twice as far: §10.4.",
+      "One litre: worked out for the 60 kg test hull, whose GM falls from 3.8 cm to minus 9 cm.",
+      "Weights moved across a new passenger ship: Intact Stability Code part B, 8.1; 2° to 3°: Wilson §7.8.2. Icing and a slower roll: the code’s part B, annex 2.",
+      "Illustrations, not sourced facts: the rocking chair, the tray, the shopping bag on a spring, the rain in July, the vent for the electronics."
+    ],
+    "audioUrl": "audio/m1-ep-thirty-men-running.mp3",
+    "seconds": 665.7
   }
 ]

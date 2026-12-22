@@ -78,6 +78,8 @@ One entry per unit: what was built, how the objectives are covered, and what to 
 
 **Numbers.** All 58 number answers and 77 figures from the problems and explanations were worked out a second time by a separate script. The hull diagram has its own tests against the book's formulas.
 
+**Episode.** "Thirty men running", 11 minutes, 6 chapters: the warship Vasa and the test that was right. Speech recognition caught 81% of the words. The story uses only what the Vasa Museum's pages say.
+
 **Limits.** The book is written for ships of 24 m and more. The lessons say which parts carry over to a small boat and which numbers don't. The test hull is an illustration, not a measured boat.
 
 **Worth judging.** Lessons 9 and 10 carry the most ideas per minute. Is the loading puzzle in lesson 6 fun or fiddly?
