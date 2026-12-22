@@ -77,16 +77,18 @@ The fast Fourier transform | 14 | U | Say what Hermitian and unitary matrices ar
     title: 'Slopes, sums and areas',
     why: 'Speed is a slope. Distance is an area. With those two ideas and a few sums you can read every equation that follows.',
     lessons: `
-Sets and functions | 12 | U | Read set notation and functions, and undo a function | BH A.1 A.2
-Slopes | 14 | A | Work out a derivative and read it as a rate | BH A.2~
-Rules for slopes | 14 | A | Differentiate products and chains, and find a highest or lowest point | BH A.2~ A.9~
-Growth and logarithms | 13 | A | Use e and the logarithm to turn products into sums | BH A.2 A.8~
-Adding many things | 13 | A | Work with sums, geometric series and the series of e | BH A.8
+Sets and functions | 13 | U | Read set notation and functions, and undo a function | BH A.1 A.2
+Slopes | 14 | A | Work out a slope from its meaning and read it as a rate | BH A.2~
+Rules for slopes | 14 | A | Differentiate products and chains | BH A.2~
+Highest, lowest, and bent | 13 | A | Find a highest or lowest point and say which way a curve bends | BH A.2~ A.9~
+Growth and logarithms | 14 | A | Use e and the logarithm to turn products into sums | BH A.2 A.8~
+Adding many things | 14 | A | Work with sums, geometric series and factorials | BH A.8 A.2~
 A curve seen from close by | 13 | A | Approximate a function by its Taylor polynomial | BH A.8
-Areas | 14 | A | Work out an integral as an area and as the undoing of a slope | BH A.7~ A.9
-Slopes in many directions | 14 | A | Find partial derivatives, the gradient and the Jacobian | BH A.6 8.1~
-Areas over a plane | 12 | A | Set up a double integral, and change its variables | BH A.7 A.3~
-Step by step, or smoothly | 12 | A | Solve a simple difference and a simple differential equation, and check an answer | BH A.4 A.5 A.10`,
+Areas | 14 | A | Work out an integral as an area and as the undoing of a slope | BH A.7~
+Tricks for areas | 14 | A | Substitute, integrate by parts, use symmetry and recognise a known area | BH A.7~ A.9 A.2~
+Slopes in many directions | 14 | A | Find partial derivatives, the gradient, the Jacobian and the Hessian | BH A.6 8.1~
+Areas over a plane | 14 | A | Set up a double integral, and change its variables | BH A.7 A.3~
+Step by step, or smoothly | 14 | A | Solve a simple difference and a simple differential equation, and check an answer | BH A.4 A.5 A.10`,
   },
   {
     title: 'Counting and belief',

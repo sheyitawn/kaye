@@ -39,3 +39,14 @@
 - Fixed on the way: rings of equal height had small gaps where they pass exactly through a grid corner. This also mends the energy rings in robotics unit 5.
 - The outline had 13 lessons. The last one became two (similar matrices; the fast Fourier transform), because together they had more to explain than to do.
 - Covariance rings are shown here and built up in unit 9. Second derivatives come in unit 5.
+
+## Unit 5, Slopes, sums and areas
+12 lessons, 166 minutes, 49 cards, 12 problems, 7 reading chunks, 27 diagrams.
+
+- New diagrams: `slope` (a point on a curve and its tangent, or a second point that comes closer, with the slope painted below), `area` (strips under a curve, or an end to drag, with the area so far painted below), `near` (a polynomial that hugs a curve), `hill` (a landscape to walk on with slopes and gradient, or to roll down in steps), `slices` (a region covered upright or across), `patch` (a rectangle that grows, a tile in polar coordinates), `venn` (sets whose pieces are tapped), `rule` (a slide rule), and seven live plots: interest, geometric and harmonic sums, a function and its inverse, steps against the smooth curve, a drifting buoy, growth with a limit.
+- Every puzzle in a diagram is tested: it starts unsolved, and it can be solved with the settings the diagram allows. The engine behind them has its own tests, which also compare every curve with its slope and its area.
+- 39 number answers and 283 numbers in explanations and solutions worked out a second time, apart from the app: slopes from tiny steps, areas from many strips, chances by letting the buoy drift. No number was wrong.
+- 971 texts drawn at phone width: four equations were too wide and now take two lines. All 27 diagrams looked at, and every puzzle solved in the running app by dragging, sliding, tapping or with the arrow keys.
+- The outline had 10 lessons, now 12: best values and bending got a lesson of their own, and so did the tricks for areas.
+- The three books only sum up calculus (Blitzstein & Hwang, Appendix A) or take it for granted. This unit teaches it from scratch. What isn't in the appendix is marked "Standard calculus, as used in …". If you want a second voice, 3Blue1Brown's free "Essence of calculus" would fit well. It isn't in the reading guide, because it wasn't on your list.
+- The examples (the fleet, the drifting buoy, the lagoon in fog, the drums, the hyacinths) are ours and made up for practice, not measured.

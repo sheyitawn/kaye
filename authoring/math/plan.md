@@ -113,20 +113,22 @@ Every matrix turns most arrows. The few it only stretches tell you how it behave
 
 #### Unit 5: Slopes, sums and areas
 
-Speed is a slope. Distance is an area. With those two ideas and a few sums you can read every equation that follows. 10 lessons, 131 minutes.
+Speed is a slope. Distance is an area. With those two ideas and a few sums you can read every equation that follows. 12 lessons, 165 minutes.
 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
-| 1. Sets and functions | 12 | Read set notation and functions, and undo a function | understand | BH A.1 A.2 |
-| 2. Slopes | 14 | Work out a derivative and read it as a rate | apply | BH A.2~ |
-| 3. Rules for slopes | 14 | Differentiate products and chains, and find a highest or lowest point | apply | BH A.2~ A.9~ |
-| 4. Growth and logarithms | 13 | Use e and the logarithm to turn products into sums | apply | BH A.2 A.8~ |
-| 5. Adding many things | 13 | Work with sums, geometric series and the series of e | apply | BH A.8 |
-| 6. A curve seen from close by | 13 | Approximate a function by its Taylor polynomial | apply | BH A.8 |
-| 7. Areas | 14 | Work out an integral as an area and as the undoing of a slope | apply | BH A.7~ A.9 |
-| 8. Slopes in many directions | 14 | Find partial derivatives, the gradient and the Jacobian | apply | BH A.6 8.1~ |
-| 9. Areas over a plane | 12 | Set up a double integral, and change its variables | apply | BH A.7 A.3~ |
-| 10. Step by step, or smoothly | 12 | Solve a simple difference and a simple differential equation, and check an answer | apply | BH A.4 A.5 A.10 |
+| 1. Sets and functions | 13 | Read set notation and functions, and undo a function | understand | BH A.1 A.2 |
+| 2. Slopes | 14 | Work out a slope from its meaning and read it as a rate | apply | BH A.2~ |
+| 3. Rules for slopes | 14 | Differentiate products and chains | apply | BH A.2~ |
+| 4. Highest, lowest, and bent | 13 | Find a highest or lowest point and say which way a curve bends | apply | BH A.2~ A.9~ |
+| 5. Growth and logarithms | 14 | Use e and the logarithm to turn products into sums | apply | BH A.2 A.8~ |
+| 6. Adding many things | 14 | Work with sums, geometric series and factorials | apply | BH A.8 A.2~ |
+| 7. A curve seen from close by | 13 | Approximate a function by its Taylor polynomial | apply | BH A.8 |
+| 8. Areas | 14 | Work out an integral as an area and as the undoing of a slope | apply | BH A.7~ |
+| 9. Tricks for areas | 14 | Substitute, integrate by parts, use symmetry and recognise a known area | apply | BH A.7~ A.9 A.2~ |
+| 10. Slopes in many directions | 14 | Find partial derivatives, the gradient, the Jacobian and the Hessian | apply | BH A.6 8.1~ |
+| 11. Areas over a plane | 14 | Set up a double integral, and change its variables | apply | BH A.7 A.3~ |
+| 12. Step by step, or smoothly | 14 | Solve a simple difference and a simple differential equation, and check an answer | apply | BH A.4 A.5 A.10 |
 
 #### Unit 6: Counting and belief
 

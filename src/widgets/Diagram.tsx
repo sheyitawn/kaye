@@ -27,6 +27,15 @@ import { Four } from './Four'
 import type { FourSetup } from '../engine/solve'
 import { InOut, type InOutParams } from './InOut'
 import { Network, type NetworkParams } from './Network'
+import { Slope, type SlopeParams } from './Slope'
+import { Area, type AreaParams } from './Area'
+import { Near } from './Near'
+import { Hill, type HillParams } from './Hill'
+import { Slices } from './Slices'
+import { Patch } from './Patch'
+import { Venn } from './Venn'
+import { Rule } from './Rule'
+import type { NearSetup, SlicesSetup, PatchSetup, VennSetup, RuleSetup } from '../engine/calc'
 import { Eigen } from './Eigen'
 import { Orbit, type OrbitParams } from './Orbit'
 import { Complex, type ComplexParams } from './Complex'
@@ -180,6 +189,30 @@ export function Diagram({
       break
     case 'pixels':
       body = <Pixels params={p as unknown as PixelsSetup} />
+      break
+    case 'slope':
+      body = <Slope params={p as unknown as SlopeParams} />
+      break
+    case 'area':
+      body = <Area params={p as unknown as AreaParams} />
+      break
+    case 'near':
+      body = <Near params={p as unknown as NearSetup} />
+      break
+    case 'hill':
+      body = <Hill params={p as unknown as HillParams} />
+      break
+    case 'slices':
+      body = <Slices params={p as unknown as SlicesSetup} />
+      break
+    case 'patch':
+      body = <Patch params={p as unknown as PatchSetup} />
+      break
+    case 'venn':
+      body = <Venn params={p as unknown as VennSetup} />
+      break
+    case 'rule':
+      body = <Rule params={p as unknown as RuleSetup} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />
