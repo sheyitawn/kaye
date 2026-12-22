@@ -19,6 +19,9 @@ export const WIDGETS = [
   'drive',
   'hull',
   'stow',
+  'wheel',
+  'convolve',
+  'mixer',
   'causal-loop',
 ] as const
 export type WidgetName = (typeof WIDGETS)[number]
@@ -218,7 +221,7 @@ export type Book = z.infer<typeof Book>
 export const Chunk = z.object({
   id: Id,
   title: z.string().optional(),
-  /** Page range, filled in once the book is uploaded. */
+  /** Page range, filled in once the book is uploaded. Online books have sections instead: "sections 1 to 7". */
   pages: z.string().default(''),
   preQuestions: z.array(z.string()).min(1),
   cueQuestions: z.array(z.string()).min(1),
@@ -230,6 +233,8 @@ export const Chapter = z.object({
   id: Id,
   title: z.string(),
   read: ReadLevel,
+  /** Where the chapter can be read free of charge, if its publisher put it online. */
+  url: z.url().optional(),
   chunks: z.array(Chunk).default([]),
 })
 export type Chapter = z.infer<typeof Chapter>

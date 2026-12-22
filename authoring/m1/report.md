@@ -83,3 +83,37 @@ One entry per unit: what was built, how the objectives are covered, and what to 
 **Limits.** The book is written for ships of 24 m and more. The lessons say which parts carry over to a small boat and which numbers don't. The test hull is an illustration, not a measured boat.
 
 **Worth judging.** Lessons 9 and 10 carry the most ideas per minute. Is the loading puzzle in lesson 6 fun or fiddly?
+
+## Unit 4: Signals
+18 lessons, 249 minutes, 284 steps, 76 cards, 7 problems with full solutions, 14 reading chunks (chapters 2, 3, 5 to 9, 12, 14 to 16 and 19 to 21 of Smith’s guide to digital signal processing, free at dspguide.com).
+
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Choose a sample rate | l1 | typed (number), predict, mcq | 4 | p17 |
+| Predict a false frequency and stop it at the sensor | l2 | predict (wheel), typed (number), mcq | 5 | p17, p20 |
+| Work out what averaging buys | l3 | typed (number), predict | 4 | p18 |
+| Tell noise from bias and rounding | l4 | sort, predict, typed (number), match | 4 | p18 |
+| Test for linearity; use superposition | l5 | typed (number), predict | 4 | |
+| Convolve by hand | l6 | typed (number), predict (sliding weights), notebook | 4 | p19 |
+| Read a filter from its weights | l7 | typed (number), predict (find the weights) | 4 | p19 |
+| Find a known shape in noise | l8 | typed (number), predict | 4 | |
+| Explain the DFT as matching against sines | l9 | predict (mixer), typed (number) | 4 | |
+| Turn FFT output into hertz and sizes | l10 | typed (number), predict | 4 | p20 |
+| Spot leakage; choose a window | l11 | predict, typed (number) | 4 | p20, p22 |
+| Plan a measurement; read a machine from its spectrum | l12 | predict, typed (number), sort, mcq | 5 | p20 |
+| Decide which response to judge a filter by | l13 | predict, typed (number) | 4 | p22 |
+| Choose the length of an average and state its price | l14 | predict, typed (number) | 5 | p21, p22 |
+| Design a filter that separates two frequencies | l15 | predict, typed (number) | 4 | p22 |
+| Design one-line filters | l16 | predict, typed (number) | 5 | p21 |
+| Turn delay into lag; choose a filter for a loop | l17 | predict, typed (number), sort, mcq, match, order | 4 | p21 |
+| Blend a gyro and an accelerometer | l18 | predict, typed (number), match | 4 | p23 |
+
+**Changed from the plan.** Seven lessons became eighteen. No supplied book covers this subject, so the unit follows Smith’s guide, which its author put online free of charge. The lessons paraphrase and link to it; nothing is copied. Blending two sensors (lesson 18) is new: it gives a working angle now and prepares the Kalman filter.
+
+**New in the app.** `wheel` (a wheel and what a camera sees of it), `convolve` (slide weights over a signal, or find the weights that make a given output), `mixer` (build a wave from sines and hear it), ten plot models, and a button in Read that opens an online chapter.
+
+**Numbers.** All 53 number answers and 131 figures from lessons and problems were worked out a second time by a separate script. The signal code has 13 tests of its own.
+
+**Limits.** The heading loop in lesson 17 and the two sensors in lesson 18 are simulated, with noise chosen for illustration.
+
+**Worth judging.** Lessons 6 to 11 are the abstract stretch. Do the interactive pictures carry it?

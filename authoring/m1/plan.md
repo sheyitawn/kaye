@@ -76,10 +76,11 @@ Checked against three outside courses, so the module is not just whatever the bo
 | G15 | Local conditions | Commodore Channel studies: tides are semi-diurnal, about 1 m mean range and 1.5 m at springs. **No published current speed found**, so examples will say "assume" |
 | G17 | Stability rules after Wilson | IMO MSC.1/Circ.1627 (approved November 2020, interim, still under review) |
 | G18 | Nigerian law on uncrewed craft | **Nothing specific found.** The lesson says so and lists what to ask NIMASA and NIWA. It is not legal advice |
+| G19 | Blending a gyro with an accelerometer; what a sensor chip’s own filter costs in delay | AHRS documentation, *Complementary Filter*: https://ahrs.readthedocs.io/en/latest/filters/complementary.html · MPU-6050 register table: https://www.i2cdevlib.com/devices/mpu6050 |
 
 G14 and G16 were merged into G2 and the errata table.
 
-**Not read in full yet:** the papers in G4, G7, G10, G11 and G12 (so far only abstracts or search summaries), the DSP guide and MIT textbook (contents only), and Fossen's slides (titles and key parts). Each is read before its unit is written, and a source that does not hold up gets replaced.
+**Not read in full yet:** the papers in G4, G7, G10, G11 and G12 (so far only abstracts or search summaries), the MIT textbook (contents only), and Fossen's slides (titles and key parts). Each is read before its unit is written, and a source that does not hold up gets replaced.
 
 ### Fossen's handbook
 
@@ -208,17 +209,28 @@ Autonomy is no use on a boat that capsizes. This is the smallest amount of naval
 
 #### Unit 4: Signals
 
-Every sensor on the boat is a sampled, noisy signal. Filters fix some of that and charge you in delay. 7 lessons, 82 minutes.
+Every sensor on the boat is a sampled, noisy signal. Filters fix some of that and charge you in delay. 18 lessons, 249 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
-| 1. Sampling and aliasing | 12 | Choose a sample rate and predict the false frequency when it is too low | apply | G1 |
-| 2. Noise, precision and quantisation | 10 | Separate noise from bias and work out what averaging buys | apply | G1 |
-| 3. Linear systems and convolution | 12 | Convolve two short signals by hand and explain superposition | apply | G1 |
-| 4. What a spectrum tells you | 12 | Explain the DFT as matching against sines and read its axes | understand | G1 |
-| 5. Reading an FFT without fooling yourself | 12 | Spot leakage and poor resolution, and fix them with a window or more data | analyse or create | G1 |
-| 6. Moving averages and windowed-sinc filters | 12 | Pick a filter for smoothing or for separating frequencies | apply | G1 |
-| 7. Recursive filters and the cost of delay | 12 | Design a one-pole low-pass for the gyro and state its lag | analyse or create | G1 · AM 9.6~ |
+| 1. From wave to numbers | 13 | Choose a sample rate from the sampling theorem | apply | G1 |
+| 2. The wheel that turns backwards | 15 | Predict the false frequency when the rate is too low, and stop it at the sensor | apply | G1 · AM 8.5~ |
+| 3. Noise, and what averaging buys | 14 | Work out what averaging buys, and when it buys nothing | apply | G1 |
+| 4. Precise is not the same as right | 14 | Tell noise from bias and rounding, and pick the cure | apply | G1 |
+| 5. Take it apart, put it back | 13 | Test a system for linearity and use superposition | understand | G1 |
+| 6. Convolution by hand | 14 | Convolve two short signals by hand, both ways | apply | G1 |
+| 7. Weights with a job | 13 | Read what a filter does from its weights | apply | G1 |
+| 8. Finding the echo | 13 | Find a known shape in noise by correlation | apply | G1 |
+| 9. Any wave is a sum of sines | 14 | Explain the DFT as matching against sines | understand | G1 |
+| 10. What the axes say | 13 | Turn FFT output into hertz and sizes | apply | G1 |
+| 11. Leakage and windows | 13 | Spot leakage and choose a window | analyse or create | G1 |
+| 12. Spectra in the real world | 15 | Plan a measurement and read a machine from its spectrum | analyse or create | G1 |
+| 13. What a filter is for | 13 | Decide which response to judge a filter by | understand | G1 · AM 9.6~ |
+| 14. The moving average | 14 | Choose the length of an average and state its price | apply | G1 |
+| 15. The sharp knife: windowed sinc | 14 | Design a filter that separates two frequencies | apply | G1 |
+| 16. One line of code | 15 | Design one-line low-pass, high-pass and notch filters | apply | G1 |
+| 17. The price is delay | 15 | Turn filter delay into lag and choose a filter for a loop | analyse or create | G1 · AM 10.4~ 14.1~ |
+| 18. Two bad sensors, one good angle | 14 | Blend a gyro and an accelerometer, and choose the share | apply | G1 G19 |
 
 #### Unit 5: Models that move
 

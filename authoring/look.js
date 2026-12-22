@@ -14,7 +14,10 @@ async function open(render) {
   const React = (await import(/* @vite-ignore */ loaded('/deps/react.js'))).default
   const { createRoot } = (await import(/* @vite-ignore */ loaded('react-dom_client.js'))).default
   close()
+  // A layer left by an earlier import of this file would hide the new one.
+  document.querySelectorAll('.look-host').forEach((e) => e.remove())
   host = document.createElement('div')
+  host.className = 'look-host'
   host.style.cssText = 'position:absolute;inset:0 auto auto 0;width:100%;background:var(--bg);z-index:9999;padding:0 20px;box-sizing:border-box'
   document.body.append(host)
   root = createRoot(host)

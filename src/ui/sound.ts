@@ -198,6 +198,34 @@ const N = {
 }
 
 /**
+ * Holds a mix of plain waves until the returned function is called, for the wave mixer. It plays
+ * even with sounds turned off: someone pressed "Hear it".
+ */
+export function hum(waves: { f: number; a: number }[]): () => void {
+  const ac = audio()
+  if (!ac) return () => {}
+  const out = ac.createGain()
+  const loud = 0.22 / Math.max(1, waves.reduce((s, w) => s + w.a, 0))
+  out.gain.setValueAtTime(0, ac.currentTime)
+  out.gain.linearRampToValueAtTime(loud, ac.currentTime + 0.03)
+  out.connect(ac.destination)
+  const all = waves.map(({ f, a }) => {
+    const o = ac.createOscillator()
+    const g = ac.createGain()
+    o.frequency.value = f
+    g.gain.value = a
+    o.connect(g).connect(out)
+    o.start()
+    return o
+  })
+  return () => {
+    out.gain.cancelScheduledValues(ac.currentTime)
+    out.gain.setTargetAtTime(0, ac.currentTime, 0.02)
+    all.forEach((o) => o.stop(ac.currentTime + 0.15))
+  }
+}
+
+/**
  * Plays a cue. `level` lifts the right-answer chime for answers in a row (3, 4, 5…), pitches
  * the XP ticks as they count up, raises each knock on a chest (1, 2, 3), and makes silver (1)
  * and gold (2) chests sound bigger.

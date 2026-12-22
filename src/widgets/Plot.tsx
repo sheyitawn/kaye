@@ -172,10 +172,14 @@ function Panel({
             <path key={r.label} d={path(r.points)} fill="none" stroke="var(--ink-3)" strokeWidth={1.8} strokeDasharray="5 4" />
           ))}
           {runs.map((r, i) => (
-            <path key={i} d={path(pick(r))} fill="none" stroke={COLORS[i]} strokeWidth={2.2} strokeLinejoin="round" />
+            <path key={i} d={main && r.stems ? pick(r).map((p) => `M${(x(p[0]) + 3 * i).toFixed(1)},${y(0).toFixed(1)}V${y(p[1]).toFixed(1)}`).join('') : path(pick(r))} fill="none" stroke={COLORS[i]} strokeWidth={2.2} strokeLinejoin="round" />
           ))}
           {cursor !== null && <line x1={x(cursor)} x2={x(cursor)} y1={PAD.t} y2={H - PAD.b} stroke="var(--ink-3)" strokeWidth={1} />}
         </g>
+        {main &&
+          runs.map((r, i) =>
+            (r.dots ?? (r.stems ? r.line : [])).map((p, k) => <circle key={`${i}-${k}`} cx={x(p[0]) + (r.stems ? 3 * i : 0)} cy={y(p[1])} r={r.stems ? 3 : 4.5} fill={r.stems ? COLORS[i] : 'var(--plot-2)'} stroke="var(--surface)" strokeWidth={r.stems ? 0 : 1.5} />),
+          )}
         {main &&
           runs.map((r, i) => r.dot && r.dot[1] >= yMin && r.dot[1] <= yMax && <circle key={i} cx={x(r.dot[0])} cy={y(r.dot[1])} r={6} fill={COLORS[i]} stroke="var(--surface)" strokeWidth={2} />)}
         {values?.map((v, i) => v[1] >= yMin && v[1] <= yMax && <circle key={i} cx={x(v[0])} cy={y(v[1])} r={4.5} fill={COLORS[i]} stroke="var(--surface)" strokeWidth={2} />)}

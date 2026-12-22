@@ -3771,6 +3771,27 @@ a.card.module-tile,
   }
 }
 
+.convolve-slide {
+  transition:
+    transform 0.25s,
+    x 0.25s;
+}
+.convolve-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0 2px;
+}
+.convolve-row .btn[aria-pressed='true'] {
+  border-color: var(--plot-1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .convolve-slide {
+    transition: none;
+  }
+}
+
 /* Listen */
 .episode-link {
   display: flex;

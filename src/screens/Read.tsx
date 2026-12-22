@@ -9,6 +9,9 @@ import { Icon } from '../ui/Icon'
 import { formatClock } from '../ui/timer'
 import { go, href } from '../router'
 
+/** "pp. 12 to 20", or as it is for books that have sections instead of pages. */
+const pageRange = (pages: string) => (/^[\dA-Z]/.test(pages) ? `pp. ${pages}` : pages)
+
 const ROLE_LABEL = { spine: 'Spine', support: 'Support', reference: 'Reference' } as const
 
 export function ReadScreen({ moduleId }: { moduleId?: string }) {
@@ -83,7 +86,7 @@ function BookCard({ module, bookId, done }: { module: Module; bookId: string; do
                       {row?.status === 'done' ? '✓ done' : row?.status === 'reading' ? 'reading' : 'to read'}
                     </span>
                     <span className="grow small">{c.title ?? (ch.chunks.length > 1 ? `Part ${ci + 1}` : 'Whole chapter')}</span>
-                    <span className="tiny muted">{c.pages ? `pp. ${c.pages}` : ''}</span>
+                    <span className="tiny muted">{pageRange(c.pages)}</span>
                     <span aria-hidden>›</span>
                   </a>
                 )
@@ -154,7 +157,7 @@ export function ChunkScreen({ chunkId }: { chunkId: string }) {
 
   return (
     <div>
-      <PageHeader title={chunk.title ?? chapter.title} sub={`${book.title} · ${chapter.title}${chunk.pages ? ` · pp. ${chunk.pages}` : ''}`} back="read" />
+      <PageHeader title={chunk.title ?? chapter.title} sub={`${book.title} · ${chapter.title}${chunk.pages ? ` · ${pageRange(chunk.pages)}` : ''}`} back="read" />
       {!chunk.pages && stage !== 'done' && <div className="notice small" style={{ marginBottom: 12 }}>Page numbers get added once the book is in your library. Use the chapter for now.</div>}
       {stage !== 'done' && (
         <ol className="row wrap" style={{ listStyle: 'none', padding: 0, margin: '0 0 16px', gap: 6 }} aria-label="Steps">
@@ -208,6 +211,11 @@ export function ChunkScreen({ chunkId }: { chunkId: string }) {
 
       {stage === 'read' && (
         <div className="stack">
+          {chapter.url && (
+            <a className="btn block" href={chapter.url} target="_blank" rel="noreferrer">
+              Open the chapter online
+            </a>
+          )}
           <div className="card center">
             <div className="timer">{formatClock(elapsed)}</div>
             <div className="small muted">
@@ -276,7 +284,7 @@ export function ChunkScreen({ chunkId }: { chunkId: string }) {
               className="btn"
               disabled={!front.trim() || !back.trim()}
               onClick={async () => {
-                await addCustomCard({ moduleId: module.id, front, back, source: `${book.title}, ${chapter.title}${chunk.pages ? `, pp. ${chunk.pages}` : ''}` })
+                await addCustomCard({ moduleId: module.id, front, back, source: `${book.title}, ${chapter.title}${chunk.pages ? `, ${pageRange(chunk.pages)}` : ''}` })
                 await update((r) => ({ cardsMade: r.cardsMade + 1 }))
                 setFront('')
                 setBack('')

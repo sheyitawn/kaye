@@ -90,6 +90,15 @@
       "year": 2014,
       "role": "support",
       "read": "S"
+    },
+    {
+      "id": "dsp-guide",
+      "title": "The Scientist and Engineer’s Guide to Digital Signal Processing",
+      "authors": "Smith",
+      "year": 1997,
+      "role": "support",
+      "read": "S",
+      "notes": "Free to read at dspguide.com."
     }
   ],
   "moduleMap": {
@@ -108,7 +117,6 @@
   },
   "capstone": [],
   "coming": [
-    "Signals",
     "Models that move",
     "Frequency and PID",
     "Belief",

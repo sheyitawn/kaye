@@ -13,6 +13,9 @@ import { Drive, type DriveParams } from './Drive'
 import { Hull, type HullParams } from './Hull'
 import { Stow } from './Stow'
 import type { StowSpec } from '../engine/stow'
+import { Wheel, type WheelParams } from './Wheel'
+import { Convolve, type ConvolveParams } from './Convolve'
+import { Mixer, type MixerParams } from './Mixer'
 
 /** Renders a diagram by widget name with its parameters from content. */
 export function Diagram({
@@ -64,6 +67,15 @@ export function Diagram({
       break
     case 'stow':
       body = <Stow params={p as Partial<StowSpec>} />
+      break
+    case 'wheel':
+      body = <Wheel params={p as WheelParams} />
+      break
+    case 'convolve':
+      body = <Convolve params={p as unknown as ConvolveParams} />
+      break
+    case 'mixer':
+      body = <Mixer params={p as unknown as MixerParams} />
       break
     default:
       body = <div className="muted small center">The “{spec.widget}” diagram arrives in a later phase.</div>

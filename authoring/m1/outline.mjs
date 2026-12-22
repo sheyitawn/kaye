@@ -74,13 +74,24 @@ Launching, and how ships capsize | 14 | U | Name what can go wrong at a launch a
     title: 'Signals',
     why: 'Every sensor on the boat is a sampled, noisy signal. Filters fix some of that and charge you in delay.',
     lessons: `
-Sampling and aliasing | 12 | A | Choose a sample rate and predict the false frequency when it is too low | G1
-Noise, precision and quantisation | 10 | A | Separate noise from bias and work out what averaging buys | G1
-Linear systems and convolution | 12 | A | Convolve two short signals by hand and explain superposition | G1
-What a spectrum tells you | 12 | U | Explain the DFT as matching against sines and read its axes | G1
-Reading an FFT without fooling yourself | 12 | C | Spot leakage and poor resolution, and fix them with a window or more data | G1
-Moving averages and windowed-sinc filters | 12 | A | Pick a filter for smoothing or for separating frequencies | G1
-Recursive filters and the cost of delay | 12 | C | Design a one-pole low-pass for the gyro and state its lag | G1; AM 9.6~`,
+From wave to numbers | 13 | A | Choose a sample rate from the sampling theorem | G1
+The wheel that turns backwards | 15 | A | Predict the false frequency when the rate is too low, and stop it at the sensor | G1; AM 8.5~
+Noise, and what averaging buys | 14 | A | Work out what averaging buys, and when it buys nothing | G1
+Precise is not the same as right | 14 | A | Tell noise from bias and rounding, and pick the cure | G1
+Take it apart, put it back | 13 | U | Test a system for linearity and use superposition | G1
+Convolution by hand | 14 | A | Convolve two short signals by hand, both ways | G1
+Weights with a job | 13 | A | Read what a filter does from its weights | G1
+Finding the echo | 13 | A | Find a known shape in noise by correlation | G1
+Any wave is a sum of sines | 14 | U | Explain the DFT as matching against sines | G1
+What the axes say | 13 | A | Turn FFT output into hertz and sizes | G1
+Leakage and windows | 13 | C | Spot leakage and choose a window | G1
+Spectra in the real world | 15 | C | Plan a measurement and read a machine from its spectrum | G1
+What a filter is for | 13 | U | Decide which response to judge a filter by | G1; AM 9.6~
+The moving average | 14 | A | Choose the length of an average and state its price | G1
+The sharp knife: windowed sinc | 14 | A | Design a filter that separates two frequencies | G1
+One line of code | 15 | A | Design one-line low-pass, high-pass and notch filters | G1
+The price is delay | 15 | C | Turn filter delay into lag and choose a filter for a loop | G1; AM 10.4~ 14.1~
+Two bad sensors, one good angle | 14 | A | Blend a gyro and an accelerometer, and choose the share | G1 G19`,
   },
   {
     title: 'Models that move',
