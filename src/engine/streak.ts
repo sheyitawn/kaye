@@ -69,10 +69,10 @@ export function streakInfo(active: Set<string>, today = dayKey(), bonus: Set<str
 
 export type WeekDayState = 'done' | 'frozen' | 'missed' | 'today' | 'future'
 
-/** Monday to Sunday of the week holding `today`, for the streak strip. */
-export function streakWeek(active: Set<string>, frozen: Set<string>, today = dayKey()): { date: string; label: string; state: WeekDayState }[] {
+/** Monday to Sunday of the week holding `today` (or `offset` weeks from it), for the streak strip. */
+export function streakWeek(active: Set<string>, frozen: Set<string>, today = dayKey(), offset = 0): { date: string; label: string; state: WeekDayState }[] {
   const dow = (parseDay(today).getDay() + 6) % 7
-  const monday = addDayKey(today, -dow)
+  const monday = addDayKey(today, offset * 7 - dow)
   return Array.from({ length: 7 }, (_, i) => {
     const date = addDayKey(monday, i)
     const state: WeekDayState = active.has(date) ? 'done' : frozen.has(date) ? 'frozen' : date === today ? 'today' : date > today ? 'future' : 'missed'

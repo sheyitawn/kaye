@@ -2,15 +2,24 @@ import { isStandalone, platform } from './install'
 
 /*
  * Full screen hides Android's status and navigation bars, so the app reaches the bottom edge
- * (some phones paint the navigation bar white whatever the app asks). Browsers only allow it
- * from a tap, so the first tap after opening, or after leaving full screen, goes back in.
+ * (some phones paint the navigation bar white whatever the app asks).
+ *
+ * The manifest asks for it, so a newly installed app simply opens that way. Copies installed
+ * before that open with the bars showing; for those the page asks for full screen on the first
+ * tap, which works but makes the browser show its "how to exit" message each time.
  */
+
+/** Opened in full screen by the install itself: nothing to ask for, and no message. */
+const openedFullscreen =
+  typeof window !== 'undefined' && typeof document !== 'undefined' && !document.fullscreenElement && !!window.matchMedia?.('(display-mode: fullscreen)').matches
 
 let wanted = false
 
-/** Full screen is possible here: Android, where the browser supports it. */
+/** Whether the page has to ask for full screen itself: an older install (or a tab) on Android. */
 export function fullscreenAvailable(): boolean {
-  return typeof document !== 'undefined' && platform() === 'android' && typeof document.documentElement.requestFullscreen === 'function'
+  return (
+    typeof document !== 'undefined' && !openedFullscreen && platform() === 'android' && typeof document.documentElement.requestFullscreen === 'function'
+  )
 }
 
 /** On by default in the installed app on Android, unless turned off in Settings. */

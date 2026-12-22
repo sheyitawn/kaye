@@ -2,7 +2,7 @@ import { db, type ChestRow } from './db'
 import { activeDays, getSettings } from './actions'
 import { content } from '../content'
 import { addDayKey, dayKey, parseDay } from '../engine/dates'
-import { MAX_FREEZES, streakInfo, type StreakInfo } from '../engine/streak'
+import { MAX_FREEZES, streakInfo, streakWeek, type StreakInfo, type WeekDayState } from '../engine/streak'
 import {
   DEFAULT_GOAL,
   REVIEW_XP,
@@ -74,11 +74,14 @@ export async function dailyQuests(day = dayKey()): Promise<DailyQuests> {
   return { day, goal, stats, quests, allDone: quests.every((q) => questDone(q, stats)), chest }
 }
 
-/** Days whose chest held a freeze, for the streak replay. */
+/**
+ * Days a freeze came out of a chest, for the streak replay. It counts from the day the chest was
+ * opened, so a chest opened late can't rescue a streak that had already ended.
+ */
 export async function chestFreezeDays(): Promise<Set<string>> {
   const days = new Set<string>()
   await db.chests.each((c) => {
-    if (c.freeze) days.add(c.date)
+    if (c.freeze) days.add(dayKey(new Date(c.openedAt)))
   })
   return days
 }
@@ -89,18 +92,69 @@ export async function currentStreak(today = dayKey()): Promise<StreakInfo> {
   return streakInfo(active, today, bonus)
 }
 
+/** Keeps a finished day's chest, unopened, so it's still there tomorrow. */
+export async function earnChest(day: string): Promise<void> {
+  await db.transaction('rw', db.chests, async () => {
+    if (!(await db.chests.get(day))) await db.chests.add({ date: day, openedAt: 0, xp: 0, freeze: false })
+  })
+}
+
 /**
- * Opens today's chest once all three quests are done. A freeze only goes in when there's a
- * free slot; otherwise the chest holds 10 more XP instead.
+ * Opens a day's chest, once: one already earned, or today's as soon as its quests are done. A
+ * freeze only goes in when there's a free slot; otherwise the chest holds 10 more XP instead.
  */
 export async function openChest(day = dayKey(), now = Date.now()): Promise<ChestRow | null> {
-  const q = await dailyQuests(day)
-  if (!q.allDone) return null
-  if (q.chest) return q.chest
+  const kept = await db.chests.get(day)
+  if (kept?.openedAt) return kept
+  if (!kept && !(await dailyQuests(day)).allDone) return null
   const prize = chestFor(day)
-  const streak = await currentStreak(day)
+  const streak = await currentStreak(dayKey(new Date(now)))
   const freeze = prize.freeze && streak.freezes < MAX_FREEZES
   const row: ChestRow = { date: day, openedAt: now, xp: prize.xp + (prize.freeze && !freeze ? 10 : 0), freeze }
   await db.chests.put(row)
   return row
+}
+
+/** One day in the chest strips and calendar. */
+export interface ChestDay {
+  date: string
+  state: WeekDayState
+  chest: 'opened' | 'waiting' | null
+  xp: number
+  freeze: boolean
+}
+
+export interface ChestShelf {
+  /** Weeks of seven days, Monday first, oldest first; the last one holds today. */
+  weeks: ChestDay[][]
+  opened: number
+  xp: number
+  freezes: number
+  /** Earned and not opened yet, oldest first. */
+  waiting: string[]
+}
+
+/** Your chests: the last few weeks day by day, and totals over all time. */
+export async function chestShelf(weeks = 1, today = dayKey()): Promise<ChestShelf> {
+  const [active, rows, bonus] = await Promise.all([activeDays(), db.chests.toArray(), chestFreezeDays()])
+  const byDay = new Map(rows.map((r) => [r.date, r]))
+  const { frozen } = streakInfo(active, today, bonus)
+  const opened = rows.filter((r) => r.openedAt)
+  // Each week as its own strip; earlier weeks are asked for by a day inside them.
+  const strips = Array.from({ length: weeks }, (_, i) => streakWeek(active, frozen, today, i - weeks + 1))
+  return {
+    weeks: strips.map((week) =>
+      week.map(({ date, state }) => {
+        const r = byDay.get(date)
+        return { date, state, chest: r ? (r.openedAt ? 'opened' : 'waiting') : null, xp: r?.xp ?? 0, freeze: !!r?.freeze }
+      }),
+    ),
+    opened: opened.length,
+    xp: opened.reduce((a, r) => a + r.xp, 0),
+    freezes: opened.filter((r) => r.freeze).length,
+    waiting: rows
+      .filter((r) => !r.openedAt)
+      .map((r) => r.date)
+      .sort(),
+  }
 }

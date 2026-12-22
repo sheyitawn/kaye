@@ -31,6 +31,8 @@ export interface Settings {
   onboardedAt?: number
   /** Chimes for correct answers and finished lessons; on unless set to false. */
   sound?: boolean
+  /** Small vibrations with each sound cue (Android); on unless set to false. */
+  haptics?: boolean
   /** Daily XP goal (30, 60, 100 or 150); 60 when unset. */
   dailyGoal?: number
   /** Hide the phone's status and navigation bars; on by default for the installed app on Android. */
@@ -138,10 +140,11 @@ export interface TomorrowQRow {
   answeredAt?: number
 }
 
-/** The chest for finishing a day's three quests: what it held, once opened. */
+/** The chest for finishing a day's three quests: earned first, then what it held once opened. */
 export interface ChestRow {
   /** YYYY-MM-DD */
   date: string
+  /** 0 while it's earned but still waiting to be opened. */
   openedAt: number
   xp: number
   /** It held a streak freeze. */

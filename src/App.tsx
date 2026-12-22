@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { writeReminderState } from './ui/reminders'
+import { setHapticsEnabled } from './ui/haptics'
 import { fullscreenDefault, setFullscreenWanted } from './ui/fullscreen'
 import { GoalChip, GoalWatcher } from './ui/Quests'
 import { currentStreak } from './db/goals'
@@ -18,6 +19,7 @@ import { TodayScreen, TomorrowNewScreen } from './screens/Today'
 import { CloseDayScreen } from './screens/CloseDay'
 import { ModuleScreen, ModulesScreen, PathScreen } from './screens/Path'
 import { StreakScreen } from './screens/Streak'
+import { ChestsScreen } from './screens/Chests'
 import { LessonScreen } from './screens/Lesson'
 import { ExamScreen, QuickScreen } from './screens/Sessions'
 import { BrainDump, CardsSession, ErrorsSession, NewCardScreen, ReviewScreen, TomorrowSession } from './screens/Review'
@@ -84,6 +86,8 @@ function screen(r: Route): ReactNode {
       return <ProgressScreen />
     case 'library':
       return <LibraryScreen />
+    case 'chests':
+      return <ChestsScreen />
     case 'settings':
       return <SettingsScreen />
     case 'welcome':
@@ -94,7 +98,7 @@ function screen(r: Route): ReactNode {
 }
 
 const TABS = [
-  { name: 'today', label: 'Today', icon: 'today', match: ['today', 'tomorrow', 'close'] },
+  { name: 'today', label: 'Today', icon: 'today', match: ['today', 'tomorrow', 'close', 'streak', 'chests'] },
   { name: 'path', label: 'Path', icon: 'path', match: ['path', 'module', 'modules', 'map', 'teach'] },
   { name: 'review', label: 'Review', icon: 'review', match: ['review', 'card'] },
   { name: 'read', label: 'Read', icon: 'read', match: ['read', 'chunk'] },
@@ -128,6 +132,7 @@ export function App() {
   }, [settings?.theme])
 
   useEffect(() => setSoundEnabled(settings?.sound !== false), [settings?.sound])
+  useEffect(() => setHapticsEnabled(settings?.haptics !== false), [settings?.haptics])
   useEffect(() => setFullscreenWanted(settings?.fullscreen ?? fullscreenDefault()), [settings?.fullscreen])
 
   useEffect(() => setMenu(false), [route])
@@ -205,6 +210,9 @@ export function App() {
             </a>
             <a href={href('streak')}>
               <Icon name="flame" /> Streak
+            </a>
+            <a href={href('chests')}>
+              <Icon name="chest" /> Chests
             </a>
             <a href={href('progress')}>
               <Icon name="chart" /> Progress

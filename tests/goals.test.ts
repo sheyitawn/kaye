@@ -2,8 +2,8 @@ import 'fake-indexeddb/auto'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { db, KaDB, useDatabase, type StepResultRow } from '../src/db/db'
 import { newId } from '../src/db/ids'
-import { currentStreak, dailyQuests, dayStats, openChest } from '../src/db/goals'
-import { addDayKey, dayKey } from '../src/engine/dates'
+import { chestShelf, currentStreak, dailyQuests, dayStats, earnChest, openChest } from '../src/db/goals'
+import { addDayKey, dayKey, parseDay } from '../src/engine/dates'
 import { bestRunOf, chestFor, questDone, questProgress, questsFor, seeded, stepXp, EMPTY_STATS } from '../src/engine/goals'
 import { MAX_FREEZES, streakInfo } from '../src/engine/streak'
 
@@ -140,6 +140,42 @@ describe('a day of study', () => {
     expect(streakInfo(gap, '2027-01-12', new Set(['2027-01-10'])).current).toBe(3)
     const many = new Set(Array.from({ length: 5 }, (_, i) => addDayKey('2027-01-01', i)))
     expect(streakInfo(many, '2027-01-05', many).freezes).toBe(MAX_FREEZES)
+  })
+
+  it('keeps an earned chest until you open it, on a later day too', async () => {
+    await earnChest(DAY)
+    expect(await db.chests.get(DAY)).toMatchObject({ openedAt: 0, xp: 0, freeze: false })
+    expect((await chestShelf(1, '2027-01-14')).waiting).toEqual([DAY])
+    const chest = await openChest(DAY, at(12) + 2 * 86_400_000)
+    expect(chest!.xp).toBeGreaterThanOrEqual(15)
+    // Earning it again never closes or refills it.
+    await earnChest(DAY)
+    expect(await db.chests.get(DAY)).toEqual(chest)
+    const shelf = await chestShelf(1, '2027-01-14')
+    expect(shelf).toMatchObject({ waiting: [], opened: 1, xp: chest!.xp })
+  })
+
+  it('counts a freeze from the day the chest is opened, so a late one saves no ended streak', async () => {
+    let day = DAY
+    while (!chestFor(day).freeze) day = addDayKey(day, 1)
+    const noon = (d: string) => parseDay(d).getTime() + 12 * 3_600_000
+    // Studied on the chest's day and two days later, with a missed day between.
+    await db.stepResults.bulkAdd([step('m0-u1-l1-s5', noon(day), true), step('m0-u1-l1-s5', noon(addDayKey(day, 2)), true)])
+    await earnChest(day)
+    const later = addDayKey(day, 2)
+    expect((await openChest(day, noon(later)))!.freeze).toBe(true)
+    const s = await currentStreak(later)
+    expect(s.current).toBe(1)
+    expect(s.freezes).toBe(1)
+  })
+
+  it('lays chests out by week, Monday first, ending with this week', async () => {
+    await db.stepResults.add(step('m0-u1-l1-s5', at(10), true))
+    await db.chests.put({ date: DAY, openedAt: at(11), xp: 20, freeze: false })
+    const { weeks } = await chestShelf(3, '2027-01-14')
+    expect(weeks.map((w) => w[0].date)).toEqual(['2026-12-28', '2027-01-04', '2027-01-11'])
+    expect(weeks[2][1]).toMatchObject({ date: DAY, chest: 'opened', state: 'done', xp: 20 })
+    expect(weeks[2][3]).toMatchObject({ date: '2027-01-14', chest: null, state: 'today' })
   })
 
   it('reads chest freezes into the current streak', async () => {

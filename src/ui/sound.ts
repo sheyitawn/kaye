@@ -1,8 +1,10 @@
 /**
  * Kàyé's sounds. Physical ones (card flip and slide, taps, the chest) are short CC0 recordings
  * by Kenney in public/sounds; the musical ones (right, wrong, combos, goals, finishing) are
- * synthesised here with Web Audio, so they need no files.
+ * synthesised here with Web Audio, so they need no files. Each cue also has a vibration.
  */
+
+import { buzz } from './haptics'
 
 export type Cue =
   // recordings
@@ -88,7 +90,7 @@ if (typeof window !== 'undefined') {
   // name its own cue with data-sound, or data-sound="none" when the screen plays one itself.
   document.addEventListener('click', (e) => {
     const el = (e.target as Element | null)?.closest?.(
-      '[data-sound], .option, .chip, .choice-grid button, .confidence button, .day-picker button, .segmented button, .tabbar a, .side-nav a, .btn, .icon-btn, .quick-tile, .checkin-chip',
+      '[data-sound], .option, .chip, .choice-grid button, .confidence button, .day-picker button, .segmented button, main a[href], main button, nav a[href], header a[href], .btn, .icon-btn',
     )
     if (!el || (el as HTMLButtonElement).disabled) return
     const named = el.getAttribute('data-sound')
@@ -181,11 +183,12 @@ const N = {
  * pitches the XP ticks as they count up.
  */
 export function play(cue: Cue, opts: { level?: number } = {}) {
-  if (!enabled) return
   const now = performance.now()
   // The same cue twice within 40 ms (a click caught twice) plays once.
   if (now - (lastPlayed.get(cue) ?? 0) < 40) return
   lastPlayed.set(cue, now)
+  buzz(cue, opts.level)
+  if (!enabled) return
   const ac = audio()
   if (!ac) return
   switch (cue) {

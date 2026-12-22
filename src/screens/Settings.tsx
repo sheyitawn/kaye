@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { DAILY_GOALS, DEFAULT_GOAL, REVIEW_XP } from '../engine/goals'
 import { enterFullscreen, fullscreenAvailable, fullscreenDefault, setFullscreenWanted } from '../ui/fullscreen'
+import { hapticsAvailable, setHapticsEnabled } from '../ui/haptics'
 import { sendTestReminder, turnOffReminders, turnOnReminders } from '../ui/reminders'
 import { play, setSoundEnabled } from '../ui/sound'
 import { useLiveQuery } from 'dexie-react-hooks'
@@ -203,6 +204,29 @@ export function SettingsScreen() {
             ))}
           </div>
         </div>
+        {hapticsAvailable() && (
+          <div className="setting-row">
+            <span>
+              Haptics
+              <small className="muted setting-sub">Small vibrations; off when the phone is on silent</small>
+            </span>
+            <div className="segmented" role="group" aria-label="Haptics">
+              {([true, false] as const).map((on) => (
+                <button
+                  key={String(on)}
+                  aria-pressed={(s.haptics !== false) === on}
+                  data-sound={on ? 'correct' : undefined}
+                  onClick={() => {
+                    set({ haptics: on })
+                    setHapticsEnabled(on)
+                  }}
+                >
+                  {on ? 'On' : 'Off'}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
         {fullscreenAvailable() && (
           <div className="setting-row">
             <span>

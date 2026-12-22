@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { QuestsCard } from '../ui/Quests'
+import { WeekCard } from '../ui/Chests'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { content, liveModules, moduleChunks, moduleLessons } from '../content'
 import { db, type DayRow, type Settings } from '../db/db'
@@ -141,6 +142,8 @@ export function TodayScreen() {
         )}
       </div>
 
+      <WeekCard />
+
       {data.sprintOver && (
         <div className="notice warn" style={{ marginBottom: 12 }}>
           The sprint ended on {settings.sprintEnd}. Switch to work mode in <a href={href('settings')}>Settings</a>.
@@ -162,8 +165,6 @@ export function TodayScreen() {
       ) : (
         <DayPlan data={data} day={day} />
       )}
-
-      {!checkingIn && <QuestsCard />}
 
       <div className="section-title">Quick session</div>
       <div className="quick-row">
@@ -444,20 +445,21 @@ function DayPlan({ data, day }: { data: TodayData; day: DayRow }) {
         <AllDone closed={!!day.closedAt} rating={day.rating} />
       )}
 
-      <div className="day-progress" aria-label={`${doneCount} of ${active.length} done`}>
-        <ProgressBar value={active.length ? doneCount / active.length : 0} />
-        <span className="count">
-          {doneCount}/{active.length}
-        </span>
-      </div>
-
       {t.phase !== 'idle' && <TimerStrip />}
+
+      <QuestsCard />
 
       <div className="section-title-row">
         <div className="section-title">{day.short ? 'Next 20 minutes' : 'Your plan'}</div>
         <button className="btn small ghost" onClick={() => void setShort(!day.short)}>
           {day.short ? 'Full plan' : 'Only 20 min?'}
         </button>
+      </div>
+      <div className="day-progress" aria-label={`${doneCount} of ${active.length} done`}>
+        <ProgressBar value={active.length ? doneCount / active.length : 0} />
+        <span className="count">
+          {doneCount}/{active.length}
+        </span>
       </div>
       {!day.short && day.carried.length > 0 && (
         <p className="small muted" style={{ marginTop: -4 }}>
@@ -490,7 +492,12 @@ function UpNext({ item, to, blockLabel, gated, reviewSoFar, onStart }: { item: P
   const mod = moduleTitle(item.moduleId)
   return (
     <section className={`card up-next k-${item.kind}`} aria-label="Up next" key={item.key}>
-      <div className="eyebrow">Up next{blockLabel ? ` · ${blockLabel}` : ''}</div>
+      <div className="row-between">
+        <div className="eyebrow">Up next{blockLabel ? ` · ${blockLabel}` : ''}</div>
+        <button className="btn ghost small" onClick={() => void toggleDone(item.key)}>
+          Mark done
+        </button>
+      </div>
       <div className="up-next-main">
         <span className="kind-badge">
           <Icon name={KIND_ICON[item.kind]} size={30} />
@@ -512,9 +519,6 @@ function UpNext({ item, to, blockLabel, gated, reviewSoFar, onStart }: { item: P
           Start
         </a>
       )}
-      <button className="btn ghost block small" style={{ marginTop: 6 }} onClick={() => void toggleDone(item.key)}>
-        Mark done
-      </button>
     </section>
   )
 }

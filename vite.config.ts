@@ -21,7 +21,10 @@ export default defineConfig({
         // (and outside) the page, so they match the dark theme's background.
         theme_color: '#17161c',
         background_color: '#17161c',
-        display: 'standalone',
+        // Full screen on Android: some phones paint the navigation bar white whatever the colours
+        // above. Asking here, not from the page, avoids the browser's "how to exit" message.
+        // Desktop and iPhone don't have this mode and open as a normal app window.
+        display: 'fullscreen',
         orientation: 'portrait',
         start_url: base,
         scope: base,

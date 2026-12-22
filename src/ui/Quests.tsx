@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { dailyQuests, openChest, type DailyQuests } from '../db/goals'
-import { dayKey } from '../engine/dates'
+import { dailyQuests, earnChest, type DailyQuests } from '../db/goals'
+import { addDayKey, dayKey } from '../engine/dates'
 import { questDone, questProgress } from '../engine/goals'
 import { href } from '../router'
 import { celebrate } from './celebrate'
+import { useOpenChest } from './Chests'
 import { Icon } from './Icon'
 import { play } from './sound'
 
@@ -62,24 +63,10 @@ export function GoalBar() {
 /** Today's three quests and the chest for finishing them. */
 export function QuestsCard() {
   const q = useDailyQuests()
-  const [opening, setOpening] = useState(false)
+  const { opening, open } = useOpenChest()
   if (!q) return null
-  const open = async () => {
-    setOpening(true)
-    play('chest')
-    const row = await openChest(q.day)
-    setTimeout(() => {
-      setOpening(false)
-      if (row)
-        celebrate({
-          confetti: true,
-          title: `+${row.xp} XP`,
-          sub: row.freeze ? 'And a streak freeze!' : 'Bonus XP from the chest.',
-          icon: row.freeze ? 'snowflake' : 'chest',
-          color: row.freeze ? 'var(--blue)' : 'var(--gold)',
-        })
-    }, 650)
-  }
+  const opened = q.chest?.openedAt ? q.chest : null
+  const ready = !opened && (q.allDone || !!q.chest)
   return (
     <>
       <div className="section-title-row">
@@ -109,14 +96,14 @@ export function QuestsCard() {
             </div>
           )
         })}
-        <div className={`chest-row ${q.chest ? 'opened' : q.allDone ? 'ready' : ''}`}>
+        <div className={`chest-row ${opened ? 'opened' : ready ? 'ready' : ''}`}>
           <span className={`chest-ico ${opening ? 'opening' : ''}`}>
             <Icon name="chest" size={28} />
           </span>
-          {q.chest ? (
+          {opened ? (
             <span className="small">
-              Chest opened: <b>+{q.chest.xp} XP</b>
-              {q.chest.freeze && (
+              Chest opened: <b>+{opened.xp} XP</b>
+              {opened.freeze && (
                 <>
                   {' '}
                   and <b>a streak freeze</b>
@@ -124,8 +111,8 @@ export function QuestsCard() {
               )}
               . New quests tomorrow.
             </span>
-          ) : q.allDone ? (
-            <button className="btn primary grow" onClick={() => void open()} disabled={opening} data-sound="none">
+          ) : ready ? (
+            <button className="btn primary grow" onClick={() => void open(q.day)} disabled={!!opening} data-sound="none">
               Open the chest
             </button>
           ) : (
@@ -145,6 +132,16 @@ export function GoalWatcher() {
   // Saving one answer updates the day several times in a row: cheers wait out the burst, and
   // only leaving the app cancels them.
   useEffect(() => () => pending.current.forEach(clearTimeout), [])
+  // Finishing the quests earns the chest there and then, so it waits for you past midnight.
+  const earned = q && q.allDone && !q.chest ? q.day : null
+  useEffect(() => {
+    if (earned) void earnChest(earned)
+  }, [earned])
+  // Yesterday's too, in case the app closed first.
+  useEffect(() => {
+    const yesterday = addDayKey(dayKey(), -1)
+    void dailyQuests(yesterday).then((y) => (y.allDone && !y.chest ? earnChest(yesterday) : undefined))
+  }, [])
   useEffect(() => {
     const p = prev.current
     prev.current = q
@@ -156,7 +153,7 @@ export function GoalWatcher() {
       if (i > 0 && !questDone(quest, p.stats) && questDone(quest, q.stats))
         cheers.push({ title: 'Quest done', sub: quest.title, icon: 'check', color: 'var(--gold)', sound: 'quest' })
     })
-    if (!p.allDone && q.allDone && !q.chest) cheers.push({ title: 'Chest unlocked', sub: 'Open it on Today.', icon: 'chest', color: 'var(--gold)', sound: 'quest' })
+    if (!p.allDone && q.allDone && !q.chest?.openedAt) cheers.push({ title: 'Chest unlocked', sub: 'Open it on Today.', icon: 'chest', color: 'var(--gold)', sound: 'quest' })
     // After the answer's own chime, one at a time.
     cheers.forEach((c, i) => pending.current.push(setTimeout(() => celebrate(c), 900 + i * 1500)))
   }, [q])
