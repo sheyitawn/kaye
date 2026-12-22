@@ -3669,6 +3669,42 @@ a.card.module-tile,
   margin: 0 0 8px;
 }
 
+.drive-goal {
+  fill: none;
+  stroke: var(--ink-3);
+  stroke-width: 2.5px;
+  stroke-dasharray: 5 5;
+}
+.drive-goal[data-done] {
+  stroke: var(--green);
+  stroke-dasharray: none;
+}
+.drive-robot {
+  fill: var(--surface-2);
+  stroke: var(--ink-2);
+  stroke-width: 2.5px;
+  transition: transform 0.22s ease-out;
+}
+.drive-pad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px 8px;
+  max-width: 240px;
+  margin: 8px auto;
+}
+.drive-pad.diff {
+  grid-template-columns: repeat(4, 1fr);
+}
+.drive-pad .btn {
+  min-height: 44px;
+  padding: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .drive-robot {
+    transition: none;
+  }
+}
+
 /* Listen */
 .episode-link {
   display: flex;

@@ -120,7 +120,49 @@ export const pidError: PlotModel = (input) => {
   }
 }
 
-export const MODELS = { loop, attenuation, spread, 'pid-error': pidError } as const
+/**
+ * Odometry with one wheel `off` percent bigger than the code thinks. The robot is told to drive
+ * straight, but curves: how far is it from where it believes it is after `d` metres?
+ */
+export const odometry: PlotModel = (input) => {
+  const p = { off: 1, track: 0.5, d: 10, max: 20, ...input }
+  const k = p.off / 100 / p.track
+  const error = (s: number) => (k === 0 ? 0 : Math.hypot(s - Math.sin(k * s) / k, (1 - Math.cos(k * s)) / k))
+  return {
+    line: Array.from({ length: 101 }, (_, i): Pt => [(i / 100) * p.max, error((i / 100) * p.max)]),
+    dot: [p.d, error(p.d)],
+    out: { error: error(p.d), turn: (k * p.d * 180) / Math.PI },
+  }
+}
+
+/** How wrong a flat map gets the east distance, for a boat `d` km north and `d` km east of home at `lat` degrees. */
+export const flatEarth: PlotModel = (input) => {
+  const p = { lat: 6.45, d: 10, max: 50, ...input }
+  const R = 6371e3
+  const home = (p.lat * Math.PI) / 180
+  const error = (km: number) => (km * 1000 * Math.abs(Math.cos(home) - Math.cos(home + (km * 1000) / R))) / Math.cos(home)
+  return {
+    line: Array.from({ length: 101 }, (_, i): Pt => [(i / 100) * p.max, error((i / 100) * p.max)]),
+    dot: [p.d, error(p.d)],
+    out: { error: error(p.d) },
+  }
+}
+
+/**
+ * Adding a gyro up with the shortcut R(I + [w]dt): each step stretches the axes a little. How long
+ * is an axis that should stay 1, after `t` seconds of turning at `rate` rad/s, `hz` steps a second?
+ */
+export const stretch: PlotModel = (input) => {
+  const p = { rate: 1, hz: 100, t: 60, max: 60, ...input }
+  const length = (t: number) => (1 + (p.rate / p.hz) ** 2) ** ((t * p.hz) / 2)
+  return {
+    line: Array.from({ length: 101 }, (_, i): Pt => [(i / 100) * p.max, length((i / 100) * p.max)]),
+    dot: [p.t, length(p.t)],
+    out: { length: length(p.t), more: (length(p.t) - 1) * 100 },
+  }
+}
+
+export const MODELS = { loop, attenuation, spread, 'pid-error': pidError, odometry, 'flat-earth': flatEarth, stretch } as const
 export type PlotModelName = keyof typeof MODELS
 
 /** Round numbers for axis ticks, about n of them. */

@@ -5,6 +5,7 @@ import { buildIndex, isScored, joinModule, moduleLessons, type Step } from '../s
 import { equationsIn } from '../src/engine/richtext'
 import { checkAnswer } from '../src/engine/answer'
 import { MODELS } from '../src/engine/plotModels'
+import { fewestTaps, type Vehicle } from '../src/engine/drive'
 
 const files = import.meta.glob('../content/modules/m1/*.json', { eager: true, import: 'default' }) as Record<string, unknown>
 const index = buildIndex(catalog, { 'content/modules/m1': joinModule(files) })
@@ -110,6 +111,20 @@ describe('M1 content', () => {
       }
       for (const r of p.read ?? []) expect(model({ ...p.set }).out, `${id} reads ${r.out}`).toHaveProperty(r.out)
     }
+  })
+
+  it('boat diagrams start inside their sliders, and driving puzzles say how few taps it takes', () => {
+    const shown = steps.flatMap((s) => ('diagram' in s && s.diagram ? [{ id: s.id, d: s.diagram, p: s.diagram.params as Record<string, any> }] : []))
+    for (const { id, p } of shown.filter((x) => x.d.widget === 'vessel-frame')) {
+      const allowed = p.view === 'point' ? ['heading', 'ahead', 'right'] : ['heading', 'speed', 'current', 'toward']
+      for (const s of p.sliders ?? []) {
+        expect(allowed, id).toContain(s.param)
+        expect(s.value, `${id} ${s.param}`).toBeGreaterThanOrEqual(s.min)
+        expect(s.value, `${id} ${s.param}`).toBeLessThanOrEqual(s.max)
+      }
+    }
+    for (const { id, p } of shown.filter((x) => x.d.widget === 'drive'))
+      expect(p.best, id).toBe(fewestTaps(p.vehicle as Vehicle, { x: p.goal.x, y: p.goal.y, phi: ((p.goal.turn ?? 0) * Math.PI) / 180 }))
   })
 
   it('option lists have no repeats', () => {

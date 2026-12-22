@@ -1,21 +1,11 @@
 import { useMemo, useState, type KeyboardEvent, type PointerEvent } from 'react'
 import { MODELS, ticks, type PlotModelName, type PlotResult, type Pt } from '../engine/plotModels'
+import { Sliders, num, startValues, withUnit, type Slider } from './Sliders'
 
 interface Axis {
   label: string
   min?: number
   max?: number
-}
-interface Slider {
-  param: string
-  label: string
-  min: number
-  max: number
-  step: number
-  value: number
-  unit?: string
-  /** Names for whole-number settings, e.g. ["off", "on"]. */
-  names?: string[]
 }
 export interface PlotParams {
   model: PlotModelName
@@ -34,16 +24,12 @@ export interface PlotParams {
 const COLORS = ['var(--plot-1)', 'var(--plot-2)', 'var(--plot-3)']
 const W = 340
 const PAD = { l: 38, r: 10, t: 24, b: 22 }
-const num = (v: number, digits = 2) => {
-  const s = v.toFixed(digits)
-  return (Number(s) === 0 ? (0).toFixed(digits) : s).replace('-', '−')
-}
 const at = (pts: Pt[], x: number) => pts.reduce((best, p) => (Math.abs(p[0] - x) < Math.abs(best[0] - x) ? p : best), pts[0])
 
 /** Live curves with sliders. The maths is in engine/plotModels.ts. */
 export function Plot({ params }: { params: PlotParams }) {
   const sliders = params.sliders ?? []
-  const [vals, setVals] = useState<Record<string, number>>(() => Object.fromEntries(sliders.map((s) => [s.param, s.value])))
+  const [vals, setVals] = useState<Record<string, number>>(() => startValues(sliders))
   const [cursor, setCursor] = useState<number | null>(null)
   const model = MODELS[params.model]
   const curves = params.curves?.length ? params.curves.slice(0, 3) : [{ label: params.y.label }]
@@ -80,8 +66,7 @@ export function Plot({ params }: { params: PlotParams }) {
               {params.read!.map((x) => (
                 <span key={x.out}>
                   <b>
-                    {num(r.out[x.out], x.digits)}
-                    {x.unit ? (x.unit === '%' ? '%' : ` ${x.unit}`) : ''}
+                    {withUnit(num(r.out[x.out], x.digits), x.unit)}
                   </b>{' '}
                   {x.label}
                 </span>
@@ -90,15 +75,7 @@ export function Plot({ params }: { params: PlotParams }) {
           ))}
         </div>
       )}
-      {sliders.map((s) => (
-        <label key={s.param} className="plot-slider">
-          <span className="row between small">
-            <span>{s.label}</span>
-            <strong>{s.names ? s.names[vals[s.param] - s.min] : `${num(vals[s.param], s.step < 0.1 ? 2 : s.step < 1 ? 1 : 0)}${s.unit ? (s.unit === '%' ? '%' : ` ${s.unit}`) : ''}`}</strong>
-          </span>
-          <input type="range" min={s.min} max={s.max} step={s.step} value={vals[s.param]} onChange={(e) => setVals({ ...vals, [s.param]: Number(e.target.value) })} />
-        </label>
-      ))}
+      <Sliders sliders={sliders} values={vals} onChange={setVals} />
     </div>
   )
 }

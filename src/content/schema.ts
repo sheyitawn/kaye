@@ -15,6 +15,7 @@ export const WIDGETS = [
   'block-diagram',
   'gaussian-update',
   'vessel-frame',
+  'drive',
   'causal-loop',
 ] as const
 export type WidgetName = (typeof WIDGETS)[number]

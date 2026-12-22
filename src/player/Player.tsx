@@ -317,15 +317,7 @@ function StepBody({
             <Rich text={step.prompt} />
           </div>
           <ChoiceInput step={step} {...common} />
-          {revealed && (
-            <>
-              <div className="notice" style={{ marginTop: 16 }}>
-                <strong>Now check: </strong>
-                <Inline text={step.check} />
-              </div>
-              <Diagram spec={step.diagram} interactive />
-            </>
-          )}
+          {revealed && <NowCheck step={step} />}
         </div>
       )
     case 'multi':
@@ -433,6 +425,25 @@ function StepBody({
         </div>
       )
   }
+}
+
+/** What to try after a prediction. The answer sheet covers the lower half, so this slides into view. */
+function NowCheck({ step }: { step: Extract<Step, { type: 'predict' }> }) {
+  const top = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const t = setTimeout(() => top.current?.scrollIntoView({ block: 'start', behavior: calm ? 'instant' : 'smooth' }), 500)
+    return () => clearTimeout(t)
+  }, [])
+  return (
+    <div ref={top} style={{ scrollMarginTop: 12 }}>
+      <div className="notice" style={{ marginTop: 16 }}>
+        <strong>Now check: </strong>
+        <Inline text={step.check} />
+      </div>
+      <Diagram spec={step.diagram} interactive />
+    </div>
+  )
 }
 
 function feedbackTone(step: Step, result: CheckResult): 'good' | 'bad' | 'neutral' {

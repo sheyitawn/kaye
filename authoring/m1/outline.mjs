@@ -34,18 +34,21 @@ Follow a target, switch modes | 15 | A | Turn a wanted speed and damping into PI
     title: 'Frames, pose and motion',
     why: 'Every later unit says where something is relative to something else. Get the frames wrong and nothing else works.',
     lessons: `
-Configurations and degrees of freedom | 10 | A | Count the degrees of freedom of a boat, a gripper and a wheeled robot | LP 1~ 2.1 2.2 2.3
-What a vehicle cannot do | 10 | U | Tell a position constraint from a velocity constraint, and spot an underactuated vehicle | LP 2.4 2.5
-Rotating a frame in the plane | 12 | A | Move a sensor reading from the boat frame to the world frame | LP 3.1; BF 6.1
-Rotation matrices in 3-D | 12 | A | Build, check, combine and invert rotation matrices | LP 3.2; BF 6.2
-Euler angles, gimbal lock and quaternions | 12 | U | Choose a rotation representation and say what it costs | LP B; G3
-Homogeneous transforms | 12 | A | Chain transforms from camera to boat to world | LP 3.3; BF 6.3
-Twists and wrenches | 12 | U | Describe a motion and a force in one six-number form | LP 3.3 3.4 A~
-North-east-down, body, heading and course | 12 | A | Separate heading, course and sideslip when a current is running | G3 G4
-From latitude and longitude to metres | 12 | A | Turn a GPS fix into metres north and east of home, and say when a flat Earth stops being good enough | G3
-Wheels and odometry | 12 | A | Turn wheel counts into a pose and explain how the error grows | LP 13.1 13.2~ 13.3 13.4 13.5~
-Cameras, range sensors and inertial sensors | 12 | U | Write what each sensor measures as a function of the pose | BF 6.4; FD 2.1~ 2.2 2.3
-Arms, planning and grasping in one map | 12 | R | Know what the rest of Modern Robotics offers and when to open it | LP 4^ 5^ 6^ 7^ 8^ 9^ 10^ 11^ 12^ C^ D^`,
+Configurations and degrees of freedom | 13 | A | Count the degrees of freedom of a boat, a gripper and a wheeled robot | LP 1~ 2.1 2.2 2.3
+What a vehicle cannot do | 12 | U | Tell a position constraint from a velocity constraint, and spot an underactuated vehicle | LP 2.4 2.5
+Rotating a frame in the plane | 14 | A | Move a sensor reading from the boat frame to the world frame | LP 3.1; BF 6.1
+Rotation matrices in 3-D | 14 | A | Build, check, combine and invert rotation matrices | LP 3.2; BF 6.2
+Turn rates and the exponential | 15 | A | Add up a gyro exactly, and say how far apart two attitudes are | LP 3.2 3.3; BF 6.2
+Euler angles, gimbal lock and quaternions | 14 | U | Choose a rotation representation and say what it costs | LP B; G3
+Homogeneous transforms | 14 | A | Chain transforms from camera to boat to world | LP 3.3; BF 6.3
+Twists and wrenches | 13 | U | Describe a motion and a force in one six-number form | LP 3.3 3.4 A~
+North-east-down, body, heading and course | 15 | A | Separate heading, course and sideslip when a current is running | G3 G4
+From latitude and longitude to metres | 15 | A | Turn a GPS fix into metres north and east of home, and say when a flat Earth stops being good enough | G3
+Wheels and odometry | 15 | A | Turn wheel counts into a pose and explain how the error grows | LP 13.1 13.2~ 13.3 13.4 13.5~
+Paths for a robot that can’t slide | 15 | A | Plan a path a car or boat can really drive, and steer onto it | LP 13.3
+Cameras, range sensors and inertial sensors | 15 | U | Write what each sensor measures as a function of the pose | BF 6.4; FD 2.1~ 2.2 2.3
+Arms: reach, speed and force | 15 | R | Say what an arm can reach, how fast and how strongly, and which chapter answers which question | LP 4^ 5^ 6^ 7^ 8^ 9^ 11^ C^ D^
+Finding a way, and holding on | 15 | U | Choose a kind of planner and a kind of grasp, and say what each promises | LP 10^ 12^ 13.5~`,
   },
   {
     title: 'Staying upright',

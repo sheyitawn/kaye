@@ -162,22 +162,25 @@ The map for everything after it: what a boat has to sense, estimate, decide and 
 
 #### Unit 2: Frames, pose and motion
 
-Every later unit says where something is relative to something else. Get the frames wrong and nothing else works. 12 lessons, 140 minutes.
+Every later unit says where something is relative to something else. Get the frames wrong and nothing else works. 15 lessons, 214 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
-| 1. Configurations and degrees of freedom | 10 | Count the degrees of freedom of a boat, a gripper and a wheeled robot | apply | LP 1~ 2.1 2.2 2.3 |
-| 2. What a vehicle cannot do | 10 | Tell a position constraint from a velocity constraint, and spot an underactuated vehicle | understand | LP 2.4 2.5 |
-| 3. Rotating a frame in the plane | 12 | Move a sensor reading from the boat frame to the world frame | apply | LP 3.1 · BF 6.1 |
-| 4. Rotation matrices in 3-D | 12 | Build, check, combine and invert rotation matrices | apply | LP 3.2 · BF 6.2 |
-| 5. Euler angles, gimbal lock and quaternions | 12 | Choose a rotation representation and say what it costs | understand | LP B · G3 |
-| 6. Homogeneous transforms | 12 | Chain transforms from camera to boat to world | apply | LP 3.3 · BF 6.3 |
-| 7. Twists and wrenches | 12 | Describe a motion and a force in one six-number form | understand | LP 3.3 3.4 A~ |
-| 8. North-east-down, body, heading and course | 12 | Separate heading, course and sideslip when a current is running | apply | G3 G4 |
-| 9. From latitude and longitude to metres | 12 | Turn a GPS fix into metres north and east of home, and say when a flat Earth stops being good enough | apply | G3 |
-| 10. Wheels and odometry | 12 | Turn wheel counts into a pose and explain how the error grows | apply | LP 13.1 13.2~ 13.3 13.4 13.5~ |
-| 11. Cameras, range sensors and inertial sensors | 12 | Write what each sensor measures as a function of the pose | understand | BF 6.4 · FD 2.1~ 2.2 2.3 |
-| 12. Arms, planning and grasping in one map | 12 | Know what the rest of Modern Robotics offers and when to open it | remember | LP 4^ 5^ 6^ 7^ 8^ 9^ 10^ 11^ 12^ C^ D^ |
+| 1. Configurations and degrees of freedom | 13 | Count the degrees of freedom of a boat, a gripper and a wheeled robot | apply | LP 1~ 2.1 2.2 2.3 |
+| 2. What a vehicle cannot do | 12 | Tell a position constraint from a velocity constraint, and spot an underactuated vehicle | understand | LP 2.4 2.5 |
+| 3. Rotating a frame in the plane | 14 | Move a sensor reading from the boat frame to the world frame | apply | LP 3.1 · BF 6.1 |
+| 4. Rotation matrices in 3-D | 14 | Build, check, combine and invert rotation matrices | apply | LP 3.2 · BF 6.2 |
+| 5. Turn rates and the exponential | 15 | Add up a gyro exactly, and say how far apart two attitudes are | apply | LP 3.2 3.3 · BF 6.2 |
+| 6. Euler angles, gimbal lock and quaternions | 14 | Choose a rotation representation and say what it costs | understand | LP B · G3 |
+| 7. Homogeneous transforms | 14 | Chain transforms from camera to boat to world | apply | LP 3.3 · BF 6.3 |
+| 8. Twists and wrenches | 13 | Describe a motion and a force in one six-number form | understand | LP 3.3 3.4 A~ |
+| 9. North-east-down, body, heading and course | 15 | Separate heading, course and sideslip when a current is running | apply | G3 G4 |
+| 10. From latitude and longitude to metres | 15 | Turn a GPS fix into metres north and east of home, and say when a flat Earth stops being good enough | apply | G3 |
+| 11. Wheels and odometry | 15 | Turn wheel counts into a pose and explain how the error grows | apply | LP 13.1 13.2~ 13.3 13.4 13.5~ |
+| 12. Paths for a robot that can’t slide | 15 | Plan a path a car or boat can really drive, and steer onto it | apply | LP 13.3 |
+| 13. Cameras, range sensors and inertial sensors | 15 | Write what each sensor measures as a function of the pose | understand | BF 6.4 · FD 2.1~ 2.2 2.3 |
+| 14. Arms: reach, speed and force | 15 | Say what an arm can reach, how fast and how strongly, and which chapter answers which question | remember | LP 4^ 5^ 6^ 7^ 8^ 9^ 11^ C^ D^ |
+| 15. Finding a way, and holding on | 15 | Choose a kind of planner and a kind of grasp, and say what each promises | understand | LP 10^ 12^ 13.5~ |
 
 #### Unit 3: Staying upright
 
@@ -465,7 +468,7 @@ Every unit gets at least one episode, so the module can also be followed by ear.
 
 | | Estimate |
 |---|---|
-| Units, lessons | 16 units, 155 lessons, about 33 hours in the app |
+| Units, lessons | 16 units, 158 lessons, about 33 hours in the app |
 | Steps | about 1,400 |
 | Cards | about 600, or 9 a day over ten weeks; the app allows 15 |
 | Podcast episodes | at least 16, one per unit |

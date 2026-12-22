@@ -8,6 +8,8 @@ import { IntervalPreview } from './IntervalPreview'
 import { BlockDay, type BlockDayParams } from './BlockDay'
 import { Plot, type PlotParams } from './Plot'
 import { BlockDiagram, type BlockDiagramParams } from './BlockDiagram'
+import { VesselFrame, type VesselFrameParams } from './VesselFrame'
+import { Drive, type DriveParams } from './Drive'
 
 /** Renders a diagram by widget name with its parameters from content. */
 export function Diagram({
@@ -47,6 +49,12 @@ export function Diagram({
       break
     case 'block-diagram':
       body = <BlockDiagram params={p as BlockDiagramParams} onRegion={onRegion} marks={marks} />
+      break
+    case 'vessel-frame':
+      body = <VesselFrame params={p as VesselFrameParams} />
+      break
+    case 'drive':
+      body = <Drive params={p as DriveParams} />
       break
     default:
       body = <div className="muted small center">The “{spec.widget}” diagram arrives in a later phase.</div>
