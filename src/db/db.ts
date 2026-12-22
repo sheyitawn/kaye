@@ -157,6 +157,8 @@ export interface ChestRow {
   extra?: ChestExtra | null
   /** The flame colour it held. */
   flame?: string
+  /** The day it gave a freeze when first opened, before chests had their own screen (see isOpened). */
+  earlierFreeze?: string
 }
 
 export interface ExamRow {

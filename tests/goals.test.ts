@@ -206,6 +206,23 @@ describe('a day of study', () => {
     expect((await dayStats(addDayKey(DAY, 1))).doubled).toBe(false)
   })
 
+  it('lets a chest opened the old way be opened again, once, keeping its freeze', async () => {
+    // Studied on the 8th to 10th and on the 12th: the old chest's freeze covered the 11th.
+    for (const d of ['2027-01-08', '2027-01-09', '2027-01-10', DAY]) await db.stepResults.add(step('m0-u1-l1-s5', parseDay(d).getTime() + 9 * 3_600_000, true))
+    const first = '2027-01-10'
+    await db.chests.put({ date: first, openedAt: parseDay(first).getTime() + 20 * 3_600_000, xp: 25, freeze: true })
+    expect((await currentStreak(DAY)).current).toBe(4)
+    expect(await waitingChests()).toEqual([first])
+    const again = await openChest(first, at(12))
+    expect(again).toMatchObject({ extra: 'flame', freeze: false, earlierFreeze: first })
+    expect(await waitingChests()).toEqual([])
+    expect(await openChest(first, at(13))).toEqual(again)
+    // The day it saved stays saved, and only the new XP counts.
+    expect((await currentStreak(DAY)).current).toBe(4)
+    expect((await dayStats(first)).xp).toBe(10)
+    expect((await dayStats(DAY)).xp).toBe(10 + again!.xp)
+  })
+
   it('shows the prize you then get, once, and keeps the flame', async () => {
     expect(await chestToOpen(DAY)).toEqual({ row: null, prize: null })
     await earnChest(DAY)

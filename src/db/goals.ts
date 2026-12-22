@@ -8,6 +8,7 @@ import {
   REVIEW_XP,
   bestRunOf,
   chestFor,
+  type ChestTier,
   type Prize,
   questDone,
   questsFor,
@@ -18,6 +19,14 @@ import {
 
 function bounds(day: string): [number, number] {
   return [parseDay(day).getTime(), parseDay(addDayKey(day, 1)).getTime()]
+}
+
+/**
+ * Whether a chest has been opened on its own screen. Ones opened before that screen existed have
+ * no tier: they can be opened again, once, and keep what they gave until then.
+ */
+export function isOpened(c: ChestRow | null | undefined): c is ChestRow & { tier: ChestTier } {
+  return !!c?.openedAt && !!c.tier
 }
 
 /** Whether a chest opened the day before made this a double XP day. */
@@ -99,6 +108,7 @@ export async function chestFreezeDays(): Promise<Set<string>> {
   const days = new Set<string>()
   await db.chests.each((c) => {
     if (c.freeze) days.add(dayKey(new Date(c.openedAt)))
+    if (c.earlierFreeze) days.add(c.earlierFreeze)
   })
   return days
 }
@@ -131,7 +141,7 @@ export async function peekPrize(day: string, now = Date.now()): Promise<Prize> {
 /** A day's chest for the opening screen: ready to open, opened before, or not earned. */
 export async function chestToOpen(day: string): Promise<{ row: ChestRow | null; prize: Prize | null }> {
   const row = (await db.chests.get(day)) ?? null
-  if (row?.openedAt) return { row, prize: null }
+  if (isOpened(row)) return { row, prize: null }
   if (!row && !(await dailyQuests(day)).allDone) return { row: null, prize: null }
   return { row, prize: await peekPrize(day) }
 }
@@ -139,16 +149,18 @@ export async function chestToOpen(day: string): Promise<{ row: ChestRow | null; 
 /** Opens a day's chest, once: one already earned, or today's as soon as its quests are done. */
 export async function openChest(day = dayKey(), now = Date.now()): Promise<ChestRow | null> {
   const kept = await db.chests.get(day)
-  if (kept?.openedAt) return kept
+  if (isOpened(kept)) return kept
   if (!kept && !(await dailyQuests(day)).allDone) return null
   const { tier, xp, extra, flame } = await peekPrize(day, now)
-  const row: ChestRow = { date: day, openedAt: now, xp, freeze: extra === 'freeze', tier, extra, ...(flame ? { flame } : {}) }
+  // A freeze from the first time round may already have saved a day, so it stays counted.
+  const earlierFreeze = kept?.freeze ? dayKey(new Date(kept.openedAt)) : undefined
+  const row: ChestRow = { date: day, openedAt: now, xp, freeze: extra === 'freeze', tier, extra, ...(flame && { flame }), ...(earlierFreeze && { earlierFreeze }) }
   await db.chests.put(row)
   return row
 }
 
 /** Days whose chest you've earned and not opened yet, oldest first. */
 export async function waitingChests(): Promise<string[]> {
-  const rows = await db.chests.filter((c) => !c.openedAt).toArray()
+  const rows = await db.chests.filter((c) => !isOpened(c)).toArray()
   return rows.map((c) => c.date).sort()
 }

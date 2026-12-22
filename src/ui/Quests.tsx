@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { dailyQuests, earnChest, type DailyQuests } from '../db/goals'
+import { dailyQuests, earnChest, isOpened, type DailyQuests } from '../db/goals'
 import { addDayKey, dayKey } from '../engine/dates'
 import { questDone, questProgress } from '../engine/goals'
 import { href } from '../router'
@@ -67,7 +67,7 @@ export function GoalBar() {
 export function QuestsCard() {
   const q = useDailyQuests()
   if (!q) return null
-  const opened = q.chest?.openedAt ? q.chest : null
+  const opened = isOpened(q.chest)
   const ready = !opened && (q.allDone || !!q.chest)
   return (
     <>
@@ -146,7 +146,7 @@ export function GoalWatcher() {
       if (i > 0 && !questDone(quest, p.stats) && questDone(quest, q.stats))
         cheers.push({ title: 'Quest done', sub: quest.title, icon: 'check', color: 'var(--gold)', sound: 'quest' })
     })
-    if (!p.allDone && q.allDone && !q.chest?.openedAt) cheers.push({ title: 'Chest unlocked', sub: 'Open it on Today.', icon: 'chest', color: 'var(--gold)', sound: 'quest' })
+    if (!p.allDone && q.allDone && !isOpened(q.chest)) cheers.push({ title: 'Chest unlocked', sub: 'Open it on Today.', icon: 'chest', color: 'var(--gold)', sound: 'quest' })
     // After the answer's own chime, one at a time.
     cheers.forEach((c, i) => pending.current.push(setTimeout(() => celebrate(c), 900 + i * 1500)))
   }, [q])
