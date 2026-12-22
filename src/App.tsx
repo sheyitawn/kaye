@@ -8,6 +8,9 @@ import { setSoundEnabled } from './ui/sound'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { content, loadModules } from './content'
 import { DraftScreen } from './screens/Draft'
+import { EpisodeScreen, ListenScreen } from './screens/Listen'
+import { MiniPlayer } from './ui/MiniPlayer'
+import { pause, usePlayer } from './ui/listen'
 import { dayStatus, getSettings } from './db/actions'
 import { type StreakInfo } from './engine/streak'
 import { celebrate, Celebrations } from './ui/celebrate'
@@ -51,6 +54,8 @@ function screen(r: Route): ReactNode {
       return <DraftScreen id={a ?? ''} />
     case 'modules':
       return <ModulesScreen />
+    case 'listen':
+      return a ? <EpisodeScreen key={a} id={a} /> : <ListenScreen />
     case 'streak':
       return <StreakScreen />
     case 'lesson':
@@ -150,10 +155,17 @@ export function App() {
     if (settings?.showDrafts) void loadModules(true).then((added) => added && setPieces((n) => n + 1))
   }, [settings?.showDrafts])
 
+  // A lesson needs your attention, and the player's buttons are out of reach there.
+  const listening = usePlayer().ep
+  useEffect(() => {
+    if (focus) pause()
+  }, [focus])
+  const mini = !focus && !!listening && !(route.name === 'listen' && route.params[0] === listening.id)
+
   if (holding) return null
 
   return (
-    <div className="app">
+    <div className={`app ${mini ? 'has-mini' : ''}`}>
       {!focus && (
         <header className="topbar">
           <a className="brand" href={href('today')} aria-label="Kàyé, Today">
@@ -204,6 +216,7 @@ export function App() {
           ))}
         </nav>
       )}
+      {mini && <MiniPlayer />}
       <StreakWatcher />
       <GoalWatcher />
       <ReminderNote />
@@ -221,6 +234,9 @@ export function App() {
             </div>
             <a href={href('modules')}>
               <Icon name="grid" /> All modules
+            </a>
+            <a href={href('listen')}>
+              <Icon name="headphones" /> Listen
             </a>
             <a href={href('streak')}>
               <Icon name="flame" /> Streak

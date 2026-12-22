@@ -3653,3 +3653,189 @@ a.card.module-tile,
 .trace p {
   margin: 0 0 8px;
 }
+
+/* Listen */
+.episode-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: none;
+}
+.round-btn {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--primary-ink);
+  box-shadow: 0 3px 0 var(--primary-edge);
+  cursor: pointer;
+}
+.round-btn:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+.round-btn.big {
+  width: 76px;
+  height: 76px;
+}
+.listen-fill {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+.unit-episodes {
+  margin: 12px 0;
+}
+.stuck .choice-grid {
+  margin-top: 12px;
+}
+.stuck p {
+  margin: 12px 0 0;
+}
+.question p {
+  margin: 8px 0 16px;
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1.35;
+}
+.main-controls {
+  justify-content: center;
+  gap: 28px;
+  margin: 14px 0 6px;
+}
+.jump {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+.jump span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding-top: 2px;
+  font: 900 0.68rem var(--font);
+}
+.jump:disabled {
+  opacity: 0.4;
+}
+.controls + .tiny {
+  margin: 10px 0 0;
+}
+.controls .times {
+  margin-top: -8px;
+}
+.player-options {
+  gap: 10px;
+  margin-top: 14px;
+}
+.player-options label {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--ink-3);
+}
+.player-options select {
+  width: 100%;
+  margin-top: 4px;
+}
+.transcript {
+  position: relative;
+  max-height: 46vh;
+  margin: 10px 0 0;
+  padding: 8px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  list-style: none;
+}
+.transcript .eyebrow {
+  padding: 14px 10px 4px;
+}
+.transcript button {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  color: var(--ink-2);
+  font: 600 0.95rem/1.5 var(--font);
+  text-align: left;
+  cursor: pointer;
+}
+.transcript .on button {
+  background: var(--soft-primary);
+  color: var(--ink);
+}
+.transcript b {
+  display: block;
+  font-size: 0.75rem;
+}
+.transcript .host {
+  color: var(--primary-text);
+}
+.transcript .expert {
+  color: var(--blue-text);
+}
+.mini-player {
+  position: fixed;
+  right: 8px;
+  bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 14px);
+  left: 8px;
+  z-index: 19;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 6px 6px 14px;
+  overflow: hidden;
+  border: 2px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface-2);
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.25);
+}
+.mini-player a {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+.mini-player a > * {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mini-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: var(--primary);
+}
+.has-mini main .page {
+  padding-bottom: 72px;
+}
+@media (min-width: 1000px) {
+  .mini-player {
+    right: 24px;
+    bottom: 24px;
+    left: auto;
+    width: 380px;
+  }
+}

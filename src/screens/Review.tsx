@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Speakable } from '../ui/Speak'
 import { play } from '../ui/sound'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { content, liveModules } from '../content'
+import { catalogEntries, content, isLive } from '../content'
 import { db, type CardRow, type TomorrowQRow } from '../db/db'
 import {
   addCustomCard,
@@ -26,7 +26,7 @@ import { ERROR_TYPE_LABELS, type ErrorEntry } from '../engine/errors'
 import { Player } from '../player/Player'
 import { Checklist, Empty, Inline, PageHeader, ProgressBar, Rich, SelfMark, formatDate } from '../ui/common'
 import { Icon } from '../ui/Icon'
-import { back, go, href } from '../router'
+import { back, go, href, parseHash } from '../router'
 
 export function ReviewScreen() {
   const data = useLiveQuery(async () => {
@@ -457,17 +457,19 @@ export function BrainDump({ evening = false }: { evening?: boolean }) {
 
 export function NewCardScreen() {
   const settings = useLiveQuery(getSettings, [])
-  const live = liveModules()
-  const [moduleId, setModuleId] = useState<string>('')
-  const [front, setFront] = useState('')
-  const [backText, setBack] = useState('')
-  const [source, setSource] = useState('')
+  // Listen opens this with a line from an episode filled in, sometimes from a module that isn't live yet.
+  const [given] = useState(() => parseHash(window.location.hash).query)
+  const live = catalogEntries().filter((e) => isLive(e.id) || e.id === given.get('module'))
+  const [moduleId, setModuleId] = useState<string>(given.get('module') ?? '')
+  const [front, setFront] = useState(given.get('front') ?? '')
+  const [backText, setBack] = useState(given.get('back') ?? '')
+  const [source, setSource] = useState(given.get('source') ?? '')
   const [added, setAdded] = useState(0)
   if (!settings) return null
   const mod = moduleId || settings.deepModule
   return (
     <div>
-      <PageHeader title="Add a card" sub="Ask why or how, not just what. One idea per card." back="review" />
+      <PageHeader title="Add a card" sub={given.get('back') ? 'Turn what you heard into one why or how question.' : 'Ask why or how, not just what. One idea per card.'} back="review" />
       <div className="card stack">
         <label className="field">
           Module

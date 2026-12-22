@@ -7,6 +7,7 @@ import { Empty, KindPill, PageHeader, ProgressBar, ReadKey, ReadTag } from '../u
 import { Icon } from '../ui/Icon'
 import { href } from '../router'
 import { Mastery } from './Lesson'
+import { ModuleEpisodes } from './Listen'
 
 const range = (a: number, b: number) => (a === b ? `${a}` : `${a}–${b}`)
 const KIND_NAME = { foundation: 'Foundation', deep: 'Deep', broad: 'Broad' } as const
@@ -247,6 +248,7 @@ export function ModuleScreen({ id }: { id: string }) {
           </a>
         )}
       </div>
+      <ModuleEpisodes moduleId={id} />
       <div className="section-title">Books</div>
       <div className="card">
         <ul className="list">

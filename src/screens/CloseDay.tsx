@@ -51,10 +51,10 @@ export function CloseDayScreen() {
           <b>{summary.newCards}</b>
           <span>new cards</span>
         </div>
-        {summary.listenMinutes > 0 && (
+        {(summary.listenMinutes > 0 || summary.listened > 0) && (
           <div className="stat">
-            <b>{summary.listenMinutes} min</b>
-            <span>listening planned</span>
+            <b>{summary.listened} min</b>
+            <span>listened{summary.listenMinutes ? ` of ${summary.listenMinutes}` : ''}</span>
           </div>
         )}
       </div>

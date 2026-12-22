@@ -37,6 +37,9 @@ const PATHS: Record<string, string> = {
   cross: 'M6.5 6.5l11 11M17.5 6.5l-11 11',
   chevron: 'M9 5l7 7-7 7',
   cloud: 'M7 19h10.5a4.5 4.5 0 0 0 .7-8.95A6.5 6.5 0 0 0 5.6 9.2 5 5 0 0 0 7 19Z',
+  headphones: 'M4 14.5V12a8 8 0 0 1 16 0v2.5M4 14h3v6H5.5A1.5 1.5 0 0 1 4 18.5V14ZM20 14h-3v6h1.5a1.5 1.5 0 0 0 1.5-1.5V14Z',
+  rewind: 'M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4',
+  forward: 'M20 12a8 8 0 1 1-2.3-5.6M20 4v4h-4',
   sparkle: 'M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6',
 }
 

@@ -195,7 +195,7 @@ export interface DayRow {
   date: string
   checkedInAt: number
   choice: TimeChoice
-  /** Planned listening; the Listen feature (Phase 3) will log what you actually played. */
+  /** Planned listening; what you actually played is in listenLog. */
   listenMinutes: ListenMinutes
   energy: Energy
   /** Unfinished items rolled over from the last planned day. */
@@ -216,6 +216,18 @@ export interface DayRow {
   rating?: DayRating
 }
 
+/** One episode listened to. */
+export interface ListenRow {
+  id: string
+  episodeId: string
+  moduleId: string
+  date: string
+  time: number
+  minutes: number
+  /** Your answer to "what stuck?"; missing until you give one. */
+  stuck?: 'lots' | 'some' | 'nothing'
+}
+
 export class KaDB extends Dexie {
   settings!: Table<Settings, string>
   cardState!: Table<CardRow, string>
@@ -231,6 +243,7 @@ export class KaDB extends Dexie {
   exams!: Table<ExamRow, string>
   days!: Table<DayRow, string>
   chests!: Table<ChestRow, string>
+  listenLog!: Table<ListenRow, string>
 
   constructor(name = 'ka', opts: { cloud?: string } = {}) {
     super(name, opts.cloud ? { addons: [dexieCloud] } : undefined)
@@ -274,6 +287,7 @@ export class KaDB extends Dexie {
       })
     // Daily chests (one per day, keyed by date) for finishing the day's quests.
     this.version(5).stores({ chests: 'date' })
+    this.version(6).stores({ listenLog: 'id, episodeId, date, time' })
     if (opts.cloud) {
       this.cloud.configure({
         databaseUrl: opts.cloud,
@@ -334,6 +348,7 @@ export const TABLES = [
   'exams',
   'days',
   'chests',
+  'listenLog',
 ] as const
 export type TableName = (typeof TABLES)[number]
 

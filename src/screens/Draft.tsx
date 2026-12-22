@@ -2,6 +2,7 @@ import { content, moduleLessons } from '../content'
 import { Empty, Inline, PageHeader, Rich } from '../ui/common'
 import { Icon } from '../ui/Icon'
 import { href } from '../router'
+import { ModuleEpisodes } from './Listen'
 
 /** Everything in a module that is still being written, to read and try before it goes live. */
 export function DraftScreen({ id }: { id: string }) {
@@ -31,6 +32,7 @@ export function DraftScreen({ id }: { id: string }) {
               ))}
             </ul>
           </div>
+          <ModuleEpisodes moduleId={id} unitId={u.id} />
           <details className="card draft-more">
             <summary>Cards ({u.lessons.reduce((n, l) => n + l.cards.length, 0)})</summary>
             <ul className="list small">

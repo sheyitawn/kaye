@@ -1,5 +1,6 @@
 import { db, type DayRating, type DayRow, type PlanSnapshotItem, type Settings } from './db'
 import { getSettings } from './actions'
+import { listenedOn } from './listen'
 import { addDayKey, dayKey, endOfDay, parseDay, startOfDay } from '../engine/dates'
 import {
   blocksDoneFrom,
@@ -165,14 +166,16 @@ export interface DaySummary {
   answers: number
   accuracy: number | null
   newCards: number
+  /** Listening planned at check-in, and done. */
   listenMinutes: number
+  listened: number
   unfinished: CarriedItem[]
 }
 
 /** End-of-day numbers. `timerBlocks` is today's count from the Block timer. */
 export async function daySummary(timerBlocks: number, now = Date.now()): Promise<DaySummary> {
   const date = dayKey(now)
-  const [day, s, minutes, results, newCards, examsDone] = await Promise.all([
+  const [day, s, minutes, results, newCards, examsDone, listened] = await Promise.all([
     db.days.get(date),
     getSettings(),
     minutesOn(date),
@@ -183,6 +186,7 @@ export async function daySummary(timerBlocks: number, now = Date.now()): Promise
       .toArray(),
     db.cardState.where('addedAt').between(startOfDay(now), endOfDay(now), true, true).count(),
     examsDoneOn(date),
+    listenedOn(date),
   ])
   const blocksDone = blocksDoneFrom(Math.max(timerBlocks, day?.blocksStarted ?? 0), minutes, s.blockMinutes)
   return {
@@ -192,6 +196,7 @@ export async function daySummary(timerBlocks: number, now = Date.now()): Promise
     accuracy: results.length ? results.reduce((a, r) => a + r.score, 0) / results.length : null,
     newCards,
     listenMinutes: day?.listenMinutes ?? 0,
+    listened,
     unfinished: day?.plan ? unfinishedItems(day.plan, blocksDone, examsDone, date) : [],
   }
 }

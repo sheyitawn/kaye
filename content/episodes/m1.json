@@ -1,0 +1,345 @@
+[
+  {
+    "id": "m1-ep-put-a-loop-around-it",
+    "moduleId": "m1",
+    "unitId": "m1-u1",
+    "type": "primer",
+    "title": "Put a loop around it",
+    "minutes": 13,
+    "status": "draft",
+    "preQuestion": "Think of something that stays steady by itself: a fridge, a drone, your own balance. What is it measuring, and what does it push on?",
+    "chapters": [
+      {
+        "title": "A boat with nobody on it",
+        "startLine": 0
+      },
+      {
+        "title": "The amplifier that kept drifting",
+        "startLine": 12
+      },
+      {
+        "title": "The aeroplane that wanted to fall",
+        "startLine": 30
+      },
+      {
+        "title": "The robot that isn’t sure",
+        "startLine": 52
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 68
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "Picture a small boat on the Lagos lagoon. No driver. A gust hits it from the side, it leans, it slides off its line. And then, by itself, it comes back. My question for today is a simple one. How did it know?"
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It didn’t know. That’s the lovely part. It has no idea there was a gust. It only noticed that it wasn’t where it wanted to be, and it pushed the other way."
+      },
+      {
+        "speaker": "HOST",
+        "text": "That sounds almost too simple to build a whole field on."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And yet. The same idea keeps your blood sugar level after lunch. It kept steam engines at a steady speed two centuries ago. It keeps aeroplanes up that would fall out of the sky without it. It’s called feedback, and if you’re building boats or robots, it’s the one idea everything else leans on."
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what’s at stake if I get it wrong?"
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The boat shakes itself to pieces in calm water. Or it runs beautifully on the bench, and turns in circles the first time you put it in the lagoon. Feedback is powerful, and it bites. Let’s do both sides."
+      },
+      {
+        "speaker": "HOST",
+        "text": "Start with what the boat actually does, then. Second by second."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Four things, round and round. It senses: camera, compass, satellite position. It estimates: it turns those raw readings into a picture. I’m here, there’s a floating drum over there, and I’m this sure about it. Then it decides what to do, and then it acts, with a bit more thrust on one side. The water answers, the readings change, and it goes round again."
+      },
+      {
+        "speaker": "HOST",
+        "text": "I want to stop you at the second one. Why estimate? The satellite already told it where it is."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Did it? Or did it tell the boat where it probably is, give or take a few metres?"
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ah."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Keep that thought. We’ll come back to it at the end, because it’s the difference between a robot that works in a demo and one you’d leave alone with your equipment."
+      },
+      {
+        "speaker": "HOST",
+        "text": "You said feedback is old. Where does it get interesting?"
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For me, with telephones. Think of the nineteen twenties. You want to send a voice across a whole country. It fades on the way, so every so often you put in an amplifier to make it louder. And the only amplifiers they had were built from vacuum tubes."
+      },
+      {
+        "speaker": "HOST",
+        "text": "Which were bad?"
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They were strong, but they wouldn’t hold still. The amount they boosted the signal drifted as they aged. And they bent the sound a little. Now put many of them in a row, so each one bends what the last one bent."
+      },
+      {
+        "speaker": "HOST",
+        "text": "And by the other end it’s mush. So what did they do, build better tubes?"
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the obvious road. But in 1927, a man called Harold Black, an engineer at Bell Labs, did something that sounds mad. He built an amplifier with far more boost than he needed. Then he took a piece of what came out, and fed it back in, to work against itself."
+      },
+      {
+        "speaker": "HOST",
+        "text": "Hold on. He made it louder on purpose, and then used it to make itself quieter?"
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes. He threw most of the loudness away."
+      },
+      {
+        "speaker": "HOST",
+        "text": "Why would anyone do that?"
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because of what he bought with it. Think about what that loop is doing. It compares what came out with what should have come out, and it pushes on the difference. So if the tube gets a little weaker, the difference grows a little, and it pushes a little harder. The drift cancels itself."
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the tube is still drifting. You just can’t see it from outside."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Exactly. And here’s how well it works. If the boost going round the loop is a hundred, then a ten per cent change in the tube shows up as less than a tenth of one per cent in the output."
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s a good trade. Give me the boat version."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Your propeller picks up some weeds. It’s now giving you ten per cent less push. Without feedback, you go ten per cent slower, and you never find out why. With a decent loop, you hardly lose any speed. The controller just works a bit harder."
+      },
+      {
+        "speaker": "HOST",
+        "text": "But then the boat looks fine, and there are weeds on the propeller."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Good. That’s a real trap. Feedback hides damage. So you don’t only record the speed. You record how hard the controller is working. If that number creeps up over a week, go and look at the propeller."
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’m writing that one down. So the lesson from Black is, don’t make the part better. Put a loop around it."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Put a loop around it, yes. Precise machines from imprecise parts. It might be the best bargain in engineering."
+      },
+      {
+        "speaker": "HOST",
+        "text": "You said it bites."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It does, but let me show you one more gift first, because it’s the strange one. In 1901, Wilbur Wright gave a talk to a room of engineers. He told them that wings were more or less solved, and engines were more or less solved. What nobody could do was balance the thing and steer it."
+      },
+      {
+        "speaker": "HOST",
+        "text": "So for him, flying was a control problem."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "From the start. And other people were trying to build aeroplanes that were steady by themselves, like a wide boat that won’t tip. Those would have been easier to fly, except that they steered so poorly that nobody could get them properly into the air. The Wright brothers went the other way. They built one that was unstable. If you let go of the stick, it would crash."
+      },
+      {
+        "speaker": "HOST",
+        "text": "On purpose?"
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On purpose. Because the thing that makes it want to fall is the same thing that makes it turn quickly. The pilot sat there correcting it, all the time. The pilot was the loop."
+      },
+      {
+        "speaker": "HOST",
+        "text": "That must have been exhausting."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It was. So there was a good reason to build a machine to do it. Sperry used a gyroscope to sense which way was up, and linked it to the stick. Nose goes down, it pulls up. Nose goes up, it pushes down. In 1914 it won a prize in Paris for the safest aeroplane. A Curtiss seaplane carrying that sort of autopilot held level while a mechanic walked out on the wing."
+      },
+      {
+        "speaker": "HOST",
+        "text": "Hm. So the aeroplane itself didn’t change. It was still trying to fall."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Still trying to fall. But the aeroplane plus the loop is a different animal. That’s the second gift. Feedback doesn’t only fight the wind. It can change what a machine is like."
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. Now the bite."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ve had a shower in a house where the hot water takes a while to arrive."
+      },
+      {
+        "speaker": "HOST",
+        "text": "Every day of my life."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So you turn the tap. Nothing. You turn it more. Still nothing. More. Then it all arrives at once, and you jump back and turn it the other way, too far. Now you’re freezing."
+      },
+      {
+        "speaker": "HOST",
+        "text": "And I go back and forth like that until I give up, or until I learn to turn it slowly."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s it. That’s the whole danger, in a bathroom. You were acting on old news. The water you felt was the water from ten seconds ago. A boat has the same problem. The compass reading is a little late, the computer takes a moment, the motor needs time to spin up. If the controller is gentle, no harm. If it’s aggressive, it pushes hard on old news, and it swings."
+      },
+      {
+        "speaker": "HOST",
+        "text": "So if I’m standing on the shore and my boat is weaving left and right in flat calm water, what’s my first move? I’d want to tighten it up."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Everyone does. And it makes it worse. Turn it down. Then go looking for the delay."
+      },
+      {
+        "speaker": "HOST",
+        "text": "Turn it down, then find the delay. And what about when it doesn’t swing, it just runs away?"
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then the loop is pushing the wrong way. You’ve heard it. A microphone too close to its own speaker. A small sound goes in, comes out louder, goes in again. That’s feedback that feeds the change, and on a boat, all it takes is a compass mounted backwards. The code can be perfect. One sign is wrong, and every correction makes it worse."
+      },
+      {
+        "speaker": "HOST",
+        "text": "So how do you catch that before it’s spinning in the lagoon?"
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Pick the boat up, or put it on a stand. Turn it by hand to the left, and see if the motors try to bring it back to the right. It takes a minute, and you’ll never regret it."
+      },
+      {
+        "speaker": "HOST",
+        "text": "You promised to come back to the satellite."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I did. So here’s a robot in a corridor. It has a map. There are three doors, and they look exactly the same. You switch the robot on, and it sees a door. Where is it?"
+      },
+      {
+        "speaker": "HOST",
+        "text": "At a door. One of the three."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Which one should it pick?"
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well, it can’t know. So, the most likely one? Or somewhere in the middle?"
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The middle is the one place you can be fairly sure it isn’t. No. It should hold on to all three. A third of a belief on each, roughly, and a tiny bit everywhere else, in case it only thought it saw a door."
+      },
+      {
+        "speaker": "HOST",
+        "text": "That feels like dodging the question."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It feels like it, but watch. The robot rolls forward, and all three guesses roll forward with it. Then it sees another door. And only one of the three guesses has a door in the right place. Now it’s nearly certain. It got there because it didn’t throw anything away too early."
+      },
+      {
+        "speaker": "HOST",
+        "text": "So being unsure was useful."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Being honest about being unsure was useful. A robot that carries only its best guess, and is wrong, stays wrong, with total confidence. A robot that carries its doubt can slow down. It can take another look. It can recover."
+      },
+      {
+        "speaker": "HOST",
+        "text": "And on the water there’s a lot to doubt."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There’s more than people expect. The world does things you didn’t plan for, like a canoe crossing in front of you. The sensors are limited, and glare is brutal. The motors don’t do quite what you asked. Your own model of the boat leaves things out. And the computer has to answer now, so even its sums are approximate. A clean factory floor hides most of that. The lagoon hides none of it."
+      },
+      {
+        "speaker": "HOST",
+        "text": "What does that look like when I’m actually deciding something? Say I’m building a robot that picks up litter."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It sees something shiny. If it’s ninety per cent sure that’s a bottle, go. If it’s fifty fifty, don’t guess. Get closer, look from another angle, then decide. You haven’t bought a better camera. You’ve just let the robot admit what it doesn’t know."
+      },
+      {
+        "speaker": "HOST",
+        "text": "So if I put the whole thing together, the loop is what steadies the boat, and the doubt is what keeps the loop honest."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I couldn’t put it better. And you pay for both. Loops cost you speed if you want them safe. Doubt costs you computing. Good designs are mostly about paying those two bills in the right place."
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let’s finish with three things to take on the rest of your walk. First. Don’t perfect the part, put a loop around it, and watch how hard the loop is working."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Second. If it swings, turn it down and look for the delay. And check your signs by hand before it touches the water."
+      },
+      {
+        "speaker": "HOST",
+        "text": "And third. A robot that knows how unsure it is will beat a robot that’s only guessing well."
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "When you get home, try the lessons in unit one. And next time we’ll ask something that sounds silly until it ruins your week. When the boat says a thing is on the left, whose left does it mean?"
+      }
+    ],
+    "takeaways": [
+      "Don’t perfect the part. Put a loop around it, and log how hard the loop is working.",
+      "If it swings, turn it down and look for the delay. Check signs by hand before it touches the water.",
+      "A robot that knows how unsure it is beats one that only guesses well."
+    ],
+    "showNotes": "Goes with unit 1, The autonomy loop. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Åström & Murray, Feedback Systems, 2nd ed., chapters 1 and 2",
+        "url": "https://fbswiki.org/"
+      },
+      {
+        "title": "Thrun, Burgard & Fox, Probabilistic Robotics (draft), chapter 1"
+      }
+    ],
+    "reviewNotes": [
+      "Black, 1927, Bell Telephone Laboratories: Feedback Systems §1.5, p. 1-14. Ten per cent to under a tenth of one per cent at gain 100: §2.1, p. 2-3 to 2-4.",
+      "Wilbur Wright’s talk (1901), the unstable Flyer, Sperry’s prize in Paris (1914): §1.5, p. 1-15. The mechanic on the wing: caption of Fig. 1.12, p. 1-16.",
+      "Three doors: Probabilistic Robotics §1.2, p. 3 to 5. Five sources of uncertainty: §1.1, p. 2.",
+      "Illustrations, not sourced facts: the weeds, the shower, the backwards compass, the litter robot’s percentages."
+    ]
+  }
+]

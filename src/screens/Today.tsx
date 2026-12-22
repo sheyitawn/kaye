@@ -48,6 +48,7 @@ import { PageHeader, ProgressBar } from '../ui/common'
 import { formatClock, timer, useBlockTimer } from '../ui/timer'
 import { celebrate } from '../ui/celebrate'
 import { go, href } from '../router'
+import { ListenCard } from './Listen'
 
 /** The lesson a Learn item should open: the first re-check due, else the next new one. */
 export async function nextLessonIn(moduleId: string | undefined): Promise<string | null> {
@@ -168,6 +169,8 @@ export function TodayScreen() {
         <DayPlan data={data} day={day} />
       )}
 
+      {day && !editing && day.listenMinutes > 0 && <ListenCard minutes={day.listenMinutes} />}
+
       <div className="section-title">Quick session</div>
       <div className="quick-row">
         {[5, 10, 15].map((m) => (
@@ -283,7 +286,7 @@ function CheckInCard({
       {step === 1 && (
         <div className="step-enter">
           <p className="small muted" style={{ marginTop: -8 }}>
-            Walks, commutes, the gym. Saved for Listen, coming in Phase 3.
+            Walks, commutes, the gym. You’ll find episodes to fill it under your plan.
           </p>
           <div className="choice-grid four">
             {LISTEN_OPTIONS.map((m) => (
