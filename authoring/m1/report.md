@@ -114,6 +114,8 @@ One entry per unit: what was built, how the objectives are covered, and what to 
 
 **Numbers.** All 53 number answers and 131 figures from lessons and problems were worked out a second time by a separate script. The signal code has 13 tests of its own.
 
+**Episode.** "The wheel that turned backwards", 11 minutes, 6 chapters: false wobbles, averaging, Fourier and Lagrange, a propeller heard in a hiss, and what calm costs. Speech recognition caught 78% of the words, with the misses again mostly in very short lines. The car wheel, the road sign and the crooked compass are illustrations, marked as such in `reviewNotes`.
+
 **Limits.** The heading loop in lesson 17 and the two sensors in lesson 18 are simulated, with noise chosen for illustration.
 
 **Worth judging.** Lessons 6 to 11 are the abstract stretch. Do the interactive pictures carry it?

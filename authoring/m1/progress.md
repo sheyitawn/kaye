@@ -22,7 +22,7 @@
 | 1 The autonomy loop | 6 | 30 | 4 | recorded | live |
 | 2 Frames, pose and motion | 15 | 71 | 6 | recorded | live |
 | 3 Staying upright | 15 | 63 | 6 | recorded | live |
-| 4 Signals | 18 | 76 | 7 | next | live |
+| 4 Signals | 18 | 76 | 7 | recorded | live |
 
 ## Page offsets (PDF page minus printed page)
 Thrun 12 · Bishop 20 falling to 7 (blank pages are left out; see `BI_GAPS` in build-plan.mjs) · Lynch & Park 17 · Barfoot, first edition 16 · Labbe 1 · Feedback Systems numbers its pages by chapter (1-1 is PDF 14, 2-1 is PDF 42, 7-4 is PDF 235).

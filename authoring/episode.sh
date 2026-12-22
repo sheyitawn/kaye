@@ -10,15 +10,15 @@ side() { # side <parts> <job>: the parts of a job, side by side
   for n in $(seq "$1"); do run "$2" "$n/$1" > "$v/$2-$n.log" 2>&1 & pids+=($!); done
   for p in "${pids[@]}"; do wait "$p"; done
 }
-side 8 speak
+side 10 speak
 run redo
 side 4 speak
 rm -f "$v"/cuts/*.wav "$v"/cuts/heard-*.txt
 run cut
 run join
 pids=()
-for n in 1 2 3 4 5 6; do
-  powershell -NoProfile -ExecutionPolicy Bypass -File authoring/hear.ps1 "$v/cuts" $n 6 > "$v/hear-$n.log" 2>&1 & pids+=($!)
+for n in 1 2 3 4 5 6 7 8; do
+  powershell -NoProfile -ExecutionPolicy Bypass -File authoring/hear.ps1 "$v/cuts" $n 8 > "$v/hear-$n.log" 2>&1 & pids+=($!)
 done
 powershell -NoProfile -ExecutionPolicy Bypass -File authoring/to-mp3.ps1 "$v/$e.wav" "public/audio/$e.mp3" 48000 & pids+=($!)
 for p in "${pids[@]}"; do wait "$p"; done

@@ -1300,5 +1300,471 @@
     ],
     "audioUrl": "audio/m1-ep-thirty-men-running.mp3",
     "seconds": 665.7
+  },
+  {
+    "id": "m1-ep-backwards-wheel",
+    "moduleId": "m1",
+    "unitId": "m1-u4",
+    "type": "primer",
+    "title": "The wheel that turned backwards",
+    "minutes": 11,
+    "preQuestion": "In old films, the wheels of a car sometimes turn backwards. The camera isn’t broken. What did it miss?",
+    "chapters": [
+      {
+        "title": "The camera isn’t broken",
+        "startLine": 0
+      },
+      {
+        "title": "The rocking that wasn’t there",
+        "startLine": 14
+      },
+      {
+        "title": "Asking a hundred times",
+        "startLine": 26
+      },
+      {
+        "title": "An ear in the sea",
+        "startLine": 38
+      },
+      {
+        "title": "The price of calm",
+        "startLine": 52
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 74
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "In an old film, a car pulls away. Its wheels turn forwards, faster and faster. Then they slow down, they stop, and they start turning backwards. And the car keeps driving forwards. The camera isn’t broken. So what did it miss?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It missed everything between the pictures. And that isn’t a joke about old films. Your boat does the same thing, all day long. It looks at the world in short glances, and it makes up a story about the time between them. Sometimes the story is wrong, and then your autopilot steers by it.",
+        "time": 15.22
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let’s start with the wheel. Why backwards?",
+        "time": 34.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Make it simple. Paint one white dot on the wheel, at the top. The camera takes a picture, then waits a moment, and takes the next one. Say that in that moment, the wheel turns almost all the way round. Not quite. Where’s the dot?",
+        "time": 36.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "Just short of the top. A little bit to the left.",
+        "time": 52.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And in the next picture?",
+        "time": 56.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "A bit further to the left.",
+        "time": 59.24
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So you’ve got a row of pictures in which the dot creeps to the left. You tell me what you see.",
+        "time": 61.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "A wheel that turns slowly backwards.",
+        "time": 70.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It really made nearly a full turn forwards each time. But the pictures fit both stories, and your eye picks the lazy one. The smallest move that fits.",
+        "time": 72.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if the wheel turns exactly once between two pictures?",
+        "time": 83.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then the dot’s always at the top. The car’s flying down the road, and the wheel’s standing still.",
+        "time": 87.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "So how fast can the wheel go before I’m being lied to?",
+        "time": 93.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Half a turn between two pictures. Up to there, the lazy story is the true one. Past that, you’re lost. That’s the whole rule. You need more than two glances for every turn.",
+        "time": 98.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "Fine. But my boat isn’t a film. It has a motion sensor, and that gives me fifty readings a second. That’s plenty for a boat that rolls once in two seconds.",
+        "time": 111.8
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s plenty for the roll. What else shakes your boat?",
+        "time": 122.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "The propellers, I suppose.",
+        "time": 126.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Sixteen turns a second, three blades. That’s forty eight little pushes, every second. And you’re looking fifty times.",
+        "time": 128.11
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nearly one push for every look. Oh, no. It’s the wheel.",
+        "time": 135.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s the wheel. The log will show you a gentle rocking, twice a second. Smooth, tidy, completely believable. And there’s nothing there. You could stand on the deck and feel nothing of the kind.",
+        "time": 140.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. So I’ll smooth it out afterwards, in the software.",
+        "time": 153.33
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How? It’s twice a second. Small waves do that to a small boat all the time. Once it’s in the numbers, nobody can tell it from the real thing. There’s no trace left of where it came from.",
+        "time": 157.9
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the damage is done at the moment I look.",
+        "time": 170.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s why the cure has to come before the look. Something that takes out the fast shaking before the reading is taken. Most motion chips have a filter like that built in. It’s one setting. And lots of people never touch it.",
+        "time": 174.66
+      },
+      {
+        "speaker": "HOST",
+        "text": "Or I look more often.",
+        "time": 189.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Or that. Best of all, both. And here’s a way to catch it. Change the speed of the motor a little. If a slow wobble in your log changes speed as well, it’s no wave.",
+        "time": 191.55
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s a very neat kind of lie. What about ordinary noise? My depth sounder jumps about by twenty centimetres.",
+        "time": 203.88
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then ask it again. And again. Take the average.",
+        "time": 211.3
+      },
+      {
+        "speaker": "HOST",
+        "text": "That I know. The more, the better.",
+        "time": 214.91
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Up to a point, and it’s expensive. If you want to cut the noise in half, how many readings do you need?",
+        "time": 217.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "Twice as many.",
+        "time": 225.91
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Four times as many. To get it down to a tenth, a hundred times. Each reading helps less than the one before. But that’s not the real trap. Say I ask a hundred people in a market in Lagos how far it is to the airport. They all guess, and I take the average. Good idea?",
+        "time": 227.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "Quite good. Some guess too high, some too low.",
+        "time": 246.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now say that somebody’s put up a road sign at the entrance, and the sign’s wrong.",
+        "time": 250.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then they’re all wrong in the same direction. And a hundred of them won’t help.",
+        "time": 256.12
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A million won’t. And it’s worse than that, because they all agree with each other, so you’ll feel very sure. That’s what a crooked sensor does. If your compass is mounted seven degrees askew, the average gets steadier and steadier, and it settles on the wrong number.",
+        "time": 262.1
+      },
+      {
+        "speaker": "HOST",
+        "text": "So how do I know which one I’ve got?",
+        "time": 279.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Ask yourself one question. If I measured again, would I get the same error again? If not, average. If so, you need something else that you trust, and you compare the two. That’s calibration. It takes ten minutes, and it beats a million readings.",
+        "time": 282.46
+      },
+      {
+        "speaker": "HOST",
+        "text": "You said that a wobble can give itself away, by the way it changes. Is there a better way of seeing what’s in a signal than staring at the wiggle?",
+        "time": 300.07
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There is, and it began with an argument. Paris, eighteen oh seven. Joseph Fourier hands in a paper about heat. In it, he claims something outrageous. That any signal that repeats, whatever its shape, can be built by adding up smooth, simple waves.",
+        "time": 311.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "Any shape? Even one with sharp corners?",
+        "time": 329.19
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s exactly what one of his judges said. Lagrange, one of the great mathematicians of the age. He’d been saying for nearly fifty years that it couldn’t be done, not with corners. The other judges wanted to print it. But Lagrange was Lagrange. The paper was turned down. It came out some fifteen years later, when Lagrange was dead.",
+        "time": 331.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "And who was right?",
+        "time": 354.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Both, a little. With smooth waves you never get a perfectly sharp corner. But you get as close as you like. And for a list of readings in a computer, it works exactly. So now we do it all the time. You take a messy signal, and ask how much there is of each wave.",
+        "time": 356.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "How do you ask a signal that?",
+        "time": 374.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You hold a test wave against it. If the two rise and fall together, there’s a lot of it in there. If they don’t, it cancels out to nothing. Then you try the next one. That’s all it is. It’s a very patient way of comparing.",
+        "time": 376.99
+      },
+      {
+        "speaker": "HOST",
+        "text": "And what do I get out of it?",
+        "time": 392.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Imagine a microphone deep in the sea. You listen, and all you hear is a hiss. Now you take a short piece of that hiss, and ask about each wave. You still get a mess. But do it with a hundred pieces, and average the answers, and the mess calms down. And there, sticking up, is a peak. Thirteen beats a second. Then a smaller one at twenty six. And at thirty nine.",
+        "time": 395.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "The same steps. Like a ladder.",
+        "time": 420.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One thing makes a whole ladder. A propeller with three blades, a little over four turns a second. You’ve just heard a submarine, and counted how fast its propeller turns.",
+        "time": 422.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "From a hiss.",
+        "time": 433.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "From a hiss. And your own boat has a ladder like that. A bearing that’s wearing out, a blade with a chip in it, a motor that’s running slow. They all sing, long before they break.",
+        "time": 435.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "So let me go back to my boat. The compass is noisy, and the rudder twitches. Now I know what to do. I average the last forty readings, and it’s calm.",
+        "time": 448.22
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Beautifully calm. And now ask for a turn.",
+        "time": 458.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "Why? What happens?",
+        "time": 461.25
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The compass gives you twenty readings a second. You average forty. How old is that number?",
+        "time": 462.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "Two seconds. Well, the middle of it is one second old.",
+        "time": 468.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So your boat steers by where it was pointing a second ago. It reaches the right heading, and it doesn’t know yet. It keeps turning. In the little simulated boat in the lessons, you ask for thirty degrees, and it swings fifteen past. Without the averaging, it was one.",
+        "time": 473.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I made it calmer, and I made it worse.",
+        "time": 490.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You always pay. To know whether one odd reading is noise or the start of something, you have to wait for the next ones. There’s no clever trick around that. Calm costs time.",
+        "time": 494.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then how much should I filter?",
+        "time": 506.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "As little as the rudder can live with. In that same boat, five readings instead of forty takes out more than half of the twitching, and costs you less than one degree.",
+        "time": 509.27
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s a good deal.",
+        "time": 520.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The first bit of calm is cheap. The last bit is terribly expensive. And if all the twitching comes from one single hum, look at the ladder first. You can cut out that one hum, and pay almost nothing.",
+        "time": 521.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "Is there really no way round it? Something calm, and quick as well?",
+        "time": 535.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not from one sensor. But what if you had two, that lie in different ways?",
+        "time": 540.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "Go on.",
+        "time": 545.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You want to know how far the boat’s leaning. You’ve got one sensor that feels which way is down. Over a minute, it’s honest. But every little bump throws it off. And you’ve got a gyro. It feels how fast you’re turning. It’s smooth, it’s instant, and it always leans a tiny bit to one side. So over a minute, it drifts away.",
+        "time": 547
+      },
+      {
+        "speaker": "HOST",
+        "text": "So one’s good in the long run, and the other’s good right now.",
+        "time": 568.33
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two bad witnesses. So believe the gyro for the quick things. And let the other one pull you back, very gently, all the time.",
+        "time": 573.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "How gently?",
+        "time": 582.25
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the only knob. Trust the gyro too briefly, and you get the bumps. Trust it too long, and you get the drift. In between there’s a sweet spot, and in the lesson, it’s about half a second. There, the error’s nine times smaller than with the jumpy sensor alone.",
+        "time": 583.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "Out of two sensors that are both wrong.",
+        "time": 600.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And it’s one line of code. Later on, there’s a filter that finds that sweet spot by itself, again and again, for as many sensors as you like. But this is the idea behind it.",
+        "time": 604.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "Three things for the way home. First. Your boat only glances at the world. If something shakes faster than half the rate of its glances, it’ll see a slow wobble that isn’t there. So stop it before the look, not after.",
+        "time": 618.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Second. Average what scatters. Calibrate what’s crooked. And don’t mistake a steady number for a true one.",
+        "time": 632.43
+      },
+      {
+        "speaker": "HOST",
+        "text": "And third. Calm costs time. So filter as little as you can, and if you need more, bring a second witness.",
+        "time": 639.59
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In unit four, you can spin the wheel yourself, build a wave out of simple ones, and listen to it. And try to steer with a compass that’s a second late.",
+        "time": 646.87
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 656.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time, we leave the sensors alone for a while. You push your boat off the jetty, and switch the motor off. Without any formula, you can already say a lot about where it ends up, and where it can’t stay. How much can you know about a thing that moves, without working out its whole journey?",
+        "time": 657.89
+      }
+    ],
+    "takeaways": [
+      "Your boat only glances at the world. Whatever shakes faster than half the rate of its glances shows up as a slow wobble that isn’t there, so stop it before the reading is taken.",
+      "Average what scatters, calibrate what’s crooked. A steady number isn’t a true one.",
+      "Calm costs time. Filter as little as you can, and if you need more, bring in a second sensor that fails in a different way."
+    ],
+    "showNotes": "Goes with unit 4, Signals. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Smith, The Scientist and Engineer’s Guide to Digital Signal Processing, chapters 2, 3, 8, 9, 15 and 19",
+        "url": "https://www.dspguide.com/pdfbook.htm"
+      },
+      {
+        "title": "AHRS documentation, Complementary Filter",
+        "url": "https://ahrs.readthedocs.io/en/latest/filters/complementary.html"
+      },
+      {
+        "title": "Åström & Murray, Feedback Systems, sections 8.5, 10.3 and 14.1"
+      }
+    ],
+    "reviewNotes": [
+      "More than two readings per cycle, and aliases that can’t be told apart afterwards: Smith ch. 3, section 2. Forty-eight pushes seen fifty times a second show as two a second: worked out (problem 17).",
+      "Averaging: Smith ch. 2 (error falls with the square root). Bias against noise: ch. 2, section 7.",
+      "Fourier: 1807, Lagrange’s objection to corners, the other judges in favour, published some fifteen years later after Lagrange’s death, both partly right, exact for lists of readings: Smith ch. 8, section 1. Smith speaks of the Institut de France; \"Paris\" is where it sits.",
+      "The undersea microphone: Smith ch. 9, section 1. Peaks at 13, 26 and 39 Hz, a hundred spectra averaged, a three-bladed propeller at 4.33 turns a second. Smith says it might be a submarine.",
+      "Overshoot of 15° with forty readings, about 1° with none, under 2° with five, and the twitching (2.4°, 1.0°): the model in lesson 17, simulated. Nine times smaller error at half a second: the model in lesson 18, simulated.",
+      "Illustrations, not sourced facts: the car wheel in the film (Smith doesn’t use it), the airport question and the road sign, the compass mounted 7° askew, the singing bearing."
+    ],
+    "audioUrl": "audio/m1-ep-backwards-wheel.mp3",
+    "seconds": 676.3
   }
 ]
