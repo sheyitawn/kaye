@@ -1657,5 +1657,438 @@
     ],
     "audioUrl": "audio/math-ep-life-jackets.mp3",
     "seconds": 566.2
+  },
+  {
+    "id": "math-ep-fog",
+    "moduleId": "math",
+    "unitId": "math-u5",
+    "type": "primer",
+    "title": "Fog, a clock and a dial",
+    "minutes": 9,
+    "preQuestion": "In thick fog you have only a clock and a dial for your speed, and the speed keeps changing. How can you still know how far you’ve come?",
+    "chapters": [
+      {
+        "title": "Fog, a clock and a dial",
+        "startLine": 0
+      },
+      {
+        "title": "The tap and the bucket",
+        "startLine": 12
+      },
+      {
+        "title": "What a small mistake does",
+        "startLine": 33
+      },
+      {
+        "title": "The flat place",
+        "startLine": 45
+      },
+      {
+        "title": "Down the hill in the fog",
+        "startLine": 56
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 66
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "You’re out on the lagoon, and the fog comes down. No satellites, no land in sight. You’ve got a clock, and a dial that says how fast you’re going. It’s been changing all morning. That’s all you have. So how far have you come?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if you get that wrong, you find the bridge with your bow.",
+        "time": 14.05
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well, if the speed stayed the same, I’d be fine. Two metres a second, for a minute, makes a hundred and twenty metres. But it doesn’t stay the same. I slow down, I speed up, there’s a gust.",
+        "time": 19.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How much does it change within one second?",
+        "time": 31.78
+      },
+      {
+        "speaker": "HOST",
+        "text": "In one second? Hardly at all.",
+        "time": 34.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So for one second, you know how far you’ve come. Speed times time. Write it down. Then take the next second, and look at the dial again.",
+        "time": 37.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "And at the end I add them all up. That’s... that’s a lot of little sums.",
+        "time": 46.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It is. And it’s one of the best ideas anybody’s ever had. You take something that won’t hold still. You cut it into pieces so small that each one nearly does. And then you put it back together.",
+        "time": 53.05
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nearly. So it’s still wrong.",
+        "time": 66.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A bit. Cut finer, and it’s less wrong. And there’s a number it’s heading for. That number is what people call the integral. It sounds like a disease, but it’s only a sum of very thin slices.",
+        "time": 68.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "And sailors really did this?",
+        "time": 81.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For centuries. It’s called dead reckoning. And your robot does it too, all day long, whenever the satellites drop out.",
+        "time": 83.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "Now turn it round. Say I’ve got no dial, but I know where I was, every second. Can I get the speed back?",
+        "time": 92.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You tell me. You were here, and one second later you were there.",
+        "time": 101.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I take the difference. Three metres in one second, so three metres a second.",
+        "time": 106.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the other half of the whole subject. One way you add up. The other way you take differences. Think of a tap and a bucket. How far the tap’s open is the speed. The water in the bucket is how far you’ve come.",
+        "time": 112.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "So if I watch the tap, I can work out the bucket.",
+        "time": 126.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "By adding up. And if you watch the bucket?",
+        "time": 131.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I see how fast the water’s rising. And that tells me how far the tap’s open.",
+        "time": 135.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the two undo each other. That’s the big theorem of calculus, and you’ve just said it with a bucket. How fast does the water rise? Exactly as fast as it’s coming in, right now.",
+        "time": 140.99
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s almost too simple.",
+        "time": 153.05
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The tap lives in the moment. The bucket remembers. Speed’s a tap, distance is a bucket. Power’s a tap, and the energy that’s gone from your battery is a bucket.",
+        "time": 154.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the leak in my boat’s a tap, and the bilge is the bucket.",
+        "time": 166.24
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now you’ll see them everywhere. And here’s a strange one. What if the tap opens further, the fuller the bucket gets?",
+        "time": 171.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then it fills faster and faster. Like money in a bank. The more there is, the more interest it brings.",
+        "time": 179.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Say the bank’s mad, and pays you a hundred percent a year. You put in a hundred naira.",
+        "time": 186.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then after a year I’ve got two hundred.",
+        "time": 193.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "If they pay once, at the end. But you say, pay me every month, a twelfth each time. Then the first payment earns interest too.",
+        "time": 196.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it’s more than two hundred. How much?",
+        "time": 205.6
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two hundred and sixty one. And if they pay you every second?",
+        "time": 209.16
+      },
+      {
+        "speaker": "HOST",
+        "text": "Every second! Then I’m a millionaire.",
+        "time": 213.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not quite two hundred and seventy two. And that’s the end of it. However finely you cut the year, you don’t get past it. That’s where a famous number comes from. It’s called e, and it’s a little over two point seven. It’s what growth looks like when the tap hangs on the bucket at every moment.",
+        "time": 215.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "What a pity. I’d already bought the boat.",
+        "time": 234.59
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the dial and the clock are enough. I don’t need satellites at all.",
+        "time": 238.85
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Careful. Your dial isn’t perfect. Say it always shows five centimetres a second too much. Would you notice?",
+        "time": 244.19
+      },
+      {
+        "speaker": "HOST",
+        "text": "Five centimetres? No. Nobody would.",
+        "time": 251.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "But the bucket does. It collects that mistake, second after second. After twenty minutes, how far off are you?",
+        "time": 253.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "Twenty minutes, that’s twelve hundred seconds, times five centimetres... sixty metres!",
+        "time": 261.17
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Sixty metres, from a mistake you can’t even see on the dial. And it doesn’t stop there. A bucket never forgets.",
+        "time": 266.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I’d rather go the other way. Use positions, and take differences.",
+        "time": 274.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you get another problem. Say your position’s a bit shaky. Each reading’s off by a metre or so, now to the left, now to the right. You take one reading per second, and work out your speed.",
+        "time": 279.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "The boat’s lying still at the jetty, and I get... one metre to the right, two to the left. It looks as if I’m racing up and down.",
+        "time": 292.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "At a metre or two a second. While you’re tied to a post.",
+        "time": 302.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "So adding up smooths out the shaking, but lets small mistakes grow. And taking differences does the opposite. It doesn’t care about a constant mistake, but it makes the shaking worse.",
+        "time": 308.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s why your boat needs both kinds of sensors. One that’s good for a moment, and one that’s good in the long run. To mix them properly is a whole trade of its own. We’ll get there.",
+        "time": 319.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "What else is a slope good for, apart from speed?",
+        "time": 332.57
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For finding the best of something. Think of your trash boat. It has to cross the lagoon on one battery. How fast should it go?",
+        "time": 336.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "Slowly. The faster it goes, the harder the water pushes back.",
+        "time": 344.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So take a whole day over it. But the computer’s on all day. The camera, the radio, the lights.",
+        "time": 348.9
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ah. Then they eat up the battery, while I’m hardly moving. So not too slow either.",
+        "time": 355.57
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On one side the cost falls, on the other side it rises. And in between?",
+        "time": 360.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "There’s a lowest place. Where it’s neither falling nor rising. Where it’s flat.",
+        "time": 366.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s all you look for. The place where the slope is zero. You don’t have to try out every speed. And there’s a present that comes with it. At the bottom of a valley, how much does it matter if you’re a step off?",
+        "time": 370.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "Hardly at all. It’s flat there.",
+        "time": 387.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In our little example, if you go more than a tenth too slow, it costs you about two percent. So near the best, don’t fuss.",
+        "time": 390.09
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s a good rule for life.",
+        "time": 398.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "But with a boat you have more than one thing to choose. The speed, the load, the propeller. There isn’t one slope any more.",
+        "time": 401.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you’re not on a road, you’re on a hillside. And let’s bring the fog back. You can’t see the valley. You only feel the ground under your feet. How do you get down?",
+        "time": 411.04
+      },
+      {
+        "speaker": "HOST",
+        "text": "I feel which way it’s steepest, and I take a step that way. And then I feel again.",
+        "time": 423.8
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ve just described how a neural network learns. It doesn’t stand on a hill with two directions, but on one with millions. But it does nothing else. Feel the slope, take a small step down, feel again.",
+        "time": 430.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "Why small? I’d be there faster if I took big ones.",
+        "time": 444.58
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The ground only tells you about the place where you’re standing. If you take a giant leap, where do you land?",
+        "time": 449.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "On the other side of the valley. Maybe higher up than I was.",
+        "time": 455.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And from there you leap back, higher still. People see that on their screens, and they think their program’s broken. It isn’t. The steps are too big.",
+        "time": 461.05
+      },
+      {
+        "speaker": "HOST",
+        "text": "So small steps, because what I feel is only true close by.",
+        "time": 471.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the thread through all of this. Close up, everything’s simple. A curve looks like a line. A changing speed looks steady. You just have to know how far \"close up\" goes.",
+        "time": 475.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me bring the boat in. First. If something won’t hold still, cut it into pieces so small that it nearly does, and add them up.",
+        "time": 487.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two. Adding up and taking differences undo each other. The tap and the bucket. But a bucket keeps every small mistake, and a difference makes every shake louder.",
+        "time": 497.98
+      },
+      {
+        "speaker": "HOST",
+        "text": "And three. The best place is where it’s flat. And if you can’t see it, feel your way down, in small steps.",
+        "time": 509.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Try it this week. When you look at a number, ask if it’s a tap or a bucket. Your salary, your savings. The rain, the lake. How tired you are, and how badly you slept.",
+        "time": 517.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 529.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time, somebody hands you a machine that checks life jackets. It’s right nineteen times out of twenty. You put your own jacket in, and the red light comes on. How worried should you be?",
+        "time": 530.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well, very! It’s nineteen out of twenty.",
+        "time": 542.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Are you sure?",
+        "time": 545.34
+      }
+    ],
+    "takeaways": [
+      "If something won’t hold still, cut it into pieces so small that it nearly does, and add them up. That’s an integral.",
+      "Adding up and taking differences undo each other. But adding up collects every small constant mistake, and taking differences makes every shake louder.",
+      "The best place is where the slope is zero. If you can’t see it, feel your way down in small steps, because a slope is only true close by."
+    ],
+    "showNotes": "Goes with unit 5, Slopes, sums and areas. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Blitzstein and Hwang, Introduction to Probability, Appendix A.2 and A.5 to A.7"
+      },
+      {
+        "title": "Strang, Introduction to Linear Algebra, sections 1.3 and 4.3"
+      }
+    ],
+    "reviewNotes": [
+      "Slopes and areas are standard calculus. The books only sum it up (Blitzstein & Hwang, Appendix A) or use it (Strang §1.3 on differences and sums, §4.3 on the lowest error).",
+      "Two metres a second for a minute: 120 m. A dial that shows 0.05 m/s too much for 20 minutes: 0.05 · 1,200 = 60 m.",
+      "100% interest a year on 100: paid once 200, monthly 100 · (1 + 1/12)¹² = 261.3, every second 271.8 = 100 · e. Blitzstein & Hwang, Appendix A.2.5. The mad bank is an illustration.",
+      "Positions that are off by about a metre, one reading per second: the differences are off by one to two metres per second.",
+      "The best speed is lesson 4: 54/v + 8v² joules per metre, lowest at 1.5 m/s with 54 J. At 1.3 m/s (13% slower) it’s 55.1 J, 2% more. The numbers are made up for practice.",
+      "Gradient descent: too large a step lands higher on the other side, lesson 10. That neural networks learn with this step is common knowledge, not from these books.",
+      "Dead reckoning used by sailors for centuries: common knowledge, not from the books.",
+      "Illustrations, not sourced facts: the fog, the dial, the tap and the bucket, the trash boat’s battery, and the machine that checks life jackets. That last one is the start of unit 6."
+    ],
+    "audioUrl": "audio/math-ep-fog.mp3",
+    "seconds": 547.1
   }
 ]
