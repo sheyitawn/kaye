@@ -7,3 +7,6 @@ dev-dist
 # Dexie Cloud CLI files (the .key file holds the database secret)
 dexie-cloud.json
 *.key
+# Source books and text taken from them: copyrighted, and this repo is public
+sources/
+authoring/raw/
