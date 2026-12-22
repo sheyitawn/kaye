@@ -10,7 +10,7 @@
 ## Unit status
 | Unit | Lessons | Cards | Problems | Pages | Episode | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 Vectors and machines | 12 | 57 | 9 (p1 to p9) | M-1 to M-12 | | live |
+| 1 Vectors and machines | 12 | 57 | 9 (p1 to p9) | M-1 to M-12 | Four numbers that turn a city | live |
 
 ## Numbers in use
 Next problem `math-p10`, next notebook page `M-13`.

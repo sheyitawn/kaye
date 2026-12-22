@@ -1,0 +1,418 @@
+[
+  {
+    "id": "math-ep-four-numbers",
+    "moduleId": "math",
+    "unitId": "math-u1",
+    "type": "primer",
+    "title": "Four numbers that turn a city",
+    "minutes": 9,
+    "preQuestion": "You turn round, and the map on your phone turns with you: every street, every stop. How many numbers does it take to say where everything goes?",
+    "chapters": [
+      {
+        "title": "Turn the phone",
+        "startLine": 0
+      },
+      {
+        "title": "The ferry and the river",
+        "startLine": 12
+      },
+      {
+        "title": "How much of it counts",
+        "startLine": 24
+      },
+      {
+        "title": "Only watch two arrows",
+        "startLine": 36
+      },
+      {
+        "title": "Socks, then shoes",
+        "startLine": 50
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 64
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "You’re on a corner in Yaba, with a map on your phone. You turn round, and the whole of Lagos turns with you. Every street, every bus stop, every bridge. All in the right place. How many numbers does the phone need, to do that?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Have a guess first. There are thousands of points on that screen.",
+        "time": 14.83
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then thousands. One for each, at least. Two, really. Across and up.",
+        "time": 18.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Four.",
+        "time": 23.24
+      },
+      {
+        "speaker": "HOST",
+        "text": "Four thousand?",
+        "time": 24.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Four numbers. For the whole city. And if the city were ten times bigger, still four.",
+        "time": 25.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "That can’t be right. Each street goes somewhere else.",
+        "time": 31.25
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It does. But they don’t go where they like. And once you see why four is enough, you’ve understood the one idea that this whole course stands on. It’s how a robot knows where its camera’s pointing. It’s how a game draws a world. And later on, it’s how your boat works out what it believes.",
+        "time": 34.97
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s a lot to hang on four numbers.",
+        "time": 53.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Let’s earn it, then. We start with something you already do. Give me directions from here to the market.",
+        "time": 56.64
+      },
+      {
+        "speaker": "HOST",
+        "text": "Two streets that way, then three streets to the left.",
+        "time": 63.14
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s it. That’s a vector. A little list, two and three. And it’s also an arrow, from here to there. The whole subject is those two things being the same.",
+        "time": 67.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "A list and an arrow. Fine. What can I do with it that I couldn’t do before?",
+        "time": 78.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Add. Picture a ferry crossing the lagoon. She steers straight across. And the tide’s going out, so the water carries her to the side. Where does she end up?",
+        "time": 84.98
+      },
+      {
+        "speaker": "HOST",
+        "text": "Across, and a bit down.",
+        "time": 95.05
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You just put one arrow at the end of the other. First what she does, then what the water does. And with the lists, you add the first numbers, and you add the second numbers. You get the same place, every time.",
+        "time": 97.22
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if the captain wants to arrive straight opposite?",
+        "time": 110.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then she has to know the water’s arrow, and take it away before she starts. She points a little upstream. It looks wrong from the deck, and it’s right on the map.",
+        "time": 114.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "So adding and taking away. What else?",
+        "time": 126.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Stretching. Twice the arrow, half the arrow, the arrow backwards. And that’s all there is. Stretch and add. Now, here’s a question for you. I give you two motors. One pushes the boat ahead. The other one pushes it sideways. You can set each one as you like, forwards or backwards. Which way can you go?",
+        "time": 129.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "Any way. A bit of one, a bit of the other.",
+        "time": 150.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Any way at all, with two arrows. Now I bolt both motors on so that they both push ahead.",
+        "time": 153.99
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I can go ahead. Or back. That’s it. I bought two motors, and I’ve got one.",
+        "time": 160.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s one of the big questions, and people meet it with real machines. Not how many motors have you got. How many different directions have you got.",
+        "time": 167.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ve got one from real life. We used to pull a canoe along a canal with a rope, from the bank. And however hard you pull, it feels like half of it’s wasted.",
+        "time": 177.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because it is. You’re standing to the side, so your rope pulls at a slant. Part of your pull goes along the canal. The other part just presses the canoe against the bank.",
+        "time": 190.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "So how much of it counts?",
+        "time": 201.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Shine a lamp straight down onto the canal, and look at the shadow of your pull on the water line. That shadow is the part that counts.",
+        "time": 203.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "And how do I get the shadow without a lamp?",
+        "time": 212.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ve got two lists. Multiply the first numbers with each other. Multiply the second numbers with each other. Add the two up. One number comes out. If one of the arrows is exactly one long, that number’s the shadow of the other.",
+        "time": 216.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "Hang on. That’s how I check a bill. Three plates of rice times the price of rice, plus two fish times the price of fish.",
+        "time": 232.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s the same sum. Isn’t that lovely? The bill in a canteen and the pull on a canoe. And it tells you more than you asked for. If it’s positive, the pull helps. If it’s negative, you’re holding the canoe back. And if it’s zero?",
+        "time": 240.07
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then nothing goes along. I’m pulling straight across.",
+        "time": 255.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A right angle. You found a right angle with a multiplication, without ever drawing it. That works in the plane, it works in space, and it works with a hundred numbers, where nobody can draw anything.",
+        "time": 258.66
+      },
+      {
+        "speaker": "HOST",
+        "text": "What would you even want a right angle for, with a hundred numbers?",
+        "time": 271.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two people’s taste in music, over a hundred songs. If their lists point the same way, they like the same things. A right angle means one tells you nothing about the other.",
+        "time": 277
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. But you still owe me a city.",
+        "time": 289.27
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I do. So, put your finger on the middle of the map. From there, any place at all is so many steps to the right, and so many steps up. Agreed?",
+        "time": 292.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "Agreed. Directions to the market.",
+        "time": 302.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now turn the map. I want you to watch only two things. The arrow that’s one step right. And the arrow that’s one step up. Where do they go?",
+        "time": 304.99
+      },
+      {
+        "speaker": "HOST",
+        "text": "They turn as well. Say I turn it by a quarter. The one that pointed right now points up. The one that pointed up now points left.",
+        "time": 314.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now, the market was two steps right, and three steps up. Where’s the market?",
+        "time": 324.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "Still two of the first, and three of the second. Oh. But the new ones.",
+        "time": 329.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Say that again, because that’s the whole thing.",
+        "time": 335.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "The recipe stays the same. Two of this, three of that. Only the ingredients have moved. So if I know where those two arrows went, I know where everything went.",
+        "time": 338.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two arrows. Two numbers each.",
+        "time": 348.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "Four.",
+        "time": 350.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Four numbers. Write them in a little square, and people call it a matrix. It looks like a table of numbers. But it’s better to think of it as a machine that moves the whole sheet at once.",
+        "time": 351.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "And it only does turning?",
+        "time": 363.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It can turn, stretch, lean over, or flip like a mirror. Anything where straight lines stay straight, the grid stays even, and the middle stays where it is. It can’t bend things. For that you’d need another kind of machine.",
+        "time": 366.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "What if I want two of those? Turn the map, then lean it over?",
+        "time": 381.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you follow the two arrows through the first machine, and then through the second. You get four new numbers. One machine that does both jobs. That’s what multiplying two matrices means.",
+        "time": 387.37
+      },
+      {
+        "speaker": "HOST",
+        "text": "And I can do them in any order.",
+        "time": 400.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Put your shoes on. Now put your socks on.",
+        "time": 403.27
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ah.",
+        "time": 406.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s the same with moves. Hold up your hand, tip it, then turn it. Now do it the other way round. Your hand ends up pointing somewhere else. It’s the reason a robot can be completely right about every single move, and still reach for a bottle that isn’t there.",
+        "time": 407.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "Can I always go back? If I lean the map over by mistake?",
+        "time": 425.12
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Almost always. Lean it back. Turn it back. But there’s one kind of machine you can’t undo. Think of your own shadow, at noon, on the road.",
+        "time": 430.33
+      },
+      {
+        "speaker": "HOST",
+        "text": "It’s flat.",
+        "time": 439.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And from the shadow alone, can you tell me how tall you are?",
+        "time": 440.87
+      },
+      {
+        "speaker": "HOST",
+        "text": "No. A child and a tall man could throw the same blot.",
+        "time": 446.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Something got squashed flat, and what it was is gone. And there’s one number that warns you. Take a square on the map, and see how much bigger or smaller the machine makes it. Three times as big, fine. Half as big, fine. But if the area comes out as zero, everything’s been pressed onto a line. And no machine in the world brings it back.",
+        "time": 451.07
+      },
+      {
+        "speaker": "HOST",
+        "text": "One more thing’s bothering me. You said the middle stays where it is. But when I walk down the road, the map slides. The middle doesn’t stay.",
+        "time": 473.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Well spotted. Four numbers can’t do that. So people use a small trick. They write one more number behind every place, and it’s always a one. It does nothing, except give the machine something to hold when it wants to slide the map. And then turning and sliding fit into one machine. That’s how a robot goes from what its camera sees to a place on the map.",
+        "time": 482.54
+      },
+      {
+        "speaker": "HOST",
+        "text": "Three things for the way home. First. A list of numbers is an arrow. You can stretch them and add them, and what counts isn’t how many you’ve got, but how many different directions.",
+        "time": 506.76
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Second. Multiply place by place and add. That tells you how much of one arrow goes along another. And zero is a right angle.",
+        "time": 517.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "And third. A matrix moves everything at once, and you only have to watch two arrows. After that, mind the order. Socks, then shoes.",
+        "time": 526.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In unit one, you can grab those two arrows with your finger, and pull the whole plane along with them. Try to squash it flat. Then try to get it back.",
+        "time": 535.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 545.61
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time, somebody’s already used the machine. Three friends come back from the same market. None of them will tell you what anything cost. They only tell you what they bought, and what they paid. Can you work out every price? And how would you know, when nobody can?",
+        "time": 547.03
+      }
+    ],
+    "takeaways": [
+      "A list of numbers is an arrow. You can stretch arrows and add them, and what counts is how many different directions you have, not how many arrows.",
+      "Multiply place by place and add: that says how much of one arrow goes along another. Zero means a right angle.",
+      "A matrix moves everything at once, and it is enough to know where two arrows land. The order of two moves matters."
+    ],
+    "showNotes": "Goes with unit 1, Vectors and machines. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Strang, Introduction to Linear Algebra, sections 1.1 to 1.3, 2.4, 5.3, 7.1 and 8.7"
+      },
+      {
+        "title": "3Blue1Brown, Linear transformations and matrices",
+        "url": "https://www.3blue1brown.com/lessons/linear-transformations"
+      },
+      {
+        "title": "3Blue1Brown, The determinant",
+        "url": "https://www.3blue1brown.com/lessons/determinant"
+      }
+    ],
+    "reviewNotes": [
+      "Four numbers for any linear move of the plane, by following the two unit arrows: Strang §7.1, 3Blue1Brown chapter 3. For a flat map turned about its middle; what a phone’s map app does inside is not claimed (graphics programs use a 4 by 4 matrix, Strang §8.7).",
+      "Two motors that push the same way: dependent columns, Strang §1.3.",
+      "The dot product as a bill, a shadow, a right angle: Strang §1.2. The shadow is exact when the other arrow has length one, as the script says.",
+      "Taste in music as an angle: the cosine between two lists, Strang §1.2. A right angle as \"tells you nothing about the other\" holds for lists compared with their own averages, lesson 5.",
+      "Order of moves: Strang §2.4. Area factor and squashing: §5.3 and 3Blue1Brown chapter 6. The extra one for sliding: §8.7.",
+      "Illustrations, not sourced facts: the ferry, the rope and the canoe, socks and shoes, the shadow at noon, the corner in Yaba."
+    ],
+    "audioUrl": "audio/math-ep-four-numbers.mp3",
+    "seconds": 564.7
+  }
+]
