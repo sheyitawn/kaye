@@ -10,11 +10,12 @@
 - Unit 2, Frames, pose and motion: 15 lessons, 71 cards, 6 problems, 24 reading chunks; diagrams `vessel-frame` and `drive`.
 - Unit 3, Staying upright: 15 lessons, 63 cards, 6 problems, 18 reading chunks; diagrams `hull` and `stow`; tables in lesson text.
 - Unit 4, Signals: 18 lessons, 76 cards, 7 problems, 14 reading chunks (Smith’s free online guide); diagrams `wheel`, `convolve`, `mixer` and ten plot models.
+- Unit 5, Models that move: 18 lessons, 79 cards, 12 problems, 14 reading chunks; diagrams `portrait` (tap a state, watch where it goes) and `poles`, and fourteen plot models.
 - Listen: episode list, player, transcript, sleep timer, offline downloads, listening log. Episodes play as recordings; one without a recording is read by the device's own voices.
 - Episode 1, Put a loop around it (12 min, recorded with computer-made voices).
 
 ## Next
-1. Units 5 to 16, one batch each, each with an episode (`authoring/episode.sh` records it in about 2 minutes). Each goes live as soon as it is made: add `uN.json`, run `node authoring/m1/coming.mjs`, look at it with `authoring/look.js`, check, commit, push.
+1. Units 6 to 16, one batch each, each with an episode (`authoring/episode.sh` records it in about 2 minutes). Each goes live as soon as it is made: add `uN.json`, run `node authoring/m1/coming.mjs`, look at it with `authoring/look.js`, check, commit, push.
 
 ## Unit status
 | Unit | Lessons | Cards | Problems | Episode | Status |
@@ -23,6 +24,7 @@
 | 2 Frames, pose and motion | 15 | 71 | 6 | recorded | live |
 | 3 Staying upright | 15 | 63 | 6 | recorded | live |
 | 4 Signals | 18 | 76 | 7 | recorded | live |
+| 5 Models that move | 18 | 79 | 12 | next | live |
 
 ## Page offsets (PDF page minus printed page)
 Thrun 12 · Bishop 20 falling to 7 (blank pages are left out; see `BI_GAPS` in build-plan.mjs) · Lynch & Park 17 · Barfoot, first edition 16 · Labbe 1 · Feedback Systems numbers its pages by chapter (1-1 is PDF 14, 2-1 is PDF 42, 7-4 is PDF 235).

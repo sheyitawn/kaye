@@ -5,6 +5,7 @@
  */
 
 import { BOAT, gust as gustOn, gz, upright, type HullSpec } from './hull'
+import { MOTION_MODELS } from './motionPlots'
 import { alias, convolve, correlate, decibels, gainAt, invert, normals, notch, recurse, sd, spectrum, windowedSinc } from './signals'
 
 export type Pt = [number, number]
@@ -499,7 +500,7 @@ export const blend: PlotModel = (input) => {
   }
 }
 
-export const MODELS = { loop, attenuation, spread, 'pid-error': pidError, odometry, 'flat-earth': flatEarth, stretch, gust: gustPlot, rolling, 'box-km': boxKm, alias: aliasPlot, average: averagePlot, steps: stepsPlot, filter: filterPlot, response: responsePlot, spectrum: spectrumPlot, match: matchPlot, echo: echoPlot, lagged, blend } as const
+export const MODELS = { loop, attenuation, spread, 'pid-error': pidError, odometry, 'flat-earth': flatEarth, stretch, gust: gustPlot, rolling, 'box-km': boxKm, alias: aliasPlot, average: averagePlot, steps: stepsPlot, filter: filterPlot, response: responsePlot, spectrum: spectrumPlot, match: matchPlot, echo: echoPlot, lagged, blend, ...MOTION_MODELS } as const
 export type PlotModelName = keyof typeof MODELS
 
 /** Round numbers for axis ticks, about n of them. */
@@ -508,6 +509,7 @@ export function ticks(min: number, max: number, n = 5): number[] {
   const mag = 10 ** Math.floor(Math.log10(raw))
   const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => s >= raw * 0.999)!
   const out: number[] = []
-  for (let v = Math.ceil(min / step - 1e-9) * step; v <= max + step * 1e-6; v += step) out.push(Number(v.toPrecision(12)))
+  // Count in whole steps: adding the step up leaves crumbs, and zero would read as 2.7e-17.
+  for (let i = Math.ceil(min / step - 1e-9); i * step <= max + step * 1e-6; i++) out.push(Number((i * step).toPrecision(12)))
   return out
 }

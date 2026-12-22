@@ -52,5 +52,6 @@ describe('plots agree with the lessons', () => {
       expect(Math.min(...t)).toBeGreaterThanOrEqual(a - 1e-9)
       expect(Math.max(...t)).toBeLessThanOrEqual(b + 1e-9)
     }
+    expect(ticks(-0.15, 0.15, 6).map((v) => String(v))).toEqual(['-0.15', '-0.1', '-0.05', '0', '0.05', '0.1', '0.15'])
   })
 })

@@ -3977,3 +3977,8 @@ a.card.module-tile,
     width: 380px;
   }
 }
+.portrait-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

@@ -19,6 +19,8 @@ export interface PlotParams {
   second?: Axis
   /** Numbers under the plot: which output, what to call it. */
   read?: { out: string; label: string; unit?: string; digits?: number }[]
+  /** One line of readings for all curves together, when they'd all say the same. */
+  readOnce?: boolean
 }
 
 const COLORS = ['var(--plot-1)', 'var(--plot-2)', 'var(--plot-3)']
@@ -60,9 +62,9 @@ export function Plot({ params }: { params: PlotParams }) {
       {params.second && <Panel {...panel} axis={params.second} xAxis={params.x} runs={runs} pick={(r) => r.second ?? []} last />}
       {(params.read ?? []).length > 0 && (
         <div className="plot-read" aria-live="polite">
-          {runs.map((r, i) => (
+          {(params.readOnce ? runs.slice(0, 1) : runs).map((r, i) => (
             <div key={i}>
-              {runs.length > 1 && <i style={{ background: COLORS[i] }} />}
+              {runs.length > 1 && !params.readOnce && <i style={{ background: COLORS[i] }} />}
               {params.read!.map((x) => (
                 <span key={x.out}>
                   <b>

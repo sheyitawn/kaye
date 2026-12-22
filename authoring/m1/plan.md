@@ -131,6 +131,8 @@ Lessons and problems use the corrected versions.
 
 | Where | Problem | Source |
 |---|---|---|
+| Feedback Systems, Ex. 5.8 (tanker) | The printed matrices don't follow from the example's own parameters. Straight ahead they give s² + 2.6s − 0.3 (one root at +0.11), and the turning points lie at a sideways speed of ±0.075 and a turn rate of ∓0.19. The conclusion is unchanged: straight ahead is unstable, the two turns are stable | worked out again |
+| Feedback Systems, fig. 5.9 | The text speaks of a saddle, but its eigenvalues are 1 and 3, which makes a source | worked out again |
 | Feedback Systems, Ex. 5.18 | Two sign errors in the noise-cancelling law. The correction page disagrees with itself on the sign of e, so I will re-derive it | https://fbswiki.org/wiki/index.php/Errata |
 | Feedback Systems, Ex. 7.5 | Feedforward should act on the change in lynx numbers, not the total | same |
 | Feedback Systems, Ex. 8.7 | The output matrix should pick out position | same |
@@ -234,19 +236,28 @@ Every sensor on the boat is a sampled, noisy signal. Filters fix some of that an
 
 #### Unit 5: Models that move
 
-Control and filtering both need a model. This unit builds one, tests whether it is stable and makes it linear. 9 lessons, 108 minutes.
+Control and filtering both need a model. This unit builds one, tests whether it is stable and makes it linear. 18 lessons, 249 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
-| 1. State, input, output | 12 | Write a boat or a tank as a state-space model | apply | AM 3.1 3.2 |
-| 2. Building a model you can trust | 12 | Turn physics and data into a model and list what it leaves out | apply | AM 3.3 3.4~ 4.1 4.2~ |
-| 3. The same maths in other worlds | 10 | Recognise feedback in circuits, computers, medicine and populations | remember | AM 4.3^ 4.4^ 4.5^ 4.6^ 4.7^ |
-| 4. Phase portraits and equilibria | 12 | Read a phase portrait and find where a system can rest | understand | AM 5.1 5.2 |
-| 5. Stability | 12 | Decide local stability from eigenvalues | apply | AM 5.3 |
-| 6. Lyapunov: stability without solving | 12 | Use an energy-like function to prove stability | apply | AM 5.4 5.5~ |
-| 7. Modes and the matrix exponential | 14 | Predict a linear system's motion from its eigenvalues | apply | AM 6.1 6.2 |
-| 8. Step and frequency response | 12 | Read rise time, overshoot, gain and phase from a response | apply | AM 2.2 6.3 |
-| 9. Linearising the boat | 12 | Linearise a nonlinear model about a cruising speed and say where it breaks | apply | AM 6.4 |
+| 1. What a state is | 13 | Say what has to be in a system's state, and test whether it's enough | understand | AM 3.1 |
+| 2. Writing down a boat | 14 | Write a boat as a state-space model with A, B, C and D | apply | AM 3.2 |
+| 3. Simulate it, step by step | 14 | Simulate a model with Euler steps and choose the step length | apply | AM 3.2 |
+| 4. Physics into a model | 14 | Build a model from balances of mass, momentum and energy | apply | AM 3.1 3.4~ 4.1 |
+| 5. Data into a model | 15 | Get stiffness, mass, damping and time constant from a push test | apply | AM 3.3 |
+| 6. Where a model stops being true | 13 | Give the range in size and speed over which a model holds | apply | AM 3.1 3.3 |
+| 7. The same maths in other worlds | 14 | Recognise the same models in circuits, computers, medicine and populations | remember | AM 4.2~ 4.3^ 4.4^ 4.5^ 4.6^ 4.7^ |
+| 8. A map of every motion | 13 | Read a phase portrait | understand | AM 5.1 5.2 |
+| 9. Where it can rest | 13 | Find resting points and limit cycles | apply | AM 5.2 4.7^ |
+| 10. Stable, or only balanced | 13 | Tell stable, asymptotically stable and unstable apart | apply | AM 5.3 |
+| 11. Two numbers that decide | 15 | Decide local stability from eigenvalues | apply | AM 5.3 |
+| 12. Modes: fast and slow | 13 | Split a motion into modes and predict it from its eigenvalues | apply | AM 6.1 6.2 |
+| 13. From one tick to the next | 14 | Turn a smooth model into an exact one from tick to tick | apply | AM 6.2 6.3 |
+| 14. Energy that only falls | 15 | Use an energy-like function to prove stability and to design a controller | apply | AM 5.4 |
+| 15. How far, and how much | 14 | Find a region of attraction and the point where a system tips | apply | AM 5.5 |
+| 16. Four numbers from one step | 13 | Read rise time, overshoot, settling time and steady state, and foretell them from eigenvalues | apply | AM 6.3 2.2 |
+| 17. Shake it and watch | 14 | Read gain, lag, peak and bandwidth from a frequency response | apply | AM 6.3 2.2 |
+| 18. A straight-line boat | 15 | Linearise a nonlinear model about a cruising speed and say where it breaks | apply | AM 6.4 |
 
 #### Unit 6: Frequency and PID
 

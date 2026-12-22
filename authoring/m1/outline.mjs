@@ -97,15 +97,24 @@ Two bad sensors, one good angle | 14 | A | Blend a gyro and an accelerometer, an
     title: 'Models that move',
     why: 'Control and filtering both need a model. This unit builds one, tests whether it is stable and makes it linear.',
     lessons: `
-State, input, output | 12 | A | Write a boat or a tank as a state-space model | AM 3.1 3.2
-Building a model you can trust | 12 | A | Turn physics and data into a model and list what it leaves out | AM 3.3 3.4~ 4.1 4.2~
-The same maths in other worlds | 10 | R | Recognise feedback in circuits, computers, medicine and populations | AM 4.3^ 4.4^ 4.5^ 4.6^ 4.7^
-Phase portraits and equilibria | 12 | U | Read a phase portrait and find where a system can rest | AM 5.1 5.2
-Stability | 12 | A | Decide local stability from eigenvalues | AM 5.3
-Lyapunov: stability without solving | 12 | A | Use an energy-like function to prove stability | AM 5.4 5.5~
-Modes and the matrix exponential | 14 | A | Predict a linear system's motion from its eigenvalues | AM 6.1 6.2
-Step and frequency response | 12 | A | Read rise time, overshoot, gain and phase from a response | AM 2.2 6.3
-Linearising the boat | 12 | A | Linearise a nonlinear model about a cruising speed and say where it breaks | AM 6.4`,
+What a state is | 13 | U | Say what has to be in a system's state, and test whether it's enough | AM 3.1
+Writing down a boat | 14 | A | Write a boat as a state-space model with A, B, C and D | AM 3.2
+Simulate it, step by step | 14 | A | Simulate a model with Euler steps and choose the step length | AM 3.2
+Physics into a model | 14 | A | Build a model from balances of mass, momentum and energy | AM 3.1 3.4~ 4.1
+Data into a model | 15 | A | Get stiffness, mass, damping and time constant from a push test | AM 3.3
+Where a model stops being true | 13 | A | Give the range in size and speed over which a model holds | AM 3.1 3.3
+The same maths in other worlds | 14 | R | Recognise the same models in circuits, computers, medicine and populations | AM 4.2~ 4.3^ 4.4^ 4.5^ 4.6^ 4.7^
+A map of every motion | 13 | U | Read a phase portrait | AM 5.1 5.2
+Where it can rest | 13 | A | Find resting points and limit cycles | AM 5.2 4.7^
+Stable, or only balanced | 13 | A | Tell stable, asymptotically stable and unstable apart | AM 5.3
+Two numbers that decide | 15 | A | Decide local stability from eigenvalues | AM 5.3
+Modes: fast and slow | 13 | A | Split a motion into modes and predict it from its eigenvalues | AM 6.1 6.2
+From one tick to the next | 14 | A | Turn a smooth model into an exact one from tick to tick | AM 6.2 6.3
+Energy that only falls | 15 | A | Use an energy-like function to prove stability and to design a controller | AM 5.4
+How far, and how much | 14 | A | Find a region of attraction and the point where a system tips | AM 5.5
+Four numbers from one step | 13 | A | Read rise time, overshoot, settling time and steady state, and foretell them from eigenvalues | AM 6.3 2.2
+Shake it and watch | 14 | A | Read gain, lag, peak and bandwidth from a frequency response | AM 6.3 2.2
+A straight-line boat | 15 | A | Linearise a nonlinear model about a cruising speed and say where it breaks | AM 6.4`,
   },
   {
     title: 'Frequency and PID',

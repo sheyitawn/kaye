@@ -119,3 +119,39 @@ One entry per unit: what was built, how the objectives are covered, and what to 
 **Limits.** The heading loop in lesson 17 and the two sensors in lesson 18 are simulated, with noise chosen for illustration.
 
 **Worth judging.** Lessons 6 to 11 are the abstract stretch. Do the interactive pictures carry it?
+
+## Unit 5: Models that move
+18 lessons, 249 minutes, 295 steps, 79 cards, 12 problems with full solutions, 14 reading chunks (*Feedback Systems* 2-5 to 2-11 and chapters 3 to 6).
+
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Say what has to be in a state, and test it | l1 | match, predict (portrait), typed (number), mcq, sort | 4 |  |
+| Write a boat in state-space form | l2 | typed (number), predict (plot), mcq, order, match | 5 | p24 |
+| Simulate with Euler steps; choose the step | l3 | typed (number), order, predict (plot), typed, match | 4 | p25 |
+| Build a model from balances | l4 | typed (number), sort, predict (plot), mcq, typed | 4 | p35 |
+| Get a model from a push test | l5 | order, typed (number), predict (plot), typed, mcq | 5 | p26 |
+| Give the range over which a model holds | l6 | mcq, sort, typed (number), predict (plot), multi | 5 | p27 |
+| Recognise the same models elsewhere | l7 | typed (number), match, predict (plot), mcq, order | 4 |  |
+| Read a phase portrait | l8 | typed (number), predict (portrait), mcq, typed, match | 4 |  |
+| Find resting points and limit cycles | l9 | typed (number), sort, predict (portrait), typed, mcq | 4 | p28 |
+| Tell stable from asymptotically stable from unstable | l10 | sort, typed (number), match, predict (portrait), mcq | 4 | p28 |
+| Decide local stability from eigenvalues | l11 | typed (number), predict (poles), match, multi, cloze | 5 | p29 |
+| Split a motion into modes | l12 | typed (number), predict (portrait), predict (plot), match, mcq | 4 | p30 |
+| Make a model exact from tick to tick | l13 | typed (number), mcq, predict (plot), multi, sort | 4 | p25, p31 |
+| Prove stability with energy; design with it | l14 | predict (plot), typed (number), order, match, predict (portrait) | 5 | p32 |
+| Find a region of attraction and a tipping point | l15 | mcq, predict (plot), typed (number), order, sort | 5 | p32, p33 |
+| Read the four numbers of a step | l16 | match, typed (number), predict (plot), mcq, typed | 4 | p34 |
+| Read gain, lag, peak and bandwidth | l17 | typed (number), predict (plot), match, mcq, order | 4 | p34 |
+| Linearise about a cruising speed | l18 | typed (number), predict (plot), order, mcq, typed | 5 | p35 |
+
+**Changed from the plan.** Nine lessons became eighteen. Simulation, push tests, the range of a model, limit cycles, sampling and tipping points each got a lesson of their own.
+
+**New in the app.** `portrait` (tap a state and watch where it goes: a drifting boat, a rolling hull, a pendulum, a tanker, a boat at its angle of loll, hares and lynxes; used in 10 steps, 3 of them puzzles), `poles` (drag the eigenvalues and see the motion), and fourteen plot models.
+
+**Numbers.** All 57 number answers and 77 figures from the last five lessons and the problems were worked out a second time by a separate script. The motion code has tests of its own.
+
+**Corrections to the book.** The tanker of example 5.8 has printed matrices that don't follow from its own parameters. The lesson uses the ones I worked out; the conclusion is the same. Figure 5.9 is a source, not a saddle. Both are in the errata table.
+
+**Limits.** The boat's drag (4v + 16v² newtons), its roll and its mooring are invented but plausible values, not measurements. Replace them with the user's own after a push test.
+
+**Worth judging.** Lessons 12 to 14 are the most mathematical. Do they stay tied to something you can see?

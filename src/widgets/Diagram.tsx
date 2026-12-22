@@ -16,6 +16,8 @@ import type { StowSpec } from '../engine/stow'
 import { Wheel, type WheelParams } from './Wheel'
 import { Convolve, type ConvolveParams } from './Convolve'
 import { Mixer, type MixerParams } from './Mixer'
+import { Portrait, type PortraitParams } from './Portrait'
+import { Poles, type PolesParams } from './Poles'
 
 /** Renders a diagram by widget name with its parameters from content. */
 export function Diagram({
@@ -76,6 +78,12 @@ export function Diagram({
       break
     case 'mixer':
       body = <Mixer params={p as unknown as MixerParams} />
+      break
+    case 'portrait':
+      body = <Portrait params={p as unknown as PortraitParams} />
+      break
+    case 'poles':
+      body = <Poles params={p as PolesParams} />
       break
     default:
       body = <div className="muted small center">The “{spec.widget}” diagram arrives in a later phase.</div>
