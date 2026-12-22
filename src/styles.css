@@ -4117,3 +4117,24 @@ a.card.module-tile,
   gap: 10px;
   text-align: center;
 }
+.choose-list {
+  display: grid;
+  gap: 6px;
+  min-height: 40px;
+  margin: 12px 0 8px;
+}
+.choose-list > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.choose-list span {
+  padding: 3px 9px;
+  border-radius: 9px;
+  background: var(--surface-2);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.choose-list span.new {
+  outline: 2px solid var(--plot-1);
+}

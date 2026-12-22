@@ -132,24 +132,26 @@ Speed is a slope. Distance is an area. With those two ideas and a few sums you c
 
 #### Unit 6: Counting and belief
 
-How sure should you be, before and after you have looked? Probability is the arithmetic of that. 14 lessons, 185 minutes.
+How sure should you be, before and after you have looked? Probability is the arithmetic of that. 16 lessons, 221 minutes.
 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
-| 1. Pebbles | 12 | Describe an experiment by its outcomes and events | understand | BH 1.1 1.2 |
-| 2. Equally likely? | 12 | Use the naive definition, and say when it fails | apply | BH 1.3 |
-| 3. How to count | 14 | Count with the multiplication rule, with and without order | apply | BH 1.4 |
-| 4. Choosing k from n | 13 | Use binomial coefficients and prove an identity with a story | apply | BH 1.4 1.5 |
-| 5. Same birthday | 13 | Work out the chance of a coincidence | apply | BH 1.4 1.8~ |
-| 6. The rules of the game | 13 | Derive results from the axioms, with inclusion-exclusion | apply | BH 1.6 1.7~ |
-| 7. After you have looked | 14 | Work out a conditional probability | apply | BH 2.1 2.2 |
-| 8. Bayes’ rule | 14 | Turn a conditional probability round | apply | BH 2.3 |
-| 9. Split it into cases | 13 | Use the law of total probability | apply | BH 2.3 |
-| 10. The alarm that cries wolf | 13 | Judge a detector by its base rate, with odds | create or judge | BH 2.3 |
-| 11. Two readings, one belief | 13 | Update again and again, in any order | apply | BH 2.4 2.6 |
-| 12. Independent, or not | 14 | Tell independence from conditional independence | apply | BH 2.5 |
-| 13. Condition on what you wish you knew | 14 | Solve Monty Hall and a random walk by conditioning on the first step | apply | BH 2.7 2.10~ |
-| 14. Traps | 13 | Spot the prosecutor’s fallacy and Simpson’s paradox | create or judge | BH 2.8 2.9~ |
+| 1. Pebbles | 13 | Describe an experiment by its outcomes and events | understand | BH 1.1 1.2 |
+| 2. Equally likely? | 13 | Use the naive definition, and say when it fails | apply | BH 1.3 |
+| 3. How to count | 14 | Count with the multiplication rule, with and without repeats | apply | BH 1.4 |
+| 4. Choosing k from n | 14 | Count choices in which the order doesn’t matter | apply | BH 1.4 |
+| 5. One pile, counted twice | 13 | Prove an identity with a story, and count with walls and dots | apply | BH 1.4 1.5 |
+| 6. Same birthday | 14 | Work out the chance of a coincidence | apply | BH 1.4 1.8~ |
+| 7. The rules of the game | 15 | Derive results from the axioms, with inclusion-exclusion | apply | BH 1.6 1.7~ |
+| 8. After you have looked | 14 | Work out a conditional probability | apply | BH 2.1 2.2 |
+| 9. Bayes’ rule | 14 | Turn a conditional probability round | apply | BH 2.3 |
+| 10. Split it into cases | 14 | Use the law of total probability | apply | BH 2.3 |
+| 11. The alarm that cries wolf | 14 | Judge a detector by its base rate, with odds | create or judge | BH 2.3 |
+| 12. Two readings, one belief | 14 | Update again and again, in any order | apply | BH 2.4 2.6 |
+| 13. Independent, or not | 14 | Tell independence from conditional independence | apply | BH 2.5 |
+| 14. Condition on what you wish you knew | 14 | Solve a problem by splitting on what you’d like to know | apply | BH 2.7 2.10~ |
+| 15. One step, then the same again | 13 | Set up and solve an equation from the first step | apply | BH 2.7 |
+| 16. Traps | 14 | Spot the prosecutor’s fallacy and Simpson’s paradox | create or judge | BH 2.8 2.9~ |
 
 #### Unit 7: Numbers from chance
 

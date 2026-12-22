@@ -27,6 +27,18 @@ import { Four } from './Four'
 import type { FourSetup } from '../engine/solve'
 import { InOut, type InOutParams } from './InOut'
 import { Network, type NetworkParams } from './Network'
+import { Pebbles } from './Pebbles'
+import { Crowd, type CrowdParams } from './Crowd'
+import { Tree } from './Tree'
+import { Mosaic, type MosaicParams } from './Mosaic'
+import { Belief } from './Belief'
+import { Choose } from './Choose'
+import { Pascal } from './Pascal'
+import { Rooms, type RoomsParams } from './Rooms'
+import { Doors } from './Doors'
+import { Tries } from './Tries'
+import { Tally } from './Tally'
+import type { PebbleSetup, TreeSetup, BeliefSetup, ChooseSetup, PascalSetup, DoorsSetup, TriesSetup, TallySetup } from '../engine/chance'
 import { Slope, type SlopeParams } from './Slope'
 import { Area, type AreaParams } from './Area'
 import { Near } from './Near'
@@ -213,6 +225,39 @@ export function Diagram({
       break
     case 'rule':
       body = <Rule params={p as unknown as RuleSetup} />
+      break
+    case 'pebbles':
+      body = <Pebbles params={p as unknown as PebbleSetup} />
+      break
+    case 'crowd':
+      body = <Crowd params={p as unknown as CrowdParams} />
+      break
+    case 'tree':
+      body = <Tree params={p as unknown as TreeSetup} />
+      break
+    case 'mosaic':
+      body = <Mosaic params={p as unknown as MosaicParams} />
+      break
+    case 'belief':
+      body = <Belief params={p as unknown as BeliefSetup} />
+      break
+    case 'choose':
+      body = <Choose params={p as unknown as ChooseSetup} />
+      break
+    case 'pascal':
+      body = <Pascal params={p as unknown as PascalSetup} />
+      break
+    case 'rooms':
+      body = <Rooms params={p as unknown as RoomsParams} />
+      break
+    case 'doors':
+      body = <Doors params={p as unknown as DoorsSetup} />
+      break
+    case 'tries':
+      body = <Tries params={p as unknown as TriesSetup} />
+      break
+    case 'tally':
+      body = <Tally params={p as unknown as TallySetup} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

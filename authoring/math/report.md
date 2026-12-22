@@ -50,3 +50,14 @@
 - The outline had 10 lessons, now 12: best values and bending got a lesson of their own, and so did the tricks for areas.
 - The three books only sum up calculus (Blitzstein & Hwang, Appendix A) or take it for granted. This unit teaches it from scratch. What isn't in the appendix is marked "Standard calculus, as used in …". If you want a second voice, 3Blue1Brown's free "Essence of calculus" would fit well. It isn't in the reading guide, because it wasn't on your list.
 - The examples (the fleet, the drifting buoy, the lagoon in fog, the drums, the hyacinths) are ours and made up for practice, not measured.
+
+## Unit 6, Counting and belief
+16 lessons, 221 minutes, 70 cards, 14 problems, 16 reading chunks, 35 diagrams.
+
+- New diagrams: `pebbles` (all outcomes, tap some to make an event, learn something and the others go), `tree` (tap the ends that count), `choose` (find every pair yourself), `pascal`, `rooms` (a room fills with birthdays), `tries` (coins, keys on hooks, leaking boats, plants, walks: once or a thousand times), `tally` (add and take away until every piece counts once), `crowd` (a thousand jackets and their red lights), `mosaic` (cases as columns, also two side by side), `belief` (a belief that moves with every reading, in percent or as odds), `doors` (the crates and the host), and three live plots: before against after a test, at least one hit, and too much agreement.
+- Every puzzle in a diagram is tested: it starts unsolved, and it can be solved with what the diagram allows. The engine behind them has its own tests, and the ones that try things many times are compared with the exact chance.
+- 49 number answers and 168 numbers in explanations and solutions worked out a second time, apart from the app, by listing every outcome or following every path instead of using formulas. No number was wrong. Five answers were given a sharper value, so that a more precise answer than ours is never marked wrong.
+- 1,208 texts drawn at phone width: four equations or code lines were too wide and now take two lines. All 35 diagrams looked at, and every puzzle solved in the running app.
+- The outline had 14 lessons, now 16: story proofs with walls and dots got a lesson of their own, and first-step analysis was split from Monty Hall.
+- The book's chapters 1 and 2 are covered in full. Not taught, only named in the reading guide: the Newton–Pepys question, the six-fingered man, and the code in R. Our programs are in Python.
+- The case of Sally Clark, the letters about the Monty Hall column and the Berkeley admissions are told as the book tells them. All other examples (the jacket machine, the leaking boats, the crates, the plants) are ours and made up for practice, not measured.

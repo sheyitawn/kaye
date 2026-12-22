@@ -8,19 +8,12 @@ const H = 230
 const FILL = 'var(--plot-1)'
 const NAMES = ['var(--plot-2)', 'var(--plot-3)', 'var(--ink)']
 
-/** Overlapping sets. Tap a piece to shade it. */
-export function Venn({ params }: { params: VennSetup }) {
-  const id = useId()
-  const { names, numbers } = params
-  const [shaded, setShaded] = useState<string[]>(params.start ?? [])
-  const solved = vennSolved(params, shaded)
-  useWon(solved)
+/** Where the circles go, and where the number of each piece goes. */
+export function circlesFor(names: string[]) {
   const three = names.length === 3
   const r = three ? 62 : 74
   const mid: [number, number][] = three ? [[132, 88], [208, 88], [170, 150]] : [[126, 115], [214, 115]]
   const circle = (i: number) => `M${mid[i][0] - r},${mid[i][1]}a${r},${r} 0 1,0 ${2 * r},0a${r},${r} 0 1,0 ${-2 * r},0Z`
-  const box = `M6,6H${W - 6}V${H - 6}H6Z`
-  const tap = (k: string) => setShaded(shaded.includes(k) ? shaded.filter((x) => x !== k) : [...shaded, k])
   const spot = (k: string): [number, number] => {
     const inside = names.map((n, i) => (k.includes(n) ? i : -1)).filter((i) => i >= 0)
     if (!inside.length) return [W - 34, H - 22]
@@ -31,6 +24,24 @@ export function Venn({ params }: { params: VennSetup }) {
     const push = (three ? (inside.length === 1 ? 0.4 : 0.32) : 0.3)
     return [x + push * (x - mean(outside, 0)), y + push * (y - mean(outside, 1))]
   }
+  const label = (n: string, i: number) => (
+    <text key={n} x={three && i === 2 ? mid[i][0] + r + 4 : mid[i][0] + (i ? 1 : -1) * (r - 8)} y={three && i === 2 ? mid[i][1] + r - 12 : mid[i][1] - r + 6} textAnchor={three && i === 2 ? 'start' : i ? 'start' : 'end'} className="svg-text" fontSize={16} fontWeight={800} style={{ fill: NAMES[i] }}>
+      {n}
+    </text>
+  )
+  return { circle, spot, label, colors: NAMES }
+}
+
+/** Overlapping sets. Tap a piece to shade it. */
+export function Venn({ params }: { params: VennSetup }) {
+  const id = useId()
+  const { names, numbers } = params
+  const [shaded, setShaded] = useState<string[]>(params.start ?? [])
+  const solved = vennSolved(params, shaded)
+  useWon(solved)
+  const { circle, spot, label } = circlesFor(names)
+  const box = `M6,6H${W - 6}V${H - 6}H6Z`
+  const tap = (k: string) => setShaded(shaded.includes(k) ? shaded.filter((x) => x !== k) : [...shaded, k])
   const sum = shaded.reduce((t, k) => t + (numbers?.[k] ?? 0), 0)
   return (
     <div className="plot">
@@ -56,11 +67,7 @@ export function Venn({ params }: { params: VennSetup }) {
           ))}
         </g>
         <g pointerEvents="none">
-          {names.map((n, i) => (
-            <text key={n} x={three && i === 2 ? mid[i][0] + r + 4 : mid[i][0] + (i ? 1 : -1) * (r - 8)} y={three && i === 2 ? mid[i][1] + r - 12 : mid[i][1] - r + 6} textAnchor={three && i === 2 ? 'start' : i ? 'start' : 'end'} className="svg-text" fontSize={16} fontWeight={800} style={{ fill: NAMES[i] }}>
-              {n}
-            </text>
-          ))}
+          {names.map(label)}
           {numbers &&
             pieces(names).map((k) => (
               <text key={k} x={spot(k)[0]} y={spot(k)[1] + 4} textAnchor="middle" className="svg-text" fontSize={13} fontWeight={700}>

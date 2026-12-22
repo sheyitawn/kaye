@@ -94,20 +94,22 @@ Step by step, or smoothly | 14 | A | Solve a simple difference and a simple diff
     title: 'Counting and belief',
     why: 'How sure should you be, before and after you have looked? Probability is the arithmetic of that.',
     lessons: `
-Pebbles | 12 | U | Describe an experiment by its outcomes and events | BH 1.1 1.2
-Equally likely? | 12 | A | Use the naive definition, and say when it fails | BH 1.3
-How to count | 14 | A | Count with the multiplication rule, with and without order | BH 1.4
-Choosing k from n | 13 | A | Use binomial coefficients and prove an identity with a story | BH 1.4 1.5
-Same birthday | 13 | A | Work out the chance of a coincidence | BH 1.4 1.8~
-The rules of the game | 13 | A | Derive results from the axioms, with inclusion-exclusion | BH 1.6 1.7~
+Pebbles | 13 | U | Describe an experiment by its outcomes and events | BH 1.1 1.2
+Equally likely? | 13 | A | Use the naive definition, and say when it fails | BH 1.3
+How to count | 14 | A | Count with the multiplication rule, with and without repeats | BH 1.4
+Choosing k from n | 14 | A | Count choices in which the order doesn’t matter | BH 1.4
+One pile, counted twice | 13 | A | Prove an identity with a story, and count with walls and dots | BH 1.4 1.5
+Same birthday | 14 | A | Work out the chance of a coincidence | BH 1.4 1.8~
+The rules of the game | 15 | A | Derive results from the axioms, with inclusion-exclusion | BH 1.6 1.7~
 After you have looked | 14 | A | Work out a conditional probability | BH 2.1 2.2
 Bayes’ rule | 14 | A | Turn a conditional probability round | BH 2.3
-Split it into cases | 13 | A | Use the law of total probability | BH 2.3
-The alarm that cries wolf | 13 | C | Judge a detector by its base rate, with odds | BH 2.3
-Two readings, one belief | 13 | A | Update again and again, in any order | BH 2.4 2.6
+Split it into cases | 14 | A | Use the law of total probability | BH 2.3
+The alarm that cries wolf | 14 | C | Judge a detector by its base rate, with odds | BH 2.3
+Two readings, one belief | 14 | A | Update again and again, in any order | BH 2.4 2.6
 Independent, or not | 14 | A | Tell independence from conditional independence | BH 2.5
-Condition on what you wish you knew | 14 | A | Solve Monty Hall and a random walk by conditioning on the first step | BH 2.7 2.10~
-Traps | 13 | C | Spot the prosecutor’s fallacy and Simpson’s paradox | BH 2.8 2.9~`,
+Condition on what you wish you knew | 14 | A | Solve a problem by splitting on what you’d like to know | BH 2.7 2.10~
+One step, then the same again | 13 | A | Set up and solve an equation from the first step | BH 2.7
+Traps | 14 | C | Spot the prosecutor’s fallacy and Simpson’s paradox | BH 2.8 2.9~`,
   },
   {
     title: 'Numbers from chance',
