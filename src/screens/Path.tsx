@@ -3,7 +3,7 @@ import { catalogEntries, content, liveModules, type CatalogEntry, type Module } 
 import { getSettings } from '../db/actions'
 import { moduleStatus, type ModuleStatus } from '../db/status'
 import { lessonState, type LessonState } from '../engine/lessons'
-import { Empty, KindPill, PageHeader, ProgressBar, ReadTag } from '../ui/common'
+import { Empty, KindPill, PageHeader, ProgressBar, ReadKey, ReadTag } from '../ui/common'
 import { Icon } from '../ui/Icon'
 import { href } from '../router'
 import { Mastery } from './Lesson'
@@ -252,9 +252,7 @@ export function ModuleScreen({ id }: { id: string }) {
             </li>
           ))}
         </ul>
-        <p className="tiny muted" style={{ marginTop: 8 }}>
-          F read fully · S selected chapters · K skim or keep for reference
-        </p>
+        <ReadKey style={{ marginTop: 8 }} />
       </div>
       {settings && (settings.deepModule === id || settings.broadModule === id) && (
         <p className="small muted" style={{ marginTop: 12 }}>

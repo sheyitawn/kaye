@@ -1,4 +1,4 @@
-import { Fragment, useState, type ReactNode } from 'react'
+import { type CSSProperties, Fragment, useState, type ReactNode } from 'react'
 import { Icon } from './Icon'
 import { back } from '../router'
 
@@ -137,6 +137,15 @@ export function ReadTag({ read }: { read?: 'F' | 'S' | 'K' }) {
     <span className="pill" title={title} aria-label={title}>
       {read}
     </span>
+  )
+}
+
+/** What the ReadTag letters mean. */
+export function ReadKey({ style }: { style?: CSSProperties }) {
+  return (
+    <p className="tiny muted" style={style}>
+      F read fully · S selected chapters · K skim or keep for reference
+    </p>
   )
 }
 

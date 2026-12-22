@@ -3,7 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { catalogEntries } from '../content'
 import { getSettings, updateSettings } from '../db/actions'
 import type { BookStatus } from '../db/db'
-import { KindPill, PageHeader, ReadTag } from '../ui/common'
+import { KindPill, PageHeader, ReadKey, ReadTag } from '../ui/common'
 
 export const BOOK_STATUSES: { id: BookStatus; label: string }[] = [
   { id: 'to-buy', label: 'To buy' },
@@ -44,6 +44,7 @@ export function LibraryScreen() {
           </button>
         ))}
       </div>
+      <ReadKey style={{ margin: '0 0 12px' }} />
       <div className="stack">
         {catalogEntries().map((e) => {
           const books = e.books.filter((b) => filter === 'all' || status(b.title) === filter)

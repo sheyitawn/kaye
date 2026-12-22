@@ -4,7 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { content, liveModules, type Module } from '../content'
 import { db, type ReadingRow } from '../db/db'
 import { addCustomCard, getReading, getSettings, logMinutes, saveReading } from '../db/actions'
-import { Checklist, Empty, PageHeader, ProgressBar, ReadTag, formatDate } from '../ui/common'
+import { Checklist, Empty, PageHeader, ProgressBar, ReadKey, ReadTag, formatDate } from '../ui/common'
 import { Icon } from '../ui/Icon'
 import { formatClock } from '../ui/timer'
 import { go, href } from '../router'
@@ -37,9 +37,7 @@ export function ReadScreen({ moduleId }: { moduleId?: string }) {
           <BookCard key={r.bookId} module={module} bookId={r.bookId} done={done} />
         ))}
       </div>
-      <p className="tiny muted" style={{ marginTop: 16 }}>
-        F read fully · S selected chapters · K skim or keep for reference
-      </p>
+      <ReadKey style={{ marginTop: 16 }} />
     </div>
   )
 }
