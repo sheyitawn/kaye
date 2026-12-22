@@ -8,7 +8,7 @@ import { monthlyExamItems, moduleExamItems, quickSession, teachBackLesson, weekl
 import { correctAnswerText } from '../engine/answer'
 import { quickCount } from '../engine/quickMix'
 import { Player, accuracyOf, calibrationNote, xpOf, type Outcome, type PlayerItem } from '../player/Player'
-import { Checklist, Empty, PageHeader, Rich } from '../ui/common'
+import { Checklist, Empty, Inline, PageHeader, Rich } from '../ui/common'
 import { back, go, href } from '../router'
 
 // ---------- Quick session ----------
@@ -292,7 +292,7 @@ function ExamReviewRow({ n, step, outcome }: { n: number; step: Step; outcome: O
       <button className="row btn ghost block" style={{ justifyContent: 'flex-start', textAlign: 'left', height: 'auto', padding: '8px 4px' }} onClick={() => setOpen(!open)} aria-expanded={open}>
         <span className={`pill ${outcome.correct ? 'correct' : outcome.score > 0 ? 'accent' : 'bad'}`}>{outcome.correct ? '✓' : outcome.score > 0 ? '½' : '✗'}</span>
         <span className="grow small">
-          {n}. {promptOf(step).replace(/\*\*/g, '')}
+          {n}. <Inline text={promptOf(step)} />
         </span>
       </button>
       {open && (
@@ -301,7 +301,7 @@ function ExamReviewRow({ n, step, outcome }: { n: number; step: Step; outcome: O
             <Rich text={step.modelAnswer} />
           ) : (
             <>
-              <div style={{ whiteSpace: 'pre-line', fontWeight: 600 }}>{correctAnswerText(step)}</div>
+              <Rich className="answer" text={correctAnswerText(step)} />
               {'explanation' in step && step.explanation && <Rich text={step.explanation} className="muted" />}
             </>
           )}

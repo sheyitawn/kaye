@@ -162,6 +162,7 @@ export function ModulesScreen() {
   if (!settings || !progress) return null
   const entries = catalogEntries()
   const liveCount = entries.filter((e) => progress.has(e.id)).length
+  const drafts = new Set(settings.showDrafts ? entries.filter((e) => content.modules.get(e.id)?.status === 'draft').map((e) => e.id) : [])
 
   return (
     <div>
@@ -188,7 +189,7 @@ export function ModulesScreen() {
                 </div>
                 {p ? <ProgressBar value={p.passed / Math.max(1, p.total)} label={`${e.title} lessons passed`} /> : null}
               </div>
-              {p ? <Icon name="chevron" size={20} /> : <span className="pill">Soon</span>}
+              {p ? <Icon name="chevron" size={20} /> : <span className={`pill ${drafts.has(e.id) ? 'accent' : ''}`}>{drafts.has(e.id) ? 'Draft' : 'Soon'}</span>}
             </a>
           )
         })}
@@ -203,6 +204,7 @@ export function ModuleScreen({ id }: { id: string }) {
   const settings = useLiveQuery(getSettings, [])
   if (!entry) return <Empty>That module doesn’t exist.</Empty>
   const live = content.modules.get(id)?.status === 'live'
+  const draft = settings?.showDrafts === true && content.modules.get(id)?.status === 'draft'
   return (
     <div>
       <PageHeader title={entry.title} back="modules" sub={<KindPill kind={entry.kind} />} />
@@ -211,12 +213,14 @@ export function ModuleScreen({ id }: { id: string }) {
         <div className="stats">
           <div className="stat">
             <b>{entry.hours.core}</b>
-            <span>core hours</span>
+            <span>{entry.hours.full === entry.hours.core ? 'hours' : 'core hours'}</span>
           </div>
-          <div className="stat">
-            <b>{entry.hours.full}</b>
-            <span>full hours</span>
-          </div>
+          {entry.hours.full !== entry.hours.core && (
+            <div className="stat">
+              <b>{entry.hours.full}</b>
+              <span>full hours</span>
+            </div>
+          )}
           {entry.weeks && (
             <div className="stat">
               <b>
@@ -231,7 +235,12 @@ export function ModuleScreen({ id }: { id: string }) {
             <strong>Project:</strong> {entry.project}
           </div>
         )}
-        {!live && <div className="notice warn">Content for this module isn’t loaded yet. It appears here when its file is added.</div>}
+        {!live && !draft && <div className="notice warn">This module isn’t ready yet.</div>}
+        {draft && (
+          <a className="btn primary" href={href('draft', id)}>
+            Preview the draft
+          </a>
+        )}
         {live && (
           <a className="btn primary" href={href('path', id)}>
             Open the path

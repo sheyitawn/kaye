@@ -3,7 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { content } from '../content'
 import { db } from '../db/db'
 import { addCustomCard, logMinutes, rebuildModuleMap, recordExam, writeModuleMap } from '../db/actions'
-import { Checklist, Empty, PageHeader, formatDate } from '../ui/common'
+import { Checklist, Empty, PageHeader, Rich, formatDate } from '../ui/common'
 import { go, href } from '../router'
 
 /**
@@ -131,7 +131,7 @@ export function TeachBackScreen({ capId }: { capId: string }) {
       <PageHeader title={cap.title} sub={`${module.title}${cap.page ? ` · page ${cap.page}` : ''}`} back="path" />
       {history && history.length > 0 && <div className="notice good small">Done {history.length} time{history.length > 1 ? 's' : ''} before.</div>}
       <div className="card" style={{ marginTop: 12 }}>
-        <p style={{ margin: 0 }}>{cap.prompt}</p>
+        <Rich text={cap.prompt} />
       </div>
       <div className="section-title">Gaps you found</div>
       <div className="card stack">

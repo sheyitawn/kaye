@@ -6,7 +6,8 @@ import { GoalChip, GoalWatcher } from './ui/Quests'
 import { currentStreak } from './db/goals'
 import { setSoundEnabled } from './ui/sound'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { content } from './content'
+import { content, loadModules } from './content'
+import { DraftScreen } from './screens/Draft'
 import { dayStatus, getSettings } from './db/actions'
 import { type StreakInfo } from './engine/streak'
 import { celebrate, Celebrations } from './ui/celebrate'
@@ -46,6 +47,8 @@ function screen(r: Route): ReactNode {
       return <PathScreen moduleId={a} />
     case 'module':
       return <ModuleScreen id={a} />
+    case 'draft':
+      return <DraftScreen id={a ?? ''} />
     case 'modules':
       return <ModulesScreen />
     case 'streak':
@@ -99,7 +102,7 @@ function screen(r: Route): ReactNode {
 
 const TABS = [
   { name: 'today', label: 'Today', icon: 'today', match: ['today', 'tomorrow', 'close', 'streak'] },
-  { name: 'path', label: 'Path', icon: 'path', match: ['path', 'module', 'modules', 'map', 'teach'] },
+  { name: 'path', label: 'Path', icon: 'path', match: ['path', 'module', 'modules', 'map', 'teach', 'draft'] },
   { name: 'review', label: 'Review', icon: 'review', match: ['review', 'card'] },
   { name: 'read', label: 'Read', icon: 'read', match: ['read', 'chunk'] },
   { name: 'notebook', label: 'Notebook', icon: 'notebook', match: ['notebook'] },
@@ -141,6 +144,12 @@ export function App() {
 
   useEffect(() => setMenu(false), [route])
 
+  // Drafts are only fetched once they're asked for; the screen is redrawn when they arrive.
+  const [pieces, setPieces] = useState(0)
+  useEffect(() => {
+    if (settings?.showDrafts) void loadModules(true).then((added) => added && setPieces((n) => n + 1))
+  }, [settings?.showDrafts])
+
   if (holding) return null
 
   return (
@@ -171,7 +180,7 @@ export function App() {
         </div>
       )}
       <main className={focus ? 'focus' : ''} id="main">
-        <div className="page" key={`${route.name}/${route.params.join('/')}`}>
+        <div className="page" key={`${route.name}/${route.params.join('/')}/${pieces}`}>
           {screen(route)}
         </div>
       </main>

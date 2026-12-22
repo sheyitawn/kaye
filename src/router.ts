@@ -37,5 +37,5 @@ export function go(...parts: (string | number)[]) {
 
 export function back(fallback = 'today') {
   if (window.history.length > 1) window.history.back()
-  else go(fallback)
+  else go(...fallback.split('/'))
 }

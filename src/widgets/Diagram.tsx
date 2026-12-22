@@ -1,10 +1,13 @@
 import type { Diagram as DiagramSpec } from '../content/schema'
+import { Inline } from '../ui/Rich'
 import { Bars, type BarsParams } from './Bars'
 import { ForgettingCurve, type ForgettingParams } from './ForgettingCurve'
 import { Flow, type FlowParams } from './Flow'
 import { CornellPage, type CornellParams, type RegionMark } from './CornellPage'
 import { IntervalPreview } from './IntervalPreview'
 import { BlockDay, type BlockDayParams } from './BlockDay'
+import { Plot, type PlotParams } from './Plot'
+import { BlockDiagram, type BlockDiagramParams } from './BlockDiagram'
 
 /** Renders a diagram by widget name with its parameters from content. */
 export function Diagram({
@@ -39,13 +42,21 @@ export function Diagram({
     case 'block-day':
       body = <BlockDay params={p as BlockDayParams} />
       break
+    case 'plot':
+      body = <Plot params={p as unknown as PlotParams} />
+      break
+    case 'block-diagram':
+      body = <BlockDiagram params={p as BlockDiagramParams} onRegion={onRegion} marks={marks} />
+      break
     default:
       body = <div className="muted small center">The “{spec.widget}” diagram arrives in a later phase.</div>
   }
   return (
     <figure className="diagram" style={{ margin: '16px 0 4px' }}>
       {body}
-      {spec.caption && <figcaption className="caption">{spec.caption}</figcaption>}
+      {spec.caption && <figcaption className="caption">
+          <Inline text={spec.caption} />
+        </figcaption>}
     </figure>
   )
 }

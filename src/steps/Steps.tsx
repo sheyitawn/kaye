@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { Step } from '../content/schema'
-import type { CheckResult, Response } from '../engine/answer'
-import { shuffledIndices } from '../ui/common'
+import { correctAnswerText, numbersIn, type CheckResult, type Response } from '../engine/answer'
+import { Inline, Rich, shuffledIndices } from '../ui/common'
+import { plainText } from '../engine/richtext'
 import { Diagram } from '../widgets/Diagram'
 import { CORNELL_REGIONS, type RegionMark } from '../widgets/CornellPage'
+import { regionNames } from '../widgets/BlockDiagram'
 import { Icon } from '../ui/Icon'
 
 export interface StepInputProps<T extends Step['type']> {
@@ -46,7 +48,9 @@ export function ChoiceInput({ step, revealed, onResponse }: StepInputProps<'mcq'
             }}
           >
             <span className="key">{i + 1}</span>
-            <span className="grow">{o}</span>
+            <span className="grow">
+              <Inline text={o} />
+            </span>
             {revealed && i === step.answer && <Icon name="check" />}
           </button>
         )
@@ -72,7 +76,9 @@ export function MultiInput({ step, revealed, onResponse }: StepInputProps<'multi
         return (
           <button key={i} className={`option ${cls}`} role="checkbox" aria-checked={did} disabled={revealed} onClick={() => toggle(i)}>
             <span className="key">{did ? '✓' : ''}</span>
-            <span className="grow">{o}</span>
+            <span className="grow">
+              <Inline text={o} />
+            </span>
             {revealed && should && !did && <span className="pill good">missed</span>}
           </button>
         )
@@ -93,7 +99,7 @@ export function ClozeInput({ step, revealed, result, onResponse }: StepInputProp
     <div className="cloze-text">
       {parts.map((p, i) => (
         <span key={i}>
-          {p}
+          <Inline text={p} />
           {i < parts.length - 1 && (
             <>
               <input
@@ -119,25 +125,47 @@ export function ClozeInput({ step, revealed, result, onResponse }: StepInputProp
 
 export function TypedInput({ step, revealed, result, onResponse }: StepInputProps<'typed'>) {
   const [v, setV] = useState('')
+  const model = step.modelAnswer ?? (result?.correct ? undefined : correctAnswerText(step))
   return (
     <div>
-      <textarea
-        aria-label="Your answer"
-        value={v}
-        disabled={revealed}
-        rows={3}
-        style={{ minHeight: 88 }}
-        placeholder="Type your answer…"
-        autoFocus
-        onChange={(e) => {
-          setV(e.target.value)
-          onResponse(e.target.value.trim() ? { type: 'text', value: e.target.value } : null)
-        }}
-      />
-      {revealed && (step.modelAnswer || (!result?.correct && step.accept[0])) && (
-        <div className="small" style={{ marginTop: 8 }}>
-          <span className="muted">Model answer: </span>
-          {step.modelAnswer ?? step.accept[0]}
+      {step.number ? (
+        <label className="number-answer">
+          <input
+            type="text"
+            inputMode="decimal"
+            aria-label={step.number.unit ? `Your answer in ${step.number.unit}` : 'Your answer, a number'}
+            autoComplete="off"
+            value={v}
+            disabled={revealed}
+            className={revealed ? (result?.correct ? 'correct' : 'wrong') : ''}
+            placeholder="Number"
+            autoFocus
+            onChange={(e) => {
+              setV(e.target.value)
+              onResponse(numbersIn(e.target.value).length ? { type: 'text', value: e.target.value } : null)
+            }}
+          />
+          {step.number.unit && <span>{step.number.unit}</span>}
+        </label>
+      ) : (
+        <textarea
+          aria-label="Your answer"
+          value={v}
+          disabled={revealed}
+          rows={3}
+          style={{ minHeight: 88 }}
+          placeholder="Type your answer…"
+          autoFocus
+          onChange={(e) => {
+            setV(e.target.value)
+            onResponse(e.target.value.trim() ? { type: 'text', value: e.target.value } : null)
+          }}
+        />
+      )}
+      {revealed && model && (
+        <div className={step.number ? '' : 'small'} style={{ marginTop: step.number ? 16 : 8 }}>
+          <span className="muted small">{step.number ? 'Worked answer' : 'Model answer: '}</span>
+          <Rich text={model} />
         </div>
       )}
     </div>
@@ -165,13 +193,15 @@ export function OrderInput({ step, revealed, result, onResponse }: StepInputProp
           className={`order-item ${revealed ? (result?.parts?.[pos] ? 'correct' : 'wrong') : ''}`}
         >
           <span className="n">{pos + 1}</span>
-          <span className="grow">{step.items[itemIdx]}</span>
+          <span className="grow">
+            <Inline text={step.items[itemIdx]} />
+          </span>
           {!revealed && (
             <>
-              <button className="icon-btn" aria-label={`Move "${step.items[itemIdx]}" up`} disabled={pos === 0} onClick={() => move(pos, -1)}>
+              <button className="icon-btn" aria-label={`Move "${plainText(step.items[itemIdx])}" up`} disabled={pos === 0} onClick={() => move(pos, -1)}>
                 ▲
               </button>
-              <button className="icon-btn" aria-label={`Move "${step.items[itemIdx]}" down`} disabled={pos === order.length - 1} onClick={() => move(pos, 1)}>
+              <button className="icon-btn" aria-label={`Move "${plainText(step.items[itemIdx])}" down`} disabled={pos === order.length - 1} onClick={() => move(pos, 1)}>
                 ▼
               </button>
             </>
@@ -198,9 +228,11 @@ export function MatchInput({ step, revealed, result, onResponse }: StepInputProp
     <div className="match-grid">
       {step.pairs.map(([left], i) => (
         <div key={i} className={`match-row ${revealed ? (result?.parts?.[i] ? 'correct' : 'wrong') : ''}`}>
-          <strong>{left}</strong>
+          <strong>
+            <Inline text={left} />
+          </strong>
           <select
-            aria-label={`Match for ${left}`}
+            aria-label={`Match for ${plainText(left)}`}
             value={pairs[i] ?? -1}
             disabled={revealed}
             onChange={(e) => set(i, Number(e.target.value))}
@@ -208,11 +240,11 @@ export function MatchInput({ step, revealed, result, onResponse }: StepInputProp
             <option value={-1}>Choose…</option>
             {rightOrder.map((r) => (
               <option key={r} value={r}>
-                {step.pairs[r][1]}
+                {plainText(step.pairs[r][1])}
               </option>
             ))}
           </select>
-          {revealed && !result?.parts?.[i] && <div className="small" style={{ color: 'var(--good)' }}>→ {step.pairs[i][1]}</div>}
+          {revealed && !result?.parts?.[i] && <div className="small" style={{ color: 'var(--good)' }}>→ <Inline text={step.pairs[i][1]} /></div>}
         </div>
       ))}
     </div>
@@ -231,8 +263,10 @@ export function SortInput({ step, revealed, result, onResponse }: StepInputProps
     <div className="stack">
       {itemOrder.map((i) => (
         <div key={i} className={`sort-item ${revealed ? (result?.parts?.[i] ? 'correct' : 'wrong') : ''}`}>
-          <strong>{step.items[i].text}</strong>
-          <div className="chips" role="radiogroup" aria-label={`Category for ${step.items[i].text}`}>
+          <strong>
+            <Inline text={step.items[i].text} />
+          </strong>
+          <div className="chips" role="radiogroup" aria-label={`Category for ${plainText(step.items[i].text)}`}>
             {step.categories.map((c, ci) => (
               <button
                 key={ci}
@@ -243,7 +277,7 @@ export function SortInput({ step, revealed, result, onResponse }: StepInputProps
                 disabled={revealed}
                 onClick={() => set(i, ci)}
               >
-                {c}
+                <Inline text={c} />
               </button>
             ))}
           </div>
@@ -261,7 +295,8 @@ export function SortInput({ step, revealed, result, onResponse }: StepInputProps
 export function LabelInput({ step, revealed, result, onResponse }: StepInputProps<'label'>) {
   const [answers, setAnswers] = useState<string[]>([])
   const current = answers.length
-  const regionName = (id: string) => CORNELL_REGIONS.find((r) => r.id === id)?.name ?? id
+  const names = step.diagram.widget === 'block-diagram' ? regionNames(step.diagram.params) : Object.fromEntries(CORNELL_REGIONS.map((r) => [r.id, r.name]))
+  const regionName = (id: string) => <Inline text={names[id] ?? id} />
   const tap = (id: string) => {
     if (revealed || current >= step.targets.length) return
     const next = [...answers, id]
@@ -278,14 +313,14 @@ export function LabelInput({ step, revealed, result, onResponse }: StepInputProp
           <strong>
             {current + 1}/{step.targets.length}:
           </strong>{' '}
-          {step.targets[current].ask}
+          <Inline text={step.targets[current].ask} />
         </div>
       )}
       <Diagram spec={step.diagram} onRegion={revealed ? undefined : tap} marks={marks} />
       <ol className="small" style={{ paddingLeft: '1.2em' }}>
         {step.targets.map((t, i) => (
           <li key={i} style={{ color: revealed ? (result?.parts?.[i] ? 'var(--good)' : 'var(--bad)') : undefined }}>
-            {t.ask} {answers[i] ? <strong>{regionName(answers[i])}</strong> : <span className="muted">—</span>}
+            <Inline text={t.ask} /> {answers[i] ? <strong>{regionName(answers[i])}</strong> : <span className="muted">—</span>}
             {revealed && !result?.parts?.[i] && <span> (answer: {regionName(t.region)})</span>}
           </li>
         ))}

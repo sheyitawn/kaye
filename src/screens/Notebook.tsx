@@ -5,7 +5,7 @@ import { db } from '../db/db'
 import { addNotebookPage, getSettings, logError, updateError } from '../db/actions'
 import { ERROR_TYPES, ERROR_TYPE_LABELS, NEVER, type ErrorEntry, type ErrorType } from '../engine/errors'
 import { daysBetween, formatRelativeDays } from '../engine/dates'
-import { Empty, PageHeader, formatDate } from '../ui/common'
+import { Inline, Empty, PageHeader, formatDate } from '../ui/common'
 import { href } from '../router'
 
 type Tab = 'pages' | 'errors' | 'maps' | 'tomorrow'
@@ -210,7 +210,7 @@ function ErrorCard({ entry: e }: { entry: ErrorEntry }) {
           {e.resolved ? 'resolved' : `re-try ${formatRelativeDays(days)}`}
         </span>
       </div>
-      <div style={{ fontWeight: 600 }}>{entryTitle(e).replace(/\*\*/g, '')}</div>
+      <div style={{ fontWeight: 600 }}><Inline text={entryTitle(e)} /></div>
       <label className="field">
         Note: what went wrong, and the fix
         <textarea style={{ minHeight: 64 }} value={note} onChange={(ev) => setNote(ev.target.value)} onBlur={() => note !== e.note && void updateError(e.id!, { note })} />
@@ -351,7 +351,9 @@ function TomorrowTab() {
             <span className={`pill ${q.done ? (q.score === 1 ? 'correct' : q.score === 0 ? 'bad' : 'accent') : 'info'}`}>
               {q.done ? (q.score === 1 ? 'got it' : q.score === 0 ? 'missed' : 'partly') : formatDate(q.due)}
             </span>
-            <span className="grow">{q.question}</span>
+            <span className="grow">
+              <Inline text={q.question} />
+            </span>
           </li>
         ))}
       </ul>

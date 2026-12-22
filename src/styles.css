@@ -32,6 +32,11 @@
   --violet-text: #5b3dd6;
   --pink: #e8489a;
 
+  /* Curves in plots: checked for colour blindness on both backgrounds. */
+  --plot-1: #dc4118;
+  --plot-2: #1a9be0;
+  --plot-3: #c0358a;
+
   --soft-primary: color-mix(in srgb, var(--primary) 11%, var(--surface));
   --soft-blue: color-mix(in srgb, var(--blue) 12%, var(--surface));
   --soft-green: color-mix(in srgb, var(--green) 12%, var(--surface));
@@ -93,6 +98,9 @@
     --violet: #8f74ff;
     --violet-text: #b9a9ff;
     --pink: #ef5fa7;
+    --plot-1: #e2461b;
+    --plot-2: #2b9fe6;
+    --plot-3: #e05fb0;
     color-scheme: dark;
   }
 }
@@ -124,6 +132,9 @@
   --violet: #8f74ff;
   --violet-text: #b9a9ff;
   --pink: #ef5fa7;
+  --plot-1: #e2461b;
+  --plot-2: #2b9fe6;
+  --plot-3: #e05fb0;
   color-scheme: dark;
 }
 
@@ -781,9 +792,37 @@ label.field > * {
   margin-top: 4px;
 }
 input[type='range'] {
+  appearance: none;
   width: 100%;
-  accent-color: var(--primary);
-  min-height: 44px;
+  height: 44px;
+  background: none;
+  cursor: pointer;
+}
+input[type='range']::-webkit-slider-runnable-track {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--edge);
+}
+input[type='range']::-moz-range-track {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--edge);
+}
+input[type='range']::-webkit-slider-thumb {
+  appearance: none;
+  width: 26px;
+  height: 26px;
+  margin-top: -9px;
+  border: 3px solid var(--surface);
+  border-radius: 50%;
+  background: var(--primary);
+}
+input[type='range']::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border: 3px solid var(--surface);
+  border-radius: 50%;
+  background: var(--primary);
 }
 .check {
   display: flex;
@@ -1305,6 +1344,13 @@ kbd {
   fill: var(--ink-2);
   font-family: var(--font);
   font-weight: 700;
+}
+/* Keeps a label readable where a curve runs behind it. */
+.svg-text.halo {
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 4px;
+  stroke-linejoin: round;
 }
 .end-hero {
   position: relative;
@@ -3487,4 +3533,123 @@ a.card.module-tile,
 .install-steps svg {
   vertical-align: -2px;
   color: var(--blue);
+}
+
+/* ---------- equations and code in content ---------- */
+.math-block {
+  display: block;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 6px 2px;
+  margin: 0 0 0.8em;
+}
+.math-block .katex-display {
+  margin: 0;
+}
+.math-block .katex,
+.math .katex {
+  font-size: 1.08em;
+}
+.math.raw,
+.math-block.raw {
+  font-family: var(--mono);
+  font-size: 0.85em;
+  color: var(--ink-3);
+}
+.rich code,
+.option code {
+  font-family: var(--mono);
+  font-size: 0.88em;
+  background: var(--surface-2);
+  border-radius: 6px;
+  padding: 1px 5px;
+}
+.rich pre.code {
+  overflow-x: auto;
+  background: var(--surface-2);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  margin: 0 0 0.8em;
+  line-height: 1.5;
+}
+.rich pre.code code {
+  background: none;
+  padding: 0;
+  font-size: 0.82rem;
+  white-space: pre;
+}
+.number-answer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+}
+.number-answer input {
+  max-width: 180px;
+  font-size: 1.2rem;
+}
+.draft-more {
+  margin-top: 12px;
+}
+.draft-more summary {
+  cursor: pointer;
+  font-weight: 800;
+  min-height: 32px;
+}
+
+.plot-legend,
+.plot-read > div,
+.plot-x {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-2);
+}
+.plot-legend {
+  margin-bottom: 6px;
+}
+.plot-legend span,
+.plot-x span,
+.plot-read > div {
+  align-items: center;
+}
+.plot-legend i,
+.plot-x i,
+.plot-read i {
+  display: inline-block;
+  width: 16px;
+  height: 4px;
+  border-radius: 2px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+.plot-x {
+  justify-content: flex-end;
+  color: var(--ink-3);
+  min-height: 22px;
+  margin-bottom: 4px;
+}
+.plot-read {
+  padding: 8px 0;
+  border-top: 2px solid var(--line);
+}
+.plot-read b {
+  font-size: 1rem;
+  color: var(--ink);
+}
+.plot-slider {
+  display: block;
+  margin-top: 8px;
+  font-weight: 700;
+}
+.block-diagram .segmented {
+  margin-bottom: 8px;
+}
+.trace {
+  margin-top: 8px;
+}
+.trace p {
+  margin: 0 0 8px;
 }

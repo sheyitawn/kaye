@@ -85,6 +85,8 @@ export const TypedStep = z.object({
    * alternatives separated by |, e.g. "increase|rise|more". Matching is typo-tolerant.
    */
   keywords: z.array(z.string()).optional(),
+  /** A number to work out: any answer within `tolerance` of `value` is right. The unit is shown, not typed. */
+  number: z.object({ value: z.number(), tolerance: z.number().min(0), unit: z.string().optional() }).optional(),
   modelAnswer: z.string().optional(),
 })
 export const OrderStep = z.object({
@@ -265,6 +267,10 @@ export const Module = z.object({
 })
 export type Module = z.infer<typeof Module>
 
+/** One unit of a module kept in pieces (content/modules/<id>/): the unit, and the reading and problems that go with it. */
+export const ModulePart = z.object({ unit: Unit, reading: z.array(Reading).default([]), problems: z.array(Problem).default([]) })
+export type ModulePart = z.infer<typeof ModulePart>
+
 export const CatalogBook = z.object({
   title: z.string(),
   authors: z.string().optional(),
@@ -294,6 +300,12 @@ export const Catalog = z.object({
   modules: z.array(CatalogEntry).min(1),
 })
 export type Catalog = z.infer<typeof Catalog>
+
+/** IDs of the parts of a block diagram that can be tapped: its blocks and its named signals. */
+function regionIds(params: Record<string, unknown>): string[] {
+  const ids = (list: unknown) => (Array.isArray(list) ? list.map((x: { id?: string }) => x.id ?? '') : [])
+  return [...ids(params.nodes), ...ids(params.edges)].filter(Boolean)
+}
 
 /**
  * Checks that zod cannot express on its own: unique IDs, answers within range,
@@ -329,8 +341,12 @@ export function lintModule(m: Module): string[] {
           const n = s.text.split('___').length - 1
           if (n !== s.blanks.length) problems.push(`Step ${s.id}: ${n} blanks in text but ${s.blanks.length} answer lists`)
         }
-        if (s.type === 'typed' && s.accept.length === 0 && !s.keywords?.length)
-          problems.push(`Step ${s.id}: typed step needs accepted answers or keywords`)
+        if (s.type === 'typed' && s.accept.length === 0 && !s.keywords?.length && !s.number)
+          problems.push(`Step ${s.id}: typed step needs accepted answers, keywords or a number`)
+        if (s.type === 'label' && s.diagram.widget === 'block-diagram') {
+          const known = new Set(regionIds(s.diagram.params))
+          for (const t of s.targets) if (!known.has(t.region)) problems.push(`Step ${s.id}: the diagram has no part called ${t.region}`)
+        }
       }
       for (const c of l.cards) {
         claim(c.id, 'card')

@@ -6,7 +6,7 @@ import { checkAnswer, correctAnswerText, type CheckResult, type Response } from 
 import { ERROR_TYPES, ERROR_TYPE_LABELS, type ErrorType } from '../engine/errors'
 import { logError, makeActivityTimer, recordStep, setErrorType } from '../db/actions'
 import type { BlockType, StepResultRow } from '../db/db'
-import { Checklist, ProgressBar, Rich, SelfMark } from '../ui/common'
+import { Checklist, Inline, ProgressBar, Rich, SelfMark } from '../ui/common'
 import { Icon } from '../ui/Icon'
 import { Diagram } from '../widgets/Diagram'
 import { ChoiceInput, ClozeInput, LabelInput, MatchInput, MultiInput, OrderInput, SortInput, TypedInput } from '../steps/Steps'
@@ -56,12 +56,15 @@ export function Player({
   items,
   mode,
   title,
+  preview = false,
   onExit,
   onDone,
 }: {
   items: PlayerItem[]
   mode: PlayerMode
   title: string
+  /** Trying out a draft: answers are checked but nothing is saved. */
+  preview?: boolean
   onExit: () => void
   onDone: (outcomes: Outcome[]) => void
 }) {
@@ -91,13 +94,13 @@ export function Player({
   // Log active time while the player is open.
   useEffect(() => {
     const t = timer.current
-    return () => void t.leave()
-  }, [])
+    return () => void (preview || t.leave())
+  }, [preview])
 
   const advance = useCallback(
     async (outcome: Outcome | null) => {
       const all = outcome && !currentOutcome ? [...outcomes, outcome] : outcomes
-      void timer.current(item.moduleId)
+      if (!preview) void timer.current(item.moduleId)
       if (idx + 1 >= items.length) {
         onDone(all)
         return
@@ -114,10 +117,12 @@ export function Player({
       mainRef.current?.focus()
       window.scrollTo({ top: 0 })
     },
-    [currentOutcome, outcomes, item, idx, items.length, onDone],
+    [currentOutcome, outcomes, item, idx, items.length, onDone, preview],
   )
 
   const record = async (r: CheckResult, isScoredStep: boolean, selfMarked = false): Promise<Outcome> => {
+    const shared = { item, scored: isScoredStep, correct: r.correct, score: r.score, confidence: isScoredStep ? confidence : null, selfMarked }
+    if (preview) return { ...shared, illusion: false }
     const saved = await recordStep({
       stepId: step.id,
       lessonId: item.lessonId,
@@ -128,16 +133,7 @@ export function Player({
       confidence: isScoredStep ? confidence : null,
       mode,
     })
-    return {
-      item,
-      scored: isScoredStep,
-      correct: r.correct,
-      score: r.score,
-      confidence: isScoredStep ? confidence : null,
-      illusion: saved.illusion,
-      errorId: saved.errorId,
-      selfMarked,
-    }
+    return { ...shared, illusion: saved.illusion, errorId: saved.errorId }
   }
 
   /** Check the answer (or, in an exam, submit it and move on). */
@@ -173,7 +169,7 @@ export function Player({
     setBusy(true)
     try {
       const o = await record({ correct: score >= 1, score }, false, true)
-      if (step.type === 'notebook' && score < 1 && mode !== 'retry' && mode !== 'exam') {
+      if (!preview && step.type === 'notebook' && score < 1 && mode !== 'retry' && mode !== 'exam') {
         o.errorId = await logError({ moduleId: item.moduleId, source: 'notebook', refId: step.id, page: step.page, prompt: step.prompt })
       }
       await advance(o)
@@ -236,7 +232,7 @@ export function Player({
           aria-label="Leave"
           onClick={() => {
             if (idx === 0 && !revealed) return onExit()
-            if (window.confirm('Leave now? Answers so far are saved, but this session will not count as finished.')) onExit()
+            if (window.confirm(preview ? 'Leave this preview?' : 'Leave now? Answers so far are saved, but this session will not count as finished.')) onExit()
           }}
         >
           <Icon name="close" />
@@ -248,7 +244,7 @@ export function Player({
       </div>
 
       <div ref={mainRef} tabIndex={-1} style={{ outline: 'none' }} aria-live="polite" className="step-enter" key={`step-${idx}`}>
-        <div className="step-kind">{exam ? `Exam · question ${idx + 1}` : KIND_LABEL[step.type]}</div>
+        <div className="step-kind">{exam ? `Exam · question ${idx + 1}` : step.type === 'typed' && step.number ? 'Work it out' : KIND_LABEL[step.type]}{preview ? ' · preview' : ''}</div>
         <div className={revealed && tone === 'bad' ? 'shake' : undefined}>
           <StepBody key={`${step.id}-${idx}`} step={step} revealed={revealed} result={result} onResponse={onResponse} onTicked={setTicked} />
         </div>
@@ -329,7 +325,7 @@ function StepBody({
             <>
               <div className="notice" style={{ marginTop: 16 }}>
                 <strong>Now check: </strong>
-                {step.check}
+                <Inline text={step.check} />
               </div>
               <Diagram spec={step.diagram} interactive />
             </>
@@ -495,7 +491,7 @@ function Feedback({
         )}
       </div>
       {!result.correct && step.type !== 'typed' && step.type !== 'cloze' && (
-        <div className="answer">{correctAnswerText(step)}</div>
+        <Rich className="answer" text={correctAnswerText(step)} />
       )}
       {explanation && <Rich text={explanation} className="small" />}
       {step.source && <div className="source">Source: {step.source}</div>}

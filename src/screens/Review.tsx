@@ -24,7 +24,7 @@ import { formatInterval, endOfDay } from '../engine/dates'
 import { REVIEW_GATE_MINUTES } from '../engine/queue'
 import { ERROR_TYPE_LABELS, type ErrorEntry } from '../engine/errors'
 import { Player } from '../player/Player'
-import { Checklist, Empty, PageHeader, ProgressBar, Rich, SelfMark, formatDate } from '../ui/common'
+import { Checklist, Empty, Inline, PageHeader, ProgressBar, Rich, SelfMark, formatDate } from '../ui/common'
 import { Icon } from '../ui/Icon'
 import { back, go, href } from '../router'
 
@@ -214,7 +214,9 @@ export function CardsSession() {
           {card.state === 0 ? 'New · ' : ''}
           {mod?.title ?? card.moduleId}
         </div>
-        <div className="front">{c?.front ?? '(card content missing)'}</div>
+        <div className="front">
+          <Inline text={c?.front ?? '(card content missing)'} />
+        </div>
         {shown && (
           <div className="back">
             <Rich text={c?.back ?? ''} />
@@ -375,7 +377,9 @@ export function TomorrowSession() {
   return (
     <div key={q.id}>
       <PageHeader title="Tomorrow questions" sub={`${pos + 1} of ${queue.length} · from ${formatDate(q.createdAt)}`} back="review" />
-      <div className="prompt">{q.question}</div>
+      <div className="prompt">
+        <Inline text={q.question} />
+      </div>
       <Speakable disabled={shown}>
         <textarea aria-label="Your answer" placeholder="Answer from memory…" disabled={shown} />
       </Speakable>

@@ -4,7 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { content, liveModules, type Module } from '../content'
 import { db, type ReadingRow } from '../db/db'
 import { addCustomCard, getReading, getSettings, logMinutes, saveReading } from '../db/actions'
-import { Checklist, Empty, PageHeader, ProgressBar, ReadKey, ReadTag, formatDate } from '../ui/common'
+import { Checklist, Empty, Inline, PageHeader, ProgressBar, ReadKey, ReadTag, formatDate } from '../ui/common'
 import { Icon } from '../ui/Icon'
 import { formatClock } from '../ui/timer'
 import { go, href } from '../router'
@@ -172,7 +172,7 @@ export function ChunkScreen({ chunkId }: { chunkId: string }) {
           <ol className="card" style={{ paddingLeft: '2em' }}>
             {chunk.preQuestions.map((q) => (
               <li key={q} style={{ marginBottom: 6 }}>
-                {q}
+                <Inline text={q} />
               </li>
             ))}
           </ol>
@@ -190,7 +190,7 @@ export function ChunkScreen({ chunkId }: { chunkId: string }) {
           <ol className="card" style={{ paddingLeft: '2em' }}>
             {chunk.cueQuestions.map((q) => (
               <li key={q} style={{ marginBottom: 6 }}>
-                {q}
+                <Inline text={q} />
               </li>
             ))}
           </ol>

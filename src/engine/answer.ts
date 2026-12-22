@@ -89,6 +89,26 @@ export function containsKeyword(response: string, keyword: string): boolean {
   })
 }
 
+/**
+ * The numbers in an answer, in order: "0.83", "0,83", "1,200", "1/5" and "-3e-2 m/s^2" all work.
+ * Digits that belong to a unit or a power (the 2 in m/s^2) are left out.
+ */
+export function numbersIn(input: string): number[] {
+  const s = input
+    .replace(/[−–]/g, '-')
+    .replace(/(\d),(?=\d{3}(?!\d))/g, '$1')
+    .replace(/(\d),(?=\d)/g, '$1.')
+  const n = String.raw`[-+]?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?`
+  const re = new RegExp(String.raw`(?<![A-Za-z^\d.])(${n})(?:\s*\/\s*(${n}))?`, 'gi')
+  return [...s.matchAll(re)].map((m) => Number(m[1]) / (m[2] === undefined ? 1 : Number(m[2]))).filter(Number.isFinite)
+}
+
+/** Right if the last number given is within tolerance, so shown working ("1/(1+4) = 0.2") counts. */
+export function matchesNumber(input: string, target: { value: number; tolerance: number }): boolean {
+  const last = numbersIn(input).at(-1)
+  return last !== undefined && Math.abs(last - target.value) <= target.tolerance + 1e-9
+}
+
 export function matchesKeywordGroups(response: string, groups: string[]): boolean {
   return groups.every((g) => g.split('|').some((alt) => containsKeyword(response, alt)))
 }
@@ -125,6 +145,7 @@ export function checkAnswer(step: Step, response: Response): CheckResult {
       const v = response.value
       if (!normalize(v)) return wrong()
       const ok =
+        (!!step.number && matchesNumber(v, step.number)) ||
         step.accept.some((a) => fuzzyEqual(v, a)) || (!!step.keywords?.length && matchesKeywordGroups(v, step.keywords))
       return { correct: ok, score: ok ? 1 : 0 }
     }
@@ -175,7 +196,7 @@ export function correctAnswerText(step: Step): string {
     case 'cloze':
       return step.blanks.map((b) => b[0]).join(' / ')
     case 'typed':
-      return step.modelAnswer ?? step.accept[0] ?? ''
+      return step.modelAnswer ?? step.accept[0] ?? (step.number ? [step.number.value, step.number.unit].filter((x) => x !== undefined).join(' ') : '')
     case 'order':
       return step.items.map((s, i) => `${i + 1}. ${s}`).join('\n')
     case 'match':
