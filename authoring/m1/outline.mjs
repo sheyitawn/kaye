@@ -54,13 +54,21 @@ Finding a way, and holding on | 15 | U | Choose a kind of planner and a kind of 
     title: 'Staying upright',
     why: 'Autonomy is no use on a boat that capsizes. This is the smallest amount of naval architecture that keeps the hull honest.',
     lessons: `
-Buoyancy and displacement | 12 | A | Find the draught of a loaded hull from Archimedes | WI 3.1 3.2 3.3 3.4 3.5 1.6~ 1.7~ 1.8~ 2.1~ 2.2~
-Metacentre and GM | 12 | A | Compute GM for a simple hull and judge its stability | WI 5.1 5.2~ 5.3 5.6~ 5.7~ 5.8 5.9 8.1 8.2 8.3~ 8.4~ 8.5~ 8.6~; G3
-Loading, trim and free surface | 12 | A | Predict what a battery, a full bin or loose water does to GM and trim | WI 2.3 2.4~ 2.5~ 2.6~ 2.7~ 2.8 2.9 5.4 5.5~ 7.1~ 7.2 7.3 7.4 7.5 7.6~ 7.7~ 8.7
-The righting lever at large angles | 12 | C | Read a GZ curve and say which change helps most | WI 9.1 9.2 9.3 10.1 10.2 10.3~ 10.4
-Measuring your own hull | 12 | A | Find volume by Simpson's rule and KG by an inclining test | WI 4.1~ 4.2 4.3 6.1 6.2 6.3~ 6.4~ 7.8
-Roll period: stability with a stopwatch | 12 | A | Time how a hull rolls and say what a slower roll means for its GM | G3
-Flooding, launching and stability rules | 10 | R | Know what the damage and second-generation rules check, and that they are written for ships | WI 1.1^ 1.2^ 1.3^ 1.4^ 1.5^ 11^ 12^ 13^ 14^; G17`,
+Why boats float | 14 | A | Find the draught of a loaded hull from Archimedes | WI 3.1 3.2 3.3 3.4 3.5
+A hull in numbers | 13 | A | Compare hulls by their coefficients and Froude number, and run the design loop | WI 1.1^ 1.2^ 1.3^ 1.4~ 1.5 1.6~ 1.7 1.8~
+Where the weight acts | 13 | A | Find the centre of gravity of a boat from its parts, and how it moves | WI 2.1 2.2 2.3 2.4 2.5 2.6 2.7 2.8 2.9
+The metacentre | 15 | A | Compute GM and the righting moment of a simple hull, and say where BM comes from | WI 5.8 5.9 8.1; G3
+Beam, and why two hulls | 14 | A | Predict what beam and hull spacing do to GM | WI 5.6 8.2 8.3~ 8.4 8.5 8.6~
+Loading and trim | 15 | A | Find sinkage, trim and GM after loading, and load a boat within limits | WI 5.4 5.5 5.7~ 7.1 7.2 7.3 7.4 7.5~
+Loose water, hanging loads and touching bottom | 15 | A | Work out what loose water, a hanging load and the ground take off GM | WI 7.6~ 7.7^ 8.7; G3
+Leaning: shifted weight and loll | 14 | A | Predict the lean from a shifted weight, and tell loll from an off-centre load | WI 9.1 9.2 9.3
+The righting lever at large angles | 14 | C | Read a GZ curve and say which change helps most | WI 10.1 10.2 10.3~
+Gusts, energy and the rules | 15 | A | Find how far a gust throws a boat, and check a curve against the IMO limits | WI 10.4; G3
+Measuring a real hull: Simpson’s rule | 14 | A | Find area, volume and BM of a real hull from measurements | WI 4.1 4.2 4.3~ 5.1 5.2 5.3 6.1 6.2 6.3~ 6.4~
+The inclining test | 13 | A | Plan an inclining test and find KG from its readings | WI 7.8
+Roll period: stability with a stopwatch | 14 | A | Time how a hull rolls and say what a slower roll means for its GM | G3
+Flooding | 13 | A | Find how a flooded boat floats, and where foam and walls must go | WI 11.1 11.2 11.3~ 11.4~ 11.5~ 11.6~ 11.7
+Launching, and how ships capsize | 14 | U | Name what can go wrong at a launch and in waves, and what the newest rules check | WI 12.1~ 12.2~ 13.1~ 13.2~ 13.3^ 13.4~ 14.1 14.2~ 14.3^; G17`,
   },
   {
     title: 'Signals',

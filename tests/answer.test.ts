@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { checkAnswer, fuzzyEqual, matchesKeywordGroups, normalize } from '../src/engine/answer'
+import { checkAnswer, correctAnswerText, fuzzyEqual, matchesKeywordGroups, normalize } from '../src/engine/answer'
 import type { Step } from '../src/content/schema'
 
 const mcq: Step = { id: 'x-s1', type: 'mcq', prompt: 'p', options: ['a', 'b', 'c'], answer: 1, explanation: 'e' }
@@ -96,6 +96,12 @@ describe('checkAnswer', () => {
     expect(checkAnswer(sort, { type: 'sort', categories: { 0: 0, 1: 1 } }).correct).toBe(true)
     expect(checkAnswer(sort, { type: 'sort', categories: { 0: 1, 1: 1 } }).correct).toBe(false)
   })
+  it('label: the answer names the parts, not their short codes', () => {
+    expect(correctAnswerText(label)).toContain('**Left column**')
+    const hull = { ...label, diagram: { widget: 'hull', params: {} }, targets: [{ ask: 'The weight acts here.', region: 'g' }] } as Step
+    expect(correctAnswerText(hull)).toBe('The weight acts here. **G, gravity**')
+  })
+
   it('label: regions in order', () => {
     expect(checkAnswer(label, { type: 'regions', values: ['cue', 'summary'] }).correct).toBe(true)
     expect(checkAnswer(label, { type: 'regions', values: ['notes', 'summary'] }).correct).toBe(false)

@@ -4,6 +4,8 @@
  * can be tested against them.
  */
 
+import { BOAT, gust as gustOn, gz, upright, type HullSpec } from './hull'
+
 export type Pt = [number, number]
 export interface PlotResult {
   /** The curve itself. */
@@ -162,7 +164,96 @@ export const stretch: PlotModel = (input) => {
   }
 }
 
-export const MODELS = { loop, attenuation, spread, 'pid-error': pidError, odometry, 'flat-earth': flatEarth, stretch } as const
+/** The lever of a boat against its heel, with a push of `lever` cm. Dot: how far a sudden push throws it. */
+export const gustPlot: PlotModel = (input) => {
+  const p = { lever: 0, to: 90, ...BOAT, ...input }
+  const h = p as HullSpec
+  const { steady, swing } = gustOn(h, p.lever / 100)
+  const line = Array.from({ length: 91 }, (_, i): Pt => [(p.to * i) / 90, gz(h, (p.to * i) / 90) * 100])
+  const top = line.reduce((a, b) => (b[1] > a[1] ? b : a))
+  return {
+    line,
+    refs: p.lever
+      ? [
+          {
+            label: 'gust',
+            points: [
+              [0, p.lever],
+              [p.to, p.lever],
+            ],
+          },
+        ]
+      : undefined,
+    dot: p.lever && swing !== null && swing <= p.to ? [swing, gz(h, swing) * 100] : undefined,
+    out: {
+      steady: steady ?? NaN,
+      swing: swing ?? NaN,
+      gm: upright(h).gm * 100,
+      top: top[1],
+      at: top[0],
+    },
+  }
+}
+
+/** A boat let go at an angle, timed: period 2·c·B/√GM, with c about 0.4. */
+export const rolling: PlotModel = (input) => {
+  const p = {
+    gm: 0.04,
+    beam: 0.4,
+    c: 0.4,
+    start: 10,
+    fade: 0.06,
+    T: 20,
+    ...input,
+  }
+  const period = (2 * p.c * p.beam) / Math.sqrt(p.gm)
+  const w = (2 * Math.PI) / period
+  const line = Array.from({ length: 401 }, (_, i): Pt => {
+    const t = (i / 400) * p.T
+    return [t, p.start * Math.exp(-p.fade * w * t) * Math.cos(w * t)]
+  })
+  return { line, out: { period, ten: 10 * period } }
+}
+
+/** Height of the metacentre above the keel of a box, against its draught. Dashed: the centre of gravity. */
+export const boxKm: PlotModel = (input) => {
+  const p = {
+    beam: 0.4,
+    kg: 0.18,
+    draught: 0.1,
+    from: 0.03,
+    to: 0.35,
+    ...input,
+  }
+  const km = (t: number) => t / 2 + p.beam ** 2 / (12 * t)
+  return {
+    line: Array.from({ length: 121 }, (_, i): Pt => {
+      const t = p.from + (i / 120) * (p.to - p.from)
+      return [t * 100, km(t) * 100]
+    }),
+    refs: p.kg
+      ? [
+          {
+            label: 'G',
+            points: [
+              [p.from * 100, p.kg * 100],
+              [p.to * 100, p.kg * 100],
+            ],
+          },
+        ]
+      : undefined,
+    dot: [p.draught * 100, km(p.draught) * 100],
+    out: {
+      km: km(p.draught) * 100,
+      gm: (km(p.draught) - p.kg) * 100,
+      kb: p.draught * 50,
+      bm: (km(p.draught) - p.draught / 2) * 100,
+      ratio: p.beam / p.draught,
+    },
+  }
+}
+
+export const MODELS = { loop, attenuation, spread, 'pid-error': pidError, odometry, 'flat-earth': flatEarth, stretch, gust: gustPlot, rolling, 'box-km': boxKm } as const
 export type PlotModelName = keyof typeof MODELS
 
 /** Round numbers for axis ticks, about n of them. */

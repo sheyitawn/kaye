@@ -4,8 +4,8 @@ import { correctAnswerText, numbersIn, type CheckResult, type Response } from '.
 import { Inline, Rich, shuffledIndices } from '../ui/common'
 import { plainText } from '../engine/richtext'
 import { Diagram } from '../widgets/Diagram'
-import { CORNELL_REGIONS, type RegionMark } from '../widgets/CornellPage'
-import { regionNames } from '../widgets/BlockDiagram'
+import type { RegionMark } from '../widgets/CornellPage'
+import { regionNames } from '../engine/regions'
 import { Icon } from '../ui/Icon'
 
 export interface StepInputProps<T extends Step['type']> {
@@ -295,7 +295,7 @@ export function SortInput({ step, revealed, result, onResponse }: StepInputProps
 export function LabelInput({ step, revealed, result, onResponse }: StepInputProps<'label'>) {
   const [answers, setAnswers] = useState<string[]>([])
   const current = answers.length
-  const names = step.diagram.widget === 'block-diagram' ? regionNames(step.diagram.params) : Object.fromEntries(CORNELL_REGIONS.map((r) => [r.id, r.name]))
+  const names = regionNames(step.diagram)
   const regionName = (id: string) => <Inline text={names[id] ?? id} />
   const tap = (id: string) => {
     if (revealed || current >= step.targets.length) return

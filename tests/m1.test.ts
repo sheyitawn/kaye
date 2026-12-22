@@ -6,6 +6,7 @@ import { equationsIn } from '../src/engine/richtext'
 import { checkAnswer } from '../src/engine/answer'
 import { MODELS } from '../src/engine/plotModels'
 import { fewestTaps, type Vehicle } from '../src/engine/drive'
+import { BOAT } from '../src/engine/hull'
 
 const files = import.meta.glob('../content/modules/m1/*.json', { eager: true, import: 'default' }) as Record<string, unknown>
 const index = buildIndex(catalog, { 'content/modules/m1': joinModule(files) })
@@ -119,6 +120,14 @@ describe('M1 content', () => {
       const allowed = p.view === 'point' ? ['heading', 'ahead', 'right'] : ['heading', 'speed', 'current', 'toward']
       for (const s of p.sliders ?? []) {
         expect(allowed, id).toContain(s.param)
+        expect(s.value, `${id} ${s.param}`).toBeGreaterThanOrEqual(s.min)
+        expect(s.value, `${id} ${s.param}`).toBeLessThanOrEqual(s.max)
+      }
+    }
+    for (const { id, p } of shown.filter((x) => x.d.widget === 'hull')) {
+      for (const k of Object.keys(p.set ?? {})) expect(['heel', ...Object.keys(BOAT)], id).toContain(k)
+      for (const s of p.sliders ?? []) {
+        expect(['heel', 'kgcm', ...Object.keys(BOAT)], id).toContain(s.param)
         expect(s.value, `${id} ${s.param}`).toBeGreaterThanOrEqual(s.min)
         expect(s.value, `${id} ${s.param}`).toBeLessThanOrEqual(s.max)
       }

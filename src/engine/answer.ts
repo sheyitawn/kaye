@@ -1,4 +1,5 @@
 import type { Step } from '../content/schema'
+import { regionNames } from './regions'
 
 /** What each step type sends to the checker. */
 export type Response =
@@ -206,7 +207,7 @@ export function correctAnswerText(step: Step): string {
         .map((c, ci) => `${c}: ${step.items.filter((i) => i.category === ci).map((i) => i.text).join(', ')}`)
         .join('\n')
     case 'label':
-      return step.targets.map((t) => `${t.ask} ${t.region}`).join('\n')
+      return step.targets.map((t) => `${t.ask} **${regionNames(step.diagram)[t.region] ?? t.region}**`).join('\n')
     default:
       return ''
   }

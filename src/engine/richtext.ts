@@ -1,6 +1,6 @@
 /*
- * The small text format used by content: paragraphs, lists, **bold**, `code`, fenced code blocks
- * and equations ($inline$ and $$on their own line$$). Write \$ for a dollar sign. No HTML.
+ * The small text format used by content: paragraphs, lists, **bold**, `code`, fenced code blocks,
+ * tables (| a | b |, with a line of dashes under the first row) and equations ($inline$ and $$on their own line$$). Write \$ for a dollar sign. No HTML.
  */
 
 export type Block =
@@ -8,6 +8,7 @@ export type Block =
   | { kind: 'ol' | 'ul'; items: string[] }
   | { kind: 'code'; lang: string; text: string }
   | { kind: 'math'; tex: string }
+  | { kind: 'table'; head: string[]; rows: string[][] }
 
 export type Span =
   | { kind: 'text'; text: string }
@@ -31,6 +32,8 @@ function cut(text: string, re: RegExp, block: (m: RegExpMatchArray) => Block, re
   return [...out, ...rest(text.slice(at))]
 }
 
+const cells = (line: string) => line.split('|').slice(1, -1).map((c) => c.trim())
+
 function paragraphs(text: string): Block[] {
   return text
     .split(/\n\s*\n/)
@@ -38,6 +41,7 @@ function paragraphs(text: string): Block[] {
     .filter(Boolean)
     .map((b) => {
       const lines = b.split('\n')
+      if (lines.length > 2 && lines.every((l) => /^\|.*\|$/.test(l)) && /^[|\s:-]+$/.test(lines[1])) return { kind: 'table', head: cells(lines[0]), rows: lines.slice(2).map(cells) }
       if (lines.every((l) => /^\d+\.\s/.test(l))) return { kind: 'ol', items: lines.map((l) => l.replace(/^\d+\.\s/, '')) }
       if (lines.every((l) => /^[-•]\s/.test(l))) return { kind: 'ul', items: lines.map((l) => l.replace(/^[-•]\s/, '')) }
       return { kind: 'p', lines }
@@ -81,7 +85,8 @@ export function equationsIn(text: string): { tex: string; display: boolean }[] {
   return parseBlocks(text).flatMap((b) => {
     if (b.kind === 'math') return [{ tex: b.tex, display: true }]
     if (b.kind === 'code') return []
-    return (b.kind === 'p' ? b.lines : b.items).flatMap((l) => spans(parseInline(l)))
+    const texts = b.kind === 'table' ? [b.head, ...b.rows].flat() : b.kind === 'p' ? b.lines : b.items
+    return texts.flatMap((l) => spans(parseInline(l)))
   })
 }
 

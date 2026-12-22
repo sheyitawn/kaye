@@ -34,3 +34,12 @@ describe('number answers', () => {
     expect(numbersIn('3 m/s2')).toEqual([3])
   })
 })
+
+describe('tables', () => {
+  const text = 'Read it:\n\n| Part | $m$, kg |\n|---|---|\n| Hull | 24 |\n| Bin | 8 |'
+
+  it('turns lines of cells into a table', () => {
+    expect(parseBlocks(text)[1]).toEqual({ kind: 'table', head: ['Part', '$m$, kg'], rows: [['Hull', '24'], ['Bin', '8']] })
+    expect(equationsIn(text)).toEqual([{ tex: 'm', display: false }])
+  })
+})

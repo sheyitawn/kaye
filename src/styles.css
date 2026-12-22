@@ -3579,6 +3579,26 @@ a.card.module-tile,
   border-radius: 6px;
   padding: 1px 5px;
 }
+.rich .table {
+  margin: 0 0 12px;
+  overflow-x: auto;
+}
+.rich table {
+  border-collapse: collapse;
+  font-size: 0.94em;
+  font-variant-numeric: tabular-nums;
+}
+.rich th,
+.rich td {
+  padding: 7px 14px 7px 0;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.rich th {
+  color: var(--ink-2);
+  font-weight: 700;
+}
+
 .rich pre.code {
   overflow-x: auto;
   background: var(--surface-2);
@@ -3701,6 +3721,52 @@ a.card.module-tile,
 }
 @media (prefers-reduced-motion: reduce) {
   .drive-robot {
+    transition: none;
+  }
+}
+
+.hull-verdict {
+  color: var(--ink);
+}
+.stow-boat {
+  transition: transform 0.45s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+.stow-spot {
+  cursor: pointer;
+}
+.stow-spot rect {
+  fill: var(--surface);
+  stroke: var(--ink-3);
+  stroke-width: 2;
+  stroke-dasharray: 4 5;
+}
+.stow-spot[data-full] rect {
+  fill: var(--plot-1);
+  stroke: var(--plot-1);
+  stroke-dasharray: none;
+}
+.stow-spot[data-full] .svg-text {
+  fill: #fff;
+}
+.stow-spot[data-no] {
+  opacity: 0.3;
+  cursor: default;
+}
+.stow-items {
+  padding: 10px 0 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.stow-items .btn[aria-checked='true'] {
+  border-color: var(--plot-1);
+  color: var(--ink);
+}
+.stow-items .btn[data-placed]:not([aria-checked='true']) {
+  opacity: 0.55;
+}
+@media (prefers-reduced-motion: reduce) {
+  .stow-boat {
     transition: none;
   }
 }

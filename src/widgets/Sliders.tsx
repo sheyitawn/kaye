@@ -26,7 +26,7 @@ export function Sliders({ sliders, values, onChange }: { sliders: Slider[]; valu
     <label key={s.param} className="plot-slider">
       <span className="row between small">
         <span>{s.label}</span>
-        <strong>{s.names ? s.names[values[s.param] - s.min] : withUnit(num(values[s.param], s.step < 0.1 ? 2 : s.step < 1 ? 1 : 0), s.unit)}</strong>
+        <strong>{s.names ? s.names[values[s.param] - s.min] : withUnit(num(values[s.param], s.step < 0.01 ? 3 : s.step < 0.1 ? 2 : s.step < 1 ? 1 : 0), s.unit)}</strong>
       </span>
       <input type="range" min={s.min} max={s.max} step={s.step} value={values[s.param]} onChange={(e) => onChange({ ...values, [s.param]: Number(e.target.value) })} />
     </label>

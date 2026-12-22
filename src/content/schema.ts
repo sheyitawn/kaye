@@ -1,4 +1,5 @@
 import { z } from 'zod'
+import { regionNames } from '../engine/regions'
 
 /** Lower-case IDs with dashes. IDs never change once published: progress is keyed by them. */
 export const Id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'IDs use lower-case letters, digits and dashes')
@@ -16,6 +17,8 @@ export const WIDGETS = [
   'gaussian-update',
   'vessel-frame',
   'drive',
+  'hull',
+  'stow',
   'causal-loop',
 ] as const
 export type WidgetName = (typeof WIDGETS)[number]
@@ -305,12 +308,6 @@ export const Catalog = z.object({
 })
 export type Catalog = z.infer<typeof Catalog>
 
-/** IDs of the parts of a block diagram that can be tapped: its blocks and its named signals. */
-function regionIds(params: Record<string, unknown>): string[] {
-  const ids = (list: unknown) => (Array.isArray(list) ? list.map((x: { id?: string }) => x.id ?? '') : [])
-  return [...ids(params.nodes), ...ids(params.edges)].filter(Boolean)
-}
-
 /**
  * Checks that zod cannot express on its own: unique IDs, answers within range,
  * and the lesson recipe (pretest first, recall last, at least three scored steps).
@@ -347,9 +344,9 @@ export function lintModule(m: Module): string[] {
         }
         if (s.type === 'typed' && s.accept.length === 0 && !s.keywords?.length && !s.number)
           problems.push(`Step ${s.id}: typed step needs accepted answers, keywords or a number`)
-        if (s.type === 'label' && s.diagram.widget === 'block-diagram') {
-          const known = new Set(regionIds(s.diagram.params))
-          for (const t of s.targets) if (!known.has(t.region)) problems.push(`Step ${s.id}: the diagram has no part called ${t.region}`)
+        if (s.type === 'label') {
+          const known = regionNames(s.diagram)
+          for (const t of s.targets) if (!known[t.region]) problems.push(`Step ${s.id}: the diagram has no part called ${t.region}`)
         }
       }
       for (const c of l.cards) {

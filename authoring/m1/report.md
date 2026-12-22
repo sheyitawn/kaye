@@ -50,3 +50,34 @@ One entry per unit: what was built, how the objectives are covered, and what to 
 **Numbers.** All 53 number answers, the worked problems and the figures quoted in explanations were worked out a second time by a separate script. Latitudes use WGS-84.
 
 **Worth judging.** Lessons 5 and 12 are the most mathematical. Is the pace right there?
+
+## Unit 3: Staying upright
+15 lessons, 210 minutes, 229 steps, 63 cards, 6 problems with full solutions, 18 reading chunks (all 15 chapters of *Basic Naval Architecture*).
+
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Find the draught of a loaded hull | l1 | typed (number), mcq, order, predict, match | 4 | p11 |
+| Compare hulls by coefficients and Froude number | l2 | typed (number), match, sort, mcq | 4 | p12 |
+| Find the centre of gravity from the parts | l3 | typed (number), order, notebook, mcq, multi | 4 | p11 |
+| Compute GM and the righting moment; say where BM comes from | l4 | label, predict, typed (number), order, cloze, mcq | 5 | p11 |
+| Predict what beam and hull spacing do to GM | l5 | typed (number), predict, mcq, match | 5 | p12, p13 |
+| Load a boat within limits of trim and GM | l6 | typed (number), order, predict (loading puzzle), mcq | 4 | p11 |
+| Say what loose water, a hanging load and the ground take off GM | l7 | predict, typed (number), multi, mcq, sort | 4 | |
+| Predict a lean; tell loll from an off-centre load | l8 | typed (number), predict, sort, mcq | 4 | p11, p13 |
+| Read a GZ curve and choose the change that helps most | l9 | typed (number), predict, match, mcq | 4 | p14 |
+| Find how far a gust throws a boat; check the IMO limits | l10 | typed (number), predict, order, multi, notebook, mcq | 5 | p14 |
+| Measure a real hull with Simpson's rule | l11 | order, cloze, typed (number), mcq, match, notebook | 4 | p14 |
+| Plan and read an inclining test | l12 | typed (number), order, multi, mcq, notebook | 4 | p15 |
+| Turn a roll period into GM | l13 | typed (number), predict, sort, order, mcq, notebook | 4 | p15 |
+| Say how a flooded boat floats | l14 | sort, typed (number), match, mcq, order | 4 | p13, p16 |
+| Name what goes wrong at a launch and in waves | l15 | typed (number), match, mcq, sort | 4 | |
+
+**Changed from the plan.** Seven lessons became fifteen. Loading, loose water, large angles, gusts, measuring a hull, the inclining test and flooding each needed room for worked numbers.
+
+**New in the app.** `hull` (a boat from behind that you tip and let go: one or two hulls, loose water, hanging loads, the GZ curve), `stow` (a loading puzzle with 31 answers out of 1,120), three plot models (gust, rolling, KM of a box), tables in lesson text, and a tap-the-point question on the hull. Answers to tap questions now give the part's name, also in units 1 and 2.
+
+**Numbers.** All 58 number answers and 77 figures from the problems and explanations were worked out a second time by a separate script. The hull diagram has its own tests against the book's formulas.
+
+**Limits.** The book is written for ships of 24 m and more. The lessons say which parts carry over to a small boat and which numbers don't. The test hull is an illustration, not a measured boat.
+
+**Worth judging.** Lessons 9 and 10 carry the most ideas per minute. Is the loading puzzle in lesson 6 fun or fiddly?

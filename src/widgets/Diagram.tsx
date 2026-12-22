@@ -10,6 +10,9 @@ import { Plot, type PlotParams } from './Plot'
 import { BlockDiagram, type BlockDiagramParams } from './BlockDiagram'
 import { VesselFrame, type VesselFrameParams } from './VesselFrame'
 import { Drive, type DriveParams } from './Drive'
+import { Hull, type HullParams } from './Hull'
+import { Stow } from './Stow'
+import type { StowSpec } from '../engine/stow'
 
 /** Renders a diagram by widget name with its parameters from content. */
 export function Diagram({
@@ -55,6 +58,12 @@ export function Diagram({
       break
     case 'drive':
       body = <Drive params={p as DriveParams} />
+      break
+    case 'hull':
+      body = <Hull params={p as HullParams} onRegion={onRegion} marks={marks} />
+      break
+    case 'stow':
+      body = <Stow params={p as Partial<StowSpec>} />
       break
     default:
       body = <div className="muted small center">The “{spec.widget}” diagram arrives in a later phase.</div>

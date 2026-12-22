@@ -1,4 +1,5 @@
 import { useState, type ReactNode } from 'react'
+import { regionNames } from '../engine/regions'
 import type { RegionMark } from './CornellPage'
 import { Inline } from '../ui/Rich'
 
@@ -40,15 +41,6 @@ export interface BlockDiagramParams {
   toggle?: { closed: string; open: string }
   /** Walks through the diagram one part at a time. */
   trace?: { at: string[]; note: string }[]
-}
-
-/** Region ID → readable name, for label steps. */
-export function regionNames(params: Record<string, unknown>): Record<string, string> {
-  const p = params as BlockDiagramParams
-  return Object.fromEntries([
-    ...(p.nodes ?? []).map((n) => [n.id, n.name ?? n.label.replace(/\n/g, ' ')]),
-    ...(p.edges ?? []).filter((e) => e.id).map((e) => [e.id!, e.name ?? e.label ?? e.id!]),
-  ])
 }
 
 const size = (n: Node) => (n.kind === 'sum' ? { w: 26, h: 26 } : n.kind === 'signal' ? { w: n.w ?? 26, h: 20 } : { w: n.w ?? 72, h: n.h ?? 42 })
@@ -93,7 +85,7 @@ export function BlockDiagram({ params, onRegion, marks = {} }: { params: BlockDi
   const H = params.height ?? 160
   const trace = params.trace ?? []
   const lit = new Set(at >= 0 ? trace[at].at : [])
-  const names = regionNames(params as Record<string, unknown>)
+  const names = regionNames({ widget: 'block-diagram', params: params as Record<string, unknown> })
 
   const look = (id: string | undefined, loop?: boolean) => {
     const m = id ? marks[id] : undefined

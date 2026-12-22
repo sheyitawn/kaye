@@ -136,6 +136,8 @@ Lessons and problems use the corrected versions.
 | Feedback Systems, Ex. 8.10 | Speed is missing from the error model and two gains are swapped | same |
 | Feedback Systems, eq. 14.13 | An "a" should be "s" | same |
 | Modern Robotics, ch. 2, 3, 13 | One figure, three exercises, one symbol | http://hades.mech.northwestern.edu/index.php/Modern_Robotics_Errata |
+| Basic Naval Architecture, eq. 20 (p. 62) | The sum is 37.549, as in the table beside it; the equation swaps two digits. The area is right | worked out again |
+| Basic Naval Architecture, p. 172 | Parametric roll starts when the encounter *frequency* is twice the roll frequency; the text says "period" | IMO code, and the physics |
 
 **Not checked:** the *Probabilistic Robotics* errata page refused the connection. Every equation taken from that draft gets a second source or a derivation.
 
@@ -184,17 +186,25 @@ Every later unit says where something is relative to something else. Get the fra
 
 #### Unit 3: Staying upright
 
-Autonomy is no use on a boat that capsizes. This is the smallest amount of naval architecture that keeps the hull honest. 7 lessons, 82 minutes.
+Autonomy is no use on a boat that capsizes. This is the smallest amount of naval architecture that keeps the hull honest. 15 lessons, 210 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
-| 1. Buoyancy and displacement | 12 | Find the draught of a loaded hull from Archimedes | apply | WI 3.1 3.2 3.3 3.4 3.5 1.6~ 1.7~ 1.8~ 2.1~ 2.2~ |
-| 2. Metacentre and GM | 12 | Compute GM for a simple hull and judge its stability | apply | WI 5.1 5.2~ 5.3 5.6~ 5.7~ 5.8 5.9 8.1 8.2 8.3~ 8.4~ 8.5~ 8.6~ · G3 |
-| 3. Loading, trim and free surface | 12 | Predict what a battery, a full bin or loose water does to GM and trim | apply | WI 2.3 2.4~ 2.5~ 2.6~ 2.7~ 2.8 2.9 5.4 5.5~ 7.1~ 7.2 7.3 7.4 7.5 7.6~ 7.7~ 8.7 |
-| 4. The righting lever at large angles | 12 | Read a GZ curve and say which change helps most | analyse or create | WI 9.1 9.2 9.3 10.1 10.2 10.3~ 10.4 |
-| 5. Measuring your own hull | 12 | Find volume by Simpson's rule and KG by an inclining test | apply | WI 4.1~ 4.2 4.3 6.1 6.2 6.3~ 6.4~ 7.8 |
-| 6. Roll period: stability with a stopwatch | 12 | Time how a hull rolls and say what a slower roll means for its GM | apply | G3 |
-| 7. Flooding, launching and stability rules | 10 | Know what the damage and second-generation rules check, and that they are written for ships | remember | WI 1.1^ 1.2^ 1.3^ 1.4^ 1.5^ 11^ 12^ 13^ 14^ · G17 |
+| 1. Why boats float | 14 | Find the draught of a loaded hull from Archimedes | apply | WI 3.1 3.2 3.3 3.4 3.5 |
+| 2. A hull in numbers | 13 | Compare hulls by their coefficients and Froude number, and run the design loop | apply | WI 1.1^ 1.2^ 1.3^ 1.4~ 1.5 1.6~ 1.7 1.8~ |
+| 3. Where the weight acts | 13 | Find the centre of gravity of a boat from its parts, and how it moves | apply | WI 2.1 2.2 2.3 2.4 2.5 2.6 2.7 2.8 2.9 |
+| 4. The metacentre | 15 | Compute GM and the righting moment of a simple hull, and say where BM comes from | apply | WI 5.8 5.9 8.1 · G3 |
+| 5. Beam, and why two hulls | 14 | Predict what beam and hull spacing do to GM | apply | WI 5.6 8.2 8.3~ 8.4 8.5 8.6~ |
+| 6. Loading and trim | 15 | Find sinkage, trim and GM after loading, and load a boat within limits | apply | WI 5.4 5.5 5.7~ 7.1 7.2 7.3 7.4 7.5~ |
+| 7. Loose water, hanging loads and touching bottom | 15 | Work out what loose water, a hanging load and the ground take off GM | apply | WI 7.6~ 7.7^ 8.7 · G3 |
+| 8. Leaning: shifted weight and loll | 14 | Predict the lean from a shifted weight, and tell loll from an off-centre load | apply | WI 9.1 9.2 9.3 |
+| 9. The righting lever at large angles | 14 | Read a GZ curve and say which change helps most | analyse or create | WI 10.1 10.2 10.3~ |
+| 10. Gusts, energy and the rules | 15 | Find how far a gust throws a boat, and check a curve against the IMO limits | apply | WI 10.4 · G3 |
+| 11. Measuring a real hull: Simpson’s rule | 14 | Find area, volume and BM of a real hull from measurements | apply | WI 4.1 4.2 4.3~ 5.1 5.2 5.3 6.1 6.2 6.3~ 6.4~ |
+| 12. The inclining test | 13 | Plan an inclining test and find KG from its readings | apply | WI 7.8 |
+| 13. Roll period: stability with a stopwatch | 14 | Time how a hull rolls and say what a slower roll means for its GM | apply | G3 |
+| 14. Flooding | 13 | Find how a flooded boat floats, and where foam and walls must go | apply | WI 11.1 11.2 11.3~ 11.4~ 11.5~ 11.6~ 11.7 |
+| 15. Launching, and how ships capsize | 14 | Name what can go wrong at a launch and in waves, and what the newest rules check | understand | WI 12.1~ 12.2~ 13.1~ 13.2~ 13.3^ 13.4~ 14.1 14.2~ 14.3^ · G17 |
 
 #### Unit 4: Signals
 

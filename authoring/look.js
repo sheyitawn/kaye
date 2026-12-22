@@ -4,6 +4,7 @@
  *   const look = await import('/authoring/look.js')
  *   await look.text('m1', 'u2')      // every text and equation; returns what is too wide
  *   await look.diagrams('m1', 'u2')  // every diagram, one under the other
+ *   await look.show({ widget: 'hull', params: {} })  // any diagram
  *   look.close()
  */
 const loaded = (part) => performance.getEntriesByType('resource').map((r) => r.name).find((n) => n.includes(part))
@@ -45,7 +46,7 @@ export async function text(module, name) {
     return h('div', null, out)
   })
   const wide = [...host.querySelectorAll('[data-k]')].flatMap((e) => {
-    const over = [e, ...e.querySelectorAll('.math, .katex-display, pre, table')].filter((x) => x.clientWidth && x.scrollWidth > x.clientWidth + 1)
+    const over = [e, ...e.querySelectorAll('.math, .katex-display, pre, .table')].filter((x) => x.clientWidth && x.scrollWidth > x.clientWidth + 1)
     return over.length ? [`${e.dataset.k}: ${over.map((x) => `${x.tagName === 'PRE' ? 'code ' : ''}${x.scrollWidth}/${x.clientWidth}`).join(', ')}`] : []
   })
   return { texts: host.querySelectorAll('[data-k]').length, badEquations: host.querySelectorAll('.katex-error').length, wide }
@@ -59,4 +60,12 @@ export async function diagrams(module, name, only) {
     return h('div', null, steps.map((s) => h('section', { key: s.id, id: s.id }, h('small', null, s.id), h(Diagram, { spec: s.diagram, interactive: true }))))
   })
   return steps.map((s) => `${s.id} ${s.diagram.widget} ${Math.round(document.getElementById(s.id).getBoundingClientRect().height)} px`)
+}
+
+/** Any diagrams, before they are in a lesson: await look.show({ widget: 'hull', params: {} }) */
+export async function show(...specs) {
+  await open(async (h) => {
+    const { Diagram } = await import(/* @vite-ignore */ loaded('/src/widgets/Diagram.tsx'))
+    return h('div', null, specs.map((spec, i) => h('section', { key: i, id: `show-${i}` }, h(Diagram, { spec, interactive: true }))))
+  })
 }

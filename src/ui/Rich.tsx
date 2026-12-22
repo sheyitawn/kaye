@@ -1,7 +1,7 @@
 import { Fragment, memo, useEffect, useState, type ReactNode } from 'react'
 import { parseBlocks, parseInline, type Span } from '../engine/richtext'
 
-/** Content text: paragraphs, lists, bold, code and equations (see engine/richtext.ts). */
+/** Content text: paragraphs, lists, tables, bold, code and equations (see engine/richtext.ts). */
 export const Rich = memo(function Rich({ text, className = '' }: { text: string; className?: string }) {
   return (
     <div className={`rich ${className}`}>
@@ -15,6 +15,17 @@ export const Rich = memo(function Rich({ text, className = '' }: { text: string;
             )
           case 'math':
             return <Equation key={i} tex={b.tex} display />
+          case 'table':
+            return (
+              <div key={i} className="table" tabIndex={0}>
+                <table>
+                  <thead>
+                    <tr>{b.head.map((c, j) => <th key={j} scope="col">{inline(c)}</th>)}</tr>
+                  </thead>
+                  <tbody>{b.rows.map((r, k) => <tr key={k}>{r.map((c, j) => <td key={j}>{inline(c)}</td>)}</tr>)}</tbody>
+                </table>
+              </div>
+            )
           case 'ol':
             return <ol key={i}>{b.items.map((t, j) => <li key={j}>{inline(t)}</li>)}</ol>
           case 'ul':
