@@ -24,7 +24,6 @@ export const Episode = z.object({
   type: z.enum(EPISODE_TYPES),
   title: z.string(),
   minutes: z.number().int().min(1).max(60),
-  status: z.enum(['draft', 'live']),
   /** Something to think about before pressing play. */
   preQuestion: z.string(),
   chapters: z.array(z.object({ title: z.string(), startLine: z.number().int().min(0) })).min(1),
@@ -36,7 +35,7 @@ export const Episode = z.object({
   audioUrl: z.string().optional(),
   /** How long the recording is. */
   seconds: z.number().positive().optional(),
-  /** Notes for whoever checks the draft. Not shown in the app. */
+  /** Where each fact came from, for whoever checks the script. Not shown in the app. */
   reviewNotes: z.array(z.string()).default([]),
 })
 export type Episode = z.infer<typeof Episode>

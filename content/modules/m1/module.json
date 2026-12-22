@@ -2,7 +2,6 @@
   "id": "m1",
   "title": "Autonomy & Robotics",
   "kind": "deep",
-  "status": "draft",
   "summary": "From one feedback loop to a boat you can trust: signals, control, estimation, frames, localisation, marine guidance, the rules of the road and machine learning that holds up.",
   "hours": {
     "core": 385,
@@ -107,5 +106,22 @@
     "draw": 20,
     "pool": []
   },
-  "capstone": []
+  "capstone": [],
+  "coming": [
+    "Frames, pose and motion",
+    "Staying upright",
+    "Signals",
+    "Models that move",
+    "Frequency and PID",
+    "Belief",
+    "The Kalman filter",
+    "Nonlinear fusion on the boat",
+    "State feedback and observers",
+    "Where am I? Localisation and maps",
+    "Guidance, navigation and control at sea",
+    "Rules of the road",
+    "Machine learning that holds up",
+    "Vision for floating debris",
+    "A boat you can trust"
+  ]
 }

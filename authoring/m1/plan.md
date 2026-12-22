@@ -433,7 +433,7 @@ Exercises are not copied. They are the starting point for new problems with diff
 | 1 | Equations | Text supports only bold and lists. This module is full of matrices | `$...$` and `$$...$$` inside existing text, drawn with KaTeX, loaded only when a lesson has equations and kept for offline use |
 | 2 | Number answers | "0.83" and "0.833" should both pass | Optional `number: { value, tolerance, unit }` on the typed step |
 | 3 | Code | Filters and training loops | Three-backtick blocks in text, scrolling sideways on a phone |
-| 4 | Show draft modules | You cannot preview a draft now | A switch in Settings, off by default. Drafts give no XP, streak or cards |
+| 4 | Units still to come | Units go live one at a time, and one unit is not the module | `coming` in `module.json` lists the units not written yet. The path shows them as coming soon, and the exam, Module Map and completion stay closed until the list is empty |
 | 5 | Modules in pieces | The app was one 1 MB file and the offline cache skips files over 2 MB. I estimate M1 at 1.6 to 1.8 MB, so together they would break offline use | One content file per unit in `content/modules/m1/`, joined on load and fetched separately. `m0.json` stays as it is |
 | 6 | Eight diagrams | Below | Same pattern as the six that exist, each with predict and label steps |
 
@@ -491,11 +491,11 @@ Over the catalog's ten weeks that is 38.5 hours a week, nearly all of a 40-hour 
 
 ## 9. Build order
 
-One unit per batch: features, lessons, cards, reading guide, problems, podcast episode, checks, commit. The module stays a draft and the catalog keeps saying "coming soon" until you approve it.
+One unit per batch: features, lessons, cards, reading guide, problems, podcast episode, checks, commit, push. There is no draft stage: each unit goes live as soon as it is made and passes the checks. `node authoring/m1/coming.mjs` then takes it off the coming-soon list.
 
 1. **Batch 1:** features 1 to 5, `plot` and `block-diagram`, unit 1, then Listen with the unit 1 episode. Unit 1 is the sample to judge the rest by.
 2. **Batches 2 to 16:** one unit each, in order, with each diagram built in the unit that first uses it.
-3. **Last:** module map, exam, capstones, catalog entry, final report.
+3. **Last:** module map, exam, capstones, final report.
 
 Units 2, 3, 4 and 14 depend on little else, so any of them can move earlier.
 

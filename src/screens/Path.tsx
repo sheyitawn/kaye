@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { catalogEntries, content, liveModules, type CatalogEntry, type Module } from '../content'
+import { catalogEntries, content, isLive, liveModules, type CatalogEntry, type Module } from '../content'
 import { getSettings } from '../db/actions'
 import { moduleStatus, type ModuleStatus } from '../db/status'
 import { lessonState, type LessonState } from '../engine/lessons'
@@ -11,6 +11,8 @@ import { ModuleEpisodes } from './Listen'
 
 const range = (a: number, b: number) => (a === b ? `${a}` : `${a}–${b}`)
 const KIND_NAME = { foundation: 'Foundation', deep: 'Deep', broad: 'Broad' } as const
+/** " · 1 of 16 units ready", while a module is still being written. */
+const unitsReady = (m?: Module) => (m?.coming.length ? ` · ${m.units.length} of ${m.units.length + m.coming.length} units ready` : '')
 const kindClass = (k: CatalogEntry['kind']) => (k === 'foundation' ? '' : k)
 
 export function PathScreen({ moduleId }: { moduleId?: string }) {
@@ -66,6 +68,7 @@ function ModulePath({ module, status }: { module: Module; status: ModuleStatus }
         <ProgressBar value={status.lessonsPassed / Math.max(1, status.lessonsTotal)} label="Lessons passed" />
         <div className="small" style={{ marginTop: 6, fontWeight: 800 }}>
           {status.lessonsPassed}/{status.lessonsTotal} lessons
+          {unitsReady(module)}
         </div>
         {status.completion.complete && <div className="completion"><span className="pill">Module complete</span></div>}
       </section>
@@ -76,6 +79,7 @@ function ModulePath({ module, status }: { module: Module; status: ModuleStatus }
             <small>Unit {ui + 1}</small>
             {u.title}
           </div>
+          <ModuleEpisodes moduleId={module.id} unitId={u.id} />
           <div className="path">
             {u.lessons.map((l) => {
               const p = status.progress.get(l.id)
@@ -110,25 +114,63 @@ function ModulePath({ module, status }: { module: Module; status: ModuleStatus }
         </section>
       ))}
 
+      {module.coming.length > 0 && (
+        <section aria-label="Coming soon">
+          <div className="unit-title finish">
+            <small>Units {range(module.units.length + 1, module.units.length + module.coming.length)}</small>
+            Coming soon
+          </div>
+          <ol className="card coming" start={module.units.length + 1}>
+            {module.coming.map((t) => (
+              <li key={t}>{t}</li>
+            ))}
+          </ol>
+        </section>
+      )}
+
       <div className="unit-title finish">
         <small>Finish the module</small>
         Reading, exam and Module Map
       </div>
       <div className="finish-list" style={{ marginTop: 14 }}>
         <FinishLink to={href('read', module.id)} icon="read" title="Reading" sub={`${status.chunksDone}/${status.chunksTotal} chunks`} done={status.chunksTotal > 0 && status.chunksDone >= status.chunksTotal} />
-        <FinishLink
-          to={href('exam', 'module', module.id)}
-          icon="exam"
-          title="Module exam"
-          sub={`Pass at ${Math.round(module.exam.passMark * 100)}% · ${status.examBest === null ? 'not taken' : `best ${Math.round(status.examBest * 100)}%`}`}
-          done={status.examBest !== null && status.examBest >= module.exam.passMark}
-        />
-        <FinishLink to={href('map', module.id)} icon="map" title="Module Map" sub={status.map ? `Written · ${Math.round(status.map.score * 100)}%` : 'One page, from memory'} done={!!status.map} />
+        {module.coming.length > 0 ? (
+          <>
+            <FinishLocked title="Module exam" />
+            <FinishLocked title="Module Map" />
+          </>
+        ) : (
+          <>
+            <FinishLink
+              to={href('exam', 'module', module.id)}
+              icon="exam"
+              title="Module exam"
+              sub={`Pass at ${Math.round(module.exam.passMark * 100)}% · ${status.examBest === null ? 'not taken' : `best ${Math.round(status.examBest * 100)}%`}`}
+              done={status.examBest !== null && status.examBest >= module.exam.passMark}
+            />
+            <FinishLink to={href('map', module.id)} icon="map" title="Module Map" sub={status.map ? `Written · ${Math.round(status.map.score * 100)}%` : 'One page, from memory'} done={!!status.map} />
+          </>
+        )}
         {module.capstone
           .filter((c) => !c.id.endsWith('-exam') && !c.id.endsWith('-map'))
           .map((c) => (
             <FinishLink key={c.id} to={href('teach', c.id)} icon="talk" title={c.title} sub={c.page ? `Page ${c.page}` : 'Capstone'} />
           ))}
+      </div>
+    </div>
+  )
+}
+
+/** The exam and the map cover the whole module, so they wait for its last unit. */
+function FinishLocked({ title }: { title: string }) {
+  return (
+    <div className="card finish-locked">
+      <span className="kind-badge" style={{ width: 44, height: 44, borderRadius: 14, ['--k' as string]: 'var(--ink-3)' }}>
+        <Icon name="lock" size={22} />
+      </span>
+      <div className="grow">
+        <strong>{title}</strong>
+        <div className="small muted">Opens when every unit is out</div>
       </div>
     </div>
   )
@@ -163,7 +205,6 @@ export function ModulesScreen() {
   if (!settings || !progress) return null
   const entries = catalogEntries()
   const liveCount = entries.filter((e) => progress.has(e.id)).length
-  const drafts = new Set(settings.showDrafts ? entries.filter((e) => content.modules.get(e.id)?.status === 'draft').map((e) => e.id) : [])
 
   return (
     <div>
@@ -187,10 +228,11 @@ export function ModulesScreen() {
                 </div>
                 <div className="meta">
                   {KIND_NAME[e.kind]} · {range(e.hours.core, e.hours.full)} h{e.weeks ? ` · week${e.weeks[0] === e.weeks[1] ? '' : 's'} ${range(e.weeks[0], e.weeks[1])}` : ''}
+                  {unitsReady(content.modules.get(e.id))}
                 </div>
                 {p ? <ProgressBar value={p.passed / Math.max(1, p.total)} label={`${e.title} lessons passed`} /> : null}
               </div>
-              {p ? <Icon name="chevron" size={20} /> : <span className={`pill ${drafts.has(e.id) ? 'accent' : ''}`}>{drafts.has(e.id) ? 'Draft' : 'Soon'}</span>}
+              {p ? <Icon name="chevron" size={20} /> : <span className="pill">Coming soon</span>}
             </a>
           )
         })}
@@ -204,8 +246,7 @@ export function ModuleScreen({ id }: { id: string }) {
   const entry = catalogEntries().find((e) => e.id === id)
   const settings = useLiveQuery(getSettings, [])
   if (!entry) return <Empty>That module doesn’t exist.</Empty>
-  const live = content.modules.get(id)?.status === 'live'
-  const draft = settings?.showDrafts === true && content.modules.get(id)?.status === 'draft'
+  const live = isLive(id)
   return (
     <div>
       <PageHeader title={entry.title} back="modules" sub={<KindPill kind={entry.kind} />} />
@@ -236,12 +277,7 @@ export function ModuleScreen({ id }: { id: string }) {
             <strong>Project:</strong> {entry.project}
           </div>
         )}
-        {!live && !draft && <div className="notice warn">This module isn’t ready yet.</div>}
-        {draft && (
-          <a className="btn primary" href={href('draft', id)}>
-            Preview the draft
-          </a>
-        )}
+        {!live && <div className="notice warn">Coming soon.</div>}
         {live && (
           <a className="btn primary" href={href('path', id)}>
             Open the path

@@ -80,9 +80,12 @@ export async function weeklyExamItems(): Promise<PlayerItem[]> {
     .map(toItem)
     .filter((x): x is PlayerItem => !!x)
   const passedModules = new Set(cands.map((c) => c.moduleId))
+  const passed = new Set((await db.lessonProgress.toArray()).filter((p) => p.passed).map((p) => p.id))
+  /** Problems use a whole unit, so they wait until every lesson in it is passed. */
+  const unitDone = (m: Module, unitId?: string) => !unitId || !!m.units.find((u) => u.id === unitId)?.lessons.every((l) => passed.has(l.id))
   const problems = liveModules()
     .filter((m) => passedModules.has(m.id))
-    .flatMap((m) => m.problems.map((_, i) => problemItem(m, i)))
+    .flatMap((m) => m.problems.flatMap((p, i) => (unitDone(m, p.unitId) ? [problemItem(m, i)] : [])))
   const picked = shuffle(problems).slice(0, 10 - steps.length >= 2 ? 2 : Math.max(0, 10 - steps.length))
   return [...steps, ...picked]
 }

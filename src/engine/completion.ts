@@ -19,6 +19,8 @@ export function mapRebuildSchedule(writtenAt: number): MapRebuild[] {
 }
 
 export interface CompletionInput {
+  /** Units still being written. */
+  unitsComing: number
   lessonsPassed: number
   lessonsTotal: number
   chunksDone: number
@@ -28,9 +30,10 @@ export interface CompletionInput {
   mapWritten: boolean
 }
 
-/** Complete = all lessons passed + reading chunks done + module exam ≥ pass mark + Module Map written. */
+/** Complete = every unit out + all lessons passed + reading chunks done + module exam ≥ pass mark + Module Map written. */
 export function moduleCompletion(s: CompletionInput): { complete: boolean; missing: string[]; parts: { label: string; done: boolean; detail: string }[] } {
   const parts = [
+    ...(s.unitsComing > 0 ? [{ label: 'Every unit out', done: false, detail: `${s.unitsComing} coming` }] : []),
     { label: 'Lessons passed', done: s.lessonsPassed >= s.lessonsTotal, detail: `${s.lessonsPassed}/${s.lessonsTotal}` },
     { label: 'Reading chunks done', done: s.chunksDone >= s.chunksTotal, detail: `${s.chunksDone}/${s.chunksTotal}` },
     {

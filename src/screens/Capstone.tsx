@@ -19,6 +19,7 @@ export function ModuleMapScreen({ moduleId, rebuild }: { moduleId: string; rebui
   const cap = module?.capstone.find((c) => c.id.endsWith('-map'))
   const [page, setPage] = useState(cap?.page ?? '')
   if (!module) return <Empty>That module doesn’t exist.</Empty>
+  if (module.coming.length > 0) return <Empty>The Module Map covers the whole module, so it opens when every unit is out.</Empty>
   if (!map) return null
   const points = module.moduleMap.keyPoints
   const score = ticked.length ? ticked.filter(Boolean).length / ticked.length : 0

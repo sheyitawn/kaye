@@ -125,17 +125,17 @@ export function joinModule(files: Record<string, unknown>): unknown {
       else book.chapters[at] = { ...book.chapters[at], chunks: [...book.chapters[at].chunks, ...c.chunks] }
     }
   }
-  return { ...(files[head] as object), units: parts.map((p) => p.unit), reading, problems: parts.flatMap((p) => p.problems) }
+  return { ...(files[head] as object), units: parts.map((p) => p.unit), reading, problems: parts.flatMap((p) => p.problems.map((x) => ({ ...x, unitId: p.unit.id }))) }
 }
 
 export const content: ContentIndex = buildIndex(catalogJson, moduleFiles)
 
 const fetched = new Set<string>()
 
-/** Fetches the modules kept in pieces: live ones always, drafts only when asked for. True if any were added. */
-export async function loadModules(drafts: boolean): Promise<boolean> {
+/** Fetches the live modules kept in pieces. True if any were added. */
+export async function loadModules(): Promise<boolean> {
   const ids = new Set(Object.keys(partFiles).map((p) => p.split('/').at(-2)!))
-  const wanted = content.catalog.modules.filter((m) => ids.has(m.id) && !fetched.has(m.id) && (drafts || m.status === 'live'))
+  const wanted = content.catalog.modules.filter((m) => ids.has(m.id) && !fetched.has(m.id) && m.status === 'live')
   const added = await Promise.all(
     wanted.map(async ({ id }) => {
       const file = `content/modules/${id}`
@@ -162,13 +162,13 @@ export function catalogEntries(): CatalogEntry[] {
 
 /** A catalog entry counts as live only if its module file loaded and validated. */
 export function isLive(id: string): boolean {
-  return content.modules.get(id)?.status === 'live'
+  return content.modules.has(id)
 }
 
 export function liveModules(): Module[] {
   return catalogEntries()
     .map((e) => content.modules.get(e.id))
-    .filter((m): m is Module => !!m && m.status === 'live')
+    .filter((m): m is Module => !!m)
 }
 
 export function moduleLessons(m: Module): Lesson[] {

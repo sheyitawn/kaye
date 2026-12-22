@@ -8,6 +8,7 @@ import { MODELS } from '../src/engine/plotModels'
 
 const files = import.meta.glob('../content/modules/m1/*.json', { eager: true, import: 'default' }) as Record<string, unknown>
 const index = buildIndex(catalog, { 'content/modules/m1': joinModule(files) })
+const outline = import.meta.glob('../authoring/m1/outline.mjs', { eager: true, import: 'units' }) as Record<string, { title: string }[]>
 const m1 = index.modules.get('m1')!
 const lessons = m1 ? moduleLessons(m1) : []
 const steps = lessons.flatMap((l) => l.steps)
@@ -21,9 +22,12 @@ function texts(v: unknown, path = ''): [string, string][] {
 }
 
 describe('M1 content', () => {
-  it('joins and loads without errors, as a draft', () => {
+  it('joins and loads without errors', () => {
     expect(index.errors).toEqual([])
-    expect(m1.status).toBe('draft')
+  })
+
+  it('lists every unit that is still to come, so it cannot be finished early', () => {
+    expect([...m1.units.map((u) => u.title), ...m1.coming]).toEqual(Object.values(outline)[0].map((u) => u.title))
   })
 
   it('has no equation KaTeX cannot draw', () => {

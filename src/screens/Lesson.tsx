@@ -51,7 +51,6 @@ export function LessonScreen({ id }: { id: string }) {
   const items = useMemo<PlayerItem[]>(() => (ref ? ref.lesson.steps.map((step) => ({ step, lessonId: ref.lesson.id, moduleId: ref.module.id })) : []), [ref])
 
   if (!ref) return <Empty>That lesson doesn’t exist.</Empty>
-  if (ref.module.status === 'draft') return <DraftLesson key={id} id={id} />
   if (!state) return null
   const { lesson, module, unit } = ref
   const { progress, prevPassed, status } = state
@@ -158,70 +157,6 @@ export function LessonScreen({ id }: { id: string }) {
           </button>
         </div>
       )}
-    </div>
-  )
-}
-
-/** A lesson from a module still being written: try it, with nothing saved. */
-function DraftLesson({ id }: { id: string }) {
-  const { lesson, module, unit } = content.lessons.get(id)!
-  const items = useMemo<PlayerItem[]>(() => lesson.steps.map((step) => ({ step, lessonId: lesson.id, moduleId: module.id })), [lesson, module])
-  const [phase, setPhase] = useState<'intro' | 'play' | 'end'>('intro')
-  const [acc, setAcc] = useState(0)
-  const order = lessonOrder(module.id)
-  const next = order[order.indexOf(id) + 1]
-  if (phase === 'play')
-    return (
-      <Player
-        items={items}
-        mode="lesson"
-        preview
-        title={lesson.title}
-        onExit={() => setPhase('intro')}
-        onDone={(outcomes) => {
-          setAcc(accuracyOf(outcomes))
-          setPhase('end')
-          window.scrollTo({ top: 0 })
-        }}
-      />
-    )
-  return (
-    <div>
-      <PageHeader title={lesson.title} sub={`${module.title} · ${unit.title}`} back={`draft/${module.id}`} />
-      <div className="card stack">
-        {phase === 'end' ? (
-          <div className="end-hero">
-            <div className="big">{Math.round(acc * 100)}%</div>
-            <div className="muted">Preview finished</div>
-          </div>
-        ) : (
-          lesson.summary && <Rich text={lesson.summary} />
-        )}
-        <div className="row wrap small muted" style={{ gap: 12 }}>
-          <span>
-            <Icon name="clock" size={16} /> about {lesson.minutes} min
-          </span>
-          <span>{lesson.steps.length} steps</span>
-          <span>{lesson.cards.length} cards</span>
-        </div>
-        <div className="notice warn">
-          <strong>Draft.</strong> Nothing here is saved: no XP, streak or cards.
-        </div>
-      </div>
-      <div className="player-actions">
-        {phase === 'end' && next ? (
-          <button className="btn primary block" onClick={() => go('lesson', next)}>
-            Next lesson
-          </button>
-        ) : (
-          <button className="btn primary block" onClick={() => setPhase('play')} autoFocus>
-            {phase === 'end' ? 'Try it again' : 'Preview lesson'}
-          </button>
-        )}
-        <a className="btn block" href={href('draft', module.id)}>
-          Back to the draft
-        </a>
-      </div>
     </div>
   )
 }

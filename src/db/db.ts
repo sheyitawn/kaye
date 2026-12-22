@@ -38,8 +38,6 @@ export interface Settings {
   flame?: string
   /** Daily XP goal (30, 60, 100 or 150); 60 when unset. */
   dailyGoal?: number
-  /** Show modules still being written, to try them out. */
-  showDrafts?: boolean
   /** Hide the phone's status and navigation bars; on by default for the installed app on Android. */
   fullscreen?: boolean
   /** Evening streak reminder (Android, installed app); off unless turned on. */

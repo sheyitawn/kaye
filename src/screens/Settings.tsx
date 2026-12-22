@@ -104,19 +104,6 @@ export function SettingsScreen() {
         <ModulePicker label="Deep module (about 70–75% of Blocks)" value={s.deepModule} onChange={(v) => set({ deepModule: v })} />
         <ModulePicker label="Broad module (the rest)" value={s.broadModule} onChange={(v) => set({ broadModule: v })} />
         {live.length < 2 && <p className="small muted" style={{ margin: 0 }}>Only {content.modules.get(live[0]?.id ?? '')?.title ?? 'one module'} is live, so it fills both for now.</p>}
-        <div className="setting-row">
-          <span>
-            Show draft modules
-            <small className="muted setting-sub">Try lessons before they’re finished. Nothing is saved.</small>
-          </span>
-          <div className="segmented" role="group" aria-label="Show draft modules">
-            {([true, false] as const).map((on) => (
-              <button key={String(on)} aria-pressed={(s.showDrafts === true) === on} onClick={() => set({ showDrafts: on })}>
-                {on ? 'On' : 'Off'}
-              </button>
-            ))}
-          </div>
-        </div>
       </div>
 
       <div className="section-title">Daily goal</div>

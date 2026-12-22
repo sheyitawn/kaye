@@ -1,6 +1,6 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { chestFreezeDays } from '../db/goals'
-import { catalogEntries, content } from '../content'
+import { catalogEntries, content, isLive } from '../content'
 import { db } from '../db/db'
 import { activeDays, currentPolicy, getSettings } from '../db/actions'
 import { addDayKey, addDays, dayKey, daysBetween, parseDay } from '../engine/dates'
@@ -95,7 +95,7 @@ export function ProgressScreen() {
       <div className="section-title">Hours by module</div>
       <div className="card stack">
         {catalogEntries()
-          .filter((e) => (data.byModule.get(e.id) ?? 0) > 0 || content.modules.get(e.id)?.status === 'live')
+          .filter((e) => (data.byModule.get(e.id) ?? 0) > 0 || isLive(e.id))
           .map((e) => {
             const h = (data.byModule.get(e.id) ?? 0) / 60
             return (

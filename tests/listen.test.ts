@@ -14,7 +14,7 @@ const units = import.meta.glob('../content/modules/*/u*.json', { eager: true, im
 const recordings = Object.keys(import.meta.glob('../public/audio/*.mp3', { query: '?url' }))
 
 const ep = (id: string, minutes: number): Episode => ({
-  id: `m1-ep-${id}`, moduleId: 'm1', type: 'primer', title: id, minutes, status: 'draft', preQuestion: 'Q?',
+  id: `m1-ep-${id}`, moduleId: 'm1', type: 'primer', title: id, minutes, preQuestion: 'Q?',
   chapters: [{ title: 'One', startLine: 0 }, { title: 'Two', startLine: 2 }],
   transcript: ['a b c d e', 'f g h i j', 'k l m n o'].map((text, i) => ({ speaker: i % 2 ? 'EXPERT' : 'HOST', text })),
   takeaways: ['1', '2', '3'], sources: [{ title: 'S' }], reviewNotes: [],

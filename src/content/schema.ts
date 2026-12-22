@@ -238,6 +238,8 @@ export const Problem = z.object({
   type: z.literal('notebook'),
   prompt: z.string(),
   solution: z.string(),
+  /** The unit it belongs to, for modules kept in pieces. */
+  unitId: Id.optional(),
   tags: z.array(z.string()).default([]),
 })
 export type Problem = z.infer<typeof Problem>
@@ -249,11 +251,12 @@ export const Module = z.object({
   id: Id,
   title: z.string(),
   kind: ModuleKind,
-  status: z.enum(['live', 'draft']),
   summary: z.string(),
   hours: z.object({ core: z.number(), full: z.number() }),
   books: z.array(Book).default([]),
   units: z.array(Unit).min(1),
+  /** Units still being written, by title. The module can't be finished until there are none. */
+  coming: z.array(z.string()).default([]),
   reading: z.array(Reading).default([]),
   problems: z.array(Problem).default([]),
   moduleMap: z.object({ prompt: z.string().optional(), keyPoints: z.array(z.string()).min(1) }),

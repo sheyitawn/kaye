@@ -131,6 +131,7 @@ export function ExamScreen({ kind, moduleId }: { kind: ExamKind; moduleId?: stri
   }, [kind, module])
 
   if (kind === 'module' && !module) return <Empty>That module doesn’t exist.</Empty>
+  if (kind === 'module' && module!.coming.length > 0) return <Empty>The exam covers the whole module, so it opens when every unit is out.</Empty>
   if (!items) return null
 
   const save = async (all: Outcome[], note?: string) => {

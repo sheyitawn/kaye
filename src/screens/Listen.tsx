@@ -101,7 +101,6 @@ function EpisodeList({ episodes, done }: { episodes: Episode[]; done: ReadonlySe
                 <span className="small muted">
                   {about(e)}
                   {done.has(e.id) ? ' · heard' : ''}
-                  {e.status === 'draft' ? ' · draft' : ''}
                 </span>
               </a>
               <button className="round-btn" aria-label={`${on ? 'Pause' : 'Play'} ${e.title}`} onClick={() => (on ? pause() : player.ep?.id === e.id ? play() : start(e))}>
@@ -209,7 +208,7 @@ export function EpisodeScreen({ id }: { id: string }) {
         sub={
           <>
             {about(ep)}
-            {done ? ' · heard' : ''} {ep.status === 'draft' && <span className="pill accent">Draft</span>}
+            {done ? ' · heard' : ''}
           </>
         }
       />
@@ -246,7 +245,7 @@ export function EpisodeScreen({ id }: { id: string }) {
       </div>
       <Transcript ep={ep} line={line} follow={!!p?.playing} onPick={(i) => (p ? seekLine(i) : (start(ep), seekLine(i)))} />
 
-      <details className="card draft-more">
+      <details className="card more-card">
         <summary>Three takeaways</summary>
         <ol>
           {ep.takeaways.map((t) => (
@@ -254,7 +253,7 @@ export function EpisodeScreen({ id }: { id: string }) {
           ))}
         </ol>
       </details>
-      <details className="card draft-more">
+      <details className="card more-card">
         <summary>Notes and sources</summary>
         {ep.showNotes && <p className="small">{ep.showNotes}</p>}
         <ul className="small">

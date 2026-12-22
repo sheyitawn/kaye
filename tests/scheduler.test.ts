@@ -164,8 +164,9 @@ describe('difficulty and calibration', () => {
 
 describe('module completion and stats', () => {
   it('needs lessons, reading, exam ≥ 80% and a Module Map', () => {
-    const base = { lessonsPassed: 13, lessonsTotal: 13, chunksDone: 12, chunksTotal: 12, examBest: 0.85, passMark: 0.8, mapWritten: true }
+    const base = { unitsComing: 0, lessonsPassed: 13, lessonsTotal: 13, chunksDone: 12, chunksTotal: 12, examBest: 0.85, passMark: 0.8, mapWritten: true }
     expect(moduleCompletion(base).complete).toBe(true)
+    expect(moduleCompletion({ ...base, unitsComing: 15 })).toMatchObject({ complete: false, missing: ['Every unit out'] })
     expect(moduleCompletion({ ...base, examBest: 0.75 }).missing).toEqual(['Module exam ≥ 80%'])
     expect(moduleCompletion({ ...base, mapWritten: false }).complete).toBe(false)
   })

@@ -39,6 +39,7 @@ export async function moduleStatus(m: Module): Promise<ModuleStatus> {
     chunksDone,
     chunksTotal: chunks.length,
     completion: moduleCompletion({
+      unitsComing: m.coming.length,
       lessonsPassed,
       lessonsTotal: lessons.length,
       chunksDone,

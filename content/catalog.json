@@ -42,7 +42,7 @@
       "kind": "deep",
       "description": "Signals and Fourier, control, Kalman filtering, machine learning, and marine guidance, navigation and collision avoidance.",
       "hours": { "core": 385, "full": 385 },
-      "status": "coming-soon",
+      "status": "live",
       "weeks": [3, 12],
       "books": [
         { "title": "MATLAB Tech Talks + The Scientist and Engineer's Guide to DSP", "authors": "Brian Douglas; Steven W. Smith", "read": "S", "core": true },

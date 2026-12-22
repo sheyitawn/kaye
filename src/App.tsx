@@ -6,8 +6,7 @@ import { GoalChip, GoalWatcher } from './ui/Quests'
 import { currentStreak } from './db/goals'
 import { setSoundEnabled } from './ui/sound'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { content, loadModules } from './content'
-import { DraftScreen } from './screens/Draft'
+import { content } from './content'
 import { EpisodeScreen, ListenScreen } from './screens/Listen'
 import { MiniPlayer } from './ui/MiniPlayer'
 import { pause, usePlayer } from './ui/listen'
@@ -50,8 +49,6 @@ function screen(r: Route): ReactNode {
       return <PathScreen moduleId={a} />
     case 'module':
       return <ModuleScreen id={a} />
-    case 'draft':
-      return <DraftScreen id={a ?? ''} />
     case 'modules':
       return <ModulesScreen />
     case 'listen':
@@ -107,7 +104,7 @@ function screen(r: Route): ReactNode {
 
 const TABS = [
   { name: 'today', label: 'Today', icon: 'today', match: ['today', 'tomorrow', 'close', 'streak'] },
-  { name: 'path', label: 'Path', icon: 'path', match: ['path', 'module', 'modules', 'map', 'teach', 'draft'] },
+  { name: 'path', label: 'Path', icon: 'path', match: ['path', 'module', 'modules', 'map', 'teach'] },
   { name: 'review', label: 'Review', icon: 'review', match: ['review', 'card'] },
   { name: 'read', label: 'Read', icon: 'read', match: ['read', 'chunk'] },
   { name: 'notebook', label: 'Notebook', icon: 'notebook', match: ['notebook'] },
@@ -149,12 +146,6 @@ export function App() {
 
   useEffect(() => setMenu(false), [route])
 
-  // Drafts are only fetched once they're asked for; the screen is redrawn when they arrive.
-  const [pieces, setPieces] = useState(0)
-  useEffect(() => {
-    if (settings?.showDrafts) void loadModules(true).then((added) => added && setPieces((n) => n + 1))
-  }, [settings?.showDrafts])
-
   // A lesson needs your attention, and the player's buttons are out of reach there.
   const listening = usePlayer().ep
   useEffect(() => {
@@ -192,7 +183,7 @@ export function App() {
         </div>
       )}
       <main className={focus ? 'focus' : ''} id="main">
-        <div className="page" key={`${route.name}/${route.params.join('/')}/${pieces}`}>
+        <div className="page" key={`${route.name}/${route.params.join('/')}`}>
           {screen(route)}
         </div>
       </main>

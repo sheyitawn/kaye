@@ -1614,6 +1614,21 @@ a.path-node.due:active .node-disc {
   font-size: 0.88rem;
   color: var(--ink-2);
 }
+.coming {
+  margin: 14px 0 0;
+  padding-left: 44px;
+  color: var(--ink-3);
+  font-weight: 700;
+}
+.coming li {
+  padding: 5px 0;
+}
+.finish-list .finish-locked {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  opacity: 0.6;
+}
 .finish-list > * + * {
   margin-top: 10px;
 }
@@ -3588,10 +3603,10 @@ a.card.module-tile,
   max-width: 180px;
   font-size: 1.2rem;
 }
-.draft-more {
+.more-card {
   margin-top: 12px;
 }
-.draft-more summary {
+.more-card summary {
   cursor: pointer;
   font-weight: 800;
   min-height: 32px;

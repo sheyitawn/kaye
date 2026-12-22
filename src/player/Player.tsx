@@ -56,15 +56,12 @@ export function Player({
   items,
   mode,
   title,
-  preview = false,
   onExit,
   onDone,
 }: {
   items: PlayerItem[]
   mode: PlayerMode
   title: string
-  /** Trying out a draft: answers are checked but nothing is saved. */
-  preview?: boolean
   onExit: () => void
   onDone: (outcomes: Outcome[]) => void
 }) {
@@ -94,13 +91,13 @@ export function Player({
   // Log active time while the player is open.
   useEffect(() => {
     const t = timer.current
-    return () => void (preview || t.leave())
-  }, [preview])
+    return () => void t.leave()
+  }, [])
 
   const advance = useCallback(
     async (outcome: Outcome | null) => {
       const all = outcome && !currentOutcome ? [...outcomes, outcome] : outcomes
-      if (!preview) void timer.current(item.moduleId)
+      void timer.current(item.moduleId)
       if (idx + 1 >= items.length) {
         onDone(all)
         return
@@ -117,12 +114,11 @@ export function Player({
       mainRef.current?.focus()
       window.scrollTo({ top: 0 })
     },
-    [currentOutcome, outcomes, item, idx, items.length, onDone, preview],
+    [currentOutcome, outcomes, item, idx, items.length, onDone],
   )
 
   const record = async (r: CheckResult, isScoredStep: boolean, selfMarked = false): Promise<Outcome> => {
     const shared = { item, scored: isScoredStep, correct: r.correct, score: r.score, confidence: isScoredStep ? confidence : null, selfMarked }
-    if (preview) return { ...shared, illusion: false }
     const saved = await recordStep({
       stepId: step.id,
       lessonId: item.lessonId,
@@ -169,7 +165,7 @@ export function Player({
     setBusy(true)
     try {
       const o = await record({ correct: score >= 1, score }, false, true)
-      if (!preview && step.type === 'notebook' && score < 1 && mode !== 'retry' && mode !== 'exam') {
+      if (step.type === 'notebook' && score < 1 && mode !== 'retry' && mode !== 'exam') {
         o.errorId = await logError({ moduleId: item.moduleId, source: 'notebook', refId: step.id, page: step.page, prompt: step.prompt })
       }
       await advance(o)
@@ -232,7 +228,7 @@ export function Player({
           aria-label="Leave"
           onClick={() => {
             if (idx === 0 && !revealed) return onExit()
-            if (window.confirm(preview ? 'Leave this preview?' : 'Leave now? Answers so far are saved, but this session will not count as finished.')) onExit()
+            if (window.confirm('Leave now? Answers so far are saved, but this session will not count as finished.')) onExit()
           }}
         >
           <Icon name="close" />
@@ -244,7 +240,7 @@ export function Player({
       </div>
 
       <div ref={mainRef} tabIndex={-1} style={{ outline: 'none' }} aria-live="polite" className="step-enter" key={`step-${idx}`}>
-        <div className="step-kind">{exam ? `Exam · question ${idx + 1}` : step.type === 'typed' && step.number ? 'Work it out' : KIND_LABEL[step.type]}{preview ? ' · preview' : ''}</div>
+        <div className="step-kind">{exam ? `Exam · question ${idx + 1}` : step.type === 'typed' && step.number ? 'Work it out' : KIND_LABEL[step.type]}</div>
         <div className={revealed && tone === 'bad' ? 'shake' : undefined}>
           <StepBody key={`${step.id}-${idx}`} step={step} revealed={revealed} result={result} onResponse={onResponse} onTicked={setTicked} />
         </div>
