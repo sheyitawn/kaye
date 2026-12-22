@@ -414,5 +414,462 @@
     ],
     "audioUrl": "audio/m1-ep-put-a-loop-around-it.mp3",
     "seconds": 710.9
+  },
+  {
+    "id": "m1-ep-whose-left",
+    "moduleId": "m1",
+    "unitId": "m1-u2",
+    "type": "primer",
+    "title": "Whose left?",
+    "minutes": 12,
+    "preQuestion": "Someone says \"it’s three metres to the left\". What else would a robot have to know before it could go there?",
+    "chapters": [
+      {
+        "title": "Whose left?",
+        "startLine": 0
+      },
+      {
+        "title": "Three numbers with a hole in them",
+        "startLine": 14
+      },
+      {
+        "title": "Pointing isn’t going",
+        "startLine": 30
+      },
+      {
+        "title": "The clock that crossed the ocean",
+        "startLine": 46
+      },
+      {
+        "title": "Getting sideways without sliding",
+        "startLine": 62
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 74
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "Your boat’s out on the lagoon, and its camera spots a bottle. Ten metres, on the left. So, go left. My question for today is the one that sounds silly. Whose left?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the boat hasn’t an answer, unless you gave it one. Say it’s heading north. Its left is west. Fine. Now it turns round and heads south. Its left is east. Same boat, same word, and the bottle’s on the other side of the world.",
+        "time": 11.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "But surely the computer keeps track of that.",
+        "time": 27.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The computer keeps track of two numbers. Ten, and minus three. It has no idea what they’re measured from, or which way the lines point. You know. You knew when you wrote the code. And then you forgot, or somebody else on the team never asked.",
+        "time": 30.48
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the boat goes confidently after nothing.",
+        "time": 47.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "With perfect code. I’d guess more afternoons in robotics are lost to this than to any clever algorithm. Nothing crashes, there’s no error message, and the boat drives beautifully to the wrong place.",
+        "time": 49.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right, so how do I never have that afternoon?",
+        "time": 64.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You give every number an address. Not just, the bottle’s at ten and minus three. The bottle’s at ten and minus three, seen from the boat. Or, seen from the camera. Or, seen from the dock, with north ahead. That address is called a frame. Same bottle, three frames, three different pairs of numbers, and all of them are right.",
+        "time": 68.19
+      },
+      {
+        "speaker": "HOST",
+        "text": "And getting from one to another?",
+        "time": 90.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two moves. Turn the numbers by however the boat is turned. Then add where the boat is. In that order. If you add first and turn afterwards, you’ve swung the boat’s own position round as well, and now nothing is where it should be.",
+        "time": 93.16
+      },
+      {
+        "speaker": "HOST",
+        "text": "Turn, then add. That I can remember.",
+        "time": 108.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And one more trap, while we’re here. People who build ground robots usually say that the third direction is up, and that left is positive. People who build boats and aeroplanes say that the third direction is down, and right is positive.",
+        "time": 111.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "Down is positive? Who does that?",
+        "time": 128.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Sailors, and they have a reason. With down as your third direction, a turn to the right counts as positive, and that’s how a compass counts. And depth comes out as a plain positive number. Both habits are fine. The day you plug a ground robot’s software into a boat, and nobody mentions it, isn’t.",
+        "time": 130.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "So left and right are settled. What about leaning? A boat doesn’t only turn. It rolls, it pitches.",
+        "time": 151.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you need three angles instead of one, and something odd happens. Try it with your phone. If you’re crossing a road, try it later.",
+        "time": 158.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’m holding mine flat, screen up, the top pointing away from me.",
+        "time": 167.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Tip the top up towards the sky, a quarter turn, so it stands. Then turn it a quarter to the left, like a door. Where’s the screen?",
+        "time": 171.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "The phone’s standing tall, and the screen looks off to my right.",
+        "time": 180.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Back to the start. Same two turns, other way round. First the quarter to the left. Then the tip, about the same line as before.",
+        "time": 185.33
+      },
+      {
+        "speaker": "HOST",
+        "text": "Now it’s on its long side, and the screen’s facing me. As if I’m watching a film.",
+        "time": 194.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Same two turns, and two different phones. With distances, the order never matters. Three steps east and two steps north, or the other way round, you’re in the same place. With turns, order is everything. So when somebody hands you roll, pitch and yaw, your first question is, in what order?",
+        "time": 200.27
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then I’m safe?",
+        "time": 219.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Mostly. There’s a hole in it. Picture an aeroplane flying straight up. Which way is it heading? North? East?",
+        "time": 221.73
+      },
+      {
+        "speaker": "HOST",
+        "text": "It isn’t heading anywhere. It’s going up.",
+        "time": 229.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So the heading number has nothing left to say. And if the aeroplane spins about its own nose, is that a roll or a turn? It’s both. Two of your three numbers now describe the same motion, and one direction has gone missing. They call that gimbal lock. Near it, the numbers go wild, although the aeroplane itself is doing nothing strange.",
+        "time": 231.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "Can’t you pick better angles?",
+        "time": 254.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You can move the hole. You can’t get rid of it. It’s like standing at the North Pole and asking for your longitude. Take one step across, and it jumps by half the globe. The ground is perfectly smooth there. It’s the numbering that has a hole.",
+        "time": 256.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what do people do?",
+        "time": 272.56
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They add a fourth number. In 1843, an Irishman, William Rowan Hamilton, described something called quaternions. Four numbers for one attitude, with no hole anywhere. You can’t read them, nobody can. So the boat thinks in quaternions, and the screen shows you degrees.",
+        "time": 274.9
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let’s put this boat back on flat water. It knows its heading. So it knows where it’s going.",
+        "time": 295.12
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. It knows where it’s pointing.",
+        "time": 300.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "Is that not the same thing?",
+        "time": 303.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Think of one of those moving walkways, in the airport in Dubai. You step on, and you walk straight across it, facing the far side. Where do you end up?",
+        "time": 305.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "Further along. I faced across, and I went diagonally.",
+        "time": 316.01
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And you never turned. That’s a boat in a current. It points north and does one and a half metres a second through the water. The water itself slides east at half a metre a second. After a hundred metres north, the boat is thirty three metres off to the side, and the compass has said north the whole time.",
+        "time": 319.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the compass is useless?",
+        "time": 339.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The compass is right. It answers one question, which way am I pointing. The satellite answers another, which way am I moving over the ground. You need both, and the gap between them tells you something. On a calm day, it’s a rough measure of the current.",
+        "time": 341.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "Can’t I get the pointing from the satellite as well?",
+        "time": 359.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not from one ordinary antenna. Stop the boat, and there’s no movement to look at. It could be pointing anywhere. That’s why some boats carry two antennas, one at each end.",
+        "time": 363.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ve got a feeling there’s an angle joke in here somewhere.",
+        "time": 375.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There is, and every beginner’s boat has told it. You’re heading three hundred and fifty degrees, nearly north. You want ten degrees, just past north. How far do you turn?",
+        "time": 379.9
+      },
+      {
+        "speaker": "HOST",
+        "text": "Twenty degrees to the right.",
+        "time": 391.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The computer subtracts. It gets minus three hundred and forty. So the boat turns left, and goes nearly all the way round, to reach something it could almost touch.",
+        "time": 393.19
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ha. And you’d only see it near north.",
+        "time": 403.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Which means that you test all morning heading south, everything’s perfect, and it does a pirouette in front of the client. One line of code fixes it. Always take the short way round.",
+        "time": 407.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "So now it knows which way it’s pointing, and which way it’s going. Where is it?",
+        "time": 420.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For most of history, that was the hard one. Half of it was easy. How far north you are, you can read off the sky. In the northern half of the world, you measure how high the North Star stands over the horizon, and that angle is your latitude.",
+        "time": 426.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "In Lagos that would be?",
+        "time": 442.57
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "About six degrees. So low that the haze usually has it. But how far east or west, the sky won’t simply tell you, because the Earth keeps turning. You need to know what time it is back home, while you look at the sun where you are. So you need a clock that stays right for months, on a ship, in the damp, while everything rolls.",
+        "time": 444.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "And nobody had one.",
+        "time": 466.05
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not until John Harrison. He was an English clockmaker, and by 1764 he’d built a portable clock good enough to do it. It could place a ship to within about ten nautical miles.",
+        "time": 467.66
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s still, what, eighteen kilometres. You could miss an island.",
+        "time": 480.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You could. And it was a triumph. The Earth turns fifteen degrees every hour. So if your clock is wrong by just one minute, then near the equator, you’re wrong by almost twenty eight kilometres.",
+        "time": 484.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "And between looks at the sky? When it’s cloudy?",
+        "time": 497.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you do the oldest trick there is. I know where I was. I know how fast I’ve been going, which way, and for how long. So I must be about here. Dead reckoning. Some of the greatest voyages in history leaned on it. And your robot does exactly the same thing with its wheels, thousands of times an hour.",
+        "time": 501.54
+      },
+      {
+        "speaker": "HOST",
+        "text": "So why isn’t that enough?",
+        "time": 521.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because it never forgives. Your heading’s off by one degree. After a kilometre, you’re seventeen metres to the side. A wheel slips for a moment, and the robot believes that it moved. That mistake stays in the sum forever. Nothing in the sum can ever notice.",
+        "time": 524.37
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the satellite doesn’t have that problem.",
+        "time": 542.2
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It has the opposite one. It jumps about from second to second, but it’s no worse after an hour than after a minute. So one is smooth, and drifts. The other is jumpy, and doesn’t.",
+        "time": 544.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "So use both. Trust the wheels for the next few seconds, and let the satellite pull you back.",
+        "time": 557.2
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ve just described one of the most useful ideas in this whole subject. We’ll spend a long time on how much to trust each. But the picture’s already right. It’s how you walk through your own house when the light goes. You count steps, and now and then you touch a wall.",
+        "time": 564.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "One more. It knows where it is, and it knows where it wants to be. That’s two metres to its left. Go on, then.",
+        "time": 581.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And it can’t. Wheels don’t roll sideways. A boat with two propellers at the back has nothing that pushes sideways either.",
+        "time": 590.98
+      },
+      {
+        "speaker": "HOST",
+        "text": "But my car can’t go sideways, and I park it between two others all the time.",
+        "time": 599.17
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And how?",
+        "time": 605.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "Forward a bit, turn, back a bit, turn. In Lagos, about nine times, with somebody shouting at me.",
+        "time": 606.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And every one of those rounds moves you a little to the side. No single move goes there. The order of the moves gets you there. It’s the phone again. Order matters, and here it works for you. But look at the price. Go ahead ten centimetres, with a turn of about six degrees, then back, and undo the turn. You’ve gained one centimetre.",
+        "time": 613.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the tighter the space, the more it costs.",
+        "time": 634.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Much more. But it’s always possible, as long as you have a reverse gear, and the space is longer than the car. That’s a proper mathematical result, by the way. It’s a nice thing to tell the person shouting.",
+        "time": 638.71
+      },
+      {
+        "speaker": "HOST",
+        "text": "And in the open, with nobody parked anywhere?",
+        "time": 652.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then the shortest way is surprisingly plain. Straight lines, and turns as tight as you can make them. Nothing else. For a car that only drives ahead, that was worked out by a mathematician called Dubins.",
+        "time": 655.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what do I do with my boat that’s sitting two metres off its spot?",
+        "time": 669.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Ask why you want it to sit on a spot. For a robot that can’t slide, there’s a proof that no single smooth rule will settle it on a point, facing the way you want. It has to wiggle, or switch between rules. But following a line? That’s easy, because it’s always moving, and when it’s moving, steering works. So don’t tell it to stand still over the litter. Give it a slow line straight through.",
+        "time": 675.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "Three things for the rest of the walk. First. Every number has an address. If you can’t say whose left it is, don’t let the boat act on it.",
+        "time": 702.56
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Second. Pointing isn’t going. The compass tells you one, the satellite tells you the other, and the short way round fixes the joke.",
+        "time": 713.55
+      },
+      {
+        "speaker": "HOST",
+        "text": "And third. Anything you add up will drift, so give it a wall to touch now and then.",
+        "time": 722.48
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Unit two has a small robot for you to park yourself, by the way. Four moves, if you’re good. And next time, we’ll ask something that sounds obvious. When a gust leans your boat over, what is it, exactly, that brings it back up?",
+        "time": 729.75
+      }
+    ],
+    "takeaways": [
+      "Every number has an address. Write down which frame it is measured in, or don’t act on it.",
+      "Pointing isn’t going. Heading comes from the compass, course from the satellites, and angles take the short way round.",
+      "Anything you add up will drift. Give it a wall to touch now and then."
+    ],
+    "showNotes": "Goes with unit 2, Frames, pose and motion. Listen before the lessons as a warm-up, or after them as a recap. You’ll want your phone in your hand for the second chapter.",
+    "sources": [
+      {
+        "title": "Lynch & Park, Modern Robotics (2019 preprint), chapters 3 and 13",
+        "url": "http://modernrobotics.org"
+      },
+      {
+        "title": "Barfoot, State Estimation for Robotics, 2nd ed., chapters 1 and 7"
+      },
+      {
+        "title": "Fossen, Handbook of Marine Craft Hydrodynamics and Motion Control, lecture slides, chapters 2 and 7"
+      },
+      {
+        "title": "Triantafyllou & Hover, Maneuvering and Control of Marine Vehicles, chapter 1"
+      }
+    ],
+    "reviewNotes": [
+      "Harrison, 1764, about 10 nautical miles; the pole star and latitude: Barfoot 2nd ed. §1.1, p. 2. Hamilton, 1843: Barfoot margin note, ch. 7.",
+      "Dead reckoning and the great voyages: Triantafyllou & Hover §1.4, p. 5.",
+      "Parking in any space longer than the car: Lynch & Park §13.3.2, p. 532. Dubins’ shortest paths: §13.3.3, p. 539. No smooth fixed rule can hold a pose: §13.3.4.",
+      "Worked out here: 6.45° N for Lagos, so the pole star stands about 6° up; 15° an hour, so one minute is 0.25°, 27.7 km at 110.62 km a degree; 1.5 m/s with 0.5 m/s across is 33 m in 100 m; 1° over 1 km is 17 m; 0.1 m with 0.1 rad (5.7°) shifts 0.01 m.",
+      "Illustrations, not sourced facts: the lost afternoons, the client, the parking in Lagos, the airport walkway."
+    ],
+    "audioUrl": "audio/m1-ep-whose-left.mp3",
+    "seconds": 745.3
   }
 ]
