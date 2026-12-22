@@ -1252,5 +1252,410 @@
     ],
     "audioUrl": "audio/math-ep-ten-receipts.mp3",
     "seconds": 576.7
+  },
+  {
+    "id": "math-ep-life-jackets",
+    "moduleId": "math",
+    "unitId": "math-u4",
+    "type": "primer",
+    "title": "A hundred life jackets",
+    "minutes": 9,
+    "preQuestion": "Every day some life jackets end up on the wrong side of the water. Can you know where they’ll be after a hundred days, without counting day by day?",
+    "chapters": [
+      {
+        "title": "A hundred life jackets",
+        "startLine": 0
+      },
+      {
+        "title": "The arrows that don’t turn",
+        "startLine": 16
+      },
+      {
+        "title": "The part you don’t see",
+        "startLine": 30
+      },
+      {
+        "title": "When everything turns",
+        "startLine": 42
+      },
+      {
+        "title": "Turn, stretch, turn",
+        "startLine": 53
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 63
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "Two jetties, one ferry, and a hundred life jackets. Every morning people put one on, and every evening some of the jackets are on the wrong side of the water. Nobody ever sorts them out. After a hundred days, where are they?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And do you have to follow them for a hundred days to find out?",
+        "time": 15.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’d have thought so. Tomorrow depends on today. So I’d need today, and then tomorrow, and then the day after.",
+        "time": 20.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you’d be busy. And that’s only two jetties. A weather model does this with millions of numbers. A robot does it a hundred times a second. If the only way to know the end was to walk there step by step, you’d never know in time whether your boat’s going to calm down or shake itself to pieces.",
+        "time": 27.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "Last time you left me with a riddle. A machine pushes every arrow in a new direction, but a few of them don’t turn. What’s that got to do with my jackets?",
+        "time": 46.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Everything. Those few arrows are the shortcut. So give me numbers. How many go across each day?",
+        "time": 58.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "Say the first jetty’s Ikorodu, and the other one’s Falomo. Of the jackets in Ikorodu, one in ten goes over to Falomo every day. And of those in Falomo, one in twenty comes back.",
+        "time": 65.56
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And they all start in Ikorodu.",
+        "time": 79.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "All hundred. So on the first day ten go over. Next day, nine more go, but some come back. And in the end, they’ve all drained away to Falomo.",
+        "time": 81.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Have they? When there are lots in Falomo, one in twenty of lots is quite a few.",
+        "time": 91.22
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh. So at some point as many come back as go over.",
+        "time": 97.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And then nothing changes any more. When’s that?",
+        "time": 102.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "One in ten of the one side has to be the same as one in twenty of the other. So there have to be twice as many in Falomo. A third here, two thirds there.",
+        "time": 106.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now start with all of them in Falomo.",
+        "time": 119.25
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s the same end. The balance doesn’t know where they came from.",
+        "time": 122.74
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ve just skipped a hundred days.",
+        "time": 127.71
+      },
+      {
+        "speaker": "HOST",
+        "text": "I skipped them, but I don’t quite know how.",
+        "time": 130.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Think of the two numbers as an arrow. So many here, so many there. Every day the machine takes the arrow and gives you a new one. And one third, two thirds is an arrow that the machine leaves alone.",
+        "time": 134.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s one of those that don’t turn.",
+        "time": 147.74
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s one of them. Think of a rubber sheet with arrows drawn on it. You pull the sheet to the right and left. What happens to an arrow that points sideways?",
+        "time": 150.81
+      },
+      {
+        "speaker": "HOST",
+        "text": "It gets longer, but it still points sideways.",
+        "time": 160.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And one that points straight up?",
+        "time": 163.85
+      },
+      {
+        "speaker": "HOST",
+        "text": "Stays up. Maybe it gets a little shorter.",
+        "time": 166.56
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And everything in between?",
+        "time": 169.84
+      },
+      {
+        "speaker": "HOST",
+        "text": "Gets pulled over towards the side. So those turn.",
+        "time": 171.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So for this sheet there are two special directions. On each of them, the whole complicated machine is just one number. Times two. Or times a half. The Germans call them its own directions. Eigenvectors. And the numbers are the eigenvalues.",
+        "time": 175.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "And why’s that such a big deal? Most arrows aren’t special.",
+        "time": 192.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "But every arrow’s a mix of special ones. You take your start and split it. This much along the first direction, this much along the second. And from then on, each part minds its own business. You want a hundred days? Multiply one number by itself a hundred times. That’s one key on a calculator.",
+        "time": 196.07
+      },
+      {
+        "speaker": "HOST",
+        "text": "And my jackets? What’s the second part?",
+        "time": 217.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The distance from the balance. It shrinks by fifteen percent a day. After five days, less than half of it’s left. After a month, you couldn’t measure it.",
+        "time": 219.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I look at the numbers, and if they get smaller, everything’s fine.",
+        "time": 230.33
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the most dangerous sentence in this whole subject.",
+        "time": 235.57
+      },
+      {
+        "speaker": "HOST",
+        "text": "What did I say?",
+        "time": 239.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Let me tell you about a shop. It has two products. The old one brings in a thousand naira, and that halves every month. The new one brings in a single naira, and that grows by half every month. Look at the total after five months.",
+        "time": 241.07
+      },
+      {
+        "speaker": "HOST",
+        "text": "The old one’s down to about thirty. The new one’s at seven or eight. So, not even forty left out of a thousand. I’d close the shop.",
+        "time": 256.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And after a year and a half?",
+        "time": 265.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "The old one’s gone. The new one... grows by half, eighteen times. I can’t do that in my head.",
+        "time": 268.29
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nearly fifteen hundred.",
+        "time": 275.66
+      },
+      {
+        "speaker": "HOST",
+        "text": "From one naira! So it was in there all along, and nobody saw it.",
+        "time": 277.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In the long run, only the biggest number counts. It doesn’t matter how tiny its share is at the start. Now turn that round. It’s not a shop, it’s a drone. The new product isn’t money, it’s a wobble. And there’s always a tiny bit of wobble. A gust, a loose screw, a rounding error in the program.",
+        "time": 283.34
+      },
+      {
+        "speaker": "HOST",
+        "text": "So for five seconds it looks as if it’s calming down. And then it falls out of the sky.",
+        "time": 303.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s why engineers don’t watch and hope. They look for the special directions, and ask each of them one question. Are you bigger than one?",
+        "time": 311.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "But hang on. You can have a machine that turns everything. Like a wheel. Then there’s no arrow that stays.",
+        "time": 321.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Right. A quarter turn has no special direction in the plane. And that’s no gap in the idea. It’s the most useful part of it.",
+        "time": 327.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "How can nothing be useful?",
+        "time": 336.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Ask for the number anyway. The answer comes out as a strange one, the kind that people call imaginary. But there’s nothing spooky about it. It’s a number that carries a turn inside it. It tells you two things at once. How much longer, and how far round.",
+        "time": 338.7
+      },
+      {
+        "speaker": "HOST",
+        "text": "So stretch and turn, in one number.",
+        "time": 356.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s your boat. A boat that rolls goes left, right, left, right. It’s going round in a circle, you’re just seeing it from the side. Now the question is only about the length. If each roll’s nine tenths of the last one, then after ten rolls, about a third’s left. It’s a spiral that goes inwards.",
+        "time": 359.43
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if each one’s a tenth bigger?",
+        "time": 379.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "After ten rolls, it’s two and a half times as big. And after twenty, you’re swimming.",
+        "time": 382.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "And I can read that off before I build the boat?",
+        "time": 388.17
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Before you build it. But mind one trap. If you simulate that boat in the simplest way, step by step, straight ahead for a tenth of a second, then turn, then straight ahead again, you cut every corner on the outside. The boat on your screen swings more and more. And the real one’s lying there quite peacefully.",
+        "time": 392.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the program’s sinking, not the boat.",
+        "time": 412.71
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Let me give you the best one at the end. Some machines have special directions, some don’t, and some have them at silly angles. But there’s something you can do with every single one of them. You don’t look for one set of directions. You look for two.",
+        "time": 415.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "One for what goes in...",
+        "time": 431.39
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And one for what comes out. And then every machine there is does the same thing. It turns. It stretches along the axes. It turns again. That’s all.",
+        "time": 433.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "Every one? However messy the numbers are?",
+        "time": 444.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Every one. And the stretches come sorted by size. So you know what matters most to this machine, what comes second, and what you can throw away.",
+        "time": 447.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "What would I throw away?",
+        "time": 456.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Take a photo. A thousand rows, a thousand columns, a million numbers. It’s a table, so you can treat it as a machine. You take it apart, and keep the twenty strongest pieces. That’s four percent of the numbers. And quite often, you can still tell what’s in the picture.",
+        "time": 458.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "And with the jackets? Is there a real one of those?",
+        "time": 477.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One you’ve used. Imagine somebody who clicks on links all day. From page to page, for ever, at random. On which pages do they spend the most time? It’s your two jetties, only with every page on the web. Google built its ranking on that idea.",
+        "time": 481.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the balance of a crowd that never stops moving decides what I get to read.",
+        "time": 499.37
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me count my life jackets. First. Any machine has a few directions that don’t turn. Along those, it’s only a number. Split your start into them, and you can jump straight to the end.",
+        "time": 506.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two. In the long run, the biggest number wins, even if it starts out too small to see. So never say it’s getting smaller, so it’s fine.",
+        "time": 518.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "And three. If everything turns, the number carries the turn inside it. Then look at its length. Below one it calms down, above one it blows up.",
+        "time": 527.79
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Look out for it this week. Shopping trolleys, umbrellas, hire bikes. Where do they pile up, although nobody wants them to? And ask yourself which share goes, and which share comes back.",
+        "time": 537.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 549.61
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time you’re in thick fog on the lagoon. No satellites, no land in sight. You’ve got a clock, and a dial that says how fast you’re going. It’s been changing all morning. That’s all you have. So how far have you come?",
+        "time": 551.04
+      }
+    ],
+    "takeaways": [
+      "Every machine has a few directions that it doesn’t turn. Split your start into them, and each part only gets multiplied by a number.",
+      "In the long run the largest eigenvalue wins, even if its share starts out too small to see. “It’s getting smaller” proves nothing.",
+      "If everything turns, the eigenvalue carries the turn inside it. Its length decides: below one it calms down, above one it blows up."
+    ],
+    "showNotes": "Goes with unit 4, Directions that stay. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Strang, Introduction to Linear Algebra, sections 6.1 to 6.3, 6.7, 8.3 and 10.1"
+      }
+    ],
+    "reviewNotes": [
+      "Life jackets: 10% leave Ikorodu per day, 5% leave Falomo. Balance: 0.1 · a = 0.05 · b, so one third and two thirds. The second eigenvalue is 1 − 0.1 − 0.05 = 0.85: 0.85⁵ = 0.44, and 0.85³⁰ is under 0.01. Markov matrices, Strang §8.3.",
+      "“Day two: nine more go”: a tenth of the 90 that are left.",
+      "The shop: 1,000 halves each month and 1 grows by half. After 5 months 31 + 7.6 = 39. After 18 months 1.5¹⁸ = 1,478. Powers and the largest eigenvalue, Strang §6.2.",
+      "Rolls: 0.9¹⁰ = 0.35 and 1.1¹⁰ = 2.6. Complex eigenvalues, Strang §6.1 and §10.1; the swinging system and its simulation, §6.3 (forward differences spiral out).",
+      "Turn, stretch, turn is the SVD, Strang §6.7. A thousand by a thousand with 20 pieces: 20 · 2,001 = 40,020 numbers, 4% of a million. How good the picture looks depends on the picture.",
+      "Google and the random walk over links: Strang §6.7 and §8.3.",
+      "“The Germans call them its own directions”: the German word eigen means own. That’s common knowledge, not from the book.",
+      "Illustrations, not sourced facts: the two jetties and all numbers for them, the shop, the drone, the boat’s rolls. “After twenty, you’re swimming” is a joke, not a calculation."
+    ],
+    "audioUrl": "audio/math-ep-life-jackets.mp3",
+    "seconds": 566.2
   }
 ]
