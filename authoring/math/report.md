@@ -18,3 +18,13 @@
 - All texts drawn at phone width: no broken equation, nothing cut off. All 23 diagrams looked at; dragging, tapping and swapping tried in the running app.
 - Strang's section on springs has no trusses. The square frame in lesson 12 is our own example and is marked so.
 - Iterative methods get an overview only. They come back with eigenvalues in unit 4.
+
+## Unit 3, The nearest answer
+10 lessons, 136 minutes, 43 cards, 10 problems, 11 reading chunks (2 of them videos), 17 diagrams.
+
+- New diagrams: `fit` (points and a curve, with the errors as squares), `shadow` (the nearest point on a line, and mirror images), `fuse` (measurements weighed by their typical errors, all at once or one by one), `gram` (Gram–Schmidt step by step), `axes` (one point in two pairs of axes), `overlap` (finding pure waves inside a wave), `corners` (the best point under limits). The 3-D picture `space` can now mix two arrows towards a target and show the gap.
+- Every puzzle in a diagram is tested: it starts unsolved, and it can be solved with the settings the diagram allows. The engine behind them has its own tests.
+- 28 number answers and 244 numbers in explanations and solutions worked out a second time, apart from the app; the fits by descent instead of the normal equations.
+- 738 texts drawn at phone width: no broken equation, nothing cut off. All 17 diagrams looked at, and every puzzle solved in the running app by dragging, sliding or tapping.
+- Labbe's chapter on least squares is only a heading that points elsewhere, so this unit rests on Strang.
+- Covariance beyond independent errors is named here and built in unit 9. Pseudoinverse and best axes come in unit 4.

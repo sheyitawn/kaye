@@ -34,6 +34,13 @@ export const WIDGETS = [
   'four',
   'inout',
   'network',
+  'fit',
+  'shadow',
+  'fuse',
+  'gram',
+  'axes',
+  'overlap',
+  'corners',
   'causal-loop',
 ] as const
 export type WidgetName = (typeof WIDGETS)[number]

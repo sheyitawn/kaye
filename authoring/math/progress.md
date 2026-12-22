@@ -1,9 +1,9 @@
 # Maths On-Ramp progress
 
-**Now:** units 1 and 2 are live. Units 3 to 11 show as coming soon; the exam, Module Map and completion stay closed until all 11 are in.
+**Now:** units 1 to 3 are live. Units 4 to 11 show as coming soon; the exam, Module Map and completion stay closed until all 11 are in.
 
 ## Next
-1. Units 3 to 11, one batch each, each with an episode. Each goes live as soon as it is made: add `uN.json`, run `node authoring/coming.mjs math`, look at it with `authoring/look.js`, check, commit, push, `bash authoring/live.sh math uN`.
+1. Units 4 to 11, one batch each, each with an episode. Each goes live as soon as it is made: add `uN.json`, run `node authoring/coming.mjs math`, look at it with `authoring/look.js`, check, commit, push, `bash authoring/live.sh math uN`.
 2. Then the exam pool, the Module Map and the capstone.
 3. Then back to Autonomy & Robotics, unit 6.
 
@@ -12,9 +12,10 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 Vectors and machines | 12 | 57 | 9 (p1 to p9) | M-1 to M-12 | Four numbers that turn a city | live |
 | 2 Solving for the unknown | 13 | 60 | 11 (p10 to p20) | M-13 to M-25 | Three receipts | live |
+| 3 The nearest answer | 10 | 43 | 10 (p21 to p30) | M-26 to M-35 | to record | live |
 
 ## Numbers in use
-Next problem `math-p21`, next notebook page `M-26`.
+Next problem `math-p31`, next notebook page `M-36`.
 
 ## Page offsets (PDF page minus printed page)
 Strang 11 · Blitzstein & Hwang 17 · Labbe 1. Strang's text is read by machine from a scan, so matrices in it are garbled: work every number out again.

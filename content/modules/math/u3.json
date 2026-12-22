@@ -1,0 +1,3486 @@
+{
+  "unit": {
+    "id": "math-u3",
+    "title": "The nearest answer",
+    "lessons": [
+      {
+        "id": "math-u3-l1",
+        "title": "Spaces at right angles",
+        "minutes": 12,
+        "summary": "The four spaces of a matrix don’t only have the right sizes. They stand at right angles, two by two, and this unit lives from it.",
+        "steps": [
+          {
+            "id": "math-u3-l1-s1",
+            "type": "pretest",
+            "prompt": "A plumb line hangs from the ceiling. How does it stand to the lines you could draw on the floor through the point below it?",
+            "options": [
+              "Square to all of them",
+              "Square to one of them",
+              "Square to none of them"
+            ],
+            "answer": 0,
+            "explanation": "If it’s square to two different lines on the floor, it’s square to every mix of them, so to the whole floor. That’s what \"a line at a right angle to a plane\" means.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, p. 196"
+          },
+          {
+            "id": "math-u3-l1-s2",
+            "type": "pretest",
+            "prompt": "Two walls of a room meet at a right angle. Is every arrow in one wall square to every arrow in the other?",
+            "options": [
+              "Yes, that’s what the right angle means",
+              "No: the edge where they meet lies in both",
+              "Only if both walls have the same size"
+            ],
+            "answer": 1,
+            "explanation": "An arrow along the common edge lies in both walls, and it isn’t square to itself. So walls are not \"orthogonal spaces\" in the strict sense, however right the angle looks.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, p. 196"
+          },
+          {
+            "id": "math-u3-l1-s3",
+            "type": "concept",
+            "title": "Orthogonal spaces",
+            "body": "Two spaces $V$ and $W$ are **orthogonal** if **every** vector in $V$ is square to **every** vector in $W$:\n\n$$v \\cdot w = 0 \\;\\text{ for all } v \\text{ in } V, \\; w \\text{ in } W$$\n\nYou don’t have to test them all. Test the basis vectors of one against those of the other. Mixes follow by themselves.\n\nOrthogonal spaces share only the zero vector. A vector in both would be square to itself, so $v \\cdot v = 0$, and its length would be 0.",
+            "example": "The floor and the plumb line. In a plane: the two axes, or any two lines that cross at a right angle.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, pp. 196-197"
+          },
+          {
+            "id": "math-u3-l1-s4",
+            "type": "predict",
+            "prompt": "$u = (1, 0, 1)$ and $v = (0, 1, 1)$ span a sheet. Which arrow stands square to the whole sheet?",
+            "options": [
+              "$(1, 1, 1)$",
+              "$(0, 0, 1)$",
+              "$(1, 1, -1)$"
+            ],
+            "answer": 2,
+            "diagram": {
+              "widget": "space",
+              "params": {
+                "arrows": [
+                  {
+                    "to": [
+                      1,
+                      0,
+                      1
+                    ],
+                    "name": "u"
+                  },
+                  {
+                    "to": [
+                      0,
+                      1,
+                      1
+                    ],
+                    "name": "v"
+                  },
+                  {
+                    "to": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "name": "w",
+                    "color": 3
+                  }
+                ],
+                "span": [
+                  0,
+                  1
+                ],
+                "r": 2.5,
+                "yaw": 35,
+                "sliders": [
+                  {
+                    "param": "2x",
+                    "label": "w, first number",
+                    "min": -2,
+                    "max": 2,
+                    "step": 1,
+                    "value": 1
+                  },
+                  {
+                    "param": "2y",
+                    "label": "w, second number",
+                    "min": -2,
+                    "max": 2,
+                    "step": 1,
+                    "value": 1
+                  },
+                  {
+                    "param": "2z",
+                    "label": "w, third number",
+                    "min": -2,
+                    "max": 2,
+                    "step": 1,
+                    "value": 1
+                  }
+                ],
+                "goal": {
+                  "text": "Set w so that it’s square to u and to v.",
+                  "square": true
+                }
+              }
+            },
+            "check": "Bring both dot products to 0. Then walk round the sheet.",
+            "explanation": "$1 + 0 - 1 = 0$ and $0 + 1 - 1 = 0$. Two tests are enough for all the endless arrows in the sheet. Any multiple works too: together they form the line that’s square to it.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, pp. 196-197"
+          },
+          {
+            "id": "math-u3-l1-s5",
+            "type": "typed",
+            "prompt": "$(2, k, 1)$ is square to the plane spanned by $(1, 0, -2)$ and $(0, 1, 3)$. What is $k$?",
+            "number": {
+              "value": -3,
+              "tolerance": 0
+            },
+            "modelAnswer": "$2 - 2 = 0$ is fine for any $k$. The second test: $k + 3 = 0$, so $k = -3$.",
+            "explanation": "One dot product per basis vector of the plane. Both must be 0.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, pp. 196-197"
+          },
+          {
+            "id": "math-u3-l1-s6",
+            "type": "concept",
+            "title": "Rows and null space",
+            "body": "Look at $Ax = 0$ row by row: each row, dotted with $x$, gives 0. So\n\n$$\\text{row space} \\perp \\text{null space}$$\n\nThe same for $A^T y = 0$, on the output side:\n\n$$\\text{column space} \\perp \\text{left null space}$$\n\nAnd they’re not just orthogonal. Their sizes add up to the full number, $r + (n - r) = n$. So nothing is missing: the null space holds **everything** that’s square to the rows. Such a pair is called **orthogonal complements**.",
+            "example": "Floor and plumb line are complements: 2 + 1 = 3. Two crossing lines in space are only orthogonal: 1 + 1 isn’t 3, so a whole direction is missing.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, pp. 196-198"
+          },
+          {
+            "id": "math-u3-l1-s7",
+            "type": "sort",
+            "prompt": "What are these pairs in three-dimensional space?",
+            "categories": [
+              "Orthogonal complements",
+              "Only orthogonal",
+              "Not orthogonal"
+            ],
+            "items": [
+              {
+                "text": "The floor and the vertical line",
+                "category": 0
+              },
+              {
+                "text": "The x axis and the y axis",
+                "category": 1
+              },
+              {
+                "text": "Two walls that meet",
+                "category": 2
+              },
+              {
+                "text": "Row space and null space of a 5 by 3 matrix",
+                "category": 0
+              },
+              {
+                "text": "The line through (1, 1, 0) and the line through (1, 0, 0)",
+                "category": 2
+              }
+            ],
+            "explanation": "Complements must be square to each other and fill the space together. The x axis is missing the z axis: its complement is the whole y–z plane.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, pp. 196-198"
+          },
+          {
+            "id": "math-u3-l1-s8",
+            "type": "typed",
+            "prompt": "A space of dimension 5 lies in a space of dimension 12. What is the dimension of its orthogonal complement?",
+            "number": {
+              "value": 7,
+              "tolerance": 0
+            },
+            "modelAnswer": "12 − 5 = 7",
+            "explanation": "Write a basis as the 5 rows of a matrix. Its rank is 5, and the complement is its null space: 12 − 5.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, p. 201"
+          },
+          {
+            "id": "math-u3-l1-s9",
+            "type": "concept",
+            "title": "Every vector splits in two",
+            "body": "Because the pair fills the space, each $x$ is a sum in exactly one way:\n\n$$x = x_r + x_n$$\n\n$x_r$ is its part in the row space, $x_n$ its part in the null space, and the two are square to each other. Unit 2 used this split without saying how to find it. Now you can see it: **drop a perpendicular**.\n\nFor one row $a = (2, 1)$ and $x = (3, 4)$:\n\n$$\\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix} = \\begin{bmatrix} 4 \\\\ 2 \\end{bmatrix} + \\begin{bmatrix} -1 \\\\ 2 \\end{bmatrix}$$\n\n$(4, 2)$ lies along the row. $(-1, 2)$ is square to it.",
+            "example": "How to compute that first part is the subject of the next lesson. It’s one line of arithmetic.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, pp. 198-200"
+          },
+          {
+            "id": "math-u3-l1-s10",
+            "type": "predict",
+            "prompt": "The rows of this matrix lie along $(1, 1)$. Which part of $x = (3, 1)$ goes to zero?",
+            "options": [
+              "$(1, -1)$",
+              "$(2, 2)$",
+              "$(3, -1)$"
+            ],
+            "answer": 0,
+            "diagram": {
+              "widget": "inout",
+              "params": {
+                "m": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    0.5,
+                    0.5
+                  ]
+                ],
+                "x": [
+                  3,
+                  1
+                ],
+                "r": 4,
+                "rOut": 6,
+                "nulls": true,
+                "split": true
+              }
+            },
+            "check": "Look at the two coloured parts. Then drag x and see what stays the same when Ax does.",
+            "explanation": "$(3, 1) = (2, 2) + (1, -1)$. The second part gives $1 - 1 = 0$ in each row. $(2, 2)$ is the part that counts.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, pp. 198-200"
+          },
+          {
+            "id": "math-u3-l1-s11",
+            "type": "concept",
+            "title": "A proof that there’s no solution",
+            "body": "Someone claims that $Ax = b$ can’t be solved. How could they prove it in one line?\n\nWith a $y$ from the left null space. If $A^T y = 0$ but $y \\cdot b \\ne 0$, then\n\n$$0 = (A^T y) \\cdot x = y \\cdot (Ax) = y \\cdot b \\ne 0$$\n\nwhich can’t be. So there’s no $x$.\n\nAnd it always works. **Exactly one** of these is true:\n\n- $Ax = b$ has a solution.\n- Some $y$ is square to all columns, but not to $b$.",
+            "example": "Bill 3 should be bill 1 + bill 2, but it’s ₦50 more. Then y = (1, 1, −1) shows it: the left sides give 0, the right sides don’t.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, pp. 198-203"
+          },
+          {
+            "id": "math-u3-l1-s12",
+            "type": "typed",
+            "prompt": "The third row of $A$ is the sum of the first two, so $y = (1, 1, -1)$. For $b = (3, 5, 9)$, what is $y \\cdot b$? (If it isn’t 0, there’s no solution.)",
+            "number": {
+              "value": -1,
+              "tolerance": 0
+            },
+            "modelAnswer": "$3 + 5 - 9 = -1$. Not 0, so $Ax = b$ has no solution.",
+            "explanation": "You didn’t need A itself, only the fact about its rows. b isn’t in the column space, because everything in there is square to y.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, pp. 197-203"
+          },
+          {
+            "id": "math-u3-l1-s13",
+            "type": "typed",
+            "prompt": "Why can two orthogonal spaces have only the zero vector in common? Say it in one or two sentences.",
+            "keywords": [
+              "itself|v · v|v.v|own|self",
+              "length|0|zero"
+            ],
+            "modelAnswer": "A vector in both would have to be square to itself. Then v · v = 0, so its length is 0, and it’s the zero vector.",
+            "explanation": "It’s the reason why the two walls fail: they share a whole line.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, p. 196"
+          },
+          {
+            "id": "math-u3-l1-s14",
+            "type": "cloze",
+            "text": "From unit 2: for a matrix with $m$ rows, $n$ columns and rank $r$, the null space has dimension ___ and the left null space ___.",
+            "blanks": [
+              [
+                "n − r",
+                "n-r",
+                "n - r"
+              ],
+              [
+                "m − r",
+                "m-r",
+                "m - r"
+              ]
+            ],
+            "explanation": "Now you know more than the sizes: each of them stands square to its partner, and together the pairs fill the input side and the output side.",
+            "source": "Unit 2, lesson 10"
+          },
+          {
+            "id": "math-u3-l1-s15",
+            "type": "recall",
+            "prompt": "Close the lesson. Write what orthogonal spaces are, what a complement is, which pairs a matrix has, and how a vector splits.",
+            "keyPoints": [
+              "Every v square to every w; test the basis vectors",
+              "They share only 0",
+              "Row space ⟂ null space, column space ⟂ left null space",
+              "Complements: square, and the dimensions add up",
+              "x = row part + null part, in one way only",
+              "y with Aᵀy = 0 and y · b ≠ 0 proves: no solution"
+            ],
+            "page": "M-26",
+            "source": "Unit 3, lesson 1"
+          }
+        ],
+        "cards": [
+          {
+            "id": "math-c-orthogonal-spaces",
+            "kind": "what",
+            "front": "When are two subspaces orthogonal?",
+            "back": "When every vector of one is square to every vector of the other. It’s enough to test their basis vectors. They share only the zero vector.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, pp. 196-197"
+          },
+          {
+            "id": "math-c-row-null-square",
+            "kind": "why",
+            "front": "Why is the row space square to the null space?",
+            "back": "Ax = 0 says that each row, dotted with x, is 0. So x is square to every row and to all their mixes.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, pp. 196-197"
+          },
+          {
+            "id": "math-c-complement",
+            "kind": "what",
+            "front": "What is an orthogonal complement, and how large is it?",
+            "back": "All vectors that are square to a space. The two dimensions add up to the dimension of the whole.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, p. 198"
+          },
+          {
+            "id": "math-c-no-solution-proof",
+            "kind": "how",
+            "front": "How can you prove in one line that Ax = b has no solution?",
+            "back": "Find y with Aᵀy = 0 and y · b ≠ 0. Everything A can reach is square to y, and b isn’t.",
+            "source": "Strang, Introduction to Linear Algebra, §4.1, pp. 198-203"
+          }
+        ]
+      },
+      {
+        "id": "math-u3-l2",
+        "title": "A shadow on a line",
+        "minutes": 13,
+        "summary": "The nearest point on a line is where the perpendicular meets it. One division finds it, and it also tells your boat how far it is off its path.",
+        "notebookTask": {
+          "prompt": "A channel starts at $(2, 1)$ and runs along $(3, 4)$. A buoy is at $(10, 5)$. Find the point of the channel’s middle line nearest to the buoy, and the distance. Draw it.",
+          "page": "M-27",
+          "modelAnswer": "Take the start away: $b = (8, 4)$. $\\hat{x} = (24 + 16)/25 = 1.6$. $p = (4.8, 6.4)$, $e = (3.2, -2.4)$, $|e| = 4$. On the map the nearest point is $(6.8, 7.4)$. Check: $9.6 - 9.6 = 0$.",
+          "keyPoints": [
+            "Start taken away first",
+            "x̂ = 1.6",
+            "Nearest point (6.8, 7.4)",
+            "Distance 4, checked with a · e = 0"
+          ]
+        },
+        "steps": [
+          {
+            "id": "math-u3-l2-s1",
+            "type": "pretest",
+            "prompt": "You stand beside a straight road and want to reach it by the shortest way. How do you walk?",
+            "options": [
+              "Towards the nearest bend",
+              "At a right angle to the road",
+              "At 45° to the road"
+            ],
+            "answer": 1,
+            "explanation": "Any other way is the long side of a right-angled triangle, and that’s always longer. This one picture carries the whole unit.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 206-207"
+          },
+          {
+            "id": "math-u3-l2-s2",
+            "type": "pretest",
+            "prompt": "What is the point nearest to $(3, 4)$ on the first axis?",
+            "options": [
+              "(0, 0)",
+              "(5, 0)",
+              "(3, 0)"
+            ],
+            "answer": 2,
+            "explanation": "Drop straight down. The 3 stays, the 4 is the distance. On a slanted line it’s the same thing, only the arithmetic is one step longer.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, p. 206"
+          },
+          {
+            "id": "math-u3-l2-s3",
+            "type": "concept",
+            "title": "One condition, one number",
+            "body": "We look for the point $p$ on the line through $a$ that lies nearest to $b$. It’s some multiple of $a$:\n\n$$p = \\hat{x}\\, a$$\n\nWhat’s left over is the **error** $e = b - p$. It must be square to the line:\n\n$$a \\cdot (b - \\hat{x} a) = 0$$\n\nSolve for $\\hat{x}$ (say \"x hat\"):\n\n$$\\hat{x} = \\frac{a \\cdot b}{a \\cdot a}$$\n\n$p$ is called the **projection** of $b$ onto the line: its shadow, with the light falling square to the line.",
+            "example": "a = (2, 1), b = (3, 4): a · b = 10, a · a = 5, so x̂ = 2 and p = (4, 2). That was the row part in the last lesson.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 207-208"
+          },
+          {
+            "id": "math-u3-l2-s4",
+            "type": "predict",
+            "prompt": "$a = (2, 1)$ and $b = (2, 3.5)$. How many times $a$ do you have to walk to be nearest to $b$?",
+            "options": [
+              "0.8 times",
+              "1.5 times",
+              "2.2 times"
+            ],
+            "answer": 1,
+            "diagram": {
+              "widget": "shadow",
+              "params": {
+                "a": [
+                  2,
+                  1
+                ],
+                "b": [
+                  2,
+                  3.5
+                ],
+                "slider": {
+                  "param": "x",
+                  "label": "How many times a",
+                  "min": -1,
+                  "max": 2.5,
+                  "step": 0.1,
+                  "value": 0
+                },
+                "r": 5,
+                "goal": {
+                  "text": "Walk along the line until the gap e is as short as it can be.",
+                  "near": true
+                }
+              }
+            },
+            "check": "Watch two numbers: the length of e, and a · e.",
+            "explanation": "$a \\cdot b = 4 + 3.5 = 7.5$ and $a \\cdot a = 5$. The length of $e$ is smallest exactly where $a \\cdot e$ passes through 0. Before that point it’s positive: you should walk further.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 207-208"
+          },
+          {
+            "id": "math-u3-l2-s5",
+            "type": "typed",
+            "prompt": "$a = (1, 2, 2)$ and $b = (6, 3, 3)$. What is $\\hat{x}$?",
+            "number": {
+              "value": 2,
+              "tolerance": 0
+            },
+            "modelAnswer": "$a \\cdot b = 6 + 6 + 6 = 18$, $a \\cdot a = 1 + 4 + 4 = 9$. So $\\hat{x} = 2$, $p = (2, 4, 4)$ and $e = (4, -1, -1)$.",
+            "explanation": "Check: $a \\cdot e = 4 - 2 - 2 = 0$. This check takes three seconds, and it finds nearly every slip. If you got 18, you forgot to divide.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 207-208"
+          },
+          {
+            "id": "math-u3-l2-s6",
+            "type": "concept",
+            "title": "A matrix that casts shadows",
+            "body": "Write the projection as something that acts on $b$:\n\n$$p = a \\, \\frac{a^T b}{a^T a} = \\underbrace{\\frac{a\\, a^T}{a^T a}}_{P} \\, b$$\n\nColumn times row: a whole table, of rank 1. For $a = (2, 1)$:\n\n$$P = \\frac{1}{5} \\begin{bmatrix} 4 & 2 \\\\ 2 & 1 \\end{bmatrix}$$\n\nTwo marks of every projection matrix:\n\n- $P^2 = P$. A shadow of a shadow is the same shadow.\n- $P^T = P$. It’s symmetric.\n\nThe length of $a$ doesn’t matter. $2a$ gives the same line and the same $P$.",
+            "example": "P is the machine from unit 1 that squashes the plane onto a line. Its determinant is 0: you can’t get b back from its shadow.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 208-209"
+          },
+          {
+            "id": "math-u3-l2-s7",
+            "type": "typed",
+            "prompt": "$P$ projects onto the line through $a = (1, 3)$. What is the bottom right number of $P$?",
+            "number": {
+              "value": 0.9,
+              "tolerance": 0.001
+            },
+            "modelAnswer": "$P = \\frac{1}{10} \\begin{bmatrix} 1 & 3 \\\\ 3 & 9 \\end{bmatrix}$, so 9/10.",
+            "explanation": "The table is a times aᵀ: 3 · 3 = 9. Then divide by a · a = 10. The diagonal adds up to 1, the dimension of the line. That holds for every projection.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 208-209"
+          },
+          {
+            "id": "math-u3-l2-s8",
+            "type": "mcq",
+            "prompt": "$P$ is a projection. What is $P(Pb)$, and what is $P e$ for the error $e = b - Pb$?",
+            "options": [
+              "$P(Pb) = Pb$ and $Pe = 0$",
+              "$P(Pb) = 0$ and $Pe = e$",
+              "$P(Pb) = b$ and $Pe = 0$"
+            ],
+            "answer": 0,
+            "explanation": "$Pb$ is on the line already, so nothing changes. $e$ is square to the line, so its shadow is a single point. $b$ never comes back: what was lost is in $e$.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 208-210"
+          },
+          {
+            "id": "math-u3-l2-s9",
+            "type": "predict",
+            "prompt": "The shadow of $b$ on the line shall be the ring at $(2, 1)$. How many different $b$ would do?",
+            "options": [
+              "Only one",
+              "A whole line of them",
+              "Two, one on each side"
+            ],
+            "answer": 1,
+            "diagram": {
+              "widget": "shadow",
+              "params": {
+                "a": [
+                  4,
+                  2
+                ],
+                "b": [
+                  4,
+                  1
+                ],
+                "drag": [
+                  "b"
+                ],
+                "r": 5,
+                "goal": {
+                  "text": "Drag b until its shadow lies in the ring. Then find another b that does it.",
+                  "p": [
+                    2,
+                    1
+                  ]
+                }
+              }
+            },
+            "check": "b has to be off the line, or it’s too easy.",
+            "explanation": "All $b$ on the perpendicular through $(2, 1)$: for example $(1, 3)$ and $(3, -1)$. They differ by a vector from the null space of $P$. You know this pattern from \"All the answers\" in unit 2.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 207-210"
+          },
+          {
+            "id": "math-u3-l2-s10",
+            "type": "concept",
+            "title": "Pythagoras keeps the books",
+            "body": "$p$ and $e$ are square to each other, and together they make $b$. So\n\n$$|b|^2 = |p|^2 + |e|^2$$\n\nThe line explains $|p|^2$, and $|e|^2$ is what it can’t explain. This will be the way to measure how good a fit is.\n\nThe error is a projection too. It’s the shadow on the complement:\n\n$$e = (I - P)\\, b$$\n\nSometimes that’s the easier side to compute.",
+            "example": "Your boat should follow a straight path. Seen from the start of the path, p is how far it has come and |e| is how far it is off to the side: the cross-track error.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 207-210"
+          },
+          {
+            "id": "math-u3-l2-s11",
+            "type": "typed",
+            "prompt": "The path starts at the origin and runs along $(4, 3)$. Your boat is at $(6, 2)$, in metres. How many metres is it off the path?",
+            "number": {
+              "value": 2,
+              "tolerance": 0.01,
+              "unit": "m"
+            },
+            "modelAnswer": "$\\hat{x} = (24 + 6)/25 = 1.2$, $p = (4.8, 3.6)$, $e = (1.2, -1.6)$, $|e| = \\sqrt{1.44 + 2.56} = 2$.",
+            "explanation": "And it has come |p| = 6 m along the path. Two numbers, and the steering has all it needs. Check: 36 + 4 = 40 = 6² + 2².",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 207-208"
+          },
+          {
+            "id": "math-u3-l2-s12",
+            "type": "order",
+            "prompt": "Find the nearest point on a line, and be sure of it.",
+            "items": [
+              "Work out a · b and a · a",
+              "Divide: x̂ = a · b / a · a",
+              "Multiply: p = x̂ a",
+              "Subtract: e = b − p",
+              "Check that a · e = 0"
+            ],
+            "explanation": "If the line doesn’t go through the origin, first take its starting point away from b, and add it back to p at the end.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 207-208"
+          },
+          {
+            "id": "math-u3-l2-s13",
+            "type": "typed",
+            "prompt": "From unit 1: for a unit arrow $u$, $u \\cdot b$ is already the length of the shadow. Which part of the formula for $\\hat{x}$ drops out, and why?",
+            "keywords": [
+              "a · a|a.a|aᵀa|denominator|division|dividing|bottom|divide|u · u|u.u",
+              "1|one"
+            ],
+            "modelAnswer": "The division by a · a. A unit arrow has u · u = 1.",
+            "explanation": "That’s why unit arrows are so pleasant. Later in this unit you’ll make all axes of this kind.",
+            "source": "Unit 1, lesson 4"
+          },
+          {
+            "id": "math-u3-l2-s14",
+            "type": "recall",
+            "prompt": "Close the lesson. Draw b, the line, p and e. Write the formula for x̂, the projection matrix with its two marks, and the check.",
+            "keyPoints": [
+              "p = x̂a with x̂ = a·b / a·a",
+              "e = b − p is square to a: the check",
+              "P = aaᵀ / aᵀa, rank 1",
+              "P² = P and Pᵀ = P",
+              "|b|² = |p|² + |e|²",
+              "I − P gives the error",
+              "Cross-track error = |e|"
+            ],
+            "page": "M-27",
+            "source": "Unit 3, lesson 2"
+          }
+        ],
+        "cards": [
+          {
+            "id": "math-c-project-line",
+            "kind": "how",
+            "front": "How do you project b onto the line through a?",
+            "back": "x̂ = a·b / a·a, then p = x̂a. Check that e = b − p is square to a.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 207-208"
+          },
+          {
+            "id": "math-c-why-perpendicular",
+            "kind": "why",
+            "front": "Why is the nearest point on a line the one where the error is square to it?",
+            "back": "For any other point, the way to b is the long side of a right-angled triangle, so it’s longer.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 206-207"
+          },
+          {
+            "id": "math-c-projection-marks",
+            "kind": "what",
+            "front": "How do you recognise a projection matrix?",
+            "back": "P² = P (projecting twice changes nothing) and Pᵀ = P (symmetric).",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 208-209"
+          },
+          {
+            "id": "math-c-cross-track",
+            "kind": "when",
+            "front": "Your boat follows a straight path. Where do you meet a projection?",
+            "back": "Take the start of the path away from the boat’s position and project onto the path. |p| is how far it has come, |e| is how far it’s off to the side.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 207-208"
+          }
+        ]
+      },
+      {
+        "id": "math-u3-l3",
+        "title": "A shadow on a plane",
+        "minutes": 14,
+        "summary": "The same idea with two directions, or twenty. The error must be square to every column, and that gives the normal equations.",
+        "notebookTask": {
+          "prompt": "Project $b = (4, 0, 1)$ onto the plane spanned by $(1, 0, 1)$ and $(1, 1, 0)$. Give $\\hat{x}$, $p$ and $e$, and check $e$ against both columns.",
+          "page": "M-28",
+          "modelAnswer": "$A^T A = \\begin{bmatrix} 2 & 1 \\\\ 1 & 2 \\end{bmatrix}$, $A^T b = (5, 4)$. $\\hat{x} = (2, 1)$, $p = (3, 1, 2)$, $e = (1, -1, -1)$. Checks: $1 - 1 = 0$ and $1 - 1 = 0$.",
+          "keyPoints": [
+            "AᵀA and Aᵀb by dot products",
+            "x̂ = (2, 1)",
+            "p = (3, 1, 2)",
+            "e square to both columns"
+          ]
+        },
+        "steps": [
+          {
+            "id": "math-u3-l3-s1",
+            "type": "pretest",
+            "prompt": "A lamp hangs above a table. You want the point of the table nearest to it. Which condition do you need?",
+            "options": [
+              "The way to it is square to one edge of the table",
+              "The way to it goes through the middle of the table",
+              "The way to it is square to two different directions in the table"
+            ],
+            "answer": 2,
+            "explanation": "Square to one direction isn’t enough: you could still move along the other and get nearer. Two directions span the table, so two conditions settle it.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 209-210"
+          },
+          {
+            "id": "math-u3-l3-s2",
+            "type": "pretest",
+            "prompt": "$b$ lies in the plane already. What is its nearest point in the plane?",
+            "options": [
+              "b itself",
+              "The origin",
+              "There isn’t one"
+            ],
+            "answer": 0,
+            "explanation": "Then the error is 0. A good formula has to know this case too, and ours does.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 209-210"
+          },
+          {
+            "id": "math-u3-l3-s3",
+            "type": "concept",
+            "title": "The normal equations",
+            "body": "Put the directions of the plane into the columns of $A$. Every point of it is a mix $Ax$. We look for the mix nearest to $b$:\n\n$$p = A\\hat{x}$$\n\nThe error must be square to **each column**. All these dot products together are a product with $A^T$:\n\n$$A^T (b - A\\hat{x}) = 0$$\n\nThat gives the **normal equations** (\"normal\" is an old word for square):\n\n$$A^T A \\, \\hat{x} = A^T b$$\n\nTwo columns: two equations. It doesn’t matter how long the columns are.",
+            "example": "With a single column a, it says aᵀa x̂ = aᵀb. That’s the formula of the last lesson.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 209-210"
+          },
+          {
+            "id": "math-u3-l3-s4",
+            "type": "predict",
+            "prompt": "$u = (1, 0, 1)$, $v = (0, 1, 1)$, and $b = (0, 0, 3)$ stands straight up. How much of $u$ and of $v$ brings you nearest to it?",
+            "options": [
+              "1.5 of each",
+              "1 of each",
+              "3 of each"
+            ],
+            "answer": 1,
+            "diagram": {
+              "widget": "space",
+              "params": {
+                "arrows": [
+                  {
+                    "to": [
+                      1,
+                      0,
+                      1
+                    ],
+                    "name": "u"
+                  },
+                  {
+                    "to": [
+                      0,
+                      1,
+                      1
+                    ],
+                    "name": "v"
+                  },
+                  {
+                    "to": [
+                      0,
+                      0,
+                      3
+                    ],
+                    "name": "b",
+                    "color": 3
+                  }
+                ],
+                "span": [
+                  0,
+                  1
+                ],
+                "mix": true,
+                "r": 3,
+                "yaw": 40,
+                "sliders": [
+                  {
+                    "param": "c",
+                    "label": "How much u",
+                    "min": 0,
+                    "max": 3,
+                    "step": 0.5,
+                    "value": 0
+                  },
+                  {
+                    "param": "d",
+                    "label": "How much v",
+                    "min": 0,
+                    "max": 3,
+                    "step": 0.5,
+                    "value": 0
+                  }
+                ],
+                "goal": {
+                  "text": "Mix u and v so that p comes as near to b as it can.",
+                  "near": true
+                }
+              }
+            },
+            "check": "Both u · e and v · e must become 0. Then look at the length of e.",
+            "explanation": "$p = (1, 1, 2)$, $e = (-1, -1, 1)$, length 1.73. With 1.5 of each you’d have the height right, but you’d be 2.1 away: too far out to the side.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 209-210"
+          },
+          {
+            "id": "math-u3-l3-s5",
+            "type": "typed",
+            "prompt": "$A = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\\\ 1 & 1 \\end{bmatrix}$ and $b = (1, 2, 6)$. Set up and solve the normal equations. What is the first number of $\\hat{x}$?",
+            "number": {
+              "value": 2,
+              "tolerance": 0.001
+            },
+            "modelAnswer": "$A^T A = \\begin{bmatrix} 2 & 1 \\\\ 1 & 2 \\end{bmatrix}$, $A^T b = (7, 8)$. So $\\hat{x} = (2, 3)$, $p = (2, 3, 5)$ and $e = (-1, -1, 1)$.",
+            "explanation": "Each number of AᵀA is a dot product of two columns, and each number of Aᵀb a column with b. Check e: −1 + 1 = 0 with both columns.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 210-211"
+          },
+          {
+            "id": "math-u3-l3-s6",
+            "type": "match",
+            "prompt": "You have 100 measurements and 3 unknowns, so A is 100 by 3. Match the sizes.",
+            "pairs": [
+              [
+                "$A^T A$",
+                "3 by 3"
+              ],
+              [
+                "$A^T b$",
+                "A list of 3 numbers"
+              ],
+              [
+                "$P$",
+                "100 by 100"
+              ],
+              [
+                "$e$",
+                "A list of 100 numbers"
+              ]
+            ],
+            "explanation": "A hundred equations have shrunk to three. That’s why you hardly ever form P in a program: it’s the largest thing here, and you don’t need it.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 210-212"
+          },
+          {
+            "id": "math-u3-l3-s7",
+            "type": "concept",
+            "title": "The projection matrix",
+            "body": "Solve for $\\hat{x}$ and multiply by $A$:\n\n$$p = A\\,(A^T A)^{-1} A^T\\, b$$\n\nSo $P = A\\,(A^T A)^{-1} A^T$. It has the same two marks: $P^2 = P$ and $P^T = P$.\n\n**A warning.** It’s tempting to split the inverse into $A^{-1}(A^T)^{-1}$. Then everything would cancel, and $P = I$. But $A$ is a tall matrix. It has **no** inverse, so there’s nothing to split.\n\nIf $A$ is square and has an inverse, then $P$ really is $I$: the columns reach everything, and $b$ is its own shadow.",
+            "example": "For the plane of the last puzzle: P(0, 0, 3) = (1, 1, 2), and P(1, 1, 2) = (1, 1, 2).",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 210-211"
+          },
+          {
+            "id": "math-u3-l3-s8",
+            "type": "sort",
+            "prompt": "$P$ projects space onto a plane. True or false?",
+            "categories": [
+              "True",
+              "False"
+            ],
+            "items": [
+              {
+                "text": "$P^{2} = P$",
+                "category": 0
+              },
+              {
+                "text": "$P$ has an inverse",
+                "category": 1
+              },
+              {
+                "text": "$Pb = b$ if $b$ is in the plane",
+                "category": 0
+              },
+              {
+                "text": "$P^T = P$",
+                "category": 0
+              },
+              {
+                "text": "$|Pb|$ can be larger than $|b|$",
+                "category": 1
+              },
+              {
+                "text": "The rank of $P$ is 2",
+                "category": 0
+              }
+            ],
+            "explanation": "A shadow cast square to the plane is never longer than the thing itself. And since a whole line of points has the same shadow, there’s no way back.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 208-211"
+          },
+          {
+            "id": "math-u3-l3-s9",
+            "type": "concept",
+            "title": "When it works",
+            "body": "The normal equations have exactly one solution when $A^T A$ has an inverse. That’s so **exactly when the columns of $A$ are independent**.\n\nWhy? Say $A^T A x = 0$. Multiply by $x^T$:\n\n$$x^T A^T A x = |Ax|^2 = 0$$\n\nA length is 0 only for the zero vector, so $Ax = 0$. With independent columns that means $x = 0$.\n\nSo $A^T A$ throws away nothing that $A$ didn’t throw away already. They have the same null space.",
+            "example": "AᵀA is always square and symmetric, whatever the shape of A. And with independent columns all its pivots are positive.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 211-212"
+          },
+          {
+            "id": "math-u3-l3-s10",
+            "type": "typed",
+            "prompt": "You enter the same sensor column twice by mistake. What happens to the normal equations? And what about the shadow p?",
+            "keywords": [
+              "singular|no inverse|not invertible|endless|many|infinitely|fail|dependent|no unique|determinant",
+              "same|still|unique|stays|doesn’t change|only one|one point"
+            ],
+            "modelAnswer": "AᵀA becomes singular, and there are endlessly many x̂. The nearest point p is still the same single point: only its recipe isn’t unique any more.",
+            "explanation": "The plane hasn’t changed, so the nearest point hasn’t either. With \"columns nearly the same\" you get the wobbly case from unit 2, lesson 13.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 211-212"
+          },
+          {
+            "id": "math-u3-l3-s11",
+            "type": "typed",
+            "prompt": "Sometimes the complement is easier. The plane is $x + 2y + 2z = 0$. How far is $b = (3, 3, 3)$ from it?",
+            "number": {
+              "value": 5,
+              "tolerance": 0.01
+            },
+            "modelAnswer": "The normal $n = (1, 2, 2)$ spans the complement. $e = \\dfrac{n \\cdot b}{n \\cdot n}\\, n = \\dfrac{15}{9}(1, 2, 2)$, and its length is $\\dfrac{15}{3} = 5$.",
+            "explanation": "One division instead of a 2 by 2 system. A robot does this with every point of a laser scan: how high is it above the ground?",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 207-210"
+          },
+          {
+            "id": "math-u3-l3-s12",
+            "type": "order",
+            "prompt": "Project b onto the space spanned by some columns.",
+            "items": [
+              "Put the columns into A",
+              "Work out AᵀA and Aᵀb",
+              "Solve AᵀA x̂ = Aᵀb",
+              "Multiply: p = A x̂",
+              "Subtract: e = b − p",
+              "Check that Aᵀe = 0"
+            ],
+            "explanation": "By hand, this is the way. In programs a better one is used, and you’ll meet it in lesson 8.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 210-213"
+          },
+          {
+            "id": "math-u3-l3-s13",
+            "type": "cloze",
+            "text": "From unit 2: a $b$ that can’t be reached lies outside the ___ space. Its error $e$ satisfies $A^T e = 0$, so $e$ lies in the ___ null space.",
+            "blanks": [
+              [
+                "column"
+              ],
+              [
+                "left"
+              ]
+            ],
+            "explanation": "That’s the picture of the four spaces at work. b splits into p, which A can reach, and e, which it can’t.",
+            "source": "Unit 2, lesson 10"
+          },
+          {
+            "id": "math-u3-l3-s14",
+            "type": "recall",
+            "prompt": "Close the lesson. Derive the normal equations from one sentence about e. Write P with its marks, and say when there’s exactly one x̂.",
+            "keyPoints": [
+              "e = b − Ax̂ is square to every column",
+              "Aᵀ(b − Ax̂) = 0, so AᵀA x̂ = Aᵀb",
+              "p = A x̂, P = A(AᵀA)⁻¹Aᵀ",
+              "P² = P, Pᵀ = P; don’t split the inverse",
+              "One x̂ exactly when the columns are independent",
+              "Sometimes the complement is quicker"
+            ],
+            "page": "M-28",
+            "source": "Unit 3, lesson 3"
+          }
+        ],
+        "cards": [
+          {
+            "id": "math-c-normal-equations",
+            "kind": "derive",
+            "front": "Derive the normal equations.",
+            "back": "The error b − Ax̂ must be square to every column of A: Aᵀ(b − Ax̂) = 0. So AᵀA x̂ = Aᵀb.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 209-210"
+          },
+          {
+            "id": "math-c-projection-matrix",
+            "kind": "what",
+            "front": "What is the projection matrix onto the column space of A?",
+            "back": "P = A(AᵀA)⁻¹Aᵀ. P² = P and Pᵀ = P. For a tall A you mustn’t split the inverse.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 210-211"
+          },
+          {
+            "id": "math-c-ata-invertible",
+            "kind": "why",
+            "front": "Why does AᵀA have an inverse when the columns of A are independent?",
+            "back": "If AᵀAx = 0, then xᵀAᵀAx = |Ax|² = 0, so Ax = 0. With independent columns, that means x = 0.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 211-212"
+          },
+          {
+            "id": "math-c-same-column-twice",
+            "kind": "when",
+            "front": "Two columns of A are the same. What’s still unique, and what isn’t?",
+            "back": "The nearest point p is still unique. The recipe x̂ isn’t: AᵀA is singular.",
+            "source": "Strang, Introduction to Linear Algebra, §4.2, pp. 211-212"
+          }
+        ]
+      },
+      {
+        "id": "math-u3-l4",
+        "title": "More measurements than unknowns",
+        "minutes": 14,
+        "summary": "Ten receipts and two prices: no answer fits them all. The one with the smallest sum of squared errors is a shadow, so you already know how to find it.",
+        "notebookTask": {
+          "prompt": "A tank is drained. At $t = 0, 2, 4, 6$ minutes the level is $20, 17, 12, 9$ cm. Fit a line with the centred formula. When will the tank be empty, if it goes on like this? Work out the errors and check them.",
+          "page": "M-29",
+          "modelAnswer": "$\\bar{t} = 3$, average 14.5. $T = -3, -1, 1, 3$: $\\sum Tb = -60 - 17 + 12 + 27 = -38$, $\\sum T^2 = 20$, $D = -1.9$. Line: $14.5 - 1.9(t - 3) = 20.2 - 1.9t$. Empty at $20.2/1.9 = 10.6$ minutes. Errors: $-0.2, 0.6, -0.6, 0.2$, with sum 0.",
+          "keyPoints": [
+            "Average time 3, average level 14.5",
+            "Slope −1.9 cm a minute",
+            "Empty after about 10.6 minutes",
+            "Errors add up to 0"
+          ]
+        },
+        "steps": [
+          {
+            "id": "math-u3-l4-s1",
+            "type": "pretest",
+            "prompt": "Three people measure the same board: 10, 11 and 15 cm. You choose one number so that the squares of the three misses add up to as little as possible. Which one?",
+            "options": [
+              "11, the one in the middle",
+              "12.5, halfway between the ends",
+              "12, the average"
+            ],
+            "answer": 2,
+            "explanation": "Misses of 2, 1 and 3 give 4 + 1 + 9 = 14. For 11 it’s 1 + 0 + 16 = 17. The average is the least squares answer to the simplest of all questions.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 218-222"
+          },
+          {
+            "id": "math-u3-l4-s2",
+            "type": "pretest",
+            "prompt": "You draw the best line through many scattered points. Through how many of them must it go?",
+            "options": [
+              "Maybe none at all",
+              "Exactly one",
+              "At least two"
+            ],
+            "answer": 0,
+            "explanation": "It has to come near to all of them, and that may mean hitting none. A line forced through two of the points ignores all the others.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 218-219"
+          },
+          {
+            "id": "math-u3-l4-s3",
+            "type": "concept",
+            "title": "No solution? Then the nearest one",
+            "body": "A line $C + Dt$ through three points gives three equations for two unknowns:\n\n$$\\begin{bmatrix} 1 & t_1 \\\\ 1 & t_2 \\\\ 1 & t_3 \\end{bmatrix} \\begin{bmatrix} C \\\\ D \\end{bmatrix} = \\begin{bmatrix} b_1 \\\\ b_2 \\\\ b_3 \\end{bmatrix}$$\n\nUsually $b$ isn’t in the column space, so nobody can solve it. Instead make the error $e = b - Ax$ as **short** as possible:\n\n$$|e|^2 = e_1^2 + e_2^2 + \\dots + e_m^2$$\n\nThe nearest $Ax$ is the shadow of $b$. So the best $\\hat{x}$ comes from\n\n$$A^T A \\,\\hat{x} = A^T b$$\n\nThis is called **least squares**.",
+            "example": "The errors are the vertical gaps between the points and the line. Not the shortest distances to the line: those belong to another method, in unit 4.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 218-221"
+          },
+          {
+            "id": "math-u3-l4-s4",
+            "type": "predict",
+            "prompt": "Three points: $(0, 1)$, $(1, 1)$ and $(2, 4)$. How steep is the best line?",
+            "options": [
+              "1",
+              "1.5",
+              "3"
+            ],
+            "answer": 1,
+            "diagram": {
+              "widget": "fit",
+              "params": {
+                "points": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    4
+                  ]
+                ],
+                "shapes": [
+                  "one",
+                  "t"
+                ],
+                "view": [
+                  -0.3,
+                  2.6,
+                  -1,
+                  5
+                ],
+                "x": "t",
+                "y": "b",
+                "formula": "b = c0 + c1·t",
+                "squares": true,
+                "along": [
+                  "sum of errors",
+                  "errors · t"
+                ],
+                "sliders": [
+                  {
+                    "param": "c0",
+                    "label": "C: height at t = 0",
+                    "min": -1,
+                    "max": 4,
+                    "step": 0.5,
+                    "value": 2
+                  },
+                  {
+                    "param": "c1",
+                    "label": "D: slope",
+                    "min": -1,
+                    "max": 3,
+                    "step": 0.5,
+                    "value": 0
+                  }
+                ],
+                "goal": {
+                  "text": "Make the blue squares as small as you can, all together."
+                }
+              }
+            },
+            "check": "When you’ve found it, look at the last line: two dot products.",
+            "explanation": "$C = 0.5$ and $D = 1.5$, with the errors $0.5$, $-1$ and $0.5$. Both dot products are 0: the error is square to the column of ones and to the column of times. Slope 3 would hit the last two points and miss the first by 3.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 218-222"
+          },
+          {
+            "id": "math-u3-l4-s5",
+            "type": "typed",
+            "prompt": "Points $(0, 2)$, $(1, 3)$, $(2, 7)$. Set up the normal equations. What is the slope $D$?",
+            "number": {
+              "value": 2.5,
+              "tolerance": 0.001
+            },
+            "modelAnswer": "$3C + 3D = 12$ and $3C + 5D = 17$. So $2D = 5$, $D = 2.5$ and $C = 1.5$.",
+            "explanation": "$A^T A$ holds the number of points, the sum of the times and the sum of their squares. $A^T b$ holds the sum of $b$ and the sum of $t \\cdot b$. Errors: 0.5, −1, 0.5. They add up to 0.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 220-222"
+          },
+          {
+            "id": "math-u3-l4-s6",
+            "type": "concept",
+            "title": "Why squares?",
+            "body": "Why not simply add up the sizes of the errors? Three reasons for squares:\n\n1. They lead to **linear** equations, solved in one go.\n2. One large miss counts more than many small ones.\n3. If the errors follow a bell curve, this is also the **most likely** answer. (Unit 8 shows why.)\n\nAnd there’s a price: one wild measurement pulls hard. More about that in the next lesson.\n\nThe simplest case: fit a **constant**. $A$ is a column of ones, $A^T A = m$, $A^T b$ is the sum. So $\\hat{x}$ is the **average**.",
+            "example": "So when you average ten readings, you’re projecting an arrow with ten numbers onto the line through (1, 1, …, 1).",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 219-226"
+          },
+          {
+            "id": "math-u3-l4-s7",
+            "type": "typed",
+            "prompt": "A depth is measured four times: 4.1, 4.3, 4.2 and 4.6 m. What’s the least squares answer?",
+            "number": {
+              "value": 4.3,
+              "tolerance": 0.005,
+              "unit": "m"
+            },
+            "modelAnswer": "(4.1 + 4.3 + 4.2 + 4.6)/4 = 17.2/4 = 4.3 m",
+            "explanation": "The errors are −0.2, 0, −0.1 and 0.3. They add up to 0, because the error is square to the column of ones.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 222-226"
+          },
+          {
+            "id": "math-u3-l4-s8",
+            "type": "mcq",
+            "prompt": "You fit a line with a constant term. What do you know about the errors without computing them?",
+            "options": [
+              "They’re all smaller than the measurements",
+              "They add up to zero",
+              "Half of them are zero"
+            ],
+            "answer": 1,
+            "explanation": "$e$ is square to every column, and one of the columns is $(1, 1, \\dots, 1)$. If your errors don’t add up to 0, there’s a slip somewhere. A line without a constant term doesn’t have this property.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 221-224"
+          },
+          {
+            "id": "math-u3-l4-s9",
+            "type": "concept",
+            "title": "A small trick: centre the times",
+            "body": "Measure time from its average $\\bar{t}$, with $T = t - \\bar{t}$. Then the $T$ add up to 0, the two columns are square to each other, and $A^T A$ has zeros beside its diagonal. The equations fall apart into two easy ones:\n\n$$C = \\text{average of } b \\qquad D = \\frac{\\sum T b}{\\sum T^2}$$\n\nThe line is $C + D\\,(t - \\bar{t}\\,)$. So **the best line always goes through the middle point**: average time, average value.\n\nSquare columns make everything easy. The second half of this unit is built on that.",
+            "example": "Times 0, 1, 2 have the average 1, so T = −1, 0, 1. Then D = (b₃ − b₁)/2. The middle point only moves the line up or down.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 222-223"
+          },
+          {
+            "id": "math-u3-l4-s10",
+            "type": "typed",
+            "prompt": "Times $T = -2, -1, 0, 1, 2$ and values $b = 1, 3, 4, 6, 6$. What is the slope?",
+            "number": {
+              "value": 1.3,
+              "tolerance": 0.001
+            },
+            "modelAnswer": "$\\sum T b = -2 - 3 + 0 + 6 + 12 = 13$ and $\\sum T^2 = 10$. So $D = 1.3$, and $C = 20/5 = 4$.",
+            "explanation": "You can do this in your head while standing on the quay. The points far from the middle count most: their T is large.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 222-223"
+          },
+          {
+            "id": "math-u3-l4-s11",
+            "type": "mcq",
+            "prompt": "In Python, A has 500 rows and 3 columns. Which line gives the least squares answer?",
+            "options": [
+              "np.linalg.solve(A, b)",
+              "np.linalg.inv(A) @ b",
+              "np.linalg.lstsq(A, b)"
+            ],
+            "answer": 2,
+            "explanation": "solve and inv want a square matrix and refuse. lstsq gives back x̂, the sum of the squared errors, the rank and the singular values. Look at the rank: is it 3?",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 221-226"
+          },
+          {
+            "id": "math-u3-l4-s12",
+            "type": "typed",
+            "prompt": "You have 50 readings and 2 unknowns. A friend says: \"Just use the first two readings, then you get an exact answer.\" What do you say?",
+            "keywords": [
+              "error|noise|wrong|mistake|inaccura|off",
+              "other|rest|48|all|average|check|more|ignore|throw"
+            ],
+            "modelAnswer": "Exact only means that it fits those two readings, with their errors. The other 48 are thrown away, though they would average the errors out and show how good the answer is.",
+            "explanation": "With as many readings as unknowns the error is always 0. That isn’t a sign of quality: you’ve just lost the chance to see it.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 218-222"
+          },
+          {
+            "id": "math-u3-l4-s13",
+            "type": "cloze",
+            "text": "From unit 2: with more equations than unknowns, $b$ has to pass $m - r$ ___. Measured numbers don’t. So we replace $b$ by the nearest vector in the ___ space.",
+            "blanks": [
+              [
+                "tests",
+                "conditions",
+                "checks",
+                "test",
+                "condition"
+              ],
+              [
+                "column"
+              ]
+            ],
+            "explanation": "p passes all the tests, and Ax̂ = p has an exact solution.",
+            "source": "Unit 2, lesson 10"
+          },
+          {
+            "id": "math-u3-l4-s14",
+            "type": "recall",
+            "prompt": "Close the lesson. Write what least squares makes small, the equations for a line, the trick with the average time, and what you know about the errors.",
+            "keyPoints": [
+              "Minimise |b − Ax|², the sum of squared errors",
+              "The best Ax is the shadow of b: AᵀA x̂ = Aᵀb",
+              "Fitting a constant gives the average",
+              "With a constant term, the errors add up to 0",
+              "Centred: C = average, D = ΣTb / ΣT²",
+              "The best line goes through the middle point",
+              "np.linalg.lstsq(A, b)"
+            ],
+            "page": "M-29",
+            "source": "Unit 3, lesson 4"
+          }
+        ],
+        "cards": [
+          {
+            "id": "math-c-least-squares",
+            "kind": "what",
+            "front": "What does least squares do when Ax = b has no solution?",
+            "back": "It finds the x̂ that makes |b − Ax|² smallest. Ax̂ is the shadow of b on the column space: AᵀA x̂ = Aᵀb.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 218-221"
+          },
+          {
+            "id": "math-c-why-squares",
+            "kind": "why",
+            "front": "Why squares, and not simply the sizes of the errors?",
+            "back": "They give linear equations, punish large misses, and are the most likely answer when errors follow a bell curve. The price: one wild point pulls hard.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 219-226"
+          },
+          {
+            "id": "math-c-errors-sum-zero",
+            "kind": "why",
+            "front": "Why do the errors of a line fit add up to zero?",
+            "back": "The error is square to every column of A, and the constant term is a column of ones.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 221-224"
+          },
+          {
+            "id": "math-c-centred-line",
+            "kind": "how",
+            "front": "How do you fit a line quickly by hand?",
+            "back": "Measure time from its average: T = t − t̄. Then C is the average of b, and D = ΣTb / ΣT².",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 222-223"
+          },
+          {
+            "id": "math-c-average-is-projection",
+            "kind": "why",
+            "front": "Why is an average a least squares answer?",
+            "back": "Fitting a constant means A is a column of ones: AᵀA = m and Aᵀb is the sum. So x̂ = sum / m.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 222-226"
+          }
+        ]
+      },
+      {
+        "id": "math-u3-l5",
+        "title": "Fitting your boat’s drag",
+        "minutes": 14,
+        "summary": "Lines aren’t all. Any mix of known shapes can be fitted the same way. The errors that remain tell you whether you chose the right shapes.",
+        "notebookTask": {
+          "prompt": "Write Python that fits $R = c_1 v + c_2 v^2$ to the five tows of the puzzle ($v$ = 0.5, 1, 1.5, 2, 2.5; $R$ = 5, 13, 29.5, 47, 73). Print the two numbers and the errors, and predict the pull at 3 m/s. Do the errors show a pattern?",
+          "page": "M-30",
+          "modelAnswer": "```python\nimport numpy as np\nv = np.array([0.5, 1, 1.5, 2, 2.5])\nR = np.array([5, 13, 29.5, 47, 73])\nA = np.c_[v, v**2]\nc, *_ = np.linalg.lstsq(A, R, rcond=None)\nprint(c, R - A @ c)\nprint(c @ [3, 9])\n```\nThe numbers come out near 4 and 10, and the pull at 3 m/s near 102 N. The errors stay below 1.5 N and change sign without a bow.",
+          "keyPoints": [
+            "Two columns: v and v²",
+            "About 4 and 10",
+            "Errors without a pattern",
+            "3 m/s lies outside the data: careful"
+          ]
+        },
+        "steps": [
+          {
+            "id": "math-u3-l5-s1",
+            "type": "pretest",
+            "prompt": "You tow a hull. At twice the speed, the pull is about four times as large. Which formula fits?",
+            "options": [
+              "pull = c · v²",
+              "pull = c · v",
+              "pull = c + v"
+            ],
+            "answer": 0,
+            "explanation": "Twice the speed, squared, is four times. Real hulls have a bit of both, a part with v and a part with v², and you’ll find both numbers from a log.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 223-224"
+          },
+          {
+            "id": "math-u3-l5-s2",
+            "type": "pretest",
+            "prompt": "You want to find the numbers a and n. Which formula can NOT be fitted directly with the normal equations?",
+            "options": [
+              "$R = a\\,v + n\\,v^2$",
+              "$R = a\\,v^{n}$",
+              "$R = a + n\\,\\sqrt{v}$"
+            ],
+            "answer": 1,
+            "explanation": "The unknown n sits in an exponent, so the formula isn’t a mix of known columns. The other two are: v, v², √v and 1 are just numbers once you know v.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 223-225"
+          },
+          {
+            "id": "math-u3-l5-s3",
+            "type": "concept",
+            "title": "Linear in what you don’t know",
+            "body": "\"Linear\" in least squares means linear in the **unknowns**. The curve itself may bend as it likes.\n\nFor the pull at speed $v$:\n\n$$R = c_1 v + c_2 v^2$$\n\nEach measurement gives a row $(v,\\; v^2)$. The columns of $A$ are the **shapes**, worked out at the measured speeds:\n\n$$A = \\begin{bmatrix} v_1 & v_1^2 \\\\ v_2 & v_2^2 \\\\ \\vdots & \\vdots \\end{bmatrix} \\qquad x = \\begin{bmatrix} c_1 \\\\ c_2 \\end{bmatrix}$$\n\nFrom here on everything is as before: $A^T A \\hat{x} = A^T b$. Parabolas, sines and cosines, one column for each sensor: anything goes.",
+            "example": "There’s no column of ones here, on purpose: at rest there’s no pull. What you leave out is knowledge too.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 223-224"
+          },
+          {
+            "id": "math-u3-l5-s4",
+            "type": "predict",
+            "prompt": "Five tows of a small hull. Is the pull mostly the straight part or mostly the squared part at 2.5 m/s?",
+            "options": [
+              "Mostly the straight part",
+              "About half and half",
+              "Mostly the squared part"
+            ],
+            "answer": 2,
+            "diagram": {
+              "widget": "fit",
+              "params": {
+                "points": [
+                  [
+                    0.5,
+                    5
+                  ],
+                  [
+                    1,
+                    13
+                  ],
+                  [
+                    1.5,
+                    29.5
+                  ],
+                  [
+                    2,
+                    47
+                  ],
+                  [
+                    2.5,
+                    73
+                  ]
+                ],
+                "shapes": [
+                  "t",
+                  "t2"
+                ],
+                "view": [
+                  0,
+                  2.7,
+                  0,
+                  80
+                ],
+                "x": "speed (m/s)",
+                "y": "pull (N)",
+                "formula": "pull = c0·v + c1·v²",
+                "digits": 0,
+                "sliders": [
+                  {
+                    "param": "c0",
+                    "label": "c₁: straight part",
+                    "min": 0,
+                    "max": 30,
+                    "step": 2,
+                    "value": 28
+                  },
+                  {
+                    "param": "c1",
+                    "label": "c₂: squared part",
+                    "min": 0,
+                    "max": 20,
+                    "step": 1,
+                    "value": 0
+                  }
+                ],
+                "goal": {
+                  "text": "Bend the curve onto the points.",
+                  "within": 1.6
+                }
+              }
+            },
+            "check": "Start with the squared part. Then use the straight one for the slow tows.",
+            "explanation": "About 4 and 10: at 2.5 m/s the straight part gives 10 N and the squared part more than 60. At 0.4 m/s they’d be equal. So for slow docking the straight part matters, for the trip home the squared one.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 223-224"
+          },
+          {
+            "id": "math-u3-l5-s5",
+            "type": "typed",
+            "prompt": "Fit only $R = c\\,v^2$ to three tows: $v = 1, 2, 3$ m/s with $R = 11, 42, 89$ N. What is $c$?",
+            "number": {
+              "value": 10,
+              "tolerance": 0.01
+            },
+            "modelAnswer": "One column $a = (1, 4, 9)$. $a \\cdot b = 11 + 168 + 801 = 980$ and $a \\cdot a = 1 + 16 + 81 = 98$. So $c = 10$.",
+            "explanation": "It’s the shadow on a line from lesson 2, only the line lies in a space with three measurements. The fast tow counts 81 of 98: the largest numbers decide.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 223-224; Strang, Introduction to Linear Algebra, §4.2, pp. 207-208"
+          },
+          {
+            "id": "math-u3-l5-s6",
+            "type": "concept",
+            "title": "Read the errors",
+            "body": "After the fit, plot what’s left: $e = b - A\\hat{x}$, over time or speed. If you’ve chosen the right shapes, it looks like **nothing**: scattered around 0 without a pattern.\n\nA pattern means that there’s something left to explain:\n\n- **A bow** (minus, plus, minus): a shape is missing.\n- **One spike:** a wild measurement.\n- **Wider and wider:** some readings are worse than others.\n- **A slow wave:** something changed while you measured.\n\nThe size matters too. Is the typical error about as large as your sensor’s noise?",
+            "example": "Fit a line to the pull, and the errors are plus at both ends and minus in the middle. The bow tells you: v² is missing.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 221-226"
+          },
+          {
+            "id": "math-u3-l5-s7",
+            "type": "match",
+            "prompt": "What do the errors tell you?",
+            "pairs": [
+              [
+                "Plus, minus, minus, plus",
+                "The curve needs another shape"
+              ],
+              [
+                "All small but one, which is huge",
+                "Look at that measurement"
+              ],
+              [
+                "Small at first, larger and larger",
+                "Don’t trust all readings alike"
+              ],
+              [
+                "Small, without any order",
+                "Leave it as it is"
+              ]
+            ],
+            "explanation": "A single number such as \"the sum of squares\" can’t show you any of this. Always look at the picture.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 221-226"
+          },
+          {
+            "id": "math-u3-l5-s8",
+            "type": "predict",
+            "prompt": "Five depth readings of about 4 m. One of them jumps to 14 m, because a fish swam by. How far do the average and the middle value move?",
+            "options": [
+              "Both by 2 m",
+              "The average by 2 m, the middle value hardly at all",
+              "Neither moves much"
+            ],
+            "answer": 1,
+            "diagram": {
+              "widget": "fit",
+              "params": {
+                "points": [
+                  [
+                    1,
+                    4
+                  ],
+                  [
+                    2,
+                    4.4
+                  ],
+                  [
+                    3,
+                    3.6
+                  ],
+                  [
+                    4,
+                    4
+                  ],
+                  [
+                    5,
+                    4
+                  ]
+                ],
+                "shapes": [
+                  "one"
+                ],
+                "view": [
+                  0.4,
+                  5.6,
+                  0,
+                  16
+                ],
+                "x": "reading",
+                "y": "depth (m)",
+                "formula": "average = c0",
+                "drag": true,
+                "median": true,
+                "squares": true
+              }
+            },
+            "check": "Drag one point to the top. Watch the solid line and the dashed one.",
+            "explanation": "10 m too much, shared among five readings, is 2 m. The middle value only asks how many readings lie above it, not how far. Squares make a wild point strong: its square is huge, so the line runs after it.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 225-226"
+          },
+          {
+            "id": "math-u3-l5-s9",
+            "type": "concept",
+            "title": "Wild points",
+            "body": "Three ways to deal with a wild point:\n\n1. **Look at it first.** Is it a fish, a loose cable, or the discovery of the day?\n2. **Leave it out** if you know a reason. Write down that you did.\n3. **Use a method that holds up:** the middle value, or the smallest sum of error **sizes** instead of squares. There’s no simple equation for that, but a computer finds it.\n\nFor ten readings, nine times 0 and once 40, least squares says 4. The smallest sum of sizes says 0. The smallest largest error says 20. None of them is \"wrong\". They answer different questions.",
+            "example": "SciPy has it built in: scipy.optimize.least_squares(…, loss=\"soft_l1\") listens less to wild points.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 225-226"
+          },
+          {
+            "id": "math-u3-l5-s10",
+            "type": "typed",
+            "prompt": "A trick for $R = a\\,v^{n}$: take logarithms, and $\\log R = \\log a + n \\log v$ is a line. The pull grows from 12 N to 60 N when the speed doubles. What is $n$?",
+            "number": {
+              "value": 2.32,
+              "tolerance": 0.02
+            },
+            "modelAnswer": "$n = \\dfrac{\\log(60/12)}{\\log 2} = \\dfrac{\\log 5}{\\log 2} = 2.32$",
+            "explanation": "It’s the slope in a picture with logarithms on both axes. A little more than 2: at higher speed the hull also makes waves. (After taking logs, the errors are weighted differently: small values count more.)",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 223-225"
+          },
+          {
+            "id": "math-u3-l5-s11",
+            "type": "mcq",
+            "prompt": "You have 5 points and use 5 shapes: 1, v, v², v³, v⁴. The error is exactly 0. What do you have?",
+            "options": [
+              "A curve that also runs after the noise",
+              "The best possible model",
+              "Proof that v⁴ matters"
+            ],
+            "answer": 0,
+            "explanation": "Five unknowns can always hit five points. Between the points, and even more outside of them, the curve swings about. Keep a few points out of the fit and test the curve on those.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 222-224"
+          },
+          {
+            "id": "math-u3-l5-s12",
+            "type": "typed",
+            "prompt": "From unit 2: you only towed at 1.9, 2.0 and 2.1 m/s. The fit gives wild values for c₁ and c₂, and they change with every new log. Why, and what do you do?",
+            "keywords": [
+              "condition|nearly the same|nearly parallel|almost|similar|same direction|dependent|too close|narrow",
+              "speed|range|slower|faster|wider|other|more"
+            ],
+            "modelAnswer": "Over such a narrow range, the columns v and v² nearly point in the same direction. The system is ill-conditioned. Tow at very different speeds, slow and fast.",
+            "explanation": "No program can separate two shapes that look the same in your data. The cure is a better experiment, not a better solver.",
+            "source": "Unit 2, lesson 13"
+          },
+          {
+            "id": "math-u3-l5-s13",
+            "type": "recall",
+            "prompt": "Close the lesson. Write what \"linear\" means here, how to build A for a chosen formula, what patterns in the errors mean, and what to do about wild points.",
+            "keyPoints": [
+              "Linear in the unknowns; the curve may bend",
+              "Columns = shapes at the measured points",
+              "Leave out what you know to be zero",
+              "Errors: a bow, a spike, a funnel, or nothing",
+              "Average runs after a wild point, the middle value doesn’t",
+              "Too many shapes fit the noise",
+              "Similar columns: spread out the measurements"
+            ],
+            "page": "M-30",
+            "source": "Unit 3, lesson 5"
+          }
+        ],
+        "cards": [
+          {
+            "id": "math-c-linear-in-unknowns",
+            "kind": "what",
+            "front": "What does \"linear\" mean in linear least squares?",
+            "back": "The formula is a mix of known shapes with unknown amounts. The shapes may bend (v², sine), but no unknown may sit in an exponent or inside a sine.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 223-224"
+          },
+          {
+            "id": "math-c-read-residuals",
+            "kind": "how",
+            "front": "How do you judge a fit from its errors?",
+            "back": "Plot them. No pattern: fine. A bow: a shape is missing. One spike: a wild measurement. A funnel: some readings are worse than others.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 221-226"
+          },
+          {
+            "id": "math-c-outlier-pull",
+            "kind": "why",
+            "front": "Why does one wild point pull a least squares line so hard?",
+            "back": "Its error is squared, so it dominates the sum. The middle value, or the sum of the error sizes, reacts far less.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 225-226"
+          },
+          {
+            "id": "math-c-power-law-log",
+            "kind": "how",
+            "front": "How do you find n in R = a·vⁿ with a line fit?",
+            "back": "Take logarithms: log R = log a + n log v. The slope is n.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 223-225"
+          },
+          {
+            "id": "math-c-zero-error-warning",
+            "kind": "why",
+            "front": "Why is an error of exactly zero no reason to be happy?",
+            "back": "With as many shapes as points, the curve hits every point, noise included. Test it on points that weren’t in the fit.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 222-224"
+          }
+        ]
+      },
+      {
+        "id": "math-u3-l6",
+        "title": "Trust some more than others",
+        "minutes": 14,
+        "summary": "A good sensor should count more than a poor one. How much more isn’t a matter of taste: it’s one over the typical error, squared.",
+        "notebookTask": {
+          "prompt": "Where is your boat along the river? GPS says 104 m (typical error 4 m), a landmark 98 m (2 m), the log 101 m (4 m). Work out the best answer and its typical error: first all at once, then one at a time in this order.",
+          "page": "M-31",
+          "modelAnswer": "Weights $\\tfrac1{16}, \\tfrac14, \\tfrac1{16}$, that’s $1 : 4 : 1$. $\\hat{x} = (104 + 392 + 101)/6 = 99.5$ m. $P = 16/6 = 2.67$, typical error 1.63 m.\n\nOne at a time: start with 104 and $P = 16$. Landmark: $K = 16/20 = 0.8$, $\\hat{x} = 99.2$, $P = 3.2$. Log: $K = 3.2/19.2 = \\tfrac16$, $\\hat{x} = 99.2 + 0.3 = 99.5$, $P = 2.67$.",
+          "keyPoints": [
+            "Weights 1 : 4 : 1",
+            "Best answer 99.5 m",
+            "Typical error about 1.6 m",
+            "One at a time gives the same"
+          ]
+        },
+        "steps": [
+          {
+            "id": "math-u3-l6-s1",
+            "type": "pretest",
+            "prompt": "Two sounders measure the same depth. The good one says 4.0 m, the poor one 4.6 m. What’s your best answer?",
+            "options": [
+              "4.3 m, halfway",
+              "A little above 4.0 m",
+              "Exactly 4.0 m, forget the poor one"
+            ],
+            "answer": 1,
+            "explanation": "The good one leads, but the poor one knows something too. How far to lean over is exactly what this lesson works out.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, p. 453"
+          },
+          {
+            "id": "math-u3-l6-s2",
+            "type": "pretest",
+            "prompt": "You average four readings that are equally good. How large is the typical error of the average?",
+            "options": [
+              "The same as one reading",
+              "Half as large",
+              "A quarter as large"
+            ],
+            "answer": 1,
+            "explanation": "Four times the readings, half the error: it shrinks with the square root. You met this in ordinary life as \"measure twice\".",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 456-457"
+          },
+          {
+            "id": "math-u3-l6-s3",
+            "type": "concept",
+            "title": "Make all rows equally good",
+            "body": "Each measurement has a typical error, $\\sigma_i$ (say \"sigma\"). Its square $\\sigma_i^2$ is called the **variance**.\n\nPlain least squares treats all rows alike. So first make them alike: divide row $i$, left and right, by its $\\sigma_i$. After that, every row has a typical error of 1, and you can go on as usual:\n\n$$A^T C A \\,\\hat{x} = A^T C\\, b$$\n\n$$C = \\begin{bmatrix} 1/\\sigma_1^2 &  \\\\  & 1/\\sigma_2^2 \\end{bmatrix} \\text{ and so on}$$\n\nSo the weight of a measurement is **one over its variance**. Twice the typical error, a quarter of the say.",
+            "example": "For one unknown it’s a weighted average: add up each reading times its weight, then divide by the sum of the weights.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 453-456"
+          },
+          {
+            "id": "math-u3-l6-s4",
+            "type": "predict",
+            "prompt": "GPS says the boat is at 12 m, the wheel count says 15 m. The second one should count only 20%. How much larger must its typical error be?",
+            "options": [
+              "2 times",
+              "4 times",
+              "5 times"
+            ],
+            "answer": 0,
+            "diagram": {
+              "widget": "fuse",
+              "params": {
+                "b": [
+                  12,
+                  15
+                ],
+                "s": [
+                  2,
+                  2
+                ],
+                "names": [
+                  "GPS",
+                  "Wheel count"
+                ],
+                "range": [
+                  8,
+                  20
+                ],
+                "unit": "m",
+                "sliders": [
+                  {
+                    "param": "s0",
+                    "label": "GPS: typical error",
+                    "min": 0.5,
+                    "max": 4,
+                    "step": 0.5,
+                    "value": 2,
+                    "unit": "m"
+                  },
+                  {
+                    "param": "s1",
+                    "label": "Wheels: typical error",
+                    "min": 0.5,
+                    "max": 4,
+                    "step": 0.5,
+                    "value": 2,
+                    "unit": "m"
+                  }
+                ],
+                "goal": {
+                  "text": "Set the errors so that the best answer is 12.6 m.",
+                  "at": 12.6
+                }
+              }
+            },
+            "check": "Look at the percentages. And compare the last bar with the two above it.",
+            "explanation": "Weights 1 and 1/4 are 80% and 20%. Whether the errors are 1 and 2 or 2 and 4 doesn’t change the answer, only how sure you can be of it. And the last bar is always the shortest.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 453-457"
+          },
+          {
+            "id": "math-u3-l6-s5",
+            "type": "typed",
+            "prompt": "Two readings of a tank level: 20 cm with a typical error of 1 cm, and 26 cm with 2 cm. What’s the best answer, in cm?",
+            "number": {
+              "value": 21.2,
+              "tolerance": 0.01,
+              "unit": "cm"
+            },
+            "modelAnswer": "Weights $1$ and $\\tfrac14$. $\\dfrac{20 + 6.5}{1.25} = 21.2$",
+            "explanation": "If you got 22, you used 1/σ as the weight instead of 1/σ². Both rows were divided by σ, and in the squares it counts twice.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 453-456"
+          },
+          {
+            "id": "math-u3-l6-s6",
+            "type": "concept",
+            "title": "How sure is the answer?",
+            "body": "The same matrix tells you how good the answer is. Its typical error, squared, is\n\n$$P = (A^T C A)^{-1}$$\n\nWith one unknown, that’s simply\n\n$$\\frac{1}{P} = \\frac{1}{\\sigma_1^2} + \\frac{1}{\\sigma_2^2} + \\dots$$\n\n**Trust adds up.** So the answer is better than even the best single reading. With $n$ equally good readings, $P = \\sigma^2 / n$: the typical error shrinks with $\\sqrt{n}$.\n\nLook closely: $b$ doesn’t appear in $P$. You know how good the answer will be **before** you measure.",
+            "example": "So you can plan: \"How many soundings do I need for 5 cm?\" That’s a question about A and σ only.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 456-457"
+          },
+          {
+            "id": "math-u3-l6-s7",
+            "type": "typed",
+            "prompt": "One range finder has a typical error of 0.3 m, another one 0.4 m. What’s the typical error of the best mix, in metres?",
+            "number": {
+              "value": 0.24,
+              "tolerance": 0.003,
+              "unit": "m"
+            },
+            "modelAnswer": "$\\dfrac{1}{P} = \\dfrac{1}{0.09} + \\dfrac{1}{0.16} = 17.36$, so $P = 0.0576$ and the typical error is $\\sqrt{P} = 0.24$ m.",
+            "explanation": "Better than 0.3, though the second one is worse. If you got 0.058, you forgot the square root at the end: that’s the variance.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 456-457"
+          },
+          {
+            "id": "math-u3-l6-s8",
+            "type": "mcq",
+            "prompt": "25 readings give a typical error of 2 cm for the average. How many do you need for 1 cm?",
+            "options": [
+              "50",
+              "100",
+              "625"
+            ],
+            "answer": 1,
+            "explanation": "Half the error needs four times the readings. Each further digit costs a hundred times as many. At some point a better sensor is cheaper.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 456-457"
+          },
+          {
+            "id": "math-u3-l6-s9",
+            "type": "concept",
+            "title": "One at a time",
+            "body": "Do you have to keep all readings and start again with each new one? No. Two numbers are enough: the best answer so far, $\\hat{x}$, and its variance $P$. When a new reading $b$ with variance $\\sigma^2$ comes in:\n\n$$K = \\frac{P}{P + \\sigma^2}$$\n\n$$\\hat{x}_{\\text{new}} = \\hat{x} + K\\,(b - \\hat{x})$$\n\n$$P_{\\text{new}} = (1 - K)\\,P$$\n\nIn words: move **part of the way** towards the surprise. $K$, the **gain**, says which part. The result is exactly the same as with all readings at once.",
+            "example": "A robot has no room for a million old readings, and no time. This little rule is the heart of the Kalman filter.",
+            "source": "Strang, Introduction to Linear Algebra, §4.3, pp. 218-228; Strang, Introduction to Linear Algebra, §8.6, pp. 453-457"
+          },
+          {
+            "id": "math-u3-l6-s10",
+            "type": "predict",
+            "prompt": "Five readings come in, one by one. The third one is from a poorer sensor, with twice the error. What does the gain K do at that moment?",
+            "options": [
+              "It goes up, because something new is happening",
+              "It follows the pattern 1, 1/2, 1/3",
+              "It drops far below its neighbours"
+            ],
+            "answer": 2,
+            "diagram": {
+              "widget": "fuse",
+              "params": {
+                "b": [
+                  12.4,
+                  11.2,
+                  14,
+                  11.6,
+                  12.3
+                ],
+                "s": [
+                  1,
+                  1,
+                  2,
+                  1,
+                  1
+                ],
+                "names": [
+                  "Reading 1",
+                  "Reading 2",
+                  "Reading 3, poorer",
+                  "Reading 4",
+                  "Reading 5"
+                ],
+                "range": [
+                  8,
+                  16
+                ],
+                "unit": "m",
+                "stream": true,
+                "goal": {
+                  "text": "Take the readings one by one. Watch the bold number: the gain K."
+                }
+              }
+            },
+            "check": "Watch the typical error too. Does it ever go up?",
+            "explanation": "K = 1, 0.5, 0.11, 0.31, 0.24. Reading 3 is far off, but it only moves the answer by 0.24 m. And even this poor reading makes the answer a little surer: the typical error never goes up.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 453-457"
+          },
+          {
+            "id": "math-u3-l6-s11",
+            "type": "typed",
+            "prompt": "Best answer so far: $\\hat{x} = 8.0$ m with variance $P = 1$. A new reading says 9.5 m, with variance 2. What’s the new best answer?",
+            "number": {
+              "value": 8.5,
+              "tolerance": 0.005,
+              "unit": "m"
+            },
+            "modelAnswer": "$K = \\dfrac{1}{1 + 2} = \\dfrac13$. $8.0 + \\tfrac13 \\cdot 1.5 = 8.5$. The new variance is $\\tfrac23$.",
+            "explanation": "Check it with weights: (1 · 8 + 0.5 · 9.5)/1.5 = 8.5. The same.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 453-457"
+          },
+          {
+            "id": "math-u3-l6-s12",
+            "type": "sort",
+            "prompt": "You average many readings. Which of these errors shrink, and which stay?",
+            "categories": [
+              "Shrinks",
+              "Stays"
+            ],
+            "items": [
+              {
+                "text": "Small waves rock the sounder up and down",
+                "category": 0
+              },
+              {
+                "text": "The sounder hangs 20 cm deeper than you think",
+                "category": 1
+              },
+              {
+                "text": "The last digit flickers",
+                "category": 0
+              },
+              {
+                "text": "The scale starts at 3 instead of 0",
+                "category": 1
+              },
+              {
+                "text": "Two GPS receivers share the same bad satellite",
+                "category": 1
+              }
+            ],
+            "explanation": "The whole calculation assumes errors that are right on average and don’t know about each other. A shared or constant error isn’t averaged away. If two errors are linked, C isn’t diagonal any more: then it’s the inverse of the whole covariance matrix, which you’ll build in unit 9.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 453-457"
+          },
+          {
+            "id": "math-u3-l6-s13",
+            "type": "typed",
+            "prompt": "A friend says: \"The poor sensor only spoils the good one. Switch it off.\" When are they wrong, and when are they right?",
+            "keywords": [
+              "adds|weight|better|more information|little|smaller error|less|surer|trust",
+              "bias|constant|always wrong|linked|same error|shared|don’t know|dont know|unknown|broken|offset|wrong weight|too much"
+            ],
+            "modelAnswer": "With the right weight, a poor sensor still adds a little: the typical error gets smaller. It does harm when its weight is too large, or when it has a constant offset that you don’t know about.",
+            "explanation": "So the honest σ matters more than a small σ. A sensor that claims to be better than it is does the most damage.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 453-457"
+          },
+          {
+            "id": "math-u3-l6-s14",
+            "type": "mcq",
+            "prompt": "From unit 1: the best answer is c · 12 + d · 15 with positive c and d that add up to 1. What does that say about it?",
+            "options": [
+              "It lies between 12 and 15",
+              "It can be larger than 15",
+              "It’s always 13.5"
+            ],
+            "answer": 0,
+            "explanation": "With c + d = 1 and nothing negative, a mix can’t leave the stretch between the two. The weights only decide where in between.",
+            "source": "Unit 1, lesson 2"
+          },
+          {
+            "id": "math-u3-l6-s15",
+            "type": "recall",
+            "prompt": "Close the lesson. Write the weights, the weighted normal equations, the variance of the answer, the rule for one new reading, and when averaging doesn’t help.",
+            "keyPoints": [
+              "Weight = 1/σ²: divide each row by its σ",
+              "AᵀCA x̂ = AᵀCb",
+              "P = (AᵀCA)⁻¹: known before measuring",
+              "Trust adds up: 1/P = Σ 1/σ²; equal readings σ²/n",
+              "K = P/(P + σ²), x̂ + K(b − x̂), (1 − K)P",
+              "A constant or shared error isn’t averaged away"
+            ],
+            "page": "M-31",
+            "source": "Unit 3, lesson 6"
+          }
+        ],
+        "cards": [
+          {
+            "id": "math-c-weights-one-over-variance",
+            "kind": "what",
+            "front": "How much should a measurement with typical error σ count?",
+            "back": "1/σ². Divide its row by σ, and all rows are equally good. Then use ordinary least squares: AᵀCA x̂ = AᵀCb.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 453-456"
+          },
+          {
+            "id": "math-c-variance-of-answer",
+            "kind": "what",
+            "front": "How sure is a least squares answer?",
+            "back": "P = (AᵀCA)⁻¹. For one unknown: 1/P = 1/σ₁² + 1/σ₂² + … It doesn’t depend on the readings themselves.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 456-457"
+          },
+          {
+            "id": "math-c-averaging-root-n",
+            "kind": "why",
+            "front": "Why does it take four times as many readings to halve the error?",
+            "back": "The variance of the average is σ²/n, so the typical error is σ/√n.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 456-457"
+          },
+          {
+            "id": "math-c-gain-update",
+            "kind": "how",
+            "front": "How do you add one new reading b without keeping the old ones?",
+            "back": "K = P/(P + σ²). New answer: x̂ + K(b − x̂). New variance: (1 − K)P.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 453-457"
+          },
+          {
+            "id": "math-c-averaging-no-bias",
+            "kind": "when",
+            "front": "When does averaging many readings not help?",
+            "back": "When the error is the same in all of them: a constant offset, or a cause they share. Only errors that are right on average, and independent, cancel.",
+            "source": "Strang, Introduction to Linear Algebra, §8.6, pp. 453-457"
+          }
+        ]
+      },
+      {
+        "id": "math-u3-l7",
+        "title": "Unit arrows at right angles",
+        "minutes": 13,
+        "summary": "When all axes have length 1 and stand square to each other, inverses become flips, and equations become dot products.",
+        "notebookTask": {
+          "prompt": "A flat wall runs along $(4, 3)$. A laser beam comes in along $d = (1, 0)$. Build the mirror matrix $I - 2uu^T$, with $u$ square to the wall, and find the direction in which the beam leaves. Check its length, and compare the angles before and after.",
+          "page": "M-32",
+          "modelAnswer": "$u = (-0.6, 0.8)$. $uu^T = \\begin{bmatrix} 0.36 & -0.48 \\\\ -0.48 & 0.64 \\end{bmatrix}$, so $Q = \\begin{bmatrix} 0.28 & 0.96 \\\\ 0.96 & -0.28 \\end{bmatrix}$. The beam leaves along $(0.28, 0.96)$, length $\\sqrt{0.0784 + 0.9216} = 1$. With the wall direction $(0.8, 0.6)$: $0.8$ before and $0.224 + 0.576 = 0.8$ after. Equal angles.",
+          "keyPoints": [
+            "Unit arrow square to the wall",
+            "Q = I − 2uuᵀ",
+            "New direction (0.28, 0.96)",
+            "Length 1, same angle to the wall"
+          ]
+        },
+        "steps": [
+          {
+            "id": "math-u3-l7-s1",
+            "type": "pretest",
+            "prompt": "You turn a photo by 30°, and then look at it in a mirror. Which lengths in it have changed?",
+            "options": [
+              "Only the slanted ones",
+              "All of them, a little",
+              "None"
+            ],
+            "answer": 2,
+            "explanation": "Turns and mirrors move everything without stretching. The matrices that do this are the friendliest there are, and they’re what this lesson is about.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 231-232"
+          },
+          {
+            "id": "math-u3-l7-s2",
+            "type": "pretest",
+            "prompt": "The columns of $Q$ have length 1 and are square to each other. What’s $Q^T Q$, the table of all their dot products?",
+            "options": [
+              "All zeros",
+              "The identity matrix",
+              "You can’t say without the numbers"
+            ],
+            "answer": 1,
+            "explanation": "Each column with itself gives 1, and that’s the diagonal. Each column with another one gives 0. So you get I, and that one fact does all the work.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, p. 230"
+          },
+          {
+            "id": "math-u3-l7-s3",
+            "type": "concept",
+            "title": "Orthonormal",
+            "body": "Arrows are **orthonormal** if they’re square to each other (ortho-) and have length 1 (-normal). Put them into the columns of a matrix, and call it $Q$:\n\n$$Q^T Q = I$$\n\nIf $Q$ is **square**, that means $Q^T$ is the inverse:\n\n$$Q^{-1} = Q^T$$\n\nNo elimination, no division. You undo $Q$ by flipping it.\n\nIf $Q$ is tall, $Q^T Q = I$ still holds, but $Q Q^T$ isn’t $I$. More about that further down.\n\nOnly square to each other, not of length 1? Divide each arrow by its length.",
+            "example": "The matrix of a turn from unit 1. To turn back by the same angle, flip it: the minus sign changes its corner.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 230-231"
+          },
+          {
+            "id": "math-u3-l7-s4",
+            "type": "predict",
+            "prompt": "$u = \\tfrac13(1, 2, 2)$ and $v = \\tfrac13(2, 1, -2)$ are orthonormal. Which third arrow completes the set?",
+            "options": [
+              "$\\tfrac13(2, 2, 1)$",
+              "$\\tfrac13(1, -1, 0)$",
+              "$\\tfrac13(2, -2, 1)$"
+            ],
+            "answer": 2,
+            "diagram": {
+              "widget": "space",
+              "params": {
+                "arrows": [
+                  {
+                    "to": [
+                      1,
+                      2,
+                      2
+                    ],
+                    "name": "3u"
+                  },
+                  {
+                    "to": [
+                      2,
+                      1,
+                      -2
+                    ],
+                    "name": "3v"
+                  },
+                  {
+                    "to": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "name": "3w",
+                    "color": 3
+                  }
+                ],
+                "r": 3.2,
+                "yaw": 30,
+                "sliders": [
+                  {
+                    "param": "2x",
+                    "label": "3w, first number",
+                    "min": -2,
+                    "max": 2,
+                    "step": 1,
+                    "value": 1
+                  },
+                  {
+                    "param": "2y",
+                    "label": "3w, second number",
+                    "min": -2,
+                    "max": 2,
+                    "step": 1,
+                    "value": 1
+                  },
+                  {
+                    "param": "2z",
+                    "label": "3w, third number",
+                    "min": -2,
+                    "max": 2,
+                    "step": 1,
+                    "value": 1
+                  }
+                ],
+                "goal": {
+                  "text": "Bring both dot products to 0.",
+                  "square": true
+                }
+              }
+            },
+            "check": "Turn the picture: three arrows like the corner of a box.",
+            "explanation": "$2 - 4 + 2 = 0$ and $4 - 2 - 2 = 0$, and the length is $\\sqrt{4 + 4 + 1}/3 = 1$. The other choice is its opposite, $\\tfrac13(-2, 2, -1)$. The cross product from unit 1 finds it too.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 230-233"
+          },
+          {
+            "id": "math-u3-l7-s5",
+            "type": "typed",
+            "prompt": "$q_1 = (0.6, 0.8)$ and $q_2 = (-0.8, k)$ are orthonormal. What is $k$?",
+            "number": {
+              "value": 0.6,
+              "tolerance": 0.001
+            },
+            "modelAnswer": "$0.6 \\cdot (-0.8) + 0.8\\,k = 0$, so $k = 0.6$. Its length: $\\sqrt{0.64 + 0.36} = 1$.",
+            "explanation": "In the plane there are only two choices once the first arrow is set: a quarter turn to the left or to the right.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 230-231"
+          },
+          {
+            "id": "math-u3-l7-s6",
+            "type": "concept",
+            "title": "Three kinds",
+            "body": "Square matrices with $Q^T Q = I$ are called **orthogonal**. (\"Orthonormal\" would fit better, but that’s the name.) You’ll meet three kinds:\n\n- **Turns:** $\\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}$\n- **Permutations:** they only change the order of the numbers.\n- **Mirrors:** $Q = I - 2uu^T$, with a unit arrow $u$ square to the mirror.\n\nRead the mirror like this: $u\\,(u^T b)$ is the shadow of $b$ on $u$. Take it away **once**, and you’re on the mirror. Take it away **twice**, and you’re on the other side.\n\nA mirror is its own inverse.",
+            "example": "The mirror along the 45° line swaps the two numbers: (4, 1) becomes (1, 4). So it’s a permutation as well.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 231-232"
+          },
+          {
+            "id": "math-u3-l7-s7",
+            "type": "predict",
+            "prompt": "The mirror lies along $(1, 1)$. Where does the image of $(-2, 3)$ land?",
+            "options": [
+              "$(3, -2)$",
+              "$(-3, 2)$",
+              "$(2, -3)$"
+            ],
+            "answer": 0,
+            "diagram": {
+              "widget": "shadow",
+              "params": {
+                "a": [
+                  3,
+                  3
+                ],
+                "b": [
+                  4,
+                  1
+                ],
+                "drag": [
+                  "b"
+                ],
+                "mirror": true,
+                "r": 5,
+                "goal": {
+                  "text": "Drag b until its mirror image lies in the ring.",
+                  "mirror": [
+                    -2,
+                    3
+                  ]
+                }
+              }
+            },
+            "check": "b and its image, twice: do you come back?",
+            "explanation": "The 45° mirror swaps the numbers. Watch the dot on the line: it’s halfway between the two, so the image is $2p - b$. $(2, -3)$ would be half a turn, not a mirror.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 231-232"
+          },
+          {
+            "id": "math-u3-l7-s8",
+            "type": "sort",
+            "prompt": "What does each matrix do?",
+            "categories": [
+              "A turn",
+              "A mirror",
+              "Neither"
+            ],
+            "items": [
+              {
+                "text": "$\\begin{bmatrix} 0.6 & -0.8 \\\\ 0.8 & 0.6 \\end{bmatrix}$",
+                "category": 0
+              },
+              {
+                "text": "$\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$",
+                "category": 1
+              },
+              {
+                "text": "$\\begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\end{bmatrix}$",
+                "category": 2
+              },
+              {
+                "text": "$\\begin{bmatrix} -1 & 0 \\\\ 0 & 1 \\end{bmatrix}$",
+                "category": 1
+              },
+              {
+                "text": "$\\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix}$",
+                "category": 0
+              },
+              {
+                "text": "$\\begin{bmatrix} 0.5 & 0.5 \\\\ 0.5 & 0.5 \\end{bmatrix}$",
+                "category": 2
+              }
+            ],
+            "explanation": "(1, 1) and (1, −1) are square to each other but too long: divide by $\\sqrt2$, and it’s a mirror. The one with the halves is a projection. It squashes, and nothing can undo it.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 230-232"
+          },
+          {
+            "id": "math-u3-l7-s9",
+            "type": "concept",
+            "title": "Nothing gets longer",
+            "body": "Multiplying by $Q$ leaves every length as it is:\n\n$$|Qx|^2 = (Qx)^T(Qx) = x^T Q^T Q\\, x = |x|^2$$\n\nThe same for dot products, $(Qx) \\cdot (Qy) = x \\cdot y$, and so for all angles.\n\nFor a computer that’s gold. Every step makes tiny rounding errors, and other matrices can blow them up. With $Q$ they stay as small as they are. In the language of unit 2: its condition number is 1, the best there is.",
+            "example": "That’s why good programs are built from turns and mirrors, even where elimination would need fewer steps.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 232-233"
+          },
+          {
+            "id": "math-u3-l7-s10",
+            "type": "typed",
+            "prompt": "$Q$ is an orthogonal 3 by 3 matrix and $x = (2, 3, 6)$. How long is $Qx$?",
+            "number": {
+              "value": 7,
+              "tolerance": 0
+            },
+            "modelAnswer": "$|Qx| = |x| = \\sqrt{4 + 9 + 36} = 7$",
+            "explanation": "You don’t need Q for this. Where the arrow points, you can’t say. How long it is, you can.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 232-233"
+          },
+          {
+            "id": "math-u3-l7-s11",
+            "type": "mcq",
+            "prompt": "From unit 1: an orthogonal 2 by 2 matrix has the determinant −1. What does it do?",
+            "options": [
+              "It turns by 180°",
+              "It’s a mirror",
+              "It shrinks areas to nothing"
+            ],
+            "answer": 1,
+            "explanation": "Areas keep their size, so the determinant is 1 or −1. The minus says that the plane is flipped over. Half a turn has the determinant +1.",
+            "source": "Unit 1, lesson 10"
+          },
+          {
+            "id": "math-u3-l7-s12",
+            "type": "concept",
+            "title": "Equations become dot products",
+            "body": "Least squares with $Q$ in the place of $A$: since $Q^T Q = I$, nothing is left to solve.\n\n$$\\hat{x} = Q^T b \\qquad p = Q Q^T b$$\n\nEach number of $\\hat{x}$ is one dot product, $q_i \\cdot b$. The shadows on the single axes simply add up:\n\n$$p = (q_1 \\cdot b)\\, q_1 + (q_2 \\cdot b)\\, q_2 + \\dots$$\n\nSo $QQ^T$ is the projection onto the space of the $q$’s. If they fill the whole space, it’s $I$, and $b$ is put together again from its pieces.\n\n**Only** at right angles may you add up single shadows like this.",
+            "example": "That’s how the Fourier transform works, and it’s where this unit ends.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 233-234"
+          },
+          {
+            "id": "math-u3-l7-s13",
+            "type": "typed",
+            "prompt": "$q_1 = \\tfrac12(1, 1, 1, 1)$, $q_2 = \\tfrac12(1, -1, 1, -1)$ and $b = (7, 1, 5, 3)$. What’s the first number of the projection $p$ of $b$ onto their plane?",
+            "number": {
+              "value": 6,
+              "tolerance": 0
+            },
+            "modelAnswer": "$q_1 \\cdot b = 8$ and $q_2 \\cdot b = 4$. $p = 8 q_1 + 4 q_2 = (4,4,4,4) + (2,-2,2,-2) = (6, 2, 6, 2)$.",
+            "explanation": "Two dot products, no system to solve. The error is (1, −1, −1, 1): square to both.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 233-239"
+          },
+          {
+            "id": "math-u3-l7-s14",
+            "type": "typed",
+            "prompt": "$Q$ has 100 rows and 3 orthonormal columns. $Q^T Q$ is the 3 by 3 identity. Why can’t $QQ^T$ be the 100 by 100 identity, and what is it?",
+            "keywords": [
+              "rank|3|three|column space|can’t reach|only",
+              "projection|projects|shadow|nearest"
+            ],
+            "modelAnswer": "Everything it gives out is a mix of three columns, so its rank is only 3, and I would need rank 100. It’s the projection onto the space of the three columns.",
+            "explanation": "So a tall Q has an inverse on one side only. That’s easy to get wrong in a program: Q @ Q.T looks so harmless.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 231-234"
+          },
+          {
+            "id": "math-u3-l7-s15",
+            "type": "recall",
+            "prompt": "Close the lesson. Write what orthonormal means, the three kinds of square Q, why lengths stay, and what least squares becomes.",
+            "keyPoints": [
+              "Length 1 and square to each other: QᵀQ = I",
+              "Square Q: Q⁻¹ = Qᵀ",
+              "Turns, permutations, mirrors I − 2uuᵀ",
+              "|Qx| = |x|, angles stay, condition number 1",
+              "x̂ = Qᵀb, p = QQᵀb",
+              "Tall Q: QQᵀ is a projection, not I"
+            ],
+            "page": "M-32",
+            "source": "Unit 3, lesson 7"
+          }
+        ],
+        "cards": [
+          {
+            "id": "math-c-orthonormal",
+            "kind": "what",
+            "front": "What does QᵀQ = I say about the columns of Q?",
+            "back": "They have length 1 and are square to each other: orthonormal. If Q is square, Qᵀ is its inverse.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 230-231"
+          },
+          {
+            "id": "math-c-q-keeps-length",
+            "kind": "why",
+            "front": "Why does multiplying by an orthogonal Q keep lengths?",
+            "back": "|Qx|² = xᵀQᵀQx = xᵀx = |x|². The same for dot products and angles. So rounding errors don’t grow.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 232-233"
+          },
+          {
+            "id": "math-c-mirror-matrix",
+            "kind": "what",
+            "front": "Which matrix is a mirror?",
+            "back": "I − 2uuᵀ, with a unit arrow u square to the mirror. It takes the shadow on u away twice. Doing it twice gives I.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 231-232"
+          },
+          {
+            "id": "math-c-q-least-squares",
+            "kind": "when",
+            "front": "The columns of A are orthonormal. What does least squares become?",
+            "back": "x̂ = Qᵀb: one dot product per unknown, nothing to solve. The projection is QQᵀb, the sum of the single shadows.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 233-234"
+          }
+        ]
+      },
+      {
+        "id": "math-u3-l8",
+        "title": "Making right angles: Gram–Schmidt",
+        "minutes": 14,
+        "summary": "Real columns are slanted. Take from each new one its shadows on the old ones, and right angles appear. Out of it comes the method computers use for fitting.",
+        "notebookTask": {
+          "prompt": "$A$ has the columns $(2, 1, 2)$ and $(3, 3, 0)$, and $b = (6, 9, 3)$. Find $Q$ and $R$, solve $R\\hat{x} = Q^T b$, and check that the error is square to both columns. Then check $Q$ and $R$ with `np.linalg.qr`. Why might some signs differ?",
+          "page": "M-33",
+          "modelAnswer": "$r_{11} = 3$, $q_1 = \\tfrac13(2, 1, 2)$. $r_{12} = \\tfrac13(6 + 3) = 3$. Left: $(3,3,0) - (2,1,2) = (1, 2, -2)$, $r_{22} = 3$, $q_2 = \\tfrac13(1, 2, -2)$.\n\n$Q^T b = (9, 6)$. $3x_2 = 6$, $x_2 = 2$. $3x_1 + 6 = 9$, $x_1 = 1$.\n\n$A\\hat{x} = (8, 7, 2)$, $e = (-2, 2, 1)$: $-4 + 2 + 2 = 0$ and $-6 + 6 = 0$.\n\nNumPy may give $-q_1$ and a negative $r_{11}$. The product is the same.",
+          "keyPoints": [
+            "R has 3, 3, 0, 3",
+            "x̂ = (1, 2)",
+            "e = (−2, 2, 1), square to both",
+            "Signs of q and its row in R can both flip"
+          ]
+        },
+        "steps": [
+          {
+            "id": "math-u3-l8-s1",
+            "type": "pretest",
+            "prompt": "Two slanted arrows span a sheet in space. Can you always find two arrows at right angles that span the same sheet?",
+            "options": [
+              "No, the angle belongs to the sheet",
+              "Only if the first two have the same length",
+              "Yes, always"
+            ],
+            "answer": 2,
+            "explanation": "A sheet has no built-in directions. Draw any square corner on it, and you’ve got a new pair.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, p. 234"
+          },
+          {
+            "id": "math-u3-l8-s2",
+            "type": "pretest",
+            "prompt": "Take away from $b$ its shadow on $a$. How does the rest stand to $a$?",
+            "options": [
+              "Square to it",
+              "Along it",
+              "That depends on the length of a"
+            ],
+            "answer": 0,
+            "explanation": "That’s the error e from lesson 2. Until now it was the part you didn’t want. Now it’s the prize.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, p. 234"
+          },
+          {
+            "id": "math-u3-l8-s3",
+            "type": "concept",
+            "title": "One idea, again and again",
+            "body": "Start with independent arrows $a, b, c$. Keep the first direction. From each new arrow, take away its shadows on the directions you have already:\n\n$$A = a$$\n$$B = b - \\frac{A \\cdot b}{A \\cdot A} A$$\n$$C = c - \\frac{A \\cdot c}{A \\cdot A} A - \\frac{B \\cdot c}{B \\cdot B} B$$\n\nAt the end divide each by its length: $q_1, q_2, q_3$. This is called **Gram–Schmidt**.\n\nAfter each step, the new arrows span the same space as the old ones did.",
+            "example": "If nothing is left of an arrow, it was a mix of the earlier ones. So this finds dependent columns too.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 234-236"
+          },
+          {
+            "id": "math-u3-l8-s4",
+            "type": "predict",
+            "prompt": "$a = (4, 3)$ and $b = (0, 5)$. Take from $b$ its shadow on $a$. How long is what’s left?",
+            "options": [
+              "3",
+              "4",
+              "5"
+            ],
+            "answer": 1,
+            "diagram": {
+              "widget": "gram",
+              "params": {
+                "a": [
+                  4,
+                  3
+                ],
+                "b": [
+                  0,
+                  5
+                ],
+                "r": 6
+              }
+            },
+            "check": "Go through the steps. Then drag b onto the line of a and do it again.",
+            "explanation": "$q_1 = (0.8, 0.6)$, the shadow has the length $q_1 \\cdot b = 3$, and $3^2 + 4^2 = 5^2$. When $b$ lies on the line of $a$, nothing is left, and there’s no $q_2$.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 234-236"
+          },
+          {
+            "id": "math-u3-l8-s5",
+            "type": "typed",
+            "prompt": "$a = (1, 1, 0)$ and $b = (3, 1, 2)$. What’s the second number of $B$, the part of $b$ square to $a$?",
+            "number": {
+              "value": -1,
+              "tolerance": 0
+            },
+            "modelAnswer": "$a \\cdot b = 4$, $a \\cdot a = 2$. $B = (3, 1, 2) - 2\\,(1, 1, 0) = (1, -1, 2)$.",
+            "explanation": "Check: a · B = 1 − 1 = 0. Always check: it takes seconds, and one slip here spoils everything after it.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 234-236"
+          },
+          {
+            "id": "math-u3-l8-s6",
+            "type": "concept",
+            "title": "A = QR",
+            "body": "Write down what you took away, and nothing is lost:\n\n$$a = r_{11}\\, q_1$$\n$$b = r_{12}\\, q_1 + r_{22}\\, q_2$$\n\nAs matrices:\n\n$$A = QR \\qquad R = \\begin{bmatrix} r_{11} & r_{12} \\\\ 0 & r_{22} \\end{bmatrix}$$\n\n$Q$ has orthonormal columns. $R$ is upper triangular, because an early arrow needs none of the later $q$’s.\n\n- $r_{11}$: the length of $a$\n- $r_{12} = q_1 \\cdot b$: the length of the shadow\n- $r_{22}$: the length of what’s left\n\nAll at once: $R = Q^T A$.",
+            "example": "For the puzzle: a = 5 q₁ and b = 3 q₁ + 4 q₂. So R has 5 and 3 in the first row, 0 and 4 in the second.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 235-237"
+          },
+          {
+            "id": "math-u3-l8-s7",
+            "type": "match",
+            "prompt": "What do the numbers of $R$ tell you?",
+            "pairs": [
+              [
+                "$r_{11}$",
+                "How long the first column was"
+              ],
+              [
+                "$r_{12}$",
+                "How much of the second lies along the first"
+              ],
+              [
+                "$r_{22}$",
+                "What the second adds that’s new"
+              ],
+              [
+                "$r_{21} = 0$",
+                "The first needs nothing of the second"
+              ]
+            ],
+            "explanation": "A small number on the diagonal is a warning: this column says hardly anything that the earlier ones didn’t say.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 235-237"
+          },
+          {
+            "id": "math-u3-l8-s8",
+            "type": "concept",
+            "title": "Least squares, the good way",
+            "body": "Put $A = QR$ into the normal equations. $A^T A = R^T Q^T Q R = R^T R$, and so $R^T R \\hat{x} = R^T Q^T b$. Then $R^T$ drops out:\n\n$$R\\,\\hat{x} = Q^T b$$\n\n$R$ is triangular, so back substitution is enough.\n\nWhy is this better than solving $A^T A \\hat{x} = A^T b$? In exact arithmetic it’s the same. But $A^T A$ **squares** the condition number. If $A$ loses 5 digits, $A^T A$ loses 10, and $QR$ still only loses 5.",
+            "example": "So the normal equations are for thinking and for paper. For real data use np.linalg.lstsq, or QR.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, p. 236; Strang, Introduction to Linear Algebra, §9.2, pp. 477-479"
+          },
+          {
+            "id": "math-u3-l8-s9",
+            "type": "typed",
+            "prompt": "$R = \\begin{bmatrix} 5 & 3 \\\\ 0 & 4 \\end{bmatrix}$ and $Q^T b = (21, 8)$. What’s the first number of $\\hat{x}$?",
+            "number": {
+              "value": 3,
+              "tolerance": 0
+            },
+            "modelAnswer": "$4 x_2 = 8$, so $x_2 = 2$. $5 x_1 + 6 = 21$, so $x_1 = 3$.",
+            "explanation": "From the bottom up, as in unit 2. The hard work was done while making Q and R.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 236-237"
+          },
+          {
+            "id": "math-u3-l8-s10",
+            "type": "order",
+            "prompt": "Fit data with QR.",
+            "items": [
+              "Put the shapes into the columns of A",
+              "Factor A = QR",
+              "Work out Qᵀb",
+              "Solve Rx̂ = Qᵀb from the bottom up",
+              "Look at the errors b − Ax̂"
+            ],
+            "explanation": "In NumPy: Q, R = np.linalg.qr(A), and then solve R x = Q.T @ b. Q is tall here, with as many columns as A.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 236-237"
+          },
+          {
+            "id": "math-u3-l8-s11",
+            "type": "mcq",
+            "prompt": "You run Gram–Schmidt on three columns, and of the third one (0, 0, 0) is left. What does it mean?",
+            "options": [
+              "The third column is square to the first two",
+              "The third column is a mix of the first two",
+              "There’s a slip: this can’t happen"
+            ],
+            "answer": 1,
+            "explanation": "All of it lay in the plane of the first two. If it had been square to them, all of it would have been left. In real data you’ll see something tiny instead of 0, such as 10⁻¹⁵.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 234-236"
+          },
+          {
+            "id": "math-u3-l8-s12",
+            "type": "concept",
+            "title": "What programs do",
+            "body": "In a computer, plain Gram–Schmidt has a weakness. If two columns nearly agree, hardly anything is left after the subtraction, and what’s left is mostly rounding error. The $q$’s are then no longer at right angles.\n\nTwo cures:\n\n- Take the shadows away **one at a time**, each from what’s left so far. (\"Modified\" Gram–Schmidt.)\n- Use **mirrors**: choose $I - 2uu^T$ so that it brings the first column onto the first axis, then the next one. That’s how `np.linalg.qr` does it.\n\nBoth give $A = QR$.",
+            "example": "A robot that adds up small turns for hours has the same trouble: its turn matrix slowly loses its right angles. A round of Gram–Schmidt now and then makes it clean again.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, p. 237"
+          },
+          {
+            "id": "math-u3-l8-s13",
+            "type": "typed",
+            "prompt": "After an hour of small updates, your robot’s turn matrix has columns of length 1.002 that aren’t quite square. What goes wrong if you leave it, and how do you repair it?",
+            "keywords": [
+              "stretch|longer|length|distort|skew|slant|grow|scale|angles|inverse|transpose",
+              "gram|schmidt|qr|orthonormal|normalise|normalize|right angles|square again"
+            ],
+            "modelAnswer": "It no longer only turns: it stretches and slants everything a little, and its transpose isn’t its inverse any more. Run Gram–Schmidt on the columns: divide the first by its length, take its shadow from the second, and so on.",
+            "explanation": "Do it often, while the errors are still tiny. Then it doesn’t matter much which column you begin with.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 232-237"
+          },
+          {
+            "id": "math-u3-l8-s14",
+            "type": "mcq",
+            "prompt": "From unit 2: elimination gives A = LU, and Gram–Schmidt gives A = QR. What do the two have in common?",
+            "options": [
+              "Both only work for square matrices",
+              "Both leave a triangle that you solve from the bottom up",
+              "Both first factors have columns at right angles"
+            ],
+            "answer": 1,
+            "explanation": "U and R are both upper triangular. L is made of multipliers, Q of right angles. QR also works for tall matrices, and that’s why it’s made for fitting.",
+            "source": "Unit 2, lesson 4"
+          },
+          {
+            "id": "math-u3-l8-s15",
+            "type": "recall",
+            "prompt": "Close the lesson. Write the Gram–Schmidt step, what Q and R hold, how to fit with them, and why that’s better than AᵀA.",
+            "keyPoints": [
+              "Take from each new arrow its shadows on the earlier ones",
+              "Divide by the length at the end",
+              "A = QR, R = QᵀA, upper triangular",
+              "Rx̂ = Qᵀb by back substitution",
+              "AᵀA squares the condition number",
+              "Programs use mirrors, or one shadow at a time",
+              "Nothing left: the column was dependent"
+            ],
+            "page": "M-33",
+            "source": "Unit 3, lesson 8"
+          }
+        ],
+        "cards": [
+          {
+            "id": "math-c-gram-schmidt",
+            "kind": "how",
+            "front": "How do you make slanted arrows square to each other?",
+            "back": "Gram–Schmidt: take from each new arrow its shadows on the earlier ones. Then divide each by its length.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 234-236"
+          },
+          {
+            "id": "math-c-qr-meaning",
+            "kind": "what",
+            "front": "What do Q and R hold in A = QR?",
+            "back": "Q: orthonormal columns for the same space. R = QᵀA, upper triangular: lengths of what was new on the diagonal, shadows above it.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 235-237"
+          },
+          {
+            "id": "math-c-qr-fit",
+            "kind": "how",
+            "front": "How do you solve least squares with A = QR?",
+            "back": "Rx̂ = Qᵀb, from the bottom up.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, p. 236"
+          },
+          {
+            "id": "math-c-why-qr",
+            "kind": "why",
+            "front": "Why do programs avoid solving AᵀAx = Aᵀb directly?",
+            "back": "AᵀA squares the condition number, so twice as many digits get lost. QR works on A itself.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, p. 236; Strang, Introduction to Linear Algebra, §9.2, pp. 477-479"
+          }
+        ]
+      },
+      {
+        "id": "math-u3-l9",
+        "title": "Someone else’s axes",
+        "minutes": 14,
+        "summary": "The boat, the map and the camera all describe the same buoy with different numbers. One matrix translates, and its inverse translates back.",
+        "notebookTask": {
+          "prompt": "A robot stands at $(2, 1)$ on the map, and its \"ahead\" is $(0.8, 0.6)$. Its laser sees a wall corner 5 m ahead and 2 m to the left. Where’s the corner on the map? Then go the other way: a charger is at $(4, 5)$ on the map. Where does the robot see it?",
+          "page": "M-34",
+          "modelAnswer": "Left is $(-0.6, 0.8)$. Corner: $(2, 1) + 5\\,(0.8, 0.6) + 2\\,(-0.6, 0.8) = (2 + 4 - 1.2,\\; 1 + 3 + 1.6) = (4.8, 5.6)$.\n\nCharger: first take the robot’s place away, $(2, 4)$. Ahead: $1.6 + 2.4 = 4$. Left: $-1.2 + 3.2 = 2$. So 4 m ahead and 2 m to the left.",
+          "keyPoints": [
+            "Left = quarter turn of ahead",
+            "Corner at (4.8, 5.6)",
+            "Going back: subtract the place first",
+            "Charger: 4 ahead, 2 left"
+          ]
+        },
+        "steps": [
+          {
+            "id": "math-u3-l9-s1",
+            "type": "pretest",
+            "prompt": "You say: \"The buoy is 200 m to the north.\" Your friend, facing east, says: \"It’s 200 m to my left.\" Who’s right?",
+            "options": [
+              "You, because north is fixed",
+              "Both",
+              "Nobody can say"
+            ],
+            "answer": 1,
+            "explanation": "The buoy is one place. The words depend on who’s looking. With arrows and numbers it’s just the same.",
+            "source": "3Blue1Brown, Essence of Linear Algebra, chapter 13"
+          },
+          {
+            "id": "math-u3-l9-s2",
+            "type": "pretest",
+            "prompt": "Your axes point right and up, and you see a point at $(3, 1)$. A friend’s first axis points up and their second one left. Which numbers do they give it?",
+            "options": [
+              "$(-1, 3)$",
+              "$(3, 1)$",
+              "$(1, -3)$"
+            ],
+            "answer": 2,
+            "explanation": "1 up is 1 along their first axis. 3 right is −3 to the left. The point hasn’t moved at all.",
+            "source": "3Blue1Brown, Essence of Linear Algebra, chapter 13"
+          },
+          {
+            "id": "math-u3-l9-s3",
+            "type": "concept",
+            "title": "Same arrow, other numbers",
+            "body": "Coordinates are a recipe: \"so much of the first axis, so much of the second\". With other axes $b_1$ and $b_2$, the same arrow has other numbers $c$:\n\n$$v = c_1 b_1 + c_2 b_2 = B\\,c$$\n\nThe columns of $B$ are **their** axes, written in **your** numbers. So:\n\n- $B\\,c$ translates **from theirs to yours**.\n- $B^{-1} v$ translates **from yours to theirs**.\n\nIt feels the wrong way round at first: $B$ moves your grid onto theirs, but it translates their numbers into yours.",
+            "example": "If their first axis is (2, 0) in your numbers, a step of theirs is two of yours. \"3 steps\" becomes 6: from theirs to yours, multiply.",
+            "source": "3Blue1Brown, Essence of Linear Algebra, chapter 13; Strang, Introduction to Linear Algebra, §7.2, pp. 390-391"
+          },
+          {
+            "id": "math-u3-l9-s4",
+            "type": "predict",
+            "prompt": "A friend’s axes are $b_1 = (1, 1)$ and $b_2 = (-1, 2)$. They call a point $(2, 1)$. Where is it for you?",
+            "options": [
+              "$(1, 4)$",
+              "$(2, 1)$",
+              "$(1.7, -0.3)$"
+            ],
+            "answer": 0,
+            "diagram": {
+              "widget": "axes",
+              "params": {
+                "b1": [
+                  1,
+                  1
+                ],
+                "b2": [
+                  -1,
+                  2
+                ],
+                "p": [
+                  3,
+                  1
+                ],
+                "r": 5,
+                "who": "your friend’s axes",
+                "goal": {
+                  "text": "Drag the point to where your friend calls it (2, 1).",
+                  "at": [
+                    2,
+                    1
+                  ]
+                }
+              }
+            },
+            "check": "Count along the slanted grid: two steps of one kind, one of the other.",
+            "explanation": "$2\\,(1, 1) + 1\\,(-1, 2) = (1, 4)$. For $(1.7, -0.3)$ you’d have used $B^{-1}$, the translation in the other direction.",
+            "source": "3Blue1Brown, Essence of Linear Algebra, chapter 13"
+          },
+          {
+            "id": "math-u3-l9-s5",
+            "type": "typed",
+            "prompt": "Same axes, $b_1 = (1, 1)$ and $b_2 = (-1, 2)$. You see a point at $(5, -1)$. What’s its first number for your friend?",
+            "number": {
+              "value": 3,
+              "tolerance": 0
+            },
+            "modelAnswer": "$c_1 - c_2 = 5$ and $c_1 + 2c_2 = -1$. Subtract: $3c_2 = -6$, $c_2 = -2$, $c_1 = 3$.",
+            "explanation": "From yours to theirs means solving Bc = v. Check: 3(1, 1) − 2(−1, 2) = (5, −1).",
+            "source": "3Blue1Brown, Essence of Linear Algebra, chapter 13"
+          },
+          {
+            "id": "math-u3-l9-s6",
+            "type": "concept",
+            "title": "Axes at right angles",
+            "body": "If their axes are orthonormal, you know the inverse from the last lessons:\n\n$$c = Q^T v$$\n\nOne dot product for each axis: \"How much of $v$ lies along it?\"\n\nA boat with heading angle $\\theta$ (measured from your first axis to the left) has the axes\n\n$$\\text{ahead} = \\begin{bmatrix} \\cos\\theta \\\\ \\sin\\theta \\end{bmatrix} \\quad \\text{left} = \\begin{bmatrix} -\\sin\\theta \\\\ \\cos\\theta \\end{bmatrix}$$\n\nFrom the map to the boat: dot products with these two. From the boat to the map: mix them.",
+            "example": "At sea people often count angles from north, clockwise, with the second axis to the right. Then some signs change. So always write down whose axes you use.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 231-234; Strang, Introduction to Linear Algebra, §7.2, pp. 388-391"
+          },
+          {
+            "id": "math-u3-l9-s7",
+            "type": "predict",
+            "prompt": "A buoy lies at $(-2, 3.46)$ from your boat, which points along the first axis. How far must the boat turn to the left until the buoy is dead ahead?",
+            "options": [
+              "60°",
+              "120°",
+              "150°"
+            ],
+            "answer": 1,
+            "diagram": {
+              "widget": "axes",
+              "params": {
+                "b1": [
+                  1,
+                  0
+                ],
+                "b2": [
+                  0,
+                  1
+                ],
+                "p": [
+                  -2,
+                  3.464
+                ],
+                "names": [
+                  "ahead",
+                  "left"
+                ],
+                "who": "from the boat",
+                "r": 5,
+                "slider": {
+                  "param": "angle",
+                  "label": "Heading",
+                  "min": 0,
+                  "max": 180,
+                  "step": 5,
+                  "value": 0,
+                  "unit": "°"
+                },
+                "goal": {
+                  "text": "Turn the boat until the buoy is dead ahead.",
+                  "at": [
+                    4,
+                    0
+                  ],
+                  "by": 0.05
+                }
+              }
+            },
+            "check": "Dead ahead means: the second number is 0, and the first one isn’t negative.",
+            "explanation": "The usual numbers never change, because the buoy stays where it is. Only the boat’s numbers do. At 120° they are (4, 0): 4 ahead, nothing to the side. The distance was 4 all the time.",
+            "source": "Strang, Introduction to Linear Algebra, §7.2, pp. 388-391"
+          },
+          {
+            "id": "math-u3-l9-s8",
+            "type": "typed",
+            "prompt": "Your boat’s axes are ahead $= (0.6, 0.8)$ and left $= (-0.8, 0.6)$. The current is $(2, 1)$ m/s on the map. How much of it pushes to the left?",
+            "number": {
+              "value": -1,
+              "tolerance": 0.001,
+              "unit": "m/s"
+            },
+            "modelAnswer": "$(-0.8, 0.6) \\cdot (2, 1) = -1.6 + 0.6 = -1$. So 1 m/s to the right. Ahead: $1.2 + 0.8 = 2$ m/s.",
+            "explanation": "Check with the lengths: 2² + 1² = 5 on the map, 2² + (−1)² = 5 on the boat. Orthonormal axes keep it.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 231-234"
+          },
+          {
+            "id": "math-u3-l9-s9",
+            "type": "concept",
+            "title": "A machine in other axes",
+            "body": "A machine $A$ works on your numbers. What does the same machine look like to your friend, whose axes are the columns of $M$? Translate, use the machine, translate back. Read from the right:\n\n$$M^{-1} A\\, M$$\n\n1. $M$: from their numbers to yours.\n2. $A$: do it.\n3. $M^{-1}$: back to theirs.\n\nIt’s the same move of the plane, only with other numbers. Such matrices are called **similar**.\n\nWhenever you see $M^{-1} A M$, read it as: \"$A$, seen by somebody else.\"",
+            "example": "The boat’s computer says \"a quarter turn\". The map says the same with other numbers. With orthonormal axes it’s QᵀAQ.",
+            "source": "3Blue1Brown, Essence of Linear Algebra, chapter 13; Strang, Introduction to Linear Algebra, §7.3, pp. 400-401"
+          },
+          {
+            "id": "math-u3-l9-s10",
+            "type": "order",
+            "prompt": "Your friend gives you a vector in their numbers and wants to know what $A$ does to it, also in their numbers.",
+            "items": [
+              "Take their numbers c",
+              "Mc: now it’s in your numbers",
+              "AMc: the machine has worked",
+              "M⁻¹AMc: back in their numbers"
+            ],
+            "explanation": "The one nearest to c works first. In code it’s M_inv @ A @ M @ c.",
+            "source": "3Blue1Brown, Essence of Linear Algebra, chapter 13"
+          },
+          {
+            "id": "math-u3-l9-s11",
+            "type": "mcq",
+            "prompt": "The mirror along the 45° line is $\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$ in the usual axes. A friend uses $(1, 1)$, along the mirror, and $(-1, 1)$, square to it. What’s the mirror for them?",
+            "options": [
+              "$\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$",
+              "$\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$",
+              "$\\begin{bmatrix} 1 & 0 \\\\ 0 & -1 \\end{bmatrix}$"
+            ],
+            "answer": 2,
+            "explanation": "What lies along the mirror stays: 1. What’s square to it flips: −1. In good axes a mirror looks as simple as it is. Unit 4 is about finding such axes.",
+            "source": "Strang, Introduction to Linear Algebra, §7.2, pp. 388-389; Strang, Introduction to Linear Algebra, §7.3, pp. 400-401"
+          },
+          {
+            "id": "math-u3-l9-s12",
+            "type": "sort",
+            "prompt": "You go over to other axes. What changes?",
+            "categories": [
+              "Changes",
+              "Stays"
+            ],
+            "items": [
+              {
+                "text": "The two numbers of an arrow",
+                "category": 0
+              },
+              {
+                "text": "Whether two arrows lie on one line",
+                "category": 1
+              },
+              {
+                "text": "The numbers inside a machine’s matrix",
+                "category": 0
+              },
+              {
+                "text": "The determinant of the machine",
+                "category": 1
+              },
+              {
+                "text": "The rank of the machine",
+                "category": 1
+              }
+            ],
+            "explanation": "$\\det(M^{-1} A M) = \\det A$, because $\\det M^{-1}$ and $\\det M$ cancel. What the machine really does can’t depend on who’s watching.",
+            "source": "Strang, Introduction to Linear Algebra, §7.3, pp. 400-401"
+          },
+          {
+            "id": "math-u3-l9-s13",
+            "type": "typed",
+            "prompt": "$A = \\begin{bmatrix} 4 & 1 \\\\ 2 & 3 \\end{bmatrix}$. Your friend’s first axis is $(1, 1)$. Work out $A\\,(1, 1)$, and say: what’s the top left number of $M^{-1} A M$?",
+            "number": {
+              "value": 5,
+              "tolerance": 0
+            },
+            "modelAnswer": "$A\\,(1, 1) = (5, 5) = 5 \\cdot (1, 1)$. In their numbers: 5 of the first axis, 0 of the second. So the first column is $(5, 0)$.",
+            "explanation": "You don’t need to know their second axis. The first column only tells where the first axis goes. An axis that’s only stretched makes the matrix simple.",
+            "source": "Strang, Introduction to Linear Algebra, §7.3, pp. 399-401"
+          },
+          {
+            "id": "math-u3-l9-s14",
+            "type": "cloze",
+            "text": "From unit 2: every arrow has exactly one set of numbers in the axes $b_1, \\dots, b_n$ when these are ___ and span the space. Then they’re called a ___.",
+            "blanks": [
+              [
+                "independent",
+                "linearly independent"
+              ],
+              [
+                "basis"
+              ]
+            ],
+            "explanation": "If they were dependent, some arrows would have many descriptions and others none, and B would have no inverse.",
+            "source": "Unit 2, lesson 9"
+          },
+          {
+            "id": "math-u3-l9-s15",
+            "type": "recall",
+            "prompt": "Close the lesson. Write what B holds, both translations, what they become with orthonormal axes, and how to read M⁻¹AM.",
+            "keyPoints": [
+              "Columns of B: their axes in your numbers",
+              "Bc: theirs to yours; B⁻¹v: yours to theirs",
+              "Orthonormal: Qᵀv, one dot product per axis",
+              "M⁻¹AM: the same machine in their numbers, read from the right",
+              "Determinant and rank stay",
+              "Good axes make a machine simple"
+            ],
+            "page": "M-34",
+            "source": "Unit 3, lesson 9"
+          }
+        ],
+        "cards": [
+          {
+            "id": "math-c-change-of-basis",
+            "kind": "what",
+            "front": "The columns of B are somebody else’s axes in your numbers. What do B and B⁻¹ translate?",
+            "back": "Bc: their numbers into yours. B⁻¹v: your numbers into theirs.",
+            "source": "3Blue1Brown, Essence of Linear Algebra, chapter 13"
+          },
+          {
+            "id": "math-c-orthonormal-coordinates",
+            "kind": "how",
+            "front": "How do you get an arrow’s numbers in orthonormal axes?",
+            "back": "One dot product for each axis: c = Qᵀv.",
+            "source": "Strang, Introduction to Linear Algebra, §4.4, pp. 233-234"
+          },
+          {
+            "id": "math-c-similar-matrix",
+            "kind": "what",
+            "front": "How do you read M⁻¹AM?",
+            "back": "The machine A, seen in the axes of M. From the right: their numbers into yours, do A, translate back.",
+            "source": "3Blue1Brown, Essence of Linear Algebra, chapter 13"
+          },
+          {
+            "id": "math-c-axes-invariants",
+            "kind": "why",
+            "front": "Why does the determinant stay the same in other axes?",
+            "back": "det(M⁻¹AM) = det(M⁻¹) · det A · det M, and the first and the last cancel. How much a machine stretches areas can’t depend on who’s watching.",
+            "source": "Strang, Introduction to Linear Algebra, §7.3, pp. 400-401"
+          }
+        ]
+      },
+      {
+        "id": "math-u3-l10",
+        "title": "Waves as arrows",
+        "minutes": 14,
+        "summary": "A function is an arrow with endlessly many numbers. So it has shadows too, and that’s all a Fourier series is. And a last look at another kind of \"best\".",
+        "steps": [
+          {
+            "id": "math-u3-l10-s1",
+            "type": "pretest",
+            "prompt": "A second of recorded sound is a list of thousands of numbers. Can you treat it as one arrow?",
+            "options": [
+              "Yes, in a space with thousands of directions",
+              "No, arrows have two or three numbers",
+              "Only if the sound is a pure tone"
+            ],
+            "answer": 0,
+            "explanation": "Adding and stretching work as always: two sounds at once, one sound louder. That’s all an arrow needs.",
+            "source": "3Blue1Brown, Essence of Linear Algebra, chapter 16; Strang, Introduction to Linear Algebra, §8.5, p. 447"
+          },
+          {
+            "id": "math-u3-l10-s2",
+            "type": "pretest",
+            "prompt": "You look for the best plan under several limits: material, time, money. All of them are straight lines. Where is the best plan?",
+            "options": [
+              "In the middle of what’s allowed",
+              "At a corner of what’s allowed",
+              "Anywhere, it depends"
+            ],
+            "answer": 1,
+            "explanation": "As long as you can go on in a direction that pays, you go on. It ends when limits stop you, and at a corner two of them do. You’ll drag a point there at the end of this lesson.",
+            "source": "Strang, Introduction to Linear Algebra, §8.4, pp. 440-441"
+          },
+          {
+            "id": "math-u3-l10-s3",
+            "type": "concept",
+            "title": "A function is an arrow",
+            "body": "Take a function on one round, from $0$ to $2\\pi$. Write down its height at 10 places: an arrow with 10 numbers. At 1,000 places: 1,000 numbers. In the end, one number for **every** $x$.\n\nThe dot product goes along. Multiply place by place, then add everything up. For a function, adding up is an area, an **integral**:\n\n$$f \\cdot g = \\int_0^{2\\pi} f(x)\\, g(x)\\, dx$$\n\nSo functions have lengths and angles, too. And some are **square to each other**: their product is as often above zero as below.",
+            "example": "If the integral sign is new to you: unit 5 explains it. Until then read it as \"multiply, then average\".",
+            "source": "Strang, Introduction to Linear Algebra, §8.5, pp. 447-448"
+          },
+          {
+            "id": "math-u3-l10-s4",
+            "type": "predict",
+            "prompt": "You multiply $\\sin 2x$ by $\\sin 3x$ and average over one whole round. What do you get?",
+            "options": [
+              "0",
+              "0.5",
+              "It depends on where you start"
+            ],
+            "answer": 0,
+            "diagram": {
+              "widget": "overlap",
+              "params": {
+                "parts": [
+                  {
+                    "k": 1,
+                    "a": 1.5
+                  },
+                  {
+                    "k": 3,
+                    "a": 1,
+                    "cos": true
+                  }
+                ],
+                "most": 5,
+                "both": true,
+                "goal": {
+                  "text": "This wave is made of two pure ones. Find them, and keep them."
+                }
+              }
+            },
+            "check": "Try sine and cosine. When a wave isn’t in there, orange and grey cancel exactly.",
+            "explanation": "Two different pure waves are always square to each other, and so are $\\sin kx$ and $\\cos kx$. That’s why each one can be found on its own: the others don’t disturb it.",
+            "source": "Strang, Introduction to Linear Algebra, §8.5, pp. 448-450"
+          },
+          {
+            "id": "math-u3-l10-s5",
+            "type": "concept",
+            "title": "Fourier coefficients are shadows",
+            "body": "How much of $\\sin kx$ is in $f$? It’s the formula from lesson 2, with $f$ in the place of $b$ and $\\sin kx$ in the place of $a$:\n\n$$b_k = \\frac{\\int f \\cdot \\sin kx \\, dx}{\\int \\sin^2 kx \\, dx} = \\frac{1}{\\pi} \\int_0^{2\\pi} f(x) \\sin kx \\, dx$$\n\nIn words: **twice the average of the product**. The same with cosines. The constant part is the average of $f$ itself.\n\nNo system to solve, because all these waves stand at right angles. Stop after a few, and you have the **nearest** mix of these few: least squares again.",
+            "example": "With 1,000 samples it’s a dot product of lists. Do it for all k at once, cleverly, and it’s called the FFT.",
+            "source": "Strang, Introduction to Linear Algebra, §8.5, pp. 449-451"
+          },
+          {
+            "id": "math-u3-l10-s6",
+            "type": "typed",
+            "prompt": "You multiply a signal by $\\sin 4x$ and average over one round. The average is $0.7$. How much $\\sin 4x$ is in the signal?",
+            "number": {
+              "value": 1.4,
+              "tolerance": 0.001
+            },
+            "modelAnswer": "Twice the average: $1.4$. A pure $\\sin^2$ has the average $\\tfrac12$, and you divide by that.",
+            "explanation": "It’s the \"a · a\" at the bottom of the shadow formula. If you forget it, every wave comes out half as strong as it is.",
+            "source": "Strang, Introduction to Linear Algebra, §8.5, pp. 449-451"
+          },
+          {
+            "id": "math-u3-l10-s7",
+            "type": "typed",
+            "prompt": "A square wave jumps between $+1$ and $-1$. It contains $\\sin kx$ for odd $k$, with the amount $\\dfrac{4}{\\pi k}$. How much $\\sin 3x$ is in it?",
+            "number": {
+              "value": 0.424,
+              "tolerance": 0.005
+            },
+            "modelAnswer": "$\\dfrac{4}{3\\pi} = 0.424$, a third of the first one, $1.27$.",
+            "explanation": "The amounts fade slowly, like 1/k. A jump is hard to build from smooth waves. A smooth function needs far fewer.",
+            "source": "Strang, Introduction to Linear Algebra, §8.5, pp. 449-450"
+          },
+          {
+            "id": "math-u3-l10-s8",
+            "type": "mcq",
+            "prompt": "You’ve worked out how much of the first five waves is in a signal. Now you want a sixth. What happens to the first five amounts?",
+            "options": [
+              "They get a little smaller",
+              "All of them must be worked out again",
+              "Nothing, they stay"
+            ],
+            "answer": 2,
+            "explanation": "Right angles: a new axis takes nothing from the others. Fit a line, and then a parabola, and the first numbers do change, because 1, t and t² aren’t square to each other.",
+            "source": "Strang, Introduction to Linear Algebra, §8.5, pp. 449-451"
+          },
+          {
+            "id": "math-u3-l10-s9",
+            "type": "concept",
+            "title": "The rules of the game",
+            "body": "What makes a **vector space**? Not arrows. Only this: you can add two members and stretch each of them, and you stay inside. A short list of rules, the **axioms**, says how adding and stretching must behave. Whatever keeps to them gets all of linear algebra for free.\n\nPolynomials do. Use the axes $1, x, x^2$, and $5 + 3x + 4x^2$ is the list $(5, 3, 4)$. Then even the derivative is a matrix:\n\n$$\\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 2 \\\\ 0 & 0 & 0 \\end{bmatrix} \\begin{bmatrix} 5 \\\\ 3 \\\\ 4 \\end{bmatrix} = \\begin{bmatrix} 3 \\\\ 8 \\\\ 0 \\end{bmatrix}$$\n\nThat says: the slope of it is $3 + 8x$.",
+            "example": "The first column is zero: a constant has no slope. So the constants are the null space of the derivative.",
+            "source": "3Blue1Brown, Essence of Linear Algebra, chapter 16; Strang, Introduction to Linear Algebra, §7.2, pp. 385-387"
+          },
+          {
+            "id": "math-u3-l10-s10",
+            "type": "sort",
+            "prompt": "Which of these are vector spaces? Test: add two of them, stretch one. Do you stay inside?",
+            "categories": [
+              "Vector space",
+              "Not one"
+            ],
+            "items": [
+              {
+                "text": "All functions on 0 to 2π",
+                "category": 0
+              },
+              {
+                "text": "All functions with f(0) = 0",
+                "category": 0
+              },
+              {
+                "text": "All functions with f(0) = 1",
+                "category": 1
+              },
+              {
+                "text": "All polynomials a + bx + cx²",
+                "category": 0
+              },
+              {
+                "text": "All functions that are never negative",
+                "category": 1
+              }
+            ],
+            "explanation": "Add two functions with f(0) = 1, and you get 2. Stretch a positive function by −1, and it’s negative. The zero test is quickest: is the function \"always 0\" in the set?",
+            "source": "3Blue1Brown, Essence of Linear Algebra, chapter 16"
+          },
+          {
+            "id": "math-u3-l10-s11",
+            "type": "concept",
+            "title": "Another kind of best",
+            "body": "In this unit \"best\" meant nearest. Often it means something else: the most profit, the least fuel, under limits. If all of it is linear, it’s called **linear programming**:\n\n$$\\text{make } c \\cdot x \\text{ as large as possible, with } Ax \\le b, \\; x \\ge 0$$\n\nThe limits cut out a piece with flat sides. Points of equal profit are parallel lines. Push the line outwards as far as it goes, and the last place it touches is a **corner**.\n\nThe **simplex** method walks from corner to corner, always uphill. Newer methods go through the **inside**.",
+            "example": "If only whole numbers make sense, \"3.5 boats\", the problem gets much harder. Rounding the best corner can be wrong.",
+            "source": "Strang, Introduction to Linear Algebra, §8.4, pp. 440-445"
+          },
+          {
+            "id": "math-u3-l10-s12",
+            "type": "predict",
+            "prompt": "A small boat needs 1 day of welding and 1 day of wiring, a large one 2 and 1. You have 8 days of welding and 5 of wiring. A small one earns 3, a large one 4. What do you build?",
+            "options": [
+              "2 small and 3 large",
+              "4 large ones",
+              "5 small ones"
+            ],
+            "answer": 0,
+            "diagram": {
+              "widget": "corners",
+              "params": {
+                "limits": [
+                  [
+                    1,
+                    2,
+                    8
+                  ],
+                  [
+                    1,
+                    1,
+                    5
+                  ],
+                  [
+                    -1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    -1,
+                    0
+                  ]
+                ],
+                "worth": [
+                  3,
+                  4
+                ],
+                "start": [
+                  1,
+                  1
+                ],
+                "r": 6,
+                "snap": 0.5,
+                "names": [
+                  "small",
+                  "large"
+                ],
+                "what": "earns",
+                "goal": {
+                  "text": "Drag the point to the plan that earns the most."
+                }
+              }
+            },
+            "check": "All plans on the dashed line earn the same. Push it out as far as it goes.",
+            "explanation": "3 · 2 + 4 · 3 = 18. Only small ones earn 15, only large ones 16. At this corner both kinds of days are used up, and nothing is left lying around.",
+            "source": "Strang, Introduction to Linear Algebra, §8.4, pp. 440-446"
+          },
+          {
+            "id": "math-u3-l10-s13",
+            "type": "typed",
+            "prompt": "Same workshop, but now a small boat earns 5 and a large one still 4. How much does the best plan earn?",
+            "number": {
+              "value": 25,
+              "tolerance": 0
+            },
+            "modelAnswer": "Check the corners: 5 small ones earn 25, 2 small and 3 large ones 22, 4 large ones 16.",
+            "explanation": "The allowed piece hasn’t changed, but the dashed line has tilted, so another corner wins. If the change is small, the winner stays the same.",
+            "source": "Strang, Introduction to Linear Algebra, §8.4, pp. 440-442"
+          },
+          {
+            "id": "math-u3-l10-s14",
+            "type": "typed",
+            "prompt": "From unit 2: at a corner, two limits are just met. Solve $x + 2y = 8$ and $x + y = 5$. What is $y$?",
+            "number": {
+              "value": 3,
+              "tolerance": 0
+            },
+            "modelAnswer": "Subtract: $y = 3$, then $x = 2$.",
+            "explanation": "So every corner is a small system of equations. With many limits there are very many corners, and that’s why nobody tries them all.",
+            "source": "Unit 2, lesson 2"
+          },
+          {
+            "id": "math-u3-l10-s15",
+            "type": "recall",
+            "prompt": "Close the lesson, and the unit. Write how a function is an arrow, what a Fourier coefficient is, what makes a vector space, and where a linear plan has its best point.",
+            "keyPoints": [
+              "One number for every x",
+              "Dot product: multiply and add up (integral)",
+              "Pure waves are square to each other",
+              "Coefficient = shadow = twice the average of the product",
+              "Vector space: add and stretch, stay inside",
+              "The derivative is a matrix",
+              "Linear programming: the best point is a corner"
+            ],
+            "page": "M-35",
+            "source": "Unit 3, lesson 10"
+          }
+        ],
+        "cards": [
+          {
+            "id": "math-c-function-dot",
+            "kind": "what",
+            "front": "What’s the dot product of two functions?",
+            "back": "The integral of their product: multiply place by place and add up. If it’s 0, they’re square to each other.",
+            "source": "Strang, Introduction to Linear Algebra, §8.5, pp. 447-448"
+          },
+          {
+            "id": "math-c-fourier-shadow",
+            "kind": "why",
+            "front": "Why can you find each Fourier coefficient on its own?",
+            "back": "Pure waves are square to each other. So each amount is the shadow on one axis: (f · sin kx)/(sin kx · sin kx), twice the average of the product.",
+            "source": "Strang, Introduction to Linear Algebra, §8.5, pp. 449-451"
+          },
+          {
+            "id": "math-c-vector-space-test",
+            "kind": "how",
+            "front": "How do you test whether a set of functions is a vector space?",
+            "back": "Add two, stretch one: do you stay inside? Quick first test: is the zero function in it?",
+            "source": "3Blue1Brown, Essence of Linear Algebra, chapter 16"
+          },
+          {
+            "id": "math-c-lp-corner",
+            "kind": "why",
+            "front": "Why does a linear plan have its best point at a corner?",
+            "back": "Points worth the same lie on parallel lines. Push the line outwards: the last place it touches the allowed piece is a corner (or a whole edge).",
+            "source": "Strang, Introduction to Linear Algebra, §8.4, pp. 440-442"
+          }
+        ]
+      }
+    ]
+  },
+  "reading": [
+    {
+      "bookId": "strang",
+      "chapters": [
+        {
+          "id": "strang-ch4",
+          "title": "4. Orthogonality",
+          "read": "F",
+          "chunks": [
+            {
+              "id": "st-4-1",
+              "title": "Orthogonality of the four subspaces",
+              "pages": "195-205",
+              "preQuestions": [
+                "When are two spaces square to each other?",
+                "Which of the four spaces of a matrix belong together?"
+              ],
+              "cueQuestions": [
+                "Why aren’t two walls of a room orthogonal subspaces?",
+                "Give both proofs that row space and null space are orthogonal.",
+                "What’s the difference between orthogonal and orthogonal complement?",
+                "How does every x split, and what does A do to the parts?",
+                "Which subspace dimensions are possible in Worked Example 4.1 A?"
+              ],
+              "recallKeyPoints": [
+                "v · w = 0 for all",
+                "Row ⟂ null, column ⟂ left null",
+                "Dimensions add up to n and m",
+                "x = x_r + x_n"
+              ]
+            },
+            {
+              "id": "st-4-2",
+              "title": "Projections",
+              "pages": "206-217",
+              "preQuestions": [
+                "How do you find the nearest point on a line?",
+                "What replaces the line’s direction when you project onto a plane?"
+              ],
+              "cueQuestions": [
+                "Derive x̂ from one dot product.",
+                "What are the three steps x̂, p, P for a line and for a subspace?",
+                "Why is P² = P?",
+                "Why can’t you split (AᵀA)⁻¹ for a rectangular A?",
+                "Prove that AᵀA has an inverse when A has independent columns.",
+                "What’s the point of the recursive average in 4.2 C?"
+              ],
+              "recallKeyPoints": [
+                "x̂ = aᵀb/aᵀa",
+                "AᵀA x̂ = Aᵀb",
+                "P = A(AᵀA)⁻¹Aᵀ",
+                "e = b − p in the left null space"
+              ]
+            },
+            {
+              "id": "st-4-3",
+              "title": "Least squares approximations",
+              "pages": "218-229",
+              "preQuestions": [
+                "What’s the best line through points that don’t lie on one?",
+                "What do you make small, and why the squares?"
+              ],
+              "cueQuestions": [
+                "Follow his three points: what are x̂, p and e?",
+                "Compare the two pictures: line in the t–b plane, projection in space.",
+                "Why do the errors add up to zero?",
+                "What does shifting the times do to AᵀA?",
+                "Set up a parabola fit.",
+                "What do the problems with the value 40 say about outliers?"
+              ],
+              "recallKeyPoints": [
+                "Minimise |Ax − b|²",
+                "Normal equations for a line",
+                "Average time as the origin",
+                "Parabola: columns 1, t, t²"
+              ]
+            },
+            {
+              "id": "st-4-4",
+              "title": "Orthogonal bases and Gram–Schmidt",
+              "pages": "230-243",
+              "preQuestions": [
+                "What’s easy when all axes are orthonormal?",
+                "How do you make slanted vectors orthogonal?"
+              ],
+              "cueQuestions": [
+                "Name his three examples of orthogonal matrices.",
+                "Prove that Q keeps lengths.",
+                "What do x̂, p and P become for A = Q?",
+                "Do Gram–Schmidt on his three vectors.",
+                "Why is R triangular?",
+                "What does his \"confession\" say about software?",
+                "What is a Hadamard matrix?"
+              ],
+              "recallKeyPoints": [
+                "QᵀQ = I",
+                "Q⁻¹ = Qᵀ if square",
+                "A = QR",
+                "Rx̂ = Qᵀb",
+                "Modified Gram–Schmidt"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "strang-ch7",
+          "title": "7. Linear Transformations",
+          "read": "K",
+          "chunks": [
+            {
+              "id": "st-7-2",
+              "title": "The matrix of a linear transformation",
+              "pages": "384-398",
+              "preQuestions": [
+                "How does a matrix depend on the axes you choose?",
+                "What does a change of basis matrix do?"
+              ],
+              "cueQuestions": [
+                "How do you find the columns of the matrix of T?",
+                "Write the derivative as a matrix.",
+                "Why is the matrix of a projection so simple in the right basis?",
+                "What are the two change of basis matrices in Example 9, and why are they inverses?",
+                "What’s the use of the wavelet basis?"
+              ],
+              "recallKeyPoints": [
+                "Column j = T of basis vector j",
+                "Derivative matrix",
+                "M and M⁻¹",
+                "Better basis, simpler matrix"
+              ]
+            },
+            {
+              "id": "st-7-3",
+              "title": "Diagonalization and the pseudoinverse",
+              "pages": "399-406",
+              "preQuestions": [
+                "What does M⁻¹AM mean?",
+                "What could stand in for an inverse when there is none?"
+              ],
+              "cueQuestions": [
+                "Read W⁻¹AW as three steps.",
+                "Which matrix does his projection have in its best basis?",
+                "What do A⁺A and AA⁺ project onto?",
+                "Come back after unit 4: what are the best two bases for any A?"
+              ],
+              "recallKeyPoints": [
+                "Similar matrices",
+                "Good basis: diagonal",
+                "Pseudoinverse A⁺",
+                "Shortest least squares solution"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "strang-ch8",
+          "title": "8. Applications",
+          "read": "S",
+          "chunks": [
+            {
+              "id": "st-8-4",
+              "title": "Linear programming",
+              "pages": "440-446",
+              "preQuestions": [
+                "Where does a linear cost reach its minimum?"
+              ],
+              "cueQuestions": [
+                "What are the three corners in the homework example, and what do they cost?",
+                "What does the simplex method do in each step?",
+                "What does the dual problem ask?",
+                "How do interior point methods stay inside?"
+              ],
+              "recallKeyPoints": [
+                "Ax = b, x ≥ 0",
+                "Best point at a corner",
+                "Simplex: corner to corner",
+                "Duality"
+              ]
+            },
+            {
+              "id": "st-8-5",
+              "title": "Fourier series: linear algebra for functions",
+              "pages": "447-452",
+              "preQuestions": [
+                "What’s the dot product of two functions?",
+                "How can you find one coefficient without the others?"
+              ],
+              "cueQuestions": [
+                "When does an endless vector have a finite length?",
+                "Show that sin x and cos x are orthogonal.",
+                "Derive the formula for a₁.",
+                "What are the coefficients of the square wave?",
+                "Which matrix facts turn into Fourier facts?"
+              ],
+              "recallKeyPoints": [
+                "Inner product = integral",
+                "Orthogonal sines and cosines",
+                "Coefficient = projection",
+                "Square wave: 4/πk"
+              ]
+            },
+            {
+              "id": "st-8-6",
+              "title": "Linear algebra for statistics",
+              "pages": "453-460",
+              "preQuestions": [
+                "How much should a good measurement count compared with a poor one?",
+                "How sure can you be of a least squares answer?"
+              ],
+              "cueQuestions": [
+                "Why divide each equation by its σ?",
+                "What’s the right matrix C in AᵀCA?",
+                "What does P = (AᵀΣ⁻¹A)⁻¹ tell you?",
+                "How does averaging ten pulse readings reduce the variance?",
+                "Why does P not depend on b?"
+              ],
+              "recallKeyPoints": [
+                "Weights 1/σ",
+                "AᵀCA x̂ = AᵀCb",
+                "C = Σ⁻¹",
+                "P = (AᵀΣ⁻¹A)⁻¹",
+                "σ²/n"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bookId": "essence-linear-algebra",
+      "chapters": [
+        {
+          "id": "ela-ch13",
+          "title": "13. Change of basis",
+          "read": "F",
+          "url": "https://www.3blue1brown.com/lessons/change-of-basis",
+          "chunks": [
+            {
+              "id": "ela-13",
+              "title": "Change of basis",
+              "pages": "Chapter 13: watch, or read the written version",
+              "preQuestions": [
+                "How do you translate somebody else’s coordinates into yours?",
+                "How do you describe a quarter turn in their language?"
+              ],
+              "cueQuestions": [
+                "What do the columns of the change of basis matrix hold?",
+                "Why does the direction of translation feel backwards?",
+                "How do you go the other way?",
+                "Explain M⁻¹AM as three steps."
+              ],
+              "recallKeyPoints": [
+                "Same vector, other numbers",
+                "Columns = their basis in your numbers",
+                "Inverse translates back",
+                "M⁻¹AM"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ela-ch16",
+          "title": "16. Abstract vector spaces",
+          "read": "F",
+          "url": "https://www.3blue1brown.com/lessons/abstract-vector-spaces",
+          "chunks": [
+            {
+              "id": "ela-16",
+              "title": "Abstract vector spaces",
+              "pages": "Chapter 16: watch, or read the written version",
+              "preQuestions": [
+                "Is a function a vector?",
+                "Can the derivative be a matrix?"
+              ],
+              "cueQuestions": [
+                "What do functions and arrows have in common?",
+                "What makes a transformation of functions linear?",
+                "Build the matrix of the derivative for polynomials.",
+                "What are the axioms for?"
+              ],
+              "recallKeyPoints": [
+                "Functions add and scale",
+                "Derivative is linear",
+                "Endless matrix in the basis 1, x, x²…",
+                "Axioms: a contract"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "id": "math-p21",
+      "type": "notebook",
+      "prompt": "Your boat follows a survey line from $S = (10, 20)$ to $E = (90, 80)$, in metres. It is at $(40, 60)$.\n\n1. How far has it come along the line, and how far is it off to the side?\n2. Which point of the line is nearest?\n3. Is the boat to the left or to the right of the line, seen in the direction of travel? Find a dot product that gives the answer with its sign.\n4. Later the boat is at $(100, 95)$. What’s the nearest point of the survey line now, and how far is it? Why does the plain formula fail here?",
+      "solution": "**1.** Take the start away: $b = (30, 40)$. The line has the direction $(80, 60)$, as a unit arrow $u = (0.8, 0.6)$.\n\nAlong: $u \\cdot b = 24 + 24 = 48$ m.\n\nError: $e = (30, 40) - 48\\,(0.8, 0.6) = (-8.4, 11.2)$, with the length $14$ m. Check: $-6.72 + 6.72 = 0$ ✓\n\n**2.** $(10, 20) + (38.4, 28.8) = (48.4, 48.8)$\n\n**3.** Turn $u$ a quarter to the left: $n = (-0.6, 0.8)$. Then $n \\cdot b = -18 + 32 = +14$. The size is the distance, and plus means left. A steering program wants exactly this number, sign included.\n\n**4.** $b = (90, 75)$, along: $72 + 45 = 117$ m. But the line is only $100$ m long. The formula gives a point beyond the end. The nearest point that belongs to the survey line is $E$ itself, at a distance of $|(10, 15)| = 18.0$ m.\n\nSo a program first limits the distance along the line to the range from 0 to 100.\n\n**Common slip:** projecting $(40, 60)$ itself, without taking the start away. The formula is made for lines through the origin.",
+      "tags": [
+        "projection",
+        "cross-track error"
+      ]
+    },
+    {
+      "id": "math-p22",
+      "type": "notebook",
+      "prompt": "A plane is spanned by $(1, 2, 0)$ and $(0, 1, 1)$, and $b = (3, 3, 3)$.\n\n1. Find $\\hat{x}$, $p$ and $e$ with the normal equations.\n2. Find $p$ a second time, with an arrow $n$ that’s square to the plane.\n3. For which $b$ is the projection exactly $0$?\n4. Show with letters only that $P = A(A^TA)^{-1}A^T$ satisfies $P^2 = P$ and $P^T = P$.\n5. A friend writes $(A^TA)^{-1} = A^{-1}(A^T)^{-1}$ and gets $P = I$. Where’s the mistake?",
+      "solution": "**1.** $$A^TA = \\begin{bmatrix} 5 & 2 \\\\ 2 & 2 \\end{bmatrix} \\qquad A^Tb = \\begin{bmatrix} 9 \\\\ 6 \\end{bmatrix}$$\n\nSubtract the rows: $3x_1 = 3$, so $x_1 = 1$ and $x_2 = 2$.\n\n$p = (1, 2, 0) + 2\\,(0, 1, 1) = (1, 4, 2)$ and $e = (2, -1, 1)$.\n\nChecks: $2 - 2 = 0$ and $-1 + 1 = 0$ ✓\n\n**2.** The cross product gives $n = (2, -1, 1)$, with $n \\cdot n = 6$. The shadow of $b$ on $n$ is\n\n$$\\frac{n \\cdot b}{n \\cdot n}\\, n = \\frac{6}{6}\\, n = (2, -1, 1)$$\n\nThat’s the error $e$, so $p = b - e = (1, 4, 2)$. The same, with one division.\n\n**3.** For all multiples of $n$: they’re square to the plane. That’s the left null space of $A$.\n\n**4.** $$P^2 = A(A^TA)^{-1}\\,A^TA\\,(A^TA)^{-1}A^T = P$$\n\nThe middle cancels. For the second one, flip all factors and turn the order round. $(A^TA)^{-1}$ is symmetric, because $A^TA$ is. So $P^T = P$.\n\n**5.** $A$ is 3 by 2. It has no inverse, so there’s no $A^{-1}$ to write down. Only for a square $A$ with an inverse is $P = I$ right: then the columns reach everything.\n\n**Common slip:** reading $\\hat{x} = (1, 2)$ as the nearest point. It’s the recipe. The point is $A\\hat{x}$.",
+      "tags": [
+        "normal equations",
+        "projection matrix"
+      ]
+    },
+    {
+      "id": "math-p23",
+      "type": "notebook",
+      "prompt": "A boat’s battery is watched on a trip. After $0, 1, 2, 3, 4$ hours it shows $12.8,\\; 12.5,\\; 12.5,\\; 12.2,\\; 12.0$ volts.\n\n1. Fit a line, with the times measured from their average.\n2. Write down the normal equations without this trick, and check that your line solves them.\n3. Work out the errors. Which two sums must be zero?\n4. The boat has to turn back at $11.4$ V. When is that, if the line goes on? Name two reasons not to rely on it.",
+      "solution": "**1.** $\\bar{t} = 2$, average voltage $12.4$. $T = -2, -1, 0, 1, 2$:\n\n$$\\sum Tb = -25.6 - 12.5 + 12.2 + 24.0 = -1.9$$\n\n$\\sum T^2 = 10$, so $D = -0.19$ V per hour. The line:\n\n$$V = 12.4 - 0.19\\,(t - 2) = 12.78 - 0.19\\,t$$\n\n**2.** $$\\begin{bmatrix} 5 & 10 \\\\ 10 & 30 \\end{bmatrix} \\begin{bmatrix} C \\\\ D \\end{bmatrix} = \\begin{bmatrix} 62 \\\\ 122.1 \\end{bmatrix}$$\n\n$5 \\cdot 12.78 - 10 \\cdot 0.19 = 62$ ✓ and $127.8 - 5.7 = 122.1$ ✓\n\n**3.** Errors: $0.02,\\; -0.09,\\; 0.10,\\; -0.01,\\; -0.02$. Their sum is $0$ (square to the ones), and the sum of $t \\cdot e$ is $-0.09 + 0.20 - 0.03 - 0.08 = 0$ (square to the times).\n\n**4.** $12.78 - 0.19\\,t = 11.4$ gives $t = 7.3$ hours.\n\nReasons for care: the longest measured time is 4 hours, and you go far beyond it. And a battery’s voltage doesn’t fall along a line: near the end it drops much faster. Besides, five readings with errors of up to $0.1$ V don’t fix the slope very well.\n\n**Common slip:** forgetting to put the average time back in at the end, and using $12.4 - 0.19\\,t$.",
+      "tags": [
+        "least squares",
+        "line fit"
+      ]
+    },
+    {
+      "id": "math-p24",
+      "type": "notebook",
+      "prompt": "A hull is towed at $1, 2$ and $3$ m/s. The pull is $11, 23$ and $55$ N. Compare three models:\n\n- **A:** $R = c\\,v$\n- **B:** $R = c\\,v^2$\n- **C:** $R = c_1 v + c_2 v^2$\n\n1. Fit all three, and give the sum of the squared errors for each.\n2. Model C has the smallest sum. Why was that clear before you started?\n3. What do B and C say about $4$ m/s?\n4. Which one would you use, and which measurement would you make next?",
+      "solution": "**1.** **A:** $c = \\dfrac{11 + 46 + 165}{14} = 15.9$. The errors are $-4.9, -8.7, 7.4$, the sum of squares is $155$.\n\n**B:** $c = \\dfrac{11 + 92 + 495}{98} = 6.10$. Errors $4.9, -1.4, 0.1$, sum $26$.\n\n**C:** $$\\begin{bmatrix} 14 & 36 \\\\ 36 & 98 \\end{bmatrix} \\begin{bmatrix} c_1 \\\\ c_2 \\end{bmatrix} = \\begin{bmatrix} 222 \\\\ 598 \\end{bmatrix}$$\n\nThe determinant is $76$. $c_1 = (222 \\cdot 98 - 36 \\cdot 598)/76 = 3$ and $c_2 = (14 \\cdot 598 - 36 \\cdot 222)/76 = 5$.\n\nErrors: $11 - 8 = 3$, $23 - 26 = -3$, $55 - 54 = 1$. Sum $19$.\n\n**2.** A and B are special cases of C, with one number set to $0$. The plane of C contains both lines, so its nearest point can’t be farther away.\n\n**3.** B: $6.10 \\cdot 16 = 98$ N. C: $12 + 80 = 92$ N.\n\n**4.** A is out: its errors are large, and they make a bow. Between B and C, three points can’t decide. C has only one point more than unknowns, so its small sum proves little. Measure where the two differ most in comparison with the noise: slowly, at $0.5$ m/s, and faster, at $4$ m/s. And repeat one of the speeds, to see how large the noise is at all.\n\n**Common slip:** choosing the model with the smallest sum every time. More shapes always make it smaller, even when they only describe the noise.",
+      "tags": [
+        "least squares",
+        "model choice"
+      ]
+    },
+    {
+      "id": "math-p25",
+      "type": "notebook",
+      "prompt": "Three sources say how far your boat is from the jetty: GPS $52.0$ m (typical error $3$ m), sonar $48.5$ m ($1$ m), wheel log $50.0$ m ($1.5$ m).\n\n1. What’s the best answer, and how sure is it?\n2. Do GPS and sonar contradict each other? Compare their difference with the typical size of such a difference.\n3. On the next day GPS says $62.0$ m, the others the same. What do you do?\n4. With GPS and log as they are: how many sonar readings do you need for a typical error of $0.2$ m? Why might it not work, even so?",
+      "solution": "**1.** Weights: $\\tfrac19 = 0.111$, $1$, $\\tfrac49 = 0.444$. Sum $1.556$.\n\n$$\\hat{x} = \\frac{5.78 + 48.5 + 22.22}{1.556} = 49.2 \\text{ m}$$\n\n$P = 1/1.556 = 0.643$, typical error $0.80$ m. Better than the sonar alone.\n\n**2.** The difference is $3.5$ m. Variances add up when you subtract independent readings: $\\sqrt{9 + 1} = 3.2$ m is typical. So $3.5$ m is nothing special.\n\n**3.** Now the difference is $13.5$ m, more than four times the typical one. Something doesn’t fit the assumptions: a GPS signal reflected from a wall, or a wrong typical error. Don’t mix it in. Leave the GPS out for the moment, and find out why. This test is called a **gate**, and every good filter has one.\n\n**4.** For $0.2$ m you need $1/P = 25$. GPS and log bring $0.556$. The rest is $24.4$, so $25$ sonar readings.\n\nIt only works if the sonar’s errors are independent and right on average. If the sonar always reads $0.3$ m too much, $25$ readings say so $25$ times.\n\n**Common slip:** weights $1/\\sigma$ instead of $1/\\sigma^2$. The answer would still look reasonable ($49.6$ m), so nobody notices.",
+      "tags": [
+        "weighted least squares",
+        "sensor fusion"
+      ]
+    },
+    {
+      "id": "math-p26",
+      "type": "notebook",
+      "prompt": "Many boats carry a radar reflector: metal plates that meet at right angles. A beam that comes in goes back to where it came from, whatever the direction. Why?\n\n1. $M_1$ is the mirror along the first axis, $M_2$ the mirror along the second. Write both as $I - 2uu^T$.\n2. A beam hits one plate and then the other. What’s $M_2 M_1$, and what does it do to a direction $d$?\n3. Show with letters: if $Q_1$ and $Q_2$ are orthogonal, so is $Q_2 Q_1$. What’s its determinant if both are mirrors?\n4. Now let the second mirror lie along $(1, 1)$. What does $M_2 M_1$ do, and what does $M_1 M_2$ do?\n5. How many plates does a reflector in three dimensions need, and what’s the product of all the mirrors?",
+      "solution": "**1.** $u$ is square to the mirror. For $M_1$: $u = (0, 1)$. For $M_2$: $u = (1, 0)$.\n\n$$M_1 = \\begin{bmatrix} 1 & 0 \\\\ 0 & -1 \\end{bmatrix} \\qquad M_2 = \\begin{bmatrix} -1 & 0 \\\\ 0 & 1 \\end{bmatrix}$$\n\n**2.** $$M_2 M_1 = \\begin{bmatrix} -1 & 0 \\\\ 0 & -1 \\end{bmatrix} = -I$$\n\nSo $d$ becomes $-d$: the beam goes back exactly the way it came, whatever $d$ was.\n\n**3.** $(Q_2Q_1)^T(Q_2Q_1) = Q_1^T Q_2^T Q_2 Q_1 = Q_1^T Q_1 = I$ ✓\n\nDeterminants multiply: $(-1)(-1) = 1$. So two mirrors always make a **turn**.\n\n**4.** The mirror along $(1, 1)$ swaps the numbers: $M_2 = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$.\n\n$$M_2 M_1 = \\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix} \\qquad M_1 M_2 = \\begin{bmatrix} 0 & 1 \\\\ -1 & 0 \\end{bmatrix}$$\n\nA quarter turn to the left, and one to the right. The mirrors stand at $45°$ to each other, and the turn is twice that. Order matters.\n\n**5.** Three, one for each axis. Each flips one of the three numbers, so the product is $-I$ again. Its determinant is $-1$: three mirrors make a mirror, not a turn. For the beam that doesn’t matter.\n\n**Common slip:** taking $u$ **along** the mirror. Then $I - 2uu^T$ is the other mirror, the one square to yours.",
+      "tags": [
+        "orthogonal matrices",
+        "reflections"
+      ]
+    },
+    {
+      "id": "math-p27",
+      "type": "notebook",
+      "prompt": "Four measurements: at $t = 1, 1, 5, 5$ the values are $3, 5, 6, 10$. You want the line $C + Dt$.\n\n1. Factor $A = QR$ by hand.\n2. Solve $R\\hat{x} = Q^Tb$.\n3. Check the answer with $A^TA\\hat{x} = A^Tb$.\n4. Work out $|b|^2 - |Q^Tb|^2$ and the sum of the squared errors. Why are they equal?\n5. Which of the numbers in $R$ would warn you if all the times were nearly the same?",
+      "solution": "**1.** Columns $a_1 = (1, 1, 1, 1)$ and $a_2 = (1, 1, 5, 5)$.\n\n$r_{11} = 2$, $q_1 = \\tfrac12(1, 1, 1, 1)$, $r_{12} = q_1 \\cdot a_2 = 6$.\n\nLeft: $a_2 - 6q_1 = (-2, -2, 2, 2)$, so $r_{22} = 4$ and $q_2 = \\tfrac12(-1, -1, 1, 1)$.\n\n$$R = \\begin{bmatrix} 2 & 6 \\\\ 0 & 4 \\end{bmatrix}$$\n\n**2.** $q_1 \\cdot b = 12$ and $q_2 \\cdot b = \\tfrac12(-3 - 5 + 6 + 10) = 4$.\n\n$4D = 4$, so $D = 1$. $2C + 6 = 12$, so $C = 3$. The line is $3 + t$.\n\n**3.** $$\\begin{bmatrix} 4 & 12 \\\\ 12 & 52 \\end{bmatrix} \\begin{bmatrix} 3 \\\\ 1 \\end{bmatrix} = \\begin{bmatrix} 24 \\\\ 88 \\end{bmatrix}$$\n\n$A^Tb$: the sum is $24$, and $3 + 5 + 30 + 50 = 88$ ✓\n\n**4.** $|b|^2 = 9 + 25 + 36 + 100 = 170$ and $|Q^Tb|^2 = 144 + 16 = 160$. The difference is $10$.\n\nThe line gives $4, 4, 8, 8$. Errors $-1, 1, -2, 2$, squares $1 + 1 + 4 + 4 = 10$ ✓\n\nIt’s Pythagoras: $|b|^2 = |p|^2 + |e|^2$, and $|p| = |QQ^Tb| = |Q^Tb|$, because $Q$ keeps lengths. So you know the quality of the fit before you’ve solved for $\\hat{x}$.\n\n**5.** $r_{22}$. It says how much of the times is left when you take the constant part away. If all times are nearly the same, it’s close to $0$, and you divide by it to get the slope.\n\n**Common slip:** dividing $a_2$ by its length before taking the shadow away. First subtract, then divide.",
+      "tags": [
+        "QR",
+        "least squares"
+      ]
+    },
+    {
+      "id": "math-p28",
+      "type": "notebook",
+      "prompt": "Your boat is at $(10, 5)$ on the map. Its axes are ahead $= (0.6, 0.8)$ and left $= (-0.8, 0.6)$. A camera on board looks to the **left**: its forward is the boat’s left, and its left is the boat’s backward.\n\n1. The camera sees a bottle 3 m forward and 1 m to its left. Where is it for the boat?\n2. Where is it on the map?\n3. Do both steps with one matrix. How do you get back from the map to the camera without computing an inverse?\n4. In the boat’s own axes, water resistance is simple: $D = \\begin{bmatrix} 1 & 0 \\\\ 0 & 4 \\end{bmatrix}$, so four times as much sideways as ahead. What’s this matrix in map axes?\n5. Check your answer with two numbers that must not change.",
+      "solution": "**1.** $3 \\cdot$ left $+\\, 1 \\cdot$ backward: ahead $-1$, left $3$. As a matrix:\n\n$$C = \\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix} \\qquad C \\begin{bmatrix} 3 \\\\ 1 \\end{bmatrix} = \\begin{bmatrix} -1 \\\\ 3 \\end{bmatrix}$$\n\nThe columns of $C$ are the camera’s axes in the boat’s numbers.\n\n**2.** $(10, 5) - (0.6, 0.8) + 3\\,(-0.8, 0.6) = (7, 6)$\n\n**3.** $$B\\,C = \\begin{bmatrix} 0.6 & -0.8 \\\\ 0.8 & 0.6 \\end{bmatrix} \\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix} = \\begin{bmatrix} -0.8 & -0.6 \\\\ 0.6 & -0.8 \\end{bmatrix}$$\n\nTimes $(3, 1)$: $(-3, 1)$, and $(10, 5) + (-3, 1) = (7, 6)$ ✓\n\nBack: take the boat’s place away, then multiply by $(BC)^T$. Both have orthonormal columns, so flipping is enough.\n\n**4.** Map to boat ($B^T$), resistance ($D$), boat to map ($B$):\n\n$$B D B^T = \\begin{bmatrix} 2.92 & -1.44 \\\\ -1.44 & 2.08 \\end{bmatrix}$$\n\n**5.** The determinant: $2.92 \\cdot 2.08 - 1.44^2 = 4 = 1 \\cdot 4$ ✓. And the sum of the diagonal: $2.92 + 2.08 = 5 = 1 + 4$ ✓. (Why the second one stays, you’ll see in unit 4.)\n\nThe two numbers beside the diagonal mean: on the map, resistance doesn’t point against the motion any more, because the boat rather slides along its own length.\n\n**Common slip:** using $B^T D B$. Read from the right: what comes in has map numbers, so the first step must be from map to boat.",
+      "tags": [
+        "change of basis",
+        "frames"
+      ]
+    },
+    {
+      "id": "math-p29",
+      "type": "notebook",
+      "prompt": "Your best answer so far is $\\hat{x}$ with variance $P$. A new, independent reading $b$ has the variance $\\sigma^2$.\n\n1. Start from the weighted average, and derive the rule $\\hat{x}_{\\text{new}} = \\hat{x} + K(b - \\hat{x})$ with $K = \\dfrac{P}{P + \\sigma^2}$.\n2. Show that $P_{\\text{new}} = (1 - K)P$.\n3. All readings are equally good. What’s $K$ for the $n$-th reading? Show that the rule gives the ordinary average.\n4. After 10,000 readings the water level begins to rise. What does your rule do? Suggest a simple change.",
+      "solution": "**1.** Weights $1/P$ and $1/\\sigma^2$. Multiply the top and the bottom by $P\\sigma^2$:\n\n$$\\hat{x}_{\\text{new}} = \\frac{\\hat{x}/P + b/\\sigma^2}{1/P + 1/\\sigma^2} = \\frac{\\sigma^2 \\hat{x} + P\\,b}{P + \\sigma^2}$$\n\nWrite $\\sigma^2 \\hat{x}$ as $(P + \\sigma^2)\\hat{x} - P\\hat{x}$:\n\n$$\\hat{x}_{\\text{new}} = \\hat{x} + \\frac{P}{P + \\sigma^2}(b - \\hat{x})$$\n\n**2.** Trust adds up:\n\n$$P_{\\text{new}} = \\frac{1}{1/P + 1/\\sigma^2} = \\frac{P\\sigma^2}{P + \\sigma^2} = (1 - K)\\,P$$\n\nbecause $1 - K = \\sigma^2/(P + \\sigma^2)$.\n\n**3.** After $n - 1$ readings $P = \\sigma^2/(n-1)$. Then\n\n$$K = \\frac{\\sigma^2/(n-1)}{\\sigma^2/(n-1) + \\sigma^2} = \\frac{1}{n}$$\n\nAnd $\\hat{x} + \\frac1n(b - \\hat{x}) = \\frac{(n-1)\\hat{x} + b}{n}$: the old sum plus the new reading, divided by $n$ ✓\n\n**4.** $K$ is about $1/10{,}000$. The rule hardly listens any more, and lags behind for hours. It assumes that the level never changes.\n\nTwo ways out: keep $K$ from falling below a fixed value, such as $0.05$. Or make $P$ a little larger before each new reading, because the level may have changed in the meantime. The second way is the **prediction step** of the Kalman filter.\n\n**Common slip:** adding the variances of $\\hat{x}$ and $b$ to get the new one. That’s the variance of their difference. The best mix is surer than either, not less sure.",
+      "tags": [
+        "recursive least squares",
+        "derivation"
+      ]
+    },
+    {
+      "id": "math-p30",
+      "type": "notebook",
+      "prompt": "You sample a signal at four places of one round: $f = (5, 3, 1, -1)$ at $0°, 90°, 180°, 270°$.\n\n1. Write down the four arrows that belong to the constant $1$, to $\\cos x$, to $\\sin x$ and to $\\cos 2x$ at these places. Show that they’re square to each other.\n2. How much of each is in $f$? Put $f$ together again as a check.\n3. Compare $|f|^2$ with the sum of the pieces, squared.\n4. You leave out $\\cos 2x$, the fastest one. What’s left, and in what sense is that the best you can do?\n5. Why is it no problem that $\\sin 2x$ is missing from the list?",
+      "solution": "**1.** $$1: (1, 1, 1, 1) \\qquad \\cos x: (1, 0, -1, 0)$$\n$$\\sin x: (0, 1, 0, -1) \\qquad \\cos 2x: (1, -1, 1, -1)$$\n\nAll six dot products are $0$, for example $\\cos x$ with $\\cos 2x$: $1 - 1 = 0$. Their squared lengths are $4, 2, 2, 4$.\n\n**2.** Shadows, one at a time:\n\n- constant: $\\dfrac{5 + 3 + 1 - 1}{4} = 2$\n- $\\cos x$: $\\dfrac{5 - 1}{2} = 2$\n- $\\sin x$: $\\dfrac{3 + 1}{2} = 2$\n- $\\cos 2x$: $\\dfrac{5 - 3 + 1 + 1}{4} = 1$\n\nTogether at $0°$: $2 + 2 + 0 + 1 = 5$ ✓. At $90°$: $2 + 0 + 2 - 1 = 3$ ✓. At $180°$: $2 - 2 + 0 + 1 = 1$ ✓. At $270°$: $2 + 0 - 2 - 1 = -1$ ✓\n\n**3.** $|f|^2 = 25 + 9 + 1 + 1 = 36$. The pieces: $4 \\cdot 4 + 4 \\cdot 2 + 4 \\cdot 2 + 1 \\cdot 4 = 36$ ✓. Pythagoras, in four dimensions.\n\n**4.** $(4, 4, 0, 0)$. Of all mixes of the first three, it’s the nearest to $f$. The error is $(1, -1, 1, -1)$, with the length $2$. That’s smoothing: the fast part is gone.\n\n**5.** At these four places $\\sin 2x$ is $(0, 0, 0, 0)$. You can’t see it with so few samples. Four numbers have four directions, and you’ve already found them all.\n\n**Common slip:** dividing by $4$ everywhere. You divide by the squared length of each arrow, and that’s $2$ for the sine and the cosine.",
+      "tags": [
+        "Fourier",
+        "orthogonal basis"
+      ]
+    }
+  ]
+}

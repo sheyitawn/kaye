@@ -27,6 +27,14 @@ import { Four } from './Four'
 import type { FourSetup } from '../engine/solve'
 import { InOut, type InOutParams } from './InOut'
 import { Network, type NetworkParams } from './Network'
+import { Fit, type FitParams } from './Fit'
+import { Shadow } from './Shadow'
+import { Fuse, type FuseParams } from './Fuse'
+import { Gram, type GramParams } from './Gram'
+import { Axes, type AxesParams } from './Axes'
+import { Overlap } from './Overlap'
+import { Corners, type CornersParams } from './Corners'
+import type { OverlapSetup, ShadowSetup } from '../engine/nearest'
 import { Multiply, type MultiplyParams } from './Multiply'
 import { Space, type SpaceParams } from './Space'
 
@@ -122,6 +130,27 @@ export function Diagram({
       break
     case 'inout':
       body = <InOut params={p as unknown as InOutParams} />
+      break
+    case 'fit':
+      body = <Fit params={p as unknown as FitParams} />
+      break
+    case 'shadow':
+      body = <Shadow params={p as unknown as ShadowSetup} />
+      break
+    case 'fuse':
+      body = <Fuse params={p as unknown as FuseParams} />
+      break
+    case 'gram':
+      body = <Gram params={p as unknown as GramParams} />
+      break
+    case 'axes':
+      body = <Axes params={p as unknown as AxesParams} />
+      break
+    case 'overlap':
+      body = <Overlap params={p as unknown as OverlapSetup} />
+      break
+    case 'corners':
+      body = <Corners params={p as unknown as CornersParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

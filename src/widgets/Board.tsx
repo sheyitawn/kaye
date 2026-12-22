@@ -74,8 +74,8 @@ export function Board({ r, snap, handles, children, label, half }: { r: number; 
   )
 }
 
-/** An arrow between two points of the board, with a name beside its tip. */
-export function Arrow({ r, from = [0, 0], to, color, dashed, name, wide = 3, half }: { r: number; from?: Vec; to: Vec; color: string; dashed?: boolean; name?: string; wide?: number; half?: boolean }) {
+/** An arrow between two points of the board, with a name at its tip, or beside its middle. */
+export function Arrow({ r, from = [0, 0], to, color, dashed, name, wide = 3, half, beside }: { r: number; from?: Vec; to: Vec; color: string; dashed?: boolean; name?: string; wide?: number; half?: boolean; beside?: boolean }) {
   const m = mapper(r)
   const [x1, y1, x2, y2] = [m.x(from[0]), m.y(from[1]), m.x(to[0]), m.y(to[1])]
   const long = Math.hypot(x2 - x1, y2 - y1)
@@ -85,8 +85,8 @@ export function Arrow({ r, from = [0, 0], to, color, dashed, name, wide = 3, hal
   const back = (side: number) => `${x2 - ux * head - uy * side * head * 0.5},${y2 - uy * head + ux * side * head * 0.5}`
   // The name stands off to the side the arrow points to, and stays inside the picture.
   const off = half ? 34 : 17
-  const tx = Math.max(12, Math.min(SIZE - (half ? 26 : 12), x2 + ux * off - uy * 5))
-  const ty = Math.max(half ? 28 : 16, Math.min(SIZE - 6, y2 + uy * off + ux * 5 + (half ? 9 : 5)))
+  const tx = Math.max(12, Math.min(SIZE - (half ? 26 : 12), beside ? (x1 + x2) / 2 - uy * 13 : x2 + ux * off - uy * 5))
+  const ty = Math.max(half ? 28 : 16, Math.min(SIZE - 6, (beside ? (y1 + y2) / 2 + ux * 13 : y2 + uy * off + ux * 5) + (half ? 9 : 5)))
   return (
     <g>
       <line x1={x1} y1={y1} x2={x2 - ux * head * 0.8} y2={y2 - uy * head * 0.8} stroke={color} strokeWidth={(dashed ? 1.8 : wide) * (half ? 2 : 1)} strokeDasharray={dashed ? '5 5' : undefined} strokeLinecap="round" />

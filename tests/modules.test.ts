@@ -9,6 +9,7 @@ import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
 import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
 import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
+import { axesGoal, cornersGoal, fitGoal, fuseGoal, shadowGoal, type AxesSetup, type CornersSetup, type FitSetup, type FuseSetup, type Part, type ShadowSetup } from '../src/engine/nearest'
 import { finished, fourGoal, inOutGoal, networkGoal, playOut, systemGoal, type EliminateSetup, type FourSetup, type InOutSetup, type NetworkSetup, type SystemSetup } from '../src/engine/solve'
 
 /** Every module that is written from books, unit by unit: the ones with an outline in authoring/. */
@@ -157,6 +158,12 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'space') expect(spaceGoal(p as SpaceSetup), id).toBe('open')
       if (d.widget === 'system') expect(systemGoal(p as unknown as SystemSetup), id).toBe('open')
       if (d.widget === 'inout') expect(inOutGoal(p as unknown as InOutSetup), id).toBe('open')
+      if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
+      if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
+      if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')
+      if (d.widget === 'axes') expect(axesGoal(p as unknown as AxesSetup), id).toBe('open')
+      if (d.widget === 'corners') expect(cornersGoal(p as unknown as CornersSetup), id).toBe('open')
+      if (d.widget === 'overlap') expect((p.parts as Part[]).every((q) => q.k <= p.most && (!q.cos || p.both) && Math.abs(q.a) > 0.05), id).toBe(true)
       if (d.widget === 'four') expect(fourGoal(p as unknown as FourSetup), id).toBe('open')
     }
   })

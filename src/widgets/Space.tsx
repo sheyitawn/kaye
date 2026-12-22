@@ -1,5 +1,5 @@
 import { useRef, useState, type KeyboardEvent, type PointerEvent } from 'react'
-import { cross, dot3, placed, spaceSolved, volume, type Vec3 } from '../engine/matrix'
+import { cross, dot3, mixed, placed, spaceSolved, volume, type Vec3 } from '../engine/matrix'
 import { num, Sliders, startValues, type Slider } from './Sliders'
 import { useWon } from './useWon'
 
@@ -16,7 +16,9 @@ export interface SpaceParams {
   r?: number
   yaw?: number
   tilt?: number
-  goal?: { text: string; volume?: number; cross?: Vec3 }
+  /** Sliders c and d mix the first two arrows; the third is the target, and the gap to it is drawn. */
+  mix?: boolean
+  goal?: { text: string; volume?: number; cross?: Vec3; near?: boolean; square?: boolean }
 }
 
 const W = 340
@@ -66,7 +68,7 @@ export function Space({ params }: { params: SpaceParams }) {
       <g key={id}>
         <line x1={x1} y1={y1} x2={x2 - ux * head * 0.8} y2={y2 - uy * head * 0.8} stroke={color} strokeWidth={dashed ? 1.8 : 3} strokeDasharray={dashed ? '5 5' : undefined} strokeLinecap="round" />
         <path d={`M${x2},${y2}L${x2 - ux * head - uy * head * 0.5},${y2 - uy * head + ux * head * 0.5}L${x2 - ux * head + uy * head * 0.5},${y2 - uy * head - ux * head * 0.5}Z`} fill={color} />
-        <text x={Math.max(10, Math.min(W - 10, x2 + ux * 13))} y={Math.max(14, Math.min(H - 4, y2 + uy * 13 + 5))} textAnchor="middle" className="svg-text" fontSize={14} fontWeight={800} style={{ fill: color }}>
+        <text x={Math.max(10, Math.min(W - 10, dashed ? (x1 + x2) / 2 - uy * 13 : x2 + ux * 13))} y={Math.max(14, Math.min(H - 4, (dashed ? (y1 + y2) / 2 + ux * 13 : y2 + uy * 13) + 5))} textAnchor="middle" className="svg-text" fontSize={14} fontWeight={800} style={{ fill: color }}>
           {name}
         </text>
       </g>
@@ -87,6 +89,8 @@ export function Space({ params }: { params: SpaceParams }) {
   }
   const prod = params.cross ? cross(tips[params.cross[0]], tips[params.cross[1]]) : null
   const vol = params.box ? volume(tips[0], tips[1], tips[2]) : 0
+  const mix = params.mix ? mixed(tips[0], tips[1], set) : null
+  const gap = mix && plus(tips[2], times(-1, mix))
   const solved = !!params.goal && spaceSolved(params, set)
   useWon(solved)
   const face = (o: Vec3, a: Vec3, b: Vec3, fill: string, id: string) => <polygon key={id} points={pts([o, plus(o, a), plus(plus(o, a), b), plus(o, b)])} fill={fill} fillOpacity={0.13} stroke={fill} strokeOpacity={0.6} strokeLinejoin="round" />
@@ -115,6 +119,7 @@ export function Space({ params }: { params: SpaceParams }) {
         {params.cross && face([0, 0, 0], tips[params.cross[0]], tips[params.cross[1]], 'var(--plot-3)', 'area')}
         {params.box && [face([0, 0, 0], tips[0], tips[1], COLOR[2], 'a'), face([0, 0, 0], tips[1], tips[2], COLOR[0], 'b'), face([0, 0, 0], tips[0], tips[2], COLOR[1], 'c'), face(tips[2], tips[0], tips[1], COLOR[2], 'd'), face(tips[0], tips[1], tips[2], COLOR[0], 'e'), face(tips[1], tips[0], tips[2], COLOR[1], 'f')]}
         {params.arrows.map((a, n) => arrow(tips[n], a.name, COLOR[(a.color ?? (n % 3) + 1) - 1], a.from, a.dashed, `${n}`))}
+        {mix && [arrow(mix, 'p', 'var(--ink)'), arrow(tips[2], 'e', 'var(--ink-2)', mix, true)]}
         {prod && arrow(prod, `${params.arrows[params.cross![0]].name} × ${params.arrows[params.cross![1]].name}`, COLOR[2])}
       </svg>
       <p className="tiny muted space-hint">Drag sideways to walk round it.</p>
@@ -135,6 +140,34 @@ export function Space({ params }: { params: SpaceParams }) {
                 </span>
               ) : null,
             )}
+          </div>
+        )}
+        {mix && gap && (
+          <>
+            <div>
+              <span>
+                p = <b>{triple(mix)}</b>
+              </span>
+              <span>
+                e = <b>{triple(gap)}</b>, length <b>{num(Math.sqrt(dot3(gap, gap)), 2)}</b>
+              </span>
+            </div>
+            <div>
+              {[0, 1].map((n) => (
+                <span key={n}>
+                  {params.arrows[n].name} · e = <b>{num(dot3(tips[n], gap), 1)}</b>
+                </span>
+              ))}
+            </div>
+          </>
+        )}
+        {params.goal?.square && (
+          <div>
+            {[0, 1].map((n) => (
+              <span key={n}>
+                {params.arrows[n].name} · {params.arrows[2].name} = <b>{num(dot3(tips[n], tips[2]), 0)}</b>
+              </span>
+            ))}
           </div>
         )}
         {prod && (
