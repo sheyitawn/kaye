@@ -152,6 +152,8 @@ One entry per unit: what was built, how the objectives are covered, and what to 
 
 **Corrections to the book.** The tanker of example 5.8 has printed matrices that don't follow from its own parameters. The lesson uses the ones I worked out; the conclusion is the same. Figure 5.9 is a source, not a saddle. Both are in the errata table.
 
+**Episode.** "The ship that won’t go straight", 10 minutes, 6 chapters: what a state is, maps with arrows, the tanker, energy that only falls, and a lagoon that tips. Speech recognition caught 80% of the words, with the misses mostly in very short lines. The leaf, the broom, the marble and the village are illustrations, marked as such in `reviewNotes`.
+
 **Limits.** The boat's drag (4v + 16v² newtons), its roll and its mooring are invented but plausible values, not measurements. Replace them with the user's own after a push test.
 
 **Worth judging.** Lessons 12 to 14 are the most mathematical. Do they stay tied to something you can see?

@@ -1766,5 +1766,438 @@
     ],
     "audioUrl": "audio/m1-ep-backwards-wheel.mp3",
     "seconds": 676.3
+  },
+  {
+    "id": "m1-ep-where-it-ends",
+    "moduleId": "m1",
+    "unitId": "m1-u5",
+    "type": "primer",
+    "title": "The ship that won’t go straight",
+    "minutes": 10,
+    "preQuestion": "A big tanker sails straight ahead with its rudder in the middle. The captain lets go of the wheel. How could you know what it does, without following it?",
+    "chapters": [
+      {
+        "title": "One push, and then nothing",
+        "startLine": 0
+      },
+      {
+        "title": "A map with arrows",
+        "startLine": 14
+      },
+      {
+        "title": "The ship that won’t go straight",
+        "startLine": 26
+      },
+      {
+        "title": "It can only go down",
+        "startLine": 38
+      },
+      {
+        "title": "Twenty one tonnes",
+        "startLine": 54
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 68
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "You push your boat off the jetty, and switch the motor off. How far does it go? Before you work anything out, how much can you already say?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "More than you’d think. And it’s worth learning, because the same few questions tell you whether a ship keeps its course, whether a loaded boat stays upright, and whether a lagoon still has fish in it in ten years. None of them needs a formula for the whole journey.",
+        "time": 11.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "So let’s start at the jetty. I give it a push. What do you need to know?",
+        "time": 27.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Right now? Two things. Where it is, and how fast it’s going.",
+        "time": 34.77
+      },
+      {
+        "speaker": "HOST",
+        "text": "Not how hard I pushed? Or how long ago?",
+        "time": 38.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Doesn’t matter. Say two boats are at the same spot, at the same speed. One got a hard shove a while ago. The other one got a gentle push just now. From here on, they do exactly the same.",
+        "time": 42.82
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the past is gone.",
+        "time": 55.7
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Whatever’s left of the past is in those two numbers. That’s what we call the state. The few things you need to know now, so that nothing else about the past matters.",
+        "time": 58
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if I’d forgotten the speed, and only told you the place?",
+        "time": 68.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then I couldn’t tell you a thing. Same place, but one boat’s leaving and the other’s coming back to hit the jetty. That’s the test, by the way. If two situations look the same to you, and go on differently, there’s something missing from your state.",
+        "time": 73.27
+      },
+      {
+        "speaker": "HOST",
+        "text": "Fine. Two numbers. Then where does it stop?",
+        "time": 89.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Say the water takes a quarter of its speed, every second. Then it goes as far as it would’ve gone in four seconds at its first speed. Push it off at one metre a second, and it stops four metres out. Twice the push, twice the distance.",
+        "time": 92.33
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s a very tidy answer.",
+        "time": 107.81
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s a tidy boat. A real one, at speed, has more drag than that. But you see the point. You didn’t follow the journey. You just asked where it can end.",
+        "time": 109.81
+      },
+      {
+        "speaker": "HOST",
+        "text": "So is there a way to see all of that at once? Not one push, but every push?",
+        "time": 120.99
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There is. Think of a leaf on a river. You can stand on the bridge, and wherever you look, the water has a direction. Here it goes left, there it turns round a stone. You don’t need to follow one leaf. If you know the water, you know every leaf.",
+        "time": 127.85
+      },
+      {
+        "speaker": "HOST",
+        "text": "And my boat’s a leaf?",
+        "time": 146.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On a strange kind of river. The map isn’t north and east. Left and right on the map, that’s where the boat is. Up and down, that’s how fast it’s going. Every point on that map is a state. And at every point there’s an arrow, that says what happens next.",
+        "time": 148.57
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I put my finger somewhere, and follow the arrows.",
+        "time": 165.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And you’ve got the whole future of that push. Try a rolling boat. Across, how far it leans. Up, how quickly it rolls. What does one roll look like?",
+        "time": 169.84
+      },
+      {
+        "speaker": "HOST",
+        "text": "It leans over, it stops, it comes back through the middle, fast, it leans to the other side. It’s a circle. It goes round.",
+        "time": 180.29
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And in real water?",
+        "time": 188.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "It gets smaller every time. So it’s a spiral. It winds into the middle.",
+        "time": 189.79
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the picture. A spiral that winds in is a boat that calms down. And here’s a lovely thing about these maps. Two paths never cross. Can you say why?",
+        "time": 194.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "At the crossing, they’d have the same state. And then they’d have to go on the same way.",
+        "time": 205.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So it’s really just the first idea again, seen from above.",
+        "time": 212.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "On that river there must be places where the water stands still.",
+        "time": 217.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Those are the places to look for first. Put the boat there, and it stays. A boat lying at rest is one. A boat at a steady speed, with the thrust and the drag in balance, that’s another one.",
+        "time": 222.22
+      },
+      {
+        "speaker": "HOST",
+        "text": "So resting doesn’t mean standing still.",
+        "time": 235.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It means nothing changes. But there are two kinds, and it matters terribly which one you’ve got. Take a broom. Let it hang from your hand. Push it, and it comes back. Now balance it upright on your palm.",
+        "time": 237.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s a resting point too. For about a second.",
+        "time": 251.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On paper, it stands there for ever. But the smallest breath, and it’s gone. And you can’t tell the two kinds apart by looking at them while nothing happens. You have to give them a nudge.",
+        "time": 255.37
+      },
+      {
+        "speaker": "HOST",
+        "text": "Do I ever meet a balanced broom at sea?",
+        "time": 267.14
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On some very large tankers, yes. Straight ahead, rudder in the middle. It looks like the calmest thing in the world. And it’s a broom. If she slips sideways a little, that makes her turn. And turning makes her slip sideways a little more. The two feed each other.",
+        "time": 271.03
+      },
+      {
+        "speaker": "HOST",
+        "text": "So she turns faster and faster?",
+        "time": 288.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No, and that’s the nice part. The water pushes back harder and harder, and she ends in a steady circle. To one side or the other. In the example in the book, straight ahead leaves, and the two circles hold.",
+        "time": 290.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "So somebody has to keep steering, just to do nothing.",
+        "time": 305.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Exactly that. And the opposite happens too. A bicycle falls over when it stands still. But push it fast enough, let it go, and it stays up by itself for a while. The front fork’s built so that it steers into the lean. Somebody put the helmsman into the metal.",
+        "time": 308.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "You keep saying it comes back, or it doesn’t. How do you prove that? I can’t try every push.",
+        "time": 326.88
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You don’t have to. Picture a marble in a bowl. I drop it in somewhere, you don’t see where. Can you tell me its path?",
+        "time": 334.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "No.",
+        "time": 343.33
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Can you tell me where it ends?",
+        "time": 344.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "At the bottom.",
+        "time": 346.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How do you know?",
+        "time": 348.11
+      },
+      {
+        "speaker": "HOST",
+        "text": "Because it only loses height. Well, energy. It rolls up the other side, but never quite as high as before.",
+        "time": 350.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ve just used an idea from Russia, more than a hundred years old, from a man called Lyapunov. Find one number that can only go down. It has to be lowest at the resting point. Then every path must end there. You don’t need to know a single one of them.",
+        "time": 357.42
+      },
+      {
+        "speaker": "HOST",
+        "text": "And for my boat, that number’s the energy.",
+        "time": 374.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The energy in the lean, plus the energy in the roll. The hull only moves it from one to the other. The water only takes, it never gives. So, down it goes.",
+        "time": 378.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "But wait. At the far end of the roll, the boat stands still for a moment. Then the water takes nothing.",
+        "time": 389.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Good. So what’s the only question left?",
+        "time": 397.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "Whether it could stay there.",
+        "time": 399.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And it can’t, because the hull’s pushing it back. So a moment later, it’s losing again. That’s the whole proof, and it covers every small push there ever was.",
+        "time": 402.18
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if I pick a number, and it goes up now and then? Is my boat dangerous?",
+        "time": 412.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. Then you picked a poor number. It only works in one direction. A good one proves that you’re safe. A bad one proves nothing at all.",
+        "time": 419.38
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I find the resting point, I check that it holds, and I’m done.",
+        "time": 429.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For today. But the world has knobs, and people turn them. Imagine a lagoon with a hundred tonnes of fish in it, when nobody’s fishing. Now a village takes eight tonnes a year.",
+        "time": 435.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then there are a few fish fewer.",
+        "time": 447.05
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A bit fewer, and it holds. Next year ten. Then twelve. Every time, the fish settle a little lower. Nothing alarming. At nineteen tonnes a year, there are still sixty tonnes in the water. Would you worry?",
+        "time": 450
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s more than half. No, I’d say it’s fine.",
+        "time": 464.19
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In that little model, the edge is at twenty. At twenty one, they don’t settle a bit lower. They go to zero.",
+        "time": 467.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "From sixty to nothing? For two tonnes more?",
+        "time": 475.02
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because there were always two points on that map. One where the fish settle. And below it, a point of no return. Fewer fish than that, and they can’t breed as fast as you take them. Each time you took a little more, the good one came down, and the bad one came up. At twenty, they met. And then they were both gone.",
+        "time": 477.97
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I go back to nineteen. Quickly.",
+        "time": 498.2
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And nothing comes back. The good point’s there again, but you’re on the wrong side of the other one now. You’d have to stop, or nearly stop.",
+        "time": 500.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s horrible. Was there any warning?",
+        "time": 509.88
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There was one. Not in the number of fish. In how long they took to recover after a bad year. Close to the edge, everything that pulls you back gets weak. So it still comes back, but slowly.",
+        "time": 512.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "And on my boat?",
+        "time": 524.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The same thing. Stack crates on the deck, and look at how she rolls. She still comes upright each time, so it looks fine. But if every roll takes longer than it used to, she’s telling you something. That’s worth a stopwatch.",
+        "time": 526.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "Three things for the way home. First. The state is the little you need to know now, so that the past doesn’t matter any more. If two situations look the same and go on differently, you’ve left something out.",
+        "time": 542.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Second. Look for the resting points, and give each one a nudge. Hanging broom, or balanced broom. And if you can find one number that only goes down, you’ve proved it for every push at once.",
+        "time": 554.73
+      },
+      {
+        "speaker": "HOST",
+        "text": "And third. Before it tips, it gets slow. So don’t only ask whether it comes back. Ask how long it takes.",
+        "time": 567.48
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In unit five, you can put your finger on those maps, and watch where the boat goes from there. Send the tanker into its circle. And see how much a lagoon can take.",
+        "time": 574.32
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 584.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time, we close the loop. You turn up the gain on your autopilot, and the boat gets sharper, and sharper, and then it starts to swing by itself, and it won’t stop. Nothing’s broken. So where does the swinging come from?",
+        "time": 585.98
+      }
+    ],
+    "takeaways": [
+      "The state is the little you need to know now so that the past no longer matters. If two situations look the same and go on differently, something is missing from your state.",
+      "Find the resting points and nudge each one: a hanging broom comes back, a balanced one doesn’t. One number that can only go down proves it for every push at once.",
+      "Before it tips, it gets slow. Don’t only ask whether it comes back, but how long it takes."
+    ],
+    "showNotes": "Goes with unit 5, Models that move. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Åström & Murray, Feedback Systems, sections 3.1, 4.2, 4.7 and 5.1 to 5.5"
+      },
+      {
+        "title": "MacTutor, Aleksandr Lyapunov",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lyapunov/"
+      }
+    ],
+    "reviewNotes": [
+      "State as what is left of the past, for the future: §3.1. The coasting boat (a quarter of its speed each second, so four seconds’ worth of distance): worked out, lesson 1.",
+      "Maps with arrows, spirals, resting points: §5.2. Paths can’t cross because a state fixes what follows: §5.1.",
+      "The tanker: Example 5.8. The book gives a model of a large ship whose straight course is unstable, with two stable turning motions; its printed matrices contain slips (see plan.md), the conclusion holds. \"On some very large tankers\": the example is about a tanker, and the book speaks of a large ship.",
+      "The bicycle: §4.2 and Example 5.16. It steers itself between about 6 and 10 m/s; a rider-free bicycle that slows down falls.",
+      "Lyapunov: §5.4. A Russian mathematician; his thesis on the stability of motion dates from 1892: MacTutor. The moment of rest at the far end of a roll: Krasovski and LaSalle, same section.",
+      "The lagoon: logistic growth (§4.7) with a constant catch, worked out in lesson 15: 0.8 a year, 100 tonnes, so an edge at 20 tonnes a year and about 61 tonnes left at 19. An invented lagoon, and called a model in the script.",
+      "Illustrations, not sourced facts: the leaf on the river, the broom, the marble in the bowl, the village."
+    ],
+    "audioUrl": "audio/m1-ep-where-it-ends.mp3",
+    "seconds": 601.1
   }
 ]
