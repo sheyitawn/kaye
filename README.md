@@ -32,6 +32,10 @@ Then Settings has a Sync card: sign in with the same email on each device (a cod
 password). The free plan has 3 production seats; new accounts start on a 30-day trial, so make
 your account a production user in Dexie Cloud to keep syncing.
 
+## Sounds
+
+Card flips, slides, taps and the chest are CC0 recordings by [Kenney](https://www.kenney.nl) (see `public/sounds/CREDITS.txt`). The chimes for right and wrong answers, goals, quests, streaks and finished lessons are synthesised in `src/ui/sound.ts`. Settings > Appearance turns them off.
+
 ## Content
 
 Modules live in `content/` as JSON and are checked on load and by `npm run validate`.

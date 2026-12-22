@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { QuestsCard } from '../ui/Quests'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { content, liveModules, moduleChunks, moduleLessons } from '../content'
 import { db, type DayRow, type Settings } from '../db/db'
@@ -161,6 +162,8 @@ export function TodayScreen() {
       ) : (
         <DayPlan data={data} day={day} />
       )}
+
+      {!checkingIn && <QuestsCard />}
 
       <div className="section-title">Quick session</div>
       <div className="quick-row">
@@ -386,7 +389,7 @@ function DayPlan({ data, day }: { data: TodayData; day: DayRow }) {
   const allDone = active.length > 0 && !next
   const [wasDone, setWasDone] = useState(allDone)
   useEffect(() => {
-    if (allDone && !wasDone) celebrate({ confetti: true, title: 'Plan done!', sub: day.closedAt ? 'Rest now; sleep does the rest.' : 'Close the day to finish.', icon: 'trophy', color: 'var(--gold)' })
+    if (allDone && !wasDone) celebrate({ confetti: true, title: 'Plan done!', sub: day.closedAt ? 'Rest now; sleep does the rest.' : 'Close the day to finish.', icon: 'trophy', color: 'var(--gold)', sound: 'finish' })
     setWasDone(allDone)
   }, [allDone, wasDone, day.closedAt])
 

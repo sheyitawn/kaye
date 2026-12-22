@@ -32,7 +32,9 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2,ogg}'],
+        // The evening streak reminder (periodic background sync); see public/reminder-sw.js.
+        importScripts: ['reminder-sw.js'],
       },
     }),
   ],

@@ -1,4 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks'
+import { chestFreezeDays } from '../db/goals'
 import { catalogEntries, content } from '../content'
 import { db } from '../db/db'
 import { activeDays, currentPolicy, getSettings } from '../db/actions'
@@ -35,7 +36,7 @@ export function ProgressScreen() {
       allTime: measuredRetention(logs),
       lessonsPassed: lessons.filter((l) => l.passed).length,
       cards,
-      streak: streakInfo(days).current,
+      streak: streakInfo(days, undefined, await chestFreezeDays()).current,
       policy,
       settings,
     }

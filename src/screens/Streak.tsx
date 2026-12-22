@@ -1,4 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks'
+import { chestFreezeDays } from '../db/goals'
 import { activeDays } from '../db/actions'
 import { FREEZE_EVERY, MAX_FREEZES, streakInfo, streakWeek } from '../engine/streak'
 import { Icon } from '../ui/Icon'
@@ -7,8 +8,8 @@ import { href } from '../router'
 
 export function StreakScreen() {
   const data = useLiveQuery(async () => {
-    const active = await activeDays()
-    const info = streakInfo(active)
+    const [active, bonus] = await Promise.all([activeDays(), chestFreezeDays()])
+    const info = streakInfo(active, undefined, bonus)
     return { info, week: streakWeek(active, info.frozen) }
   }, [])
   if (!data) return null

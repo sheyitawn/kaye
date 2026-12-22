@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { CountUp, GoalBar } from '../ui/Quests'
 import { Cheer } from '../ui/celebrate'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { content } from '../content'
@@ -194,7 +195,9 @@ function LessonEnd({
       </div>
       <div className="card stats">
         <div className="stat">
-          <b>+{xpOf(outcomes)}</b>
+          <b>
+            <CountUp to={xpOf(outcomes)} prefix="+" />
+          </b>
           <span>XP</span>
         </div>
         <div className="stat">
@@ -212,6 +215,7 @@ function LessonEnd({
           <span>next re-check</span>
         </div>
       </div>
+      <GoalBar />
       {note && <div className="notice">{note}</div>}
       {errors > 0 && (
         <div className="notice warn">

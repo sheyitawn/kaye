@@ -17,14 +17,17 @@ export interface StreakInfo {
   todayDone: boolean
   /** Days in a row still needed for the next freeze (0 when you hold the most). */
   toNextFreeze: number
+  /** The last day with study, up to today. */
+  lastActive: string | null
 }
 
 /**
  * Replays your study history day by day. A day with study extends the streak; every 7 in a
  * row earns a freeze (hold up to 2); a missed day uses a freeze if you have one, otherwise
  * the streak ends. Today only counts once you've studied, and never breaks the streak.
+ * `bonus` holds days whose quest chest held a freeze.
  */
-export function streakInfo(active: Set<string>, today = dayKey()): StreakInfo {
+export function streakInfo(active: Set<string>, today = dayKey(), bonus: Set<string> = new Set()): StreakInfo {
   let current = 0
   let best = 0
   let freezes = 0
@@ -50,9 +53,18 @@ export function streakInfo(active: Set<string>, today = dayKey()): StreakInfo {
         current = 0
         run = 0
       }
+      if (bonus.has(d)) freezes = Math.min(MAX_FREEZES, freezes + 1)
     }
   }
-  return { current, best, freezes, frozen, todayDone: active.has(today), toNextFreeze: freezes >= MAX_FREEZES ? 0 : FREEZE_EVERY - run }
+  return {
+    current,
+    best,
+    freezes,
+    frozen,
+    todayDone: active.has(today),
+    toNextFreeze: freezes >= MAX_FREEZES ? 0 : FREEZE_EVERY - run,
+    lastActive: days.length ? days[days.length - 1] : null,
+  }
 }
 
 export type WeekDayState = 'done' | 'frozen' | 'missed' | 'today' | 'future'

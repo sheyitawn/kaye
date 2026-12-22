@@ -31,6 +31,14 @@ export interface Settings {
   onboardedAt?: number
   /** Chimes for correct answers and finished lessons; on unless set to false. */
   sound?: boolean
+  /** Daily XP goal (30, 60, 100 or 150); 60 when unset. */
+  dailyGoal?: number
+  /** Hide the phone's status and navigation bars; on by default for the installed app on Android. */
+  fullscreen?: boolean
+  /** Evening streak reminder (Android, installed app); off unless turned on. */
+  reminders?: boolean
+  /** Hour of the day (0–23) after which a reminder may come; 19 when unset. */
+  reminderHour?: number
 }
 
 export interface CardRow {
@@ -130,6 +138,16 @@ export interface TomorrowQRow {
   answeredAt?: number
 }
 
+/** The chest for finishing a day's three quests: what it held, once opened. */
+export interface ChestRow {
+  /** YYYY-MM-DD */
+  date: string
+  openedAt: number
+  xp: number
+  /** It held a streak freeze. */
+  freeze: boolean
+}
+
 export interface ExamRow {
   id?: string
   kind: 'module' | 'weekly' | 'monthly' | 'teachback'
@@ -197,6 +215,7 @@ export class KaDB extends Dexie {
   tomorrowQs!: Table<TomorrowQRow, string>
   exams!: Table<ExamRow, string>
   days!: Table<DayRow, string>
+  chests!: Table<ChestRow, string>
 
   constructor(name = 'ka', opts: { cloud?: string } = {}) {
     super(name, opts.cloud ? { addons: [dexieCloud] } : undefined)
@@ -238,6 +257,8 @@ export class KaDB extends Dexie {
       .upgrade(async (tx) => {
         for (const t of LOG_TABLES) await tx.table(t).bulkAdd(await tx.table(tmp(t)).toArray())
       })
+    // Daily chests (one per day, keyed by date) for finishing the day's quests.
+    this.version(5).stores({ chests: 'date' })
     if (opts.cloud) {
       this.cloud.configure({
         databaseUrl: opts.cloud,
@@ -297,6 +318,7 @@ export const TABLES = [
   'tomorrowQs',
   'exams',
   'days',
+  'chests',
 ] as const
 export type TableName = (typeof TABLES)[number]
 

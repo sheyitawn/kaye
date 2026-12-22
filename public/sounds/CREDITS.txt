@@ -1,0 +1,12 @@
+Sound effects by Kenney (www.kenney.nl), CC0 (public domain):
+https://creativecommons.org/publicdomain/zero/1.0/
+
+flip.ogg    RPG Audio: bookFlip2.ogg
+slide.ogg   Casino Audio: card-slide-1.ogg
+open.ogg    Casino Audio: cards-pack-open-1.ogg
+select.ogg  Interface Sounds: select_001.ogg
+tap.ogg     Interface Sounds: click_002.ogg
+toggle.ogg  Interface Sounds: toggle_001.ogg
+
+Downloaded from OpenGameArt.org (Kenney's uploads). The chimes for correct answers, wrong
+answers, finished lessons, goals, quests and streaks are made in code (src/ui/sound.ts).

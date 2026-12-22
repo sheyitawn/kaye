@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Icon } from './Icon'
-import { play } from './sound'
+import { play, type Cue } from './sound'
 
 export interface Celebration {
   /** Confetti across the screen. */
@@ -11,6 +11,8 @@ export interface Celebration {
   icon?: string
   /** CSS colour for the toast icon tile. */
   color?: string
+  /** A sound to play with it. */
+  sound?: Cue
 }
 
 const EVENT = 'kaye:celebrate'
@@ -48,6 +50,8 @@ export function Celebrations() {
     let n = 0
     const on = (e: Event) => {
       const id = ++n
+      const { sound } = (e as CustomEvent<Celebration>).detail
+      if (sound) play(sound)
       setItems((xs) => [...xs, { ...(e as CustomEvent<Celebration>).detail, id }])
       setTimeout(() => setItems((xs) => xs.filter((x) => x.id !== id)), 3200)
     }
@@ -85,8 +89,7 @@ export function Cheer({ c }: { c: Celebration | null }) {
   useEffect(() => {
     if (c && !fired.current) {
       fired.current = true
-      celebrate(c)
-      if (c.confetti) play('finish')
+      celebrate(c.confetti && !c.sound ? { ...c, sound: 'finish' } : c)
     }
   }, [c])
   return null

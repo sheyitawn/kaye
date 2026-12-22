@@ -78,7 +78,7 @@ export function CloseDayScreen() {
             onClick={async () => {
               const first = !day?.closedAt
               await closeDay(r)
-              if (first) celebrate({ confetti: true, title: 'Day closed', sub: 'Rest now; sleep does the rest.', icon: 'trophy', color: 'var(--gold)' })
+              if (first) celebrate({ confetti: true, title: 'Day closed', sub: 'Rest now; sleep does the rest.', icon: 'trophy', color: 'var(--gold)', sound: 'close' })
             }}
           >
             <Icon name={RATING_ICON[r]} size={24} />

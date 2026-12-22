@@ -1,4 +1,7 @@
 import { useRef, useState } from 'react'
+import { DAILY_GOALS, DEFAULT_GOAL, REVIEW_XP } from '../engine/goals'
+import { enterFullscreen, fullscreenAvailable, fullscreenDefault, setFullscreenWanted } from '../ui/fullscreen'
+import { sendTestReminder, turnOffReminders, turnOnReminders } from '../ui/reminders'
 import { play, setSoundEnabled } from '../ui/sound'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { catalogEntries, content, isLive } from '../content'
@@ -17,6 +20,7 @@ const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 
 export function SettingsScreen() {
   const s = useLiveQuery(getSettings, [])
   const [msg, setMsg] = useState<{ tone: 'good' | 'bad'; text: string } | null>(null)
+  const [reminderNote, setReminderNote] = useState<string | null>(null)
   const fileRef = useRef<HTMLInputElement>(null)
   if (!s) return null
   const set = (patch: Partial<Settings>) => void updateSettings(patch)
@@ -101,6 +105,77 @@ export function SettingsScreen() {
         {live.length < 2 && <p className="small muted" style={{ margin: 0 }}>Only {content.modules.get(live[0]?.id ?? '')?.title ?? 'one module'} is live, so it fills both for now.</p>}
       </div>
 
+      <div className="section-title">Daily goal</div>
+      <div className="card stack">
+        <div className="segmented goal-picker" role="group" aria-label="Daily XP goal">
+          {DAILY_GOALS.map((g) => (
+            <button key={g.xp} aria-pressed={(s.dailyGoal ?? DEFAULT_GOAL) === g.xp} onClick={() => set({ dailyGoal: g.xp })}>
+              <span>{g.label}</span>
+              <small>{g.xp} XP</small>
+            </button>
+          ))}
+        </div>
+        <p className="small muted" style={{ margin: 0 }}>
+          A lesson is about 40–80 XP; each card reviewed is {REVIEW_XP}. The goal is the first of each day’s three quests.
+        </p>
+        <div className="setting-row">
+          <span>
+            Evening reminder
+            <small className="muted setting-sub">If you haven’t studied by {(s.reminderHour ?? 19) % 12 || 12}{(s.reminderHour ?? 19) < 12 ? 'am' : 'pm'}</small>
+          </span>
+          <div className="segmented" role="group" aria-label="Evening reminder">
+            {([true, false] as const).map((on) => (
+              <button
+                key={String(on)}
+                aria-pressed={(s.reminders === true) === on}
+                onClick={async () => {
+                  setReminderNote(null)
+                  if (!on) {
+                    set({ reminders: false })
+                    await turnOffReminders()
+                    return
+                  }
+                  const r = await turnOnReminders()
+                  if (r === 'on') {
+                    set({ reminders: true })
+                    await sendTestReminder()
+                  } else
+                    setReminderNote(
+                      r === 'denied'
+                        ? 'Notifications are blocked for Kàyé. Allow them in the app’s or browser’s site settings, then try again.'
+                        : 'Reminders work in the installed app on Android (Chrome). This browser can’t wake Kàyé in the background.',
+                    )
+                }}
+              >
+                {on ? 'On' : 'Off'}
+              </button>
+            ))}
+          </div>
+        </div>
+        {s.reminders && (
+          <label className="setting-row" style={{ marginTop: 0 }}>
+            <span>Remind me after</span>
+            <select value={s.reminderHour ?? 19} onChange={(e) => set({ reminderHour: Number(e.target.value) })} style={{ flex: '0 0 168px' }}>
+              {[16, 17, 18, 19, 20, 21, 22].map((h) => (
+                <option key={h} value={h}>
+                  {h % 12 || 12}:00 {h < 12 ? 'am' : 'pm'}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
+        {reminderNote && (
+          <p className="small" style={{ margin: 0, color: 'var(--bad)' }}>
+            {reminderNote}
+          </p>
+        )}
+        {s.reminders && (
+          <p className="small muted" style={{ margin: 0 }}>
+            Android decides when Kàyé may check in the background, so the reminder can come a little late, or not at all on days the phone is saving battery.
+          </p>
+        )}
+      </div>
+
       <div className="section-title">Appearance</div>
       <div className="card">
         <div className="segmented" role="group" aria-label="Theme">
@@ -128,6 +203,29 @@ export function SettingsScreen() {
             ))}
           </div>
         </div>
+        {fullscreenAvailable() && (
+          <div className="setting-row">
+            <span>
+              Full screen
+              <small className="muted setting-sub">Hides the phone’s top and bottom bars</small>
+            </span>
+            <div className="segmented" role="group" aria-label="Full screen" data-fullscreen-switch>
+              {([true, false] as const).map((on) => (
+                <button
+                  key={String(on)}
+                  aria-pressed={(s.fullscreen ?? fullscreenDefault()) === on}
+                  onClick={() => {
+                    set({ fullscreen: on })
+                    setFullscreenWanted(on)
+                    if (on) enterFullscreen()
+                  }}
+                >
+                  {on ? 'On' : 'Off'}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
 
       <div className="section-title">Your data</div>

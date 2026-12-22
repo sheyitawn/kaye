@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { Speakable } from '../ui/Speak'
 import { play } from '../ui/sound'
 import { isScored, type Step } from '../content/schema'
 import { checkAnswer, correctAnswerText, type CheckResult, type Response } from '../engine/answer'
@@ -73,6 +74,8 @@ export function Player({
   const [ticked, setTicked] = useState<boolean[]>([])
   const [errorType, setErrType] = useState<ErrorType>('concept')
   const [busy, setBusy] = useState(false)
+  /** Auto-checked answers right in a row, this session. */
+  const [run, setRun] = useState(0)
   /** Outcome of the step on screen once checked (kept in state: items may be re-created by the parent). */
   const [currentOutcome, setCurrent] = useState<Outcome | null>(null)
   const timer = useRef(makeActivityTimer(TIMER_TYPE[mode], items[0]?.moduleId ?? null))
@@ -150,7 +153,14 @@ export function Player({
       }
       setResult(r)
       setRevealed(true)
-      if (feedbackTone(step, r) === 'good') play('correct')
+      const tone = feedbackTone(step, r)
+      if (tone === 'good') {
+        play('correct', { level: run + 1 })
+        setRun(run + 1)
+      } else if (tone === 'bad') {
+        play('wrong')
+        setRun(0)
+      }
       setCurrent(o)
       setOutcomes((prev) => [...prev, o])
     } finally {
@@ -245,7 +255,7 @@ export function Player({
       </div>
 
       <div className={`player-actions${showFeedback && tone ? ` sheet ${tone}` : ''}`}>
-        {showFeedback && <Feedback step={step} result={result} outcome={currentOutcome} mode={mode} errorType={errorType} onErrorType={pickErrorType} />}
+        {showFeedback && <Feedback step={step} result={result} outcome={currentOutcome} mode={mode} errorType={errorType} onErrorType={pickErrorType} run={run} />}
         {scored && !revealed && (
           <div className="confidence" role="group" aria-label="How sure are you? Optional">
             <span className="label">How sure? (optional)</span>
@@ -259,7 +269,7 @@ export function Player({
         {step.type === 'notebook' && revealed ? (
           <SelfMark onMark={(v) => void selfMark(v)} disabled={busy} />
         ) : (
-          <button className="btn primary block" disabled={action.disabled} onClick={action.run}>
+          <button className="btn primary block" disabled={action.disabled} onClick={action.run} data-sound={action.label === 'Check' ? 'none' : undefined}>
             {action.label}
           </button>
         )}
@@ -392,7 +402,9 @@ function StepBody({
             {step.page ? `Write it on notebook page ${step.page}, or type it here.` : 'Write it on paper, or type it here.'} No peeking: retrieval is the
             point.
           </p>
-          <textarea aria-label="Your recall" placeholder="Everything you remember…" disabled={revealed} />
+          <Speakable disabled={revealed}>
+            <textarea aria-label="Your recall" placeholder="Everything you remember…" disabled={revealed} />
+          </Speakable>
           {revealed && (
             <div style={{ marginTop: 16 }}>
               <p className="small">
@@ -443,6 +455,7 @@ function Feedback({
   mode,
   errorType,
   onErrorType,
+  run,
 }: {
   step: Step
   result: CheckResult | null
@@ -450,6 +463,7 @@ function Feedback({
   mode: PlayerMode
   errorType: ErrorType
   onErrorType: (t: ErrorType) => void
+  run: number
 }) {
   if (!result) return null
   const pretest = step.type === 'pretest'
@@ -473,6 +487,12 @@ function Feedback({
                 ? `Partly right · ${Math.round(result.score * 100)}%`
                 : 'Not quite'}
         </h3>
+        {tone === 'good' && run >= 3 && (
+          <span className="combo" key={run}>
+            <Icon name="bolt" size={16} />
+            {run} in a row
+          </span>
+        )}
       </div>
       {!result.correct && step.type !== 'typed' && step.type !== 'cloze' && (
         <div className="answer">{correctAnswerText(step)}</div>

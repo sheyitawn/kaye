@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { Speakable } from '../ui/Speak'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { content, liveModules, type Module } from '../content'
 import { db, type ReadingRow } from '../db/db'
@@ -241,7 +242,9 @@ export function ChunkScreen({ chunkId }: { chunkId: string }) {
           <p>
             <strong>Book closed.</strong> Write the key points from memory at the bottom of the page, then tick what you got.
           </p>
-          <textarea aria-label="Recall" placeholder="Optional: type it here…" />
+          <Speakable>
+            <textarea aria-label="Recall" placeholder="Optional: type it here, or tap Speak…" />
+          </Speakable>
           <Checklist points={chunk.recallKeyPoints} onChange={setTicked} />
           <div className="player-actions">
             <button

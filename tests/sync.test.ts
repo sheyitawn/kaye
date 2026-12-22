@@ -66,7 +66,7 @@ describe('upgrading a Phase 1 database', () => {
     const next = new KaDB(name)
     useDatabase(next)
     await next.open()
-    expect(next.verno).toBe(4)
+    expect(next.verno).toBe(5)
     expect(next.tables.map((t) => t.name).filter((t) => t.startsWith('tmp_'))).toEqual([])
 
     const blocks = await db.blocks.toArray()

@@ -26,7 +26,11 @@ if (typeof window !== 'undefined') {
 /** Running from the home screen (or as an installed desktop app). */
 export function isStandalone(): boolean {
   if (typeof window === 'undefined') return false
-  return window.matchMedia?.('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone === true
+  return (
+    window.matchMedia?.('(display-mode: standalone)').matches ||
+    window.matchMedia?.('(display-mode: fullscreen)').matches ||
+    (navigator as { standalone?: boolean }).standalone === true
+  )
 }
 
 export function platform(): 'ios' | 'android' | 'desktop' {

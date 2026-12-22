@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { Speakable } from '../ui/Speak'
 import { play } from '../ui/sound'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { content, liveModules } from '../content'
@@ -144,8 +145,14 @@ export function CardsSession() {
     if (card && shown) void previewFsrsCard(card.fsrs, new Date(), retention.current).then(setPreview)
   }, [card, shown])
 
+  const reveal = () => {
+    play('flip')
+    setShown(true)
+  }
+
   const rate = async (grade: Grade) => {
     if (!card || !queue) return
+    play('slide')
     const out = await rateCard(card.id, grade)
     void timer.current(card.moduleId)
     setDone(done + 1)
@@ -166,7 +173,7 @@ export function CardsSession() {
       if ((e.target as HTMLElement).tagName === 'TEXTAREA' || (e.target as HTMLElement).tagName === 'INPUT') return
       if (!shown && (e.key === ' ' || e.key === 'Enter')) {
         e.preventDefault()
-        setShown(true)
+        reveal()
       } else if (shown && ['1', '2', '3', '4'].includes(e.key)) {
         e.preventDefault()
         void rate(Number(e.key) as Grade)
@@ -202,7 +209,7 @@ export function CardsSession() {
         <ProgressBar value={pos / queue.length} label={`Card ${pos + 1} of ${queue.length}`} />
         <span className="small muted">{queue.length - pos} left</span>
       </div>
-      <div className="card flashcard" aria-live="polite">
+      <div key={`${pos}-${shown}`} className={`card flashcard ${shown ? 'flipped' : ''}`} aria-live="polite">
         <div className="tiny muted" style={{ marginBottom: 12 }}>
           {card.state === 0 ? 'New · ' : ''}
           {mod?.title ?? card.moduleId}
@@ -217,13 +224,13 @@ export function CardsSession() {
       </div>
       <div className="player-actions">
         {!shown ? (
-          <button className="btn primary block" onClick={() => setShown(true)} autoFocus>
+          <button className="btn primary block" onClick={reveal} autoFocus data-sound="none">
             Show answer <kbd>Space</kbd>
           </button>
         ) : (
           <div className="ratings" role="group" aria-label="How well did you recall it?">
             {preview.map((p) => (
-              <button key={p.grade} className={p.label.toLowerCase()} onClick={() => void rate(p.grade)}>
+              <button key={p.grade} className={p.label.toLowerCase()} onClick={() => void rate(p.grade)} data-sound="none">
                 {p.label}
                 <small>{formatInterval(p.days)}</small>
               </button>
@@ -369,7 +376,9 @@ export function TomorrowSession() {
     <div key={q.id}>
       <PageHeader title="Tomorrow questions" sub={`${pos + 1} of ${queue.length} · from ${formatDate(q.createdAt)}`} back="review" />
       <div className="prompt">{q.question}</div>
-      <textarea aria-label="Your answer" placeholder="Answer from memory…" disabled={shown} />
+      <Speakable disabled={shown}>
+        <textarea aria-label="Your answer" placeholder="Answer from memory…" disabled={shown} />
+      </Speakable>
       {shown && (
         <div style={{ marginTop: 16 }}>
           <p className="small">
@@ -421,7 +430,9 @@ export function BrainDump({ evening = false }: { evening?: boolean }) {
         </span>
         {left === 0 && <span className="pill good">Time</span>}
       </div>
-      <textarea value={text} onChange={(e) => setText(e.target.value)} style={{ minHeight: 260 }} aria-label="Brain dump" autoFocus placeholder="Write fast. Gaps are the point: they show what to review." />
+      <Speakable>
+        <textarea value={text} onChange={(e) => setText(e.target.value)} style={{ minHeight: 260 }} aria-label="Brain dump" autoFocus placeholder="Write fast, or tap Speak and say it. Gaps are the point: they show what to review." />
+      </Speakable>
       <p className="small muted">Paper works just as well. This text isn’t saved; the minutes count as {evening ? 'study time' : 'review'}.</p>
       <div className="player-actions">
         <button

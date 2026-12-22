@@ -1,9 +1,13 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { writeReminderState } from './ui/reminders'
+import { fullscreenDefault, setFullscreenWanted } from './ui/fullscreen'
+import { GoalChip, GoalWatcher } from './ui/Quests'
+import { currentStreak } from './db/goals'
 import { setSoundEnabled } from './ui/sound'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { content } from './content'
-import { activeDays, dayStatus, getSettings } from './db/actions'
-import { streakInfo, type StreakInfo } from './engine/streak'
+import { dayStatus, getSettings } from './db/actions'
+import { type StreakInfo } from './engine/streak'
 import { celebrate, Celebrations } from './ui/celebrate'
 import { go, href, useRoute, type Route } from './router'
 import { Icon } from './ui/Icon'
@@ -124,6 +128,7 @@ export function App() {
   }, [settings?.theme])
 
   useEffect(() => setSoundEnabled(settings?.sound !== false), [settings?.sound])
+  useEffect(() => setFullscreenWanted(settings?.fullscreen ?? fullscreenDefault()), [settings?.fullscreen])
 
   useEffect(() => setMenu(false), [route])
 
@@ -138,6 +143,7 @@ export function App() {
           </a>
           <div className="spacer" />
           <TimerPill />
+          <GoalChip />
           <StreakChips />
           <button className="icon-btn" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(true)}>
             <Icon name="menu" />
@@ -181,6 +187,8 @@ export function App() {
         </nav>
       )}
       <StreakWatcher />
+      <GoalWatcher />
+      <ReminderNote />
       <Celebrations />
       <SyncPrompt />
       {menu && (
@@ -235,7 +243,7 @@ function TimerPill() {
 }
 
 function useStreak(): StreakInfo | undefined {
-  return useLiveQuery(async () => streakInfo(await activeDays()), [])
+  return useLiveQuery(() => currentStreak(), [])
 }
 
 function StreakChips() {
@@ -255,6 +263,17 @@ function StreakChips() {
   )
 }
 
+/** Keeps the evening reminder's note (streak, last study day) current for the service worker. */
+function ReminderNote() {
+  const s = useStreak()
+  const settings = useLiveQuery(getSettings, [])
+  useEffect(() => {
+    if (!s || !settings) return
+    void writeReminderState({ on: settings.reminders === true, hour: settings.reminderHour ?? 19, lastActive: s.lastActive, streak: s.current, freezes: s.freezes })
+  }, [s, settings])
+  return null
+}
+
 /** Cheers when today's study extends the streak, or a freeze is earned, while the app is open. */
 function StreakWatcher() {
   const s = useStreak()
@@ -264,8 +283,8 @@ function StreakWatcher() {
     prev.current = s
     if (!s || !p) return
     if (!p.todayDone && s.todayDone)
-      celebrate({ title: `${s.current} day streak!`, sub: s.current === 1 ? 'Day one. Come back tomorrow.' : 'Come back tomorrow to keep it going.', icon: 'flame', color: 'var(--gold)' })
-    if (s.freezes > p.freezes) setTimeout(() => celebrate({ title: 'Streak freeze earned', sub: 'It covers a day you miss.', icon: 'snowflake', color: 'var(--blue)' }), 1600)
+      celebrate({ title: `${s.current} day streak!`, sub: s.current === 1 ? 'Day one. Come back tomorrow.' : 'Come back tomorrow to keep it going.', icon: 'flame', color: 'var(--gold)', sound: 'streak' })
+    if (s.freezes > p.freezes) setTimeout(() => celebrate({ title: 'Streak freeze earned', sub: 'It covers a day you miss.', icon: 'snowflake', color: 'var(--blue)', sound: 'quest' }), 1600)
   }, [s])
   return null
 }

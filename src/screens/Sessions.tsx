@@ -1,4 +1,6 @@
 import { useEffect, useState } from 'react'
+import { CountUp, GoalBar } from '../ui/Quests'
+import { Speakable } from '../ui/Speak'
 import { Cheer } from '../ui/celebrate'
 import { content, type Step } from '../content'
 import { recordExam } from '../db/actions'
@@ -49,7 +51,9 @@ export function QuickScreen({ minutes, moduleId }: { minutes: number; moduleId?:
         </div>
         <div className="card stats">
           <div className="stat">
-            <b>+{xpOf(outcomes)}</b>
+            <b>
+              <CountUp to={xpOf(outcomes)} prefix="+" />
+            </b>
             <span>XP</span>
           </div>
           <div className="stat">
@@ -61,6 +65,7 @@ export function QuickScreen({ minutes, moduleId }: { minutes: number; moduleId?:
             <span>to Error Log</span>
           </div>
         </div>
+        <GoalBar />
         {note && <div className="notice">{note}</div>}
         <div className="player-actions">
           <button className="btn primary block" onClick={() => setRound(round + 1)}>
@@ -200,7 +205,9 @@ export function ExamScreen({ kind, moduleId }: { kind: ExamKind; moduleId?: stri
           <div className="step-kind">Teach-back</div>
           <h2>Teach “{teach.title}”</h2>
           <p>Explain it out loud, or in writing, as if to a friend who hasn’t studied it. About three minutes. Then tick what you covered.</p>
-          <textarea aria-label="Your explanation" placeholder="Optional: write it here…" />
+          <Speakable>
+            <textarea aria-label="Your explanation" placeholder="Optional: write it here, or tap Speak and explain it out loud…" />
+          </Speakable>
         </div>
         <Checklist points={teach.keyPoints} onChange={(t) => setTeachScore(t.filter(Boolean).length / t.length)} />
         <div className="player-actions">
