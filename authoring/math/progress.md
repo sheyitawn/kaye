@@ -12,7 +12,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 Vectors and machines | 12 | 57 | 9 (p1 to p9) | M-1 to M-12 | Four numbers that turn a city | live |
 | 2 Solving for the unknown | 13 | 60 | 11 (p10 to p20) | M-13 to M-25 | Three receipts | live |
-| 3 The nearest answer | 10 | 43 | 10 (p21 to p30) | M-26 to M-35 | to record | live |
+| 3 The nearest answer | 10 | 43 | 10 (p21 to p30) | M-26 to M-35 | Ten receipts, no answer | live |
 
 ## Numbers in use
 Next problem `math-p31`, next notebook page `M-36`.

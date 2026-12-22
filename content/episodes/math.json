@@ -832,5 +832,425 @@
     ],
     "audioUrl": "audio/math-ep-three-receipts.mp3",
     "seconds": 559.1
+  },
+  {
+    "id": "math-ep-ten-receipts",
+    "moduleId": "math",
+    "unitId": "math-u3",
+    "type": "primer",
+    "title": "Ten receipts, no answer",
+    "minutes": 10,
+    "preQuestion": "Ten measurements contradict each other, and nobody is lying. What makes one wrong answer better than another?",
+    "chapters": [
+      {
+        "title": "Ten receipts, no answer",
+        "startLine": 0
+      },
+      {
+        "title": "The shortest way to the road",
+        "startLine": 16
+      },
+      {
+        "title": "Who do you trust?",
+        "startLine": 28
+      },
+      {
+        "title": "What an average can’t fix",
+        "startLine": 44
+      },
+      {
+        "title": "Asking square questions",
+        "startLine": 56
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 66
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "Ten friends come back from the market with ten receipts. You sit down to work out the prices, and it can’t be done. There are no prices in the world that fit all ten. And nobody’s lying. So what do you tell them the rice costs?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And why would one wrong answer be better than another?",
+        "time": 17.73
+      },
+      {
+        "speaker": "HOST",
+        "text": "Exactly. If they’re all wrong, who cares?",
+        "time": 21.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Anyone who’s ever measured anything. Your phone hears from a handful of satellites, and their distances never quite agree. A robot has a camera, a wheel counter and a compass, and they tell three stories. If you wait for measurements that fit together, you’ll never leave the harbour.",
+        "time": 24.32
+      },
+      {
+        "speaker": "HOST",
+        "text": "Last time we had too few friends, and there were endless answers. Now we’ve got too many, and there are none.",
+        "time": 42.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And today I’ll show you that it’s the better problem to have. So let’s make it small. Three friends, one bag of rice. The first one paid eight hundred naira. The second one nine hundred. The third one thirteen hundred.",
+        "time": 49.57
+      },
+      {
+        "speaker": "HOST",
+        "text": "Different stalls, I suppose. One of them can’t bargain.",
+        "time": 64.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Pick one price that does the least harm.",
+        "time": 68.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nine hundred. It’s in the middle, and one of them is exactly right.",
+        "time": 71.17
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So your first friend’s off by a hundred, the second by nothing, and the third by four hundred. What does the third one say?",
+        "time": 76.55
+      },
+      {
+        "speaker": "HOST",
+        "text": "The third one’s furious.",
+        "time": 84.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now try a thousand.",
+        "time": 86.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "Off by two hundred, one hundred, three hundred. Nobody’s right any more.",
+        "time": 88.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And nobody’s furious. And that’s the idea behind a recipe you’ll find wherever something’s measured. You don’t add up the misses. You square them first. Twice as far off hurts four times as much. And the price that makes the total hurt smallest is a thousand.",
+        "time": 93.03
+      },
+      {
+        "speaker": "HOST",
+        "text": "Hang on. Eight, nine and thirteen. That’s thirty, and a third of it is ten. That’s just the average!",
+        "time": 110.91
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ve been doing it since primary school. You’ve been finding the least hurt.",
+        "time": 117.24
+      },
+      {
+        "speaker": "HOST",
+        "text": "Fine. For one price, take the average. But my ten friends bought all sorts of things. There’s no average of a basket.",
+        "time": 122.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then come outside with me. You’re standing in a field, and there’s a long, straight road. You want to get to it the shortest way. How do you walk?",
+        "time": 130.25
+      },
+      {
+        "speaker": "HOST",
+        "text": "Straight at it. At a right angle.",
+        "time": 139.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How do you know you’re at the nearest point?",
+        "time": 142.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "If I go a bit left or a bit right along the road, I’m getting further from where I started.",
+        "time": 145.76
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Hold on to that. Now. Pick any price for rice and any price for beans. That gives you ten totals. The ones your friends should have paid. Change the prices a little, and the ten totals move a little. Everything you could ever get that way, that’s the road.",
+        "time": 153.83
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the ten totals they really paid?",
+        "time": 170.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s you, in the field. Not on the road. No prices give you exactly those. So?",
+        "time": 173.73
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I walk to the road at a right angle. And where I arrive, those are the best prices.",
+        "time": 179.74
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s it. That’s the whole of it. It works for two prices or two hundred. It’s called least squares, and it’s a shadow. Your messy measurements throw a shadow onto what’s possible.",
+        "time": 187.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "I like that. But what does the right angle do for me? In the market, I mean.",
+        "time": 199.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It tells you when to stop. As long as what’s left over still leans along the road, you can do better by moving. At a right angle, nothing leans any more. What’s left over has nothing to say about the price of rice.",
+        "time": 206.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me push back. I don’t trust all my friends the same. One of them writes everything down. Another one tells me on the phone, from memory, two days later.",
+        "time": 221.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Good. Then don’t treat them the same. How far off is the careful one, usually?",
+        "time": 231.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "Say, fifty naira. And the other one a hundred.",
+        "time": 236.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So twice as sloppy. How much should that friend count?",
+        "time": 240.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "Half as much?",
+        "time": 243.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A quarter. Because the hurt goes with the square. Twice as sloppy, a quarter of the say.",
+        "time": 245.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then why listen at all? A sloppy friend only spoils it.",
+        "time": 251.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It sounds right, doesn’t it? But here’s the nicest surprise in this whole business. If you give the sloppy friend exactly the say they deserve, your answer gets better than the careful one’s alone. Always. Not by much, but it’s never worse.",
+        "time": 254.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "So a cheap sensor next to a good one isn’t silly.",
+        "time": 271.14
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not if it’s honest about how bad it is. The dangerous one is the friend who’s sloppy and swears they’re not.",
+        "time": 275.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if my friends don’t come all at once? One rings today, one tomorrow. Do I have to keep all the old receipts?",
+        "time": 283.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. You keep two things. Your best guess so far, and how sure you are of it. Then somebody rings and says something else. You’re surprised. And you move part of the way towards the surprise.",
+        "time": 290.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "How big a part?",
+        "time": 303.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That depends on who’s surer. If you’ve heard from fifty friends already, you hardly budge. If you’ve only heard from one, and this one’s careful, you go most of the way.",
+        "time": 305.33
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s just what a sensible person does.",
+        "time": 316.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And it’s what phones do, and drones, and it’s what your boat’s going to do. There’s a famous filter that’s made of little else. We’ll get there.",
+        "time": 318.74
+      },
+      {
+        "speaker": "HOST",
+        "text": "So more friends is always better. Ten of them, a hundred of them.",
+        "time": 328.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Up to a point. Four friends are twice as good as one. For ten times as good, you’d need a hundred.",
+        "time": 333.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s steep.",
+        "time": 341.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And there’s something worse. Suppose all ten of them bought from the same stall, and that stall has a crooked scale. Every bag’s a bit too light.",
+        "time": 343.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then they’d all agree with each other.",
+        "time": 352.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Beautifully. And the average of ten people who’ve been cheated in the same way is one very confident cheated person.",
+        "time": 355.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "So averaging gets rid of the wobble, but not of the lean.",
+        "time": 363.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nicely put. Only mistakes that go both ways cancel out. And then there’s the wild one. Nine friends paid about a thousand, and one of them says eleven thousand. What does your average do?",
+        "time": 368.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "It jumps. By a thousand, I think. Because of one person who couldn’t type.",
+        "time": 381.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It doubles. That’s the price for the squares. They can’t bear anybody being furious, so everyone runs after the one who shouts the loudest. If you’d taken the one in the middle, it would hardly have moved.",
+        "time": 386.66
+      },
+      {
+        "speaker": "HOST",
+        "text": "So do I throw the wild one out?",
+        "time": 399.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "First you look at it. It might be a slip of the finger. It might be the only friend who noticed that the price has gone up. Always look at what’s left over. When you’ve got the best answer, take it away from what you measured, and look at the rest. If it’s just noise, good. If you see a pattern, your measurements are trying to tell you something, and you weren’t listening.",
+        "time": 403.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "One thing bothers me. When I had rice and beans together, they got in each other’s way. If I change the rice, the best price for the beans changes too.",
+        "time": 426.2
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because your friends who buy a lot of rice also buy a lot of beans. The two questions lean on each other. Now imagine they didn’t. Imagine two questions at a right angle.",
+        "time": 436.16
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I could answer one, and the other wouldn’t care.",
+        "time": 448.2
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s worth so much that people turn their questions until it’s true. It’s simple, too. You’ve got one thing you know. Somebody brings you a second thing. First you take out everything that the first one already told you. You keep only what’s new.",
+        "time": 452.42
+      },
+      {
+        "speaker": "HOST",
+        "text": "I wish meetings worked like that.",
+        "time": 468.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Think of music. A guitar and a flute play together, and what reaches your ear is one single wobble in the air. One line. And still you hear two notes.",
+        "time": 470.99
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ve never thought about that. How do I do it?",
+        "time": 481.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Pure notes stand at right angles to each other. So you can ask, how much of this note is in there? And the other notes don’t disturb the answer at all. You get each one on its own, one shadow after the other.",
+        "time": 485.73
+      },
+      {
+        "speaker": "HOST",
+        "text": "Hang on. So a sound is an arrow?",
+        "time": 499.05
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A sound’s an arrow in a space with very many directions. And each note is one of them. It’s the same shadow as the one on the road.",
+        "time": 502.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "Right. Let me put my receipts away. First. When the measurements don’t agree, don’t look for the true answer. Look for the nearest one. You get there at a right angle.",
+        "time": 511.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two. Give everyone the say they’ve earned. Twice as sloppy counts a quarter. And even a poor witness helps, if you know how poor.",
+        "time": 521.74
+      },
+      {
+        "speaker": "HOST",
+        "text": "And three. Look at what’s left over. An average can’t fix a crooked scale, and one wild number can drag it anywhere.",
+        "time": 530.19
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Try it this week. Measure something three times. Your way to work, with a clock. Then ask yourself, are these mistakes wobbling, or are they leaning?",
+        "time": 537.97
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 547.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time, we take a machine that pushes every arrow somewhere else. Nearly all of them come out pointing in a new direction. But a few don’t. They come out just as they went in, only longer or shorter. Find those few, and you know what the machine will do after a thousand turns. You’ll know if a wobbling boat calms down, or shakes itself to pieces. So how do you find the ones that don’t turn?",
+        "time": 549.31
+      }
+    ],
+    "takeaways": [
+      "When measurements disagree, take the nearest answer. You reach it at a right angle, and that’s least squares.",
+      "Twice the typical error counts a quarter. Even a poor sensor helps, if you know how poor it is.",
+      "Look at what’s left over. Averaging can’t fix an error that all readings share, and one wild value drags it along."
+    ],
+    "showNotes": "Goes with unit 3, The nearest answer. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Strang, Introduction to Linear Algebra, sections 4.1 to 4.4, 8.5 and 8.6"
+      }
+    ],
+    "reviewNotes": [
+      "Eight, nine and thirteen hundred: the average is 1,000. Squared misses in hundreds: 4 + 1 + 9 = 14, against 1 + 0 + 16 = 17 for nine hundred. Least squares with a constant gives the average, Strang §4.3.",
+      "The road in the field is the column space, the nearest point the projection, Strang §4.2 and §4.3.",
+      "Twice as sloppy, a quarter of the say: weights 1/σ², Strang §8.6. With the right weights the variance of the result is smaller than the smallest single one.",
+      "Part of the way towards the surprise: recursive least squares, Strang §4.2 (Worked Example C) and §8.6. The famous filter is the Kalman filter.",
+      "Four friends twice as good, a hundred for ten times: the variance of an average is σ²/n, Strang §8.6.",
+      "The wild value: nine times 1,000 and once 11,000 has the average 2,000, so it doubles. The middle value stays about 1,000. Compare the problems with the value 40 in Strang §4.3.",
+      "Pure notes at right angles: Fourier series, Strang §8.5. A real guitar or flute note is itself made of several pure waves; the script simplifies here.",
+      "Illustrations, not sourced facts: the friends and stalls, all prices, the crooked scale, the field and the road."
+    ],
+    "audioUrl": "audio/math-ep-ten-receipts.mp3",
+    "seconds": 576.7
   }
 ]
