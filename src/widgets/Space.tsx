@@ -1,7 +1,7 @@
-import { useEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react'
+import { useRef, useState, type KeyboardEvent, type PointerEvent } from 'react'
 import { cross, dot3, placed, spaceSolved, volume, type Vec3 } from '../engine/matrix'
-import { play } from '../ui/sound'
 import { num, Sliders, startValues, type Slider } from './Sliders'
+import { useWon } from './useWon'
 
 export interface SpaceParams {
   arrows: { to: Vec3; name: string; from?: Vec3; color?: 1 | 2 | 3; dashed?: boolean }[]
@@ -88,13 +88,7 @@ export function Space({ params }: { params: SpaceParams }) {
   const prod = params.cross ? cross(tips[params.cross[0]], tips[params.cross[1]]) : null
   const vol = params.box ? volume(tips[0], tips[1], tips[2]) : 0
   const solved = !!params.goal && spaceSolved(params, set)
-  const won = useRef(false)
-  useEffect(() => {
-    if (solved && !won.current) {
-      won.current = true
-      play('correct')
-    }
-  }, [solved])
+  useWon(solved)
   const face = (o: Vec3, a: Vec3, b: Vec3, fill: string, id: string) => <polygon key={id} points={pts([o, plus(o, a), plus(plus(o, a), b), plus(o, b)])} fill={fill} fillOpacity={0.13} stroke={fill} strokeOpacity={0.6} strokeLinejoin="round" />
   let plane = null
   if (params.span) {
@@ -129,7 +123,7 @@ export function Space({ params }: { params: SpaceParams }) {
       <div className="plot-read" aria-live="polite">
         {params.goal && (
           <div>
-            <span className="hull-verdict">{solved ? `That’s it. ${params.goal.text}` : params.goal.text}</span>
+            <span className="hull-verdict">{solved ? 'That’s it.' : params.goal.text}</span>
           </div>
         )}
         {sliders.length > 0 && (

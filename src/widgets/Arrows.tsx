@@ -1,8 +1,8 @@
-import { useEffect, useRef, useState } from 'react'
+import { useState } from 'react'
 import { add, angleBetween, area, arrowResult, arrowSolved, arrowStart, dot, scale, shadow, size, sub, type Vec } from '../engine/plane'
-import { play } from '../ui/sound'
 import { Arrow, Board, mapper, pair } from './Board'
 import { num, Sliders } from './Sliders'
+import { useWon } from './useWon'
 
 export interface ArrowsParams {
   /** add: head to tail. combine: c times v plus d times w. dot: the shadow of w on v. length: one arrow (or the gap between two). area: the parallelogram. */
@@ -47,13 +47,7 @@ export function Arrows({ params }: { params: ArrowsParams }) {
   const value = got.is ?? 0
   // An arrow of no length would solve many puzzles by accident.
   const solved = !!goal && arrowSolved(goal, got) && (!!goal.at || (size(v) > 0 && (!two || size(w) > 0)))
-  const won = useRef(false)
-  useEffect(() => {
-    if (solved && !won.current) {
-      won.current = true
-      play('correct')
-    }
-  }, [solved])
+  useWon(solved)
 
   const can = params.drag ?? (mode === 'combine' ? [] : ['v', 'w'])
   const handles = [
@@ -111,7 +105,7 @@ export function Arrows({ params }: { params: ArrowsParams }) {
       <div className="plot-read" aria-live="polite">
         {goal && (
           <div>
-            <span className="hull-verdict">{solved ? `That’s it. ${goal.text}` : goal.text}</span>
+            <span className="hull-verdict">{solved ? 'That’s it.' : goal.text}</span>
           </div>
         )}
         <div>

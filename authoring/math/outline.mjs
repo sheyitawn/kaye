@@ -28,7 +28,7 @@ Shifting with one more number | 12 | A | Write moves and turns as one matrix wit
 Two pictures of the same equations | 13 | U | See a system of equations as crossing lines and as a mix of columns | ST 2.1
 Clearing the unknowns, one by one | 14 | A | Solve three equations by elimination and back substitution | ST 2.2
 When it breaks | 12 | A | Tell a swap from a real breakdown, and none from endlessly many | ST 2.2; EL 7~
-Elimination, written down | 14 | A | Factor a matrix into L and U and use it to solve twice as cheaply | ST 2.3 2.6 2.7~
+Elimination, written down | 14 | A | Factor a matrix into L and U and solve again and again cheaply | ST 2.3 2.6 2.7~
 Undoing a matrix | 13 | A | Find an inverse, and say when there is none and when not to compute it | ST 2.5; EL 7
 What a matrix can reach | 13 | U | Test whether a target lies in the column space | ST 3.1; EL 7
 What a matrix throws away | 14 | A | Find the null space and the rank from the reduced form | ST 3.2 3.3; EL 7

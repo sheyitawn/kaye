@@ -8,3 +8,13 @@
 - 45 number answers and 79 numbers in explanations and solutions worked out a second time, apart from the app.
 - 965 texts drawn at phone width: no broken equation, nothing cut off. All 18 diagrams looked at; dragging, tapping and swapping tried in the running app.
 - Strang writes points as rows in his chapter on graphics. The lessons use columns, as robotics does, and say so.
+
+## Unit 2, Solving for the unknown
+13 lessons, 171 minutes, 60 cards, 11 problems, 23 reading chunks (three of them videos).
+
+- New diagrams: `system` (two equations as lines or as arrows to mix, with wobbling measurements), `eliminate` (elimination by tapping, with multipliers, inverse or determinant), `inout` (what goes in, what comes out, what is thrown away), `four` (the four spaces by size), `network` (pressures and flows to balance), `minors` (cofactors).
+- Every puzzle in a diagram is tested: it starts unsolved, and it can be solved with the settings the diagram allows. The engine behind them has its own tests.
+- 37 number answers and 188 numbers in explanations and solutions worked out a second time, apart from the app. The Python example with 12 unknowns was run: condition number 9e8, worst error 1.5e-8, residual 2e-15.
+- All texts drawn at phone width: no broken equation, nothing cut off. All 23 diagrams looked at; dragging, tapping and swapping tried in the running app.
+- Strang's section on springs has no trusses. The square frame in lesson 12 is our own example and is marked so.
+- Iterative methods get an overview only. They come back with eigenvalues in unit 4.

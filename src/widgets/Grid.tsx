@@ -1,8 +1,8 @@
-import { useEffect, useRef, useState } from 'react'
+import { useState } from 'react'
 import { add, apply, blend, build, column, columns, det, gridSolved, I2, keeps, scale, times, type GridGoal, type Mat, type Vec } from '../engine/plane'
-import { play } from '../ui/sound'
 import { Arrow, Board, mapper, pair, SIZE } from './Board'
 import { num, Sliders, startValues, type Slider } from './Sliders'
+import { useWon } from './useWon'
 
 export interface GridParams {
   /** The matrix, as two rows. */
@@ -68,13 +68,7 @@ export function Grid({ params }: { params: GridParams }) {
   const [one, other] = swapped ? [params.names?.[1], params.names?.[0]] : [params.names?.[0], params.names?.[1]]
   const image = apply(full, v)
   const solved = !!goal && gridSolved(goal, full, shift, v)
-  const won = useRef(false)
-  useEffect(() => {
-    if (solved && !won.current) {
-      won.current = true
-      play('correct')
-    }
-  }, [solved])
+  useWon(solved)
   const handles = [
     ...(params.drag
       ? [
@@ -133,7 +127,7 @@ export function Grid({ params }: { params: GridParams }) {
       <div className="plot-read" aria-live="polite">
         {goal && (
           <div>
-            <span className="hull-verdict">{solved ? `That’s it. ${goal.text}` : goal.text}</span>
+            <span className="hull-verdict">{solved ? 'That’s it.' : goal.text}</span>
           </div>
         )}
         <div className="grid2-read">

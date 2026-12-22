@@ -4070,3 +4070,50 @@ a.card.module-tile,
   margin: 0;
   text-align: center;
 }
+
+/* Elimination by tapping: each number is a button, a bar stands before the right-hand side. */
+.elim-scroll {
+  overflow-x: auto;
+  text-align: center;
+}
+.elim-table {
+  gap: 5px;
+  text-align: center;
+}
+.eliminate {
+  text-align: center;
+}
+.elim-table button.mul-cell {
+  min-height: 42px;
+  background: var(--surface-2, var(--edge));
+  cursor: pointer;
+}
+.elim-table button.mul-cell.fresh {
+  background: color-mix(in srgb, var(--plot-3) 24%, transparent);
+}
+.elim-table button.mul-cell.pivot {
+  background: color-mix(in srgb, var(--plot-1) 34%, transparent);
+}
+.elim-table .bar {
+  position: relative;
+  margin-left: 10px;
+}
+.elim-table .bar::before {
+  content: '';
+  position: absolute;
+  left: -9px;
+  top: -3px;
+  bottom: -3px;
+  border-left: 2px solid var(--ink-3);
+}
+.elim-name {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--ink-3);
+}
+.inout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  text-align: center;
+}

@@ -20,6 +20,13 @@ import { Portrait, type PortraitParams } from './Portrait'
 import { Poles, type PolesParams } from './Poles'
 import { Arrows, type ArrowsParams } from './Arrows'
 import { Grid, type GridParams } from './Grid'
+import { System, type SystemParams } from './System'
+import { Eliminate, type EliminateParams } from './Eliminate'
+import { Minors } from './Minors'
+import { Four } from './Four'
+import type { FourSetup } from '../engine/solve'
+import { InOut, type InOutParams } from './InOut'
+import { Network, type NetworkParams } from './Network'
 import { Multiply, type MultiplyParams } from './Multiply'
 import { Space, type SpaceParams } from './Space'
 
@@ -100,6 +107,24 @@ export function Diagram({
       break
     case 'space':
       body = <Space params={p as unknown as SpaceParams} />
+      break
+    case 'system':
+      body = <System params={p as unknown as SystemParams} />
+      break
+    case 'eliminate':
+      body = <Eliminate params={p as unknown as EliminateParams} />
+      break
+    case 'minors':
+      body = <Minors params={p as { a: number[][] }} />
+      break
+    case 'four':
+      body = <Four params={p as unknown as FourSetup} />
+      break
+    case 'inout':
+      body = <InOut params={p as unknown as InOutParams} />
+      break
+    case 'network':
+      body = <Network params={p as unknown as NetworkParams} />
       break
     default:
       body = <div className="muted small center">The “{spec.widget}” diagram arrives in a later phase.</div>

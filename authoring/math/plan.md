@@ -62,7 +62,7 @@ Four motors must add up to one force. Which thrusts do it? Sometimes one answer,
 | 1. Two pictures of the same equations | 13 | See a system of equations as crossing lines and as a mix of columns | understand | ST 2.1 |
 | 2. Clearing the unknowns, one by one | 14 | Solve three equations by elimination and back substitution | apply | ST 2.2 |
 | 3. When it breaks | 12 | Tell a swap from a real breakdown, and none from endlessly many | apply | ST 2.2; EL 7~ |
-| 4. Elimination, written down | 14 | Factor a matrix into L and U and use it to solve twice as cheaply | apply | ST 2.3 2.6 2.7~ |
+| 4. Elimination, written down | 14 | Factor a matrix into L and U and solve again and again cheaply | apply | ST 2.3 2.6 2.7~ |
 | 5. Undoing a matrix | 13 | Find an inverse, and say when there is none and when not to compute it | apply | ST 2.5; EL 7 |
 | 6. What a matrix can reach | 13 | Test whether a target lies in the column space | understand | ST 3.1; EL 7 |
 | 7. What a matrix throws away | 14 | Find the null space and the rank from the reduced form | apply | ST 3.2 3.3; EL 7 |

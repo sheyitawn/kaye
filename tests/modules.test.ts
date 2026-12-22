@@ -9,6 +9,7 @@ import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
 import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
 import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
+import { finished, fourGoal, inOutGoal, networkGoal, playOut, systemGoal, type EliminateSetup, type FourSetup, type InOutSetup, type NetworkSetup, type SystemSetup } from '../src/engine/solve'
 
 /** Every module that is written from books, unit by unit: the ones with an outline in authoring/. */
 const outlines = import.meta.glob('../authoring/*/outline.mjs', { eager: true, import: 'units' }) as Record<string, { title: string }[]>
@@ -144,10 +145,19 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
   it('puzzles on the boards start unsolved and can be solved', () => {
     for (const { id, d } of steps.flatMap((s) => ('diagram' in s && s.diagram ? [{ id: s.id, d: s.diagram }] : []))) {
       const p = d.params as Record<string, any>
+      if (d.widget === 'eliminate') {
+        const e = p as unknown as EliminateSetup
+        expect(finished(e, e.a), `${id} is done before it starts`).toBe(false)
+        expect(playOut(e), `${id} gets stuck`).not.toBeNull()
+      }
+      if (d.widget === 'network') expect(networkGoal(p as unknown as NetworkSetup), id).toBe('open')
       if (!p?.goal) continue
       if (d.widget === 'arrows') expect(arrowGoal(p as ArrowGoal), id).toBe('open')
       if (d.widget === 'grid') expect(gridGoal(p), id).toBe('open')
       if (d.widget === 'space') expect(spaceGoal(p as SpaceSetup), id).toBe('open')
+      if (d.widget === 'system') expect(systemGoal(p as unknown as SystemSetup), id).toBe('open')
+      if (d.widget === 'inout') expect(inOutGoal(p as unknown as InOutSetup), id).toBe('open')
+      if (d.widget === 'four') expect(fourGoal(p as unknown as FourSetup), id).toBe('open')
     }
   })
 

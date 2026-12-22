@@ -28,6 +28,12 @@ export const WIDGETS = [
   'grid',
   'multiply',
   'space',
+  'system',
+  'eliminate',
+  'minors',
+  'four',
+  'inout',
+  'network',
   'causal-loop',
 ] as const
 export type WidgetName = (typeof WIDGETS)[number]
