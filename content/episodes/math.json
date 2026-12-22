@@ -414,5 +414,423 @@
     ],
     "audioUrl": "audio/math-ep-four-numbers.mp3",
     "seconds": 564.7
+  },
+  {
+    "id": "math-ep-three-receipts",
+    "moduleId": "math",
+    "unitId": "math-u2",
+    "type": "primer",
+    "title": "Three receipts",
+    "minutes": 9,
+    "preQuestion": "Three friends tell you what they bought and what they paid in total, but no single price. When can you work out every price, and when can nobody?",
+    "chapters": [
+      {
+        "title": "Three receipts",
+        "startLine": 0
+      },
+      {
+        "title": "Making things disappear",
+        "startLine": 10
+      },
+      {
+        "title": "The friend who adds nothing",
+        "startLine": 25
+      },
+      {
+        "title": "What nobody can see",
+        "startLine": 39
+      },
+      {
+        "title": "Two lighthouses",
+        "startLine": 53
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 65
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "Three friends come back from the same market. None of them will tell you what anything cost. They only tell you what they bought, and what they paid in total. Can you work out every price?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Before you say yes or no. Would you want to know what they bought?",
+        "time": 11.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s my whole question. When does it work, and when is it hopeless?",
+        "time": 17.61
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the right question. And it’s not about markets. It’s how your phone finds out where it is. It’s how a boat with four motors decides how hard each one should push. It’s how a power company knows what’s flowing down every line. You get totals. You want the parts.",
+        "time": 22.82
+      },
+      {
+        "speaker": "HOST",
+        "text": "And sometimes the parts can’t be found.",
+        "time": 40.59
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Sometimes nobody can find them. Not you, not a computer the size of a house. And the nasty thing is, the computer doesn’t always tell you.",
+        "time": 43.09
+      },
+      {
+        "speaker": "HOST",
+        "text": "Now I’m worried. Let’s do the market first.",
+        "time": 52.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Ada bought one bag of rice, one of beans, and one bottle of oil. Four thousand one hundred naira. Bola bought two rice, three beans, and one oil. Seven thousand four hundred. And Chidi bought one rice, two beans, and three oils. Nine thousand three hundred.",
+        "time": 56.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ll never keep that in my head while I’m walking.",
+        "time": 74.22
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You won’t have to. We’re going to make things disappear.",
+        "time": 78.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Look at Ada and Chidi. Both have one rice. So what’s the difference between them?",
+        "time": 82.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "Chidi has one more beans, and two more oils. And paid more. Five thousand two hundred more.",
+        "time": 88.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So one beans and two oils cost five thousand two hundred. And where’s the rice?",
+        "time": 94.64
+      },
+      {
+        "speaker": "HOST",
+        "text": "Gone. I never found out what it costs. It just dropped out.",
+        "time": 100.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the entire trick. You don’t solve for the rice. You get rid of it. Now Bola. Bola has two rice. So give Ada’s basket twice.",
+        "time": 104.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "Two rice, two beans, two oils. That’s eight thousand two hundred. Bola has two rice, three beans, one oil. So one oil less, one beans more, and it’s eight hundred cheaper.",
+        "time": 114.74
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So a bag of beans is eight hundred cheaper than a bottle of oil. Now put the two together.",
+        "time": 126.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "One beans and two oils. That’s like three oils, but eight hundred cheaper. And it’s five thousand two hundred. So three oils are six thousand. Oil is two thousand!",
+        "time": 133.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And now it falls over like dominoes. Beans is eight hundred less.",
+        "time": 144.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "Twelve hundred. And then Ada’s basket gives me the rice. Nine hundred.",
+        "time": 149.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Go down, making things disappear, until there’s one thing left. Then come back up, and pick up the others on the way. People call it elimination. And it’s not a toy version. It’s what a computer does, with a thousand unknowns.",
+        "time": 153.9
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if the market puts all the prices up next week? The same three baskets, three new totals. Do I start again?",
+        "time": 169.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What would change?",
+        "time": 176.99
+      },
+      {
+        "speaker": "HOST",
+        "text": "The totals. But I’d still take Ada away from Chidi, and Ada twice away from Bola. All the steps are the same.",
+        "time": 178.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So write the steps down once, and keep them. With a thousand unknowns, that saves you about three hundred times the work, every time the totals change. It’s one of the best bargains in computing. And all it is, is not throwing away your notes.",
+        "time": 186
+      },
+      {
+        "speaker": "HOST",
+        "text": "So three friends, three prices. One friend for each unknown. That’s the rule.",
+        "time": 203.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Let me send a different third friend. Chidi was lazy, and simply bought what Ada bought, and what Bola bought. One of everything Ada had, and one of everything Bola had.",
+        "time": 208.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "Fine. That’s still a receipt.",
+        "time": 220.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Is it news?",
+        "time": 222.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh. No. I could’ve told you what that costs. It’s just the other two added up.",
+        "time": 223.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So you’ve got three receipts, and only two facts. And no cleverness on earth makes three prices out of two facts.",
+        "time": 229.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "What would I see if I tried anyway?",
+        "time": 237.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Something lovely. You do your subtracting, and suddenly the whole line disappears. Nothing equals nothing. True, and no use at all.",
+        "time": 240.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "So there’s no answer.",
+        "time": 249.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No, worse. There are endlessly many. Pick any price for the oil, and I’ll find you a rice and a beans to go with it. Every receipt will be right.",
+        "time": 251.57
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if Chidi’s total isn’t what the other two add up to?",
+        "time": 261.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you get nothing equals fifty naira. And that’s not a hard problem, that’s a contradiction. Somebody wrote down the wrong number. Or somebody paid a different price.",
+        "time": 266.43
+      },
+      {
+        "speaker": "HOST",
+        "text": "So there are three endings. One answer, no answer, or endlessly many.",
+        "time": 277.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Always one of those three. Never two answers. Never seven. And it doesn’t depend on how many receipts you’ve got. It depends on how many of them tell you something new. That number has a name. It’s the rank.",
+        "time": 282.18
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me push back. Endlessly many answers, that sounds like a failure. I’d throw that system away.",
+        "time": 296.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’d throw away your best boat. Think of one with four motors, one at each corner. How many things do you ask it to do?",
+        "time": 303.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "Go ahead. Go sideways. Turn. So three.",
+        "time": 311.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Three wishes, four motors. So there’s a way to set the motors where the boat doesn’t feel anything. Two of them push one way, two of them push back, and it all cancels.",
+        "time": 314.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s just wasting the battery.",
+        "time": 325.2
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "If you do it by accident, yes. And people do. But now take any setting that works. Add a bit of that silent one. What does the boat do?",
+        "time": 327.22
+      },
+      {
+        "speaker": "HOST",
+        "text": "The same as before.",
+        "time": 336.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So here are all your answers. One setting that works, plus as much as you like of the one that nobody notices. And now you can choose. You can pick the one that spares the battery. And if a motor dies, you can shift its work to the other three.",
+        "time": 337.84
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the thing that made it hopeless in the market is what saves me on the boat.",
+        "time": 354.74
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The very same thing. It’s called the null space. Everything that goes in and leaves no trace. And you’ve got one in your pocket. Take a photo of a bottle on the water. Is it a small one close by, or a big one far away?",
+        "time": 361.32
+      },
+      {
+        "speaker": "HOST",
+        "text": "You can’t tell. It’d be the same photo.",
+        "time": 376.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Slide the bottle away from you and let it grow, and the picture doesn’t change. That’s what the camera can’t see. A sharper camera won’t help you. You need another fact. A second camera, say, or something that measures the distance.",
+        "time": 380.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "So before I ask what my sensors tell me, I should ask what they could never tell me.",
+        "time": 395.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I’d put that on the wall of every workshop.",
+        "time": 402.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "And you said something at the start, that the computer doesn’t always tell you.",
+        "time": 407.11
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes. Because between a good system and a hopeless one there’s a foggy bit in the middle. You’re in a boat at night. You see a lighthouse, and you draw a line on the map. You’re somewhere on that line. How do you find out where?",
+        "time": 411.78
+      },
+      {
+        "speaker": "HOST",
+        "text": "A second lighthouse. Another line. I’m where they cross.",
+        "time": 428.99
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if the second lighthouse stands nearly behind the first one?",
+        "time": 432.38
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then the lines are nearly the same. They still cross.",
+        "time": 436.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They do. At exactly one point. And the computer will hand it to you, with ten digits, and no complaint. Now your compass is a tiny bit off.",
+        "time": 440.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then one line tilts a little, and the crossing. Oh. The crossing runs off along the line. It could be miles away.",
+        "time": 450.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nothing’s wrong with your arithmetic. Nothing’s wrong with the program. You asked two questions that are nearly the same question. And there’s a number for that. It says how many times bigger your small mistakes can get. For two lighthouses at a right angle, it’s one. When they’re nearly in line, it can be a hundred, or a million.",
+        "time": 458.06
+      },
+      {
+        "speaker": "HOST",
+        "text": "And a better computer doesn’t bring it down.",
+        "time": 480.29
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. A third lighthouse does. Off to the side.",
+        "time": 483.59
+      },
+      {
+        "speaker": "HOST",
+        "text": "It’s Chidi again. The lazy friend, only not quite so lazy.",
+        "time": 486.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s exactly who it is. A friend who tells you almost nothing new, and says it with great confidence.",
+        "time": 491.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me see what’s left in my basket. First. To find the parts, you make things disappear, one at a time, until there’s one left. Then you walk back up.",
+        "time": 498.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two. Don’t count your equations. Count the ones that say something new. That tells you if there’s one answer, or none, or endlessly many.",
+        "time": 508.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "And three. Ask what your measurements can’t see. If two of them say nearly the same thing, don’t trust the answer, however many digits it’s got.",
+        "time": 518.37
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if you do have freedom left over, don’t throw it away. Use it.",
+        "time": 527.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "Try it this week. Two receipts from the same shop, two things you bought. See if you can get the prices, before you look.",
+        "time": 531.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time, it’s the other way round. Too many friends. Ten of them come back from the market with ten receipts, and there are no prices in the world that fit all ten. And nobody’s lying. So what do you tell them the rice costs? And what makes one wrong answer better than another?",
+        "time": 540.98
+      }
+    ],
+    "takeaways": [
+      "To solve a system, make the unknowns disappear one at a time, then walk back up.",
+      "Count the equations that say something new, not the equations: one answer, none, or endlessly many.",
+      "Ask what your measurements can’t see. If two of them say nearly the same, small mistakes grow large."
+    ],
+    "showNotes": "Goes with unit 2, Solving for the unknown. Listen before the lessons as a warm-up, or after them as a recap. The prices were: oil ₦2,000, beans ₦1,200, rice ₦900.",
+    "sources": [
+      {
+        "title": "Strang, Introduction to Linear Algebra, sections 2.2, 2.6, 3.2 to 3.4 and 9.2"
+      },
+      {
+        "title": "3Blue1Brown, Inverse matrices, column space and null space",
+        "url": "https://www.3blue1brown.com/lessons/inverse-matrices"
+      }
+    ],
+    "reviewNotes": [
+      "The receipts: with 900, 1,200 and 2,000 naira, one of each is 4,100; two rice, three beans, one oil is 7,400; one rice, two beans, three oils is 9,300. The steps in the script follow elimination, Strang §2.2.",
+      "About three hundred times less work with a thousand unknowns: n³/3 for the factoring against n² for one more right side, Strang §2.6.",
+      "One, none or endlessly many, decided by the rank (and by whether the totals agree, which the script says just before): Strang §3.4.",
+      "Four motors, three wishes: at least one direction in the null space, Strang §3.2. The setting \"two one way, two back\" is worked out in problem 15 of the unit. It holds for motors mounted as in that problem.",
+      "The photo of the bottle: distance and size grown together leave the picture of a single camera unchanged.",
+      "Two lighthouses: the condition number, Strang §9.2. It is one for two lines at a right angle, and grows without limit as they line up.",
+      "Illustrations, not sourced facts: Ada, Bola and Chidi, all prices, the boat at night."
+    ],
+    "audioUrl": "audio/math-ep-three-receipts.mp3",
+    "seconds": 559.1
   }
 ]

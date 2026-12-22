@@ -11,7 +11,7 @@
 | Unit | Lessons | Cards | Problems | Pages | Episode | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 Vectors and machines | 12 | 57 | 9 (p1 to p9) | M-1 to M-12 | Four numbers that turn a city | live |
-| 2 Solving for the unknown | 13 | 60 | 11 (p10 to p20) | M-13 to M-25 | to record | live |
+| 2 Solving for the unknown | 13 | 60 | 11 (p10 to p20) | M-13 to M-25 | Three receipts | live |
 
 ## Numbers in use
 Next problem `math-p21`, next notebook page `M-26`.

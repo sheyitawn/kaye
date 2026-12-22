@@ -22,7 +22,7 @@ const VOICES = { HOST: 'am_puck', EXPERT: 'af_heart' }
 const SPEED = 0.85
 const RATE = 24000
 /** Written one way, said another. */
-const SAY = []
+const SAY = [[/\bnaira\b/g, 'nyra'], [/\bAda\b/g, 'Ahda']]
 
 const file = `content/episodes/${moduleId}.json`
 const all = JSON.parse(readFileSync(file, 'utf8'))
