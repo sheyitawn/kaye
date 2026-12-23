@@ -9,6 +9,7 @@ import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
 import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
 import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
+import { carryFits, jointSound, stackGoal, distGoal, sampleGoal, balanceGoal, carryGoal, squaresGoal, jointGoal, type StackSetup, type DistSetup, type SampleSetup, type BalanceSetup, type CarrySetup, type SquaresSetup, type JointSetup } from '../src/engine/numbers'
 import { treeSound, pebblesGoal, crowdGoal, treeGoal, mosaicGoal, beliefGoal, chooseGoal, pascalGoal, roomsGoal, doorsGoal, triesGoal, tallyGoal, type PebbleSetup, type CrowdSetup, type TreeSetup, type MosaicSetup, type BeliefSetup, type ChooseSetup, type PascalSetup, type RoomsSetup, type DoorsSetup, type TriesSetup, type TallySetup } from '../src/engine/chance'
 import { slopeGoal, areaGoal, nearGoal, hillGoal, slicesGoal, patchGoal, vennGoal, ruleGoal, type SlopeSetup, type AreaSetup, type NearSetup, type HillSetup, type SlicesSetup, type PatchSetup, type VennSetup, type RuleSetup } from '../src/engine/calc'
 import { eigenGoal, orbitGoal, complexGoal, chainGoal, energyGoal, svdGoal, pixelsGoal, type EigenSetup, type OrbitSetup, type ComplexSetup, type ChainSetup, type EnergySetup, type SvdSetup, type PixelsSetup } from '../src/engine/stay'
@@ -188,6 +189,15 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'tries' && p.goal) expect(triesGoal(p as unknown as TriesSetup), id).toBe('open')
       if (d.widget === 'tally' && p.goal) expect(tallyGoal(p as unknown as TallySetup), id).toBe('open')
       if (d.widget === 'tree') expect(treeSound(p.branches as TreeSetup['branches']), `${id}: the chances at a fork must add up to 1`).toBe(true)
+      if (d.widget === 'stack' && p.goal) expect(stackGoal(p as unknown as StackSetup), id).toBe('open')
+      if (d.widget === 'dist' && p.goal) expect(distGoal(p as unknown as DistSetup), id).toBe('open')
+      if (d.widget === 'sample' && p.goal) expect(sampleGoal(p as unknown as SampleSetup), id).toBe('open')
+      if (d.widget === 'balance' && p.goal) expect(balanceGoal(p as unknown as BalanceSetup), id).toBe('open')
+      if (d.widget === 'carry' && p.goal) expect(carryGoal(p as unknown as CarrySetup), id).toBe('open')
+      if (d.widget === 'squares' && p.goal) expect(squaresGoal(p as unknown as SquaresSetup), id).toBe('open')
+      if (d.widget === 'joint' && p.goal) expect(jointGoal(p as unknown as JointSetup), id).toBe('open')
+      if (d.widget === 'joint') expect(jointSound(p as unknown as JointSetup), `${id}: the table must add up to 1`).toBe(true)
+      if (d.widget === 'carry') expect(carryFits(p as unknown as CarrySetup), `${id}: every bar must land inside`).toBe(true)
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
       if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')

@@ -188,8 +188,10 @@ function Panel({
         {refs.map((r) => {
           const p = r.points[r.points.length - 1]
           const flat = r.points[0][1] === p[1]
+          // A curve that ends just above the line would run through its name: then the name goes below.
+          const under = flat && runs.some((run) => { const q = run.line.at(-1); const gap = q ? y(p[1]) - y(q[1]) : 0; return gap > 3 && gap < 22 })
           return (
-            <text key={r.label} x={flat ? W - PAD.r - 2 : Math.min(x(p[0]) + 4, W - 96)} y={y(p[1]) - 5} textAnchor={flat ? 'end' : 'start'} className="svg-text halo" fontSize={10}>
+            <text key={r.label} x={flat ? W - PAD.r - 2 : Math.min(x(p[0]) + 4, W - 96)} y={y(p[1]) + (under ? 13 : -5)} textAnchor={flat ? 'end' : 'start'} className="svg-text halo" fontSize={10}>
               {r.label}
             </text>
           )

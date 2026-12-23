@@ -27,6 +27,14 @@ import { Four } from './Four'
 import type { FourSetup } from '../engine/solve'
 import { InOut, type InOutParams } from './InOut'
 import { Network, type NetworkParams } from './Network'
+import { Stack } from './Stack'
+import { Dist, type DistParams } from './Dist'
+import { Sample } from './Sample'
+import { Balance, type BalanceParams } from './Balance'
+import { Carry } from './Carry'
+import { Squares } from './Squares'
+import { Joint } from './Joint'
+import type { StackSetup, SampleSetup, CarrySetup, SquaresSetup, JointSetup } from '../engine/numbers'
 import { Pebbles } from './Pebbles'
 import { Crowd, type CrowdParams } from './Crowd'
 import { Tree } from './Tree'
@@ -258,6 +266,27 @@ export function Diagram({
       break
     case 'tally':
       body = <Tally params={p as unknown as TallySetup} />
+      break
+    case 'stack':
+      body = <Stack params={p as unknown as StackSetup} />
+      break
+    case 'dist':
+      body = <Dist params={p as unknown as DistParams} />
+      break
+    case 'sample':
+      body = <Sample params={p as unknown as SampleSetup} />
+      break
+    case 'balance':
+      body = <Balance params={p as unknown as BalanceParams} />
+      break
+    case 'carry':
+      body = <Carry params={p as unknown as CarrySetup} />
+      break
+    case 'squares':
+      body = <Squares params={p as unknown as SquaresSetup} />
+      break
+    case 'joint':
+      body = <Joint params={p as unknown as JointSetup} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

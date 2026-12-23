@@ -155,22 +155,27 @@ How sure should you be, before and after you have looked? Probability is the ari
 
 #### Unit 7: Numbers from chance
 
-Turn outcomes into numbers, and you can ask what to expect and how far off you will be. 12 lessons, 158 minutes.
+Turn outcomes into numbers, and you can ask what to expect and how far off you will be. 17 lessons, 240 minutes.
 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
-| 1. A number that isn’t decided yet | 12 | Say what a random variable is and what its distribution is | understand | BH 3.1 3.2 |
+| 1. A number that isn’t decided yet | 13 | Say what a random variable is and what its distribution is | understand | BH 3.1 3.2 |
 | 2. Yes or no, n times | 14 | Use the binomial distribution | apply | BH 3.3 |
-| 3. Drawing without putting back | 12 | Choose between binomial, hypergeometric and uniform | apply | BH 3.4 3.5 3.9 |
-| 4. How much lies below | 13 | Use a cumulative distribution function | apply | BH 3.6 |
-| 5. Functions of a random number | 13 | Find the distribution of a function of a random variable | apply | BH 3.7 |
-| 6. Independent numbers | 13 | Tell "same distribution" from "same number", and use i.i.d. | understand | BH 3.8 3.10~ |
-| 7. What to expect | 13 | Work out an expectation and use its linearity | apply | BH 4.1 4.2 |
-| 8. How long until it works | 13 | Use the geometric and negative binomial distributions | apply | BH 4.3 |
-| 9. Count with ones and zeros | 14 | Solve hard expectations with indicators | apply | BH 4.4 4.9^ |
-| 10. How far off | 14 | Work out a variance and use its rules | apply | BH 4.5 4.6 |
-| 11. Rare things, many chances | 14 | Use the Poisson distribution, and say when it fits | apply | BH 4.7 4.8 |
-| 12. Let the computer roll | 13 | Check an answer by simulation in Python | apply | BH 3.11~ 4.10~ 4.11~ |
+| 3. Drawing without putting back | 15 | Use the hypergeometric and the uniform distribution | apply | BH 3.4 3.5 |
+| 4. When it hardly matters | 13 | Choose between binomial and hypergeometric, and test two groups against luck | apply | BH 3.9 |
+| 5. How much lies below | 14 | Use a cumulative distribution function | apply | BH 3.6 |
+| 6. Functions of a random number | 14 | Find the distribution of a function of a random variable | apply | BH 3.7 |
+| 7. Independent numbers | 14 | Tell "same distribution" from "same number", and use i.i.d. | understand | BH 3.8 3.10~ |
+| 8. What to expect | 15 | Work out an expectation and use its linearity | apply | BH 4.1 4.2 |
+| 9. How long until it works | 15 | Use the geometric and negative binomial distributions | apply | BH 4.3 |
+| 10. The full set, and a game without end | 14 | Cut a wait into stages, and say when the average may not be put inside | apply | BH 4.3 |
+| 11. Count with ones and zeros | 14 | Solve hard expectations with indicators | apply | BH 4.4 |
+| 12. Adding up the tails | 15 | Work out an average from its tails, and prove that something exists | apply | BH 4.4 4.9^ |
+| 13. How far off | 14 | Work out the expectation of a function, a variance and a standard deviation | apply | BH 4.5 4.6 |
+| 14. Rules for spread | 15 | Shift, stretch and add variances, and say when they don’t add | apply | BH 4.6 |
+| 15. Rare things, many chances | 14 | Use the Poisson distribution, and say when it fits | apply | BH 4.7 |
+| 16. Rare things add up, and split | 13 | Add Poissons, split them, and move between the three counting distributions | apply | BH 4.7 4.8 |
+| 17. Let the computer roll | 14 | Check an answer by simulation in Python | apply | BH 3.11~ 4.10~ 4.11~ |
 
 #### Unit 8: The bell curve and its neighbours
 

@@ -61,3 +61,14 @@
 - The outline had 14 lessons, now 16: story proofs with walls and dots got a lesson of their own, and first-step analysis was split from Monty Hall.
 - The book's chapters 1 and 2 are covered in full. Not taught, only named in the reading guide: the Newton–Pepys question, the six-fingered man, and the code in R. Our programs are in Python.
 - The case of Sally Clark, the letters about the Monty Hall column and the Berkeley admissions are told as the book tells them. All other examples (the jacket machine, the leaking boats, the crates, the plants) are ours and made up for practice, not measured.
+
+## Unit 7, Numbers from chance
+17 lessons, 240 minutes, 73 cards, 14 problems, 19 reading chunks, 36 diagrams.
+
+- New diagrams: `stack` (give every outcome its number and watch the piles grow), `dist` (all named distributions, as bars or as a staircase, with an event you mark yourself, sliders, and a second one laid over it), `sample` (simulate once or a thousand times, and compare with the exact chances), `balance` (find the average by pushing the support), `carry` (send a whole distribution through a rule), `squares` (variance as the area of real squares), `joint` (two numbers in one table; learn one and see whether the other changes), and a live plot for errors that averaging can't remove.
+- Every puzzle in a diagram is tested: it starts unsolved, and it can be solved with what the diagram allows. Sums, averages and variances of all distributions are tested against each other, and the simulations against the exact chances.
+- 51 number answers and 275 numbers in explanations and solutions worked out a second time, apart from the app, by listing outcomes and playing tries through step by step instead of using formulas. No number was wrong.
+- 1,242 texts drawn at phone width: four equations or code lines were too wide and now take two lines. All 36 diagrams looked at, and every puzzle solved in the running app.
+- The outline had 12 lessons, now 17: Fisher's test and the step from the hypergeometric to the binomial, the coupon collector with St. Petersburg, adding up the tails, the rules for spread, and sums of Poissons each got a lesson of their own.
+- The book's chapters 3 and 4 are covered in full. Only named, not proved: the details of Shannon's coding theorem. The code in R is replaced by Python.
+- Fisher's exact test, St. Petersburg, and Shannon's random codes are told as the book tells them, with our own numbers. All other examples (turtles, harbour guards, propellers, seals, crates) are ours and made up for practice, not measured.

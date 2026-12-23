@@ -115,18 +115,23 @@ Traps | 14 | C | Spot the prosecutor’s fallacy and Simpson’s paradox | BH 2.
     title: 'Numbers from chance',
     why: 'Turn outcomes into numbers, and you can ask what to expect and how far off you will be.',
     lessons: `
-A number that isn’t decided yet | 12 | U | Say what a random variable is and what its distribution is | BH 3.1 3.2
+A number that isn’t decided yet | 13 | U | Say what a random variable is and what its distribution is | BH 3.1 3.2
 Yes or no, n times | 14 | A | Use the binomial distribution | BH 3.3
-Drawing without putting back | 12 | A | Choose between binomial, hypergeometric and uniform | BH 3.4 3.5 3.9
-How much lies below | 13 | A | Use a cumulative distribution function | BH 3.6
-Functions of a random number | 13 | A | Find the distribution of a function of a random variable | BH 3.7
-Independent numbers | 13 | U | Tell "same distribution" from "same number", and use i.i.d. | BH 3.8 3.10~
-What to expect | 13 | A | Work out an expectation and use its linearity | BH 4.1 4.2
-How long until it works | 13 | A | Use the geometric and negative binomial distributions | BH 4.3
-Count with ones and zeros | 14 | A | Solve hard expectations with indicators | BH 4.4 4.9^
-How far off | 14 | A | Work out a variance and use its rules | BH 4.5 4.6
-Rare things, many chances | 14 | A | Use the Poisson distribution, and say when it fits | BH 4.7 4.8
-Let the computer roll | 13 | A | Check an answer by simulation in Python | BH 3.11~ 4.10~ 4.11~`,
+Drawing without putting back | 15 | A | Use the hypergeometric and the uniform distribution | BH 3.4 3.5
+When it hardly matters | 13 | A | Choose between binomial and hypergeometric, and test two groups against luck | BH 3.9
+How much lies below | 14 | A | Use a cumulative distribution function | BH 3.6
+Functions of a random number | 14 | A | Find the distribution of a function of a random variable | BH 3.7
+Independent numbers | 14 | U | Tell "same distribution" from "same number", and use i.i.d. | BH 3.8 3.10~
+What to expect | 15 | A | Work out an expectation and use its linearity | BH 4.1 4.2
+How long until it works | 15 | A | Use the geometric and negative binomial distributions | BH 4.3
+The full set, and a game without end | 14 | A | Cut a wait into stages, and say when the average may not be put inside | BH 4.3
+Count with ones and zeros | 14 | A | Solve hard expectations with indicators | BH 4.4
+Adding up the tails | 15 | A | Work out an average from its tails, and prove that something exists | BH 4.4 4.9^
+How far off | 14 | A | Work out the expectation of a function, a variance and a standard deviation | BH 4.5 4.6
+Rules for spread | 15 | A | Shift, stretch and add variances, and say when they don’t add | BH 4.6
+Rare things, many chances | 14 | A | Use the Poisson distribution, and say when it fits | BH 4.7
+Rare things add up, and split | 13 | A | Add Poissons, split them, and move between the three counting distributions | BH 4.7 4.8
+Let the computer roll | 14 | A | Check an answer by simulation in Python | BH 3.11~ 4.10~ 4.11~`,
   },
   {
     title: 'The bell curve and its neighbours',

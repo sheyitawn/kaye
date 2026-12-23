@@ -13,8 +13,8 @@ export interface Frame {
   path: (pts: Pt[]) => string
 }
 
-/** A piece of the plane with its own scale on each axis, and at most one point that slides along x. */
-export function Graph({ x, y, h = 230, xLabel, yLabel, label, handle, children }: { x: [number, number]; y: [number, number]; h?: number; xLabel?: string; yLabel?: string; label: string; handle?: { name: string; at: Vec; color: string; snap: number; move: (x: number) => void }; children: (f: Frame) => ReactNode }) {
+/** A piece of the plane with its own scale on each axis, and at most one point that slides along x. `whole`: only whole numbers along the bottom. */
+export function Graph({ x, y, h = 230, whole, xLabel, yLabel, label, handle, children }: { x: [number, number]; y: [number, number]; h?: number; whole?: boolean; xLabel?: string; yLabel?: string; label: string; handle?: { name: string; at: Vec; color: string; snap: number; move: (x: number) => void }; children: (f: Frame) => ReactNode }) {
   const svg = useRef<SVGSVGElement>(null)
   const clip = useId()
   const X = (v: number) => PAD.l + ((v - x[0]) / (x[1] - x[0])) * (W - PAD.l - PAD.r)
@@ -49,7 +49,7 @@ export function Graph({ x, y, h = 230, xLabel, yLabel, label, handle, children }
         </g>
       ))}
       <path d={`M${PAD.l},${Y(base)}H${W - PAD.r}${x[0] < 0 && x[1] > 0 ? `M${X(0)},${PAD.t}V${h - PAD.b}` : ''}`} stroke="var(--ink-3)" strokeWidth={1.2} />
-      {ticks(x[0], x[1], 6).map((v) => (
+      {ticks(x[0], x[1], 6).filter((v) => !whole || Number.isInteger(v)).map((v) => (
         <text key={v} x={X(v)} y={h - 8} textAnchor={v === x[1] ? 'end' : 'middle'} className="svg-text" fontSize={10}>
           {String(v).replace('-', '−')}
         </text>

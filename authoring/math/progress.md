@@ -1,9 +1,9 @@
 # Maths On-Ramp progress
 
-**Now:** units 1 to 6 are live. Units 7 to 11 show as coming soon; the exam, Module Map and completion stay closed until all 11 are in.
+**Now:** units 1 to 7 are live. Units 8 to 11 show as coming soon; the exam, Module Map and completion stay closed until all 11 are in.
 
 ## Next
-1. Units 7 to 11, one batch each, each with an episode. Each goes live as soon as it is made: add `uN.json`, run `node authoring/coming.mjs math`, look at it with `authoring/look.js`, check, commit, push, `bash authoring/live.sh math uN`.
+1. Units 8 to 11, one batch each, each with an episode. Each goes live as soon as it is made: add `uN.json`, run `node authoring/coming.mjs math`, look at it with `authoring/look.js`, check, commit, push, `bash authoring/live.sh math uN`.
 2. Then the exam pool, the Module Map and the capstone.
 3. Then back to Autonomy & Robotics, unit 6.
 
@@ -16,9 +16,10 @@
 | 4 Directions that stay | 14 | 63 | 12 (p31 to p42) | M-36 to M-49 | A hundred life jackets | live |
 | 5 Slopes, sums and areas | 12 | 49 | 12 (p43 to p54) | M-50 to M-61 | Fog, a clock and a dial | live |
 | 6 Counting and belief | 16 | 70 | 14 (p55 to p68) | M-62 to M-77 | The red light | live |
+| 7 Numbers from chance | 17 | 73 | 14 (p69 to p82) | M-78 to M-94 | to record | live |
 
 ## Numbers in use
-Next problem `math-p69`, next notebook page `M-78`.
+Next problem `math-p83`, next notebook page `M-95`.
 
 ## Page offsets (PDF page minus printed page)
 Strang 11 · Blitzstein & Hwang 17 · Labbe 1. Strang's text is read by machine from a scan, so matrices in it are garbled: work every number out again.

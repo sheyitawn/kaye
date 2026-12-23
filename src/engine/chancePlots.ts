@@ -1,4 +1,4 @@
-/* Live plots for maths unit 6: what a base rate does, tries until one works, and too much agreement. */
+/* Live plots for maths units 6 and 7: what a base rate does, tries until one works, too much agreement, and noise that averages out. */
 import type { PlotModel, Pt } from './plotModels'
 
 const span = (from: number, to: number, f: (x: number) => number, n = 200): Pt[] => Array.from({ length: n + 1 }, (_, i): Pt => { const x = from + ((to - from) * i) / n; return [x, f(x)] })
@@ -29,4 +29,11 @@ const jury: PlotModel = (input) => {
   return { line: Array.from({ length: p.to + 1 }, (_, n): Pt => [n, at(n)]), stems: true, dot: [p.n, at(p.n)], out: { n: p.n, belief: at(p.n) } }
 }
 
-export const CHANCE_MODELS = { posterior, atleast, jury }
+/** How far off the average of n readings is, if each has its own noise and all share one more error. */
+const fading: PlotModel = (input) => {
+  const p = { own: 4, shared: 0, n: 1, to: 50, ...input }
+  const at = (n: number) => Math.sqrt(p.own ** 2 / n + p.shared ** 2)
+  return { line: Array.from({ length: p.to }, (_, i): Pt => [i + 1, at(i + 1)]), refs: p.shared ? [{ label: 'shared error', points: [[1, p.shared], [p.to, p.shared]] }] : [], dot: [p.n, at(p.n)], out: { n: p.n, off: at(p.n) } }
+}
+
+export const CHANCE_MODELS = { posterior, atleast, jury, fading }
