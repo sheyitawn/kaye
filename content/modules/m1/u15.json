@@ -20841,13 +20841,13 @@
                 "Which knob do you turn first?"
               ],
               "cueQuestions": [
-                "Table 9-1 and Table 9-2: cover the right column and fill it in.",
+                "Tables 9-1 and 9-2: cover everything but the first column and fill it in.",
                 "When does the book take Huber instead of the squared error?",
                 "What’s softplus good for at the end?",
                 "Why is label smoothing mentioned? For which kind of network is it meant?",
                 "“Stretch pants”: how does the book choose the number of neurons?",
                 "How do you find a good learning rate, step by step? Why does the book tell you to look for it again if you change something else?",
-                "Large batches or small ones: which two papers are set against each other?"
+                "Large batches or small ones: which papers does the book set against each other?"
               ],
               "recallKeyPoints": [
                 "The question decides the end and the cost",
@@ -20889,7 +20889,7 @@
             {
               "id": "hml-ch10-b",
               "title": "Batches, testing, other shapes of network",
-              "pages": "pp. 252 to 260",
+              "pages": "pp. 252 to 261",
               "preQuestions": [
                 "How do you find out the RMSE of a whole validation set from batches?",
                 "When is Sequential not enough?"
@@ -20912,7 +20912,7 @@
             {
               "id": "hml-ch10-c",
               "title": "Photos, searching, saving",
-              "pages": "pp. 261 to 270",
+              "pages": "pp. 261 to 271",
               "preQuestions": [
                 "In which order does PyTorch want colours, height and width?",
                 "What do you save so that you can still use the network in a year?"
@@ -20923,7 +20923,7 @@
                 "What does the book advise if some kinds are much rarer than others?",
                 "Optuna: what does a trial suggest, and when is it broken off?",
                 "Why is it dangerous to load somebody else’s model file? What does the book recommend?",
-                "What does torch.compile do, and when is it worth the wait?"
+                "What does torch.compile do, and when does the compiling happen?"
               ],
               "recallKeyPoints": [
                 "Cross-entropy takes raw scores",
@@ -20958,7 +20958,7 @@
                 "Clipping by value or by norm: which one keeps the direction?"
               ],
               "recallKeyPoints": [
-                "Glorot, He, LeCun: spread by the number of inputs",
+                "He, LeCun: spread by the inputs; Glorot: by the mean of inputs and outputs",
                 "ReLU and its relatives",
                 "Batch norm: standardise, stretch, shift",
                 "eval() switches to the kept averages",
@@ -21032,14 +21032,12 @@
                 "Figures 12-3 and 12-4: which neuron of the upper layer looks at which part of the lower one?",
                 "Why are the weights shared within a map, and what does that bring besides fewer weights?",
                 "Which four sizes does the weight tensor of a convolutional layer have?",
-                "Figures 12-7 and 12-8: how large does the output get with padding valid and same?",
-                "Memory: how much do the maps in the example need, in use and in training? What does the book advise if it doesn’t fit?",
+                "Figures 12-7 and 12-8: how large does the output get with and without padding, at stride 1 and at stride 2?",
                 "Figure 12-11: how can a pooling over channels learn not to care about turning?"
               ],
               "recallKeyPoints": [
                 "Local windows, shared weights, stacks of maps",
                 "Padding, stride, size",
-                "The maps fill the memory, not the weights",
                 "Pooling: smaller, calmer, no weights"
               ]
             },
@@ -21058,13 +21056,15 @@
                 "Count the weights of a separable layer and of a normal one with your own numbers.",
                 "What do the three layers of an SE block do?",
                 "EfficientNet: the book prints 1.1 for the size of the photo; the original paper says 1.15. Check with both which one gives about double the work.",
-                "Table 12-3: which model do you take for a phone, which for a server?"
+                "Table 12-3: which model do you take for a phone, which for a server?",
+                "Memory: how much do the maps in the example need, in use and in training? What does the book advise if it doesn’t fit?"
               ],
               "recallKeyPoints": [
                 "Smaller and deeper towards the top",
                 "Shortcuts: learn the difference",
                 "Split windows: neighbours, then mixing",
-                "Grow in depth, width and photo together"
+                "Grow in depth, width and photo together",
+                "The maps fill the memory; the weights hardly count"
               ]
             },
             {
@@ -21077,10 +21077,10 @@
               ],
               "cueQuestions": [
                 "Which transforms must a borrowed network get, and where do they come from?",
-                "The five steps of transfer learning in the flower example: what’s frozen when, and at which rate?",
-                "Why is squared error a poor price for boxes, and what does GIoU repair?",
+                "Transfer learning in the flower example: what’s frozen when, and at which rate?",
+                "What’s the weak point of squared error for boxes? Why is plain IoU hard to train with, and what does GIoU repair?",
                 "Objectness or a class “nothing”: which one works better, says the book, and why?",
-                "Figure 12-26: why are the numbers at the end the same if you replace the dense layer?",
+                "Why does a window layer give the same numbers as the dense layer it replaces? Figure 12-26: what comes out for a larger photo?",
                 "What’s different in YOLO from the simple fully convolutional detector?",
                 "Work out mAP for a small list. What does “at least” mean in the maximum precision?",
                 "DeepSORT: what’s the Kalman filter for, what’s the second network for?",
@@ -21142,7 +21142,7 @@
               "cueQuestions": [
                 "Figure 13-4: find an example from your boat for each of the four kinds.",
                 "Figures 13-7 to 13-9: what’s left after subtracting the week before, what after subtracting the year before?",
-                "Note down the error of copying, of the straight model, of the simple loop and of the deep one. When does copying lose?",
+                "Note down the error of copying, of the straight model, of the simple loop and of the deep one. By how much does each one beat copying?",
                 "How are the windows and their targets cut out of the series?",
                 "Forecasting 14 days: one by one, or all at once? What are the advantages of each?"
               ],
@@ -21183,13 +21183,13 @@
             {
               "id": "hml-ch14-a",
               "title": "Letters, places, temperature",
-              "pages": "pp. 385 to 392",
+              "pages": "pp. 385 to 393",
               "preQuestions": [
                 "How can a network write after it has only learned to guess the next letter?",
                 "What’s an embedding?"
               ],
               "cueQuestions": [
-                "Figure 14-1: how do the inputs and the shifted targets lie to each other?",
+                "Figure 14-1: how are the shifted targets lined up with the inputs?",
                 "Figure 14-3: king, man, woman. What warning does the book add straight away?",
                 "What does the temperature do to the text? For which texts does the book want it low?"
               ],
@@ -21298,14 +21298,14 @@
               ],
               "cueQuestions": [
                 "Figure 15-13: what stays the same between pretraining and fine-tuning?",
-                "What surprised people about GPT-2 and GPT-3?",
-                "One-shot, few-shot, chain of thought: one example each, for your boat.",
+                "What surprised people about GPT-2 and GPT-3? (The book prints about 40 billion weights for GPT-3; its own paper says 175 billion.)",
+                "Zero-shot, one-shot, few-shot: one example each, for your boat.",
                 "What’s generated differently with beam search, top-k and temperature?"
               ],
               "recallKeyPoints": [
                 "Guess, append, guess again",
                 "Examples in the question instead of training",
-                "Bigger, and suddenly able to"
+                "Bigger models, new skills"
               ]
             },
             {
@@ -21318,9 +21318,9 @@
               ],
               "cueQuestions": [
                 "Figure 15-17: name the steps from the base model to the chatbot.",
-                "What does DPO compare, and with which model does it keep close?",
+                "What does DPO compare, and which model must it stay close to?",
                 "What does RAG add in front of the question?",
-                "Which dangers come with giving a language model tools?",
+                "Which tools can a chatbot be given, and what does the book say about decisions that really matter?",
                 "Encoder-decoder models: for which jobs are they still the natural choice?"
               ],
               "recallKeyPoints": [
@@ -21345,7 +21345,7 @@
                 "Why did ViT need so many photos?"
               ],
               "cueQuestions": [
-                "Figure 16-2: what are the object queries in DETR?",
+                "Figure 16-2: which part of DETR is still a CNN, and what does the transformer give out?",
                 "Figure 16-3: where does the answer for the class come out?",
                 "DeiT: who’s the teacher, and what does the extra token do?",
                 "Figure 16-6: why are the windows shifted in every second layer?",
@@ -21445,7 +21445,7 @@
                 "What do the two parts of the VAE’s cost pull at?",
                 "Figure 18-17: how do you recognise mode collapse?",
                 "Who’s trained in which phase of a GAN, and with which labels?",
-                "Figure 18-19: how much of the picture is left halfway? Why was the schedule changed?",
+                "Figure 18-19: how much of the picture is left halfway? How does the newer schedule differ at the beginning and at the end?",
                 "Which of the three would you choose if the pictures have to be made quickly?"
               ],
               "recallKeyPoints": [
@@ -21465,14 +21465,14 @@
             {
               "id": "hml-ch19-a",
               "title": "Policies",
-              "pages": "pp. 535 to 544",
+              "pages": "pp. 535 to 545",
               "preQuestions": [
                 "What does the learner get instead of the right answer?",
                 "Which move earned the reward?"
               ],
               "cueQuestions": [
                 "Figure 19-1: agent, state, action and reward for each of the five examples?",
-                "Figure 19-3: four ways to search for a policy. Which one is the slope?",
+                "Figure 19-3 shows four settings of one policy. Which three ways of finding a good one does the text name, and which uses the slope?",
                 "Figure 19-6: check the returns by hand.",
                 "Why are the returns normalised before they’re used?",
                 "Why does REINFORCE need so many games?"
@@ -21498,7 +21498,7 @@
                 "Replay buffer and target network: what goes wrong without each?",
                 "What do actor and critic tell each other?",
                 "The Breakout example: what’s done to the pictures before the network sees them?",
-                "Which three difficulties of RL does the book name again and again?"
+                "Training is unstable with REINFORCE and with DQN. What’s the reason each time?"
               ],
               "recallKeyPoints": [
                 "Q: the worth of a move",
@@ -21580,7 +21580,7 @@
               "title": "Rules, densities, the bell",
               "pages": "pp. 23 to 41",
               "preQuestions": [
-                "1% are ill, the test is good. How ill is somebody who tests positive?"
+                "1% of people are ill, and the test is good. You test positive: how likely is it that you’re ill?"
               ],
               "cueQuestions": [
                 "Do the screening example once with 10,000 people instead of formulas.",
@@ -21625,10 +21625,10 @@
               "title": "Counting, and bells with many dimensions",
               "pages": "pp. 65 to 84",
               "preQuestions": [
-                "Where have you used “cut” and “press” of a bell already?"
+                "Where have you used the cut and the shadow of a bell already?"
               ],
               "cueQuestions": [
-                "Figure 3.5: which picture is the cut, which is the shadow? Which one is a measurement in your Kalman filter?",
+                "Figure 3.5, right: which curve is the cut, which is the shadow? Which one is a measurement in your Kalman filter?",
                 "Which formulas for conditional and marginal bells would you look up here?",
                 "What does the shape of the error ellipse have to do with eigenvectors?"
               ],
@@ -21735,10 +21735,10 @@
               "title": "Why learned features",
               "pages": "pp. 171 to 185",
               "preQuestions": [
-                "How many cells does a grid have in ten dimensions?"
+                "How many cells does a grid with 10 steps per axis have in ten dimensions?"
               ],
               "cueQuestions": [
-                "Figures 6.4 and 6.5: where does the volume of a ball lie in many dimensions?",
+                "Figures 6.4 and 6.5: in many dimensions, where does the volume of a ball lie, and where the mass of a bell?",
                 "Figure 6.8: real photos and random dots. What does that say about where photos live?",
                 "Figure 6.10: four curves from one small network. What does each hidden neuron add?"
               ],
@@ -21816,7 +21816,7 @@
               "recallKeyPoints": [
                 "Error signals, layer by layer",
                 "Central differences: a good check",
-                "Reverse mode: one trip for all weights"
+                "Reverse mode: one trip back for all weights"
               ]
             }
           ]
@@ -21829,7 +21829,7 @@
             {
               "id": "dlb-ch9-a",
               "title": "What a network believes beforehand",
-              "pages": "pp. 253 to 270",
+              "pages": "pp. 253 to 271",
               "preQuestions": [
                 "Is there a method that’s best for everything?"
               ],
@@ -21875,7 +21875,7 @@
             {
               "id": "dlb-ch10-a",
               "title": "Windows, and what they see",
-              "pages": "pp. 287 to 307",
+              "pages": "pp. 287 to 309",
               "preQuestions": [
                 "What do the lowest windows look like after training?"
               ],
@@ -21899,7 +21899,7 @@
                 "How does a detector avoid looking at each window separately?"
               ],
               "cueQuestions": [
-                "Figure 10.20: IoU once more. When does it say little about how useful a box is?",
+                "Figure 10.20: IoU once more. From which value does a box usually count as right, and why isn’t IoU used for training?",
                 "Figures 10.22 and 10.23: which sums are saved?",
                 "How do small maps become large ones again? What do U-nets add?",
                 "Style transfer: which layers hold the content, and how is a style described?"
@@ -21938,7 +21938,7 @@
             {
               "id": "dlb-ch11-b",
               "title": "Reading independence off a graph, and chains",
-              "pages": "pp. 344 to 356",
+              "pages": "pp. 343 to 356",
               "preQuestions": [
                 "Which arrows did you draw for the Kalman filter?"
               ],
@@ -22011,7 +22011,7 @@
               "cueQuestions": [
                 "Figure 12.22: compare with lesson 67.",
                 "Figure 12.23: in which order are dots written when a picture is made like a text?",
-                "Figure 12.25: a whale’s song as a picture. Which picture from unit 4 is it?"
+                "Figure 12.25: a whale’s song as a picture. What’s on the two axes, and how would you build it from the spectra in unit 4?"
               ],
               "recallKeyPoints": [
                 "Anything that can be cut into tokens",
@@ -22062,7 +22062,7 @@
               ],
               "cueQuestions": [
                 "Figure 14.2: how does the cumulative curve turn even dice into any others?",
-                "Figure 14.4: when does rejection sampling throw away nearly everything?",
+                "Figures 14.4 and 14.7: when does rejection sampling throw away nearly everything?",
                 "Figure 14.8: importance sampling. Where did you meet it in unit 9?"
               ],
               "recallKeyPoints": [
@@ -22122,8 +22122,7 @@
               ],
               "cueQuestions": [
                 "Figures 15.13 to 15.16: which of the two parts moves in the E step, which in the M step?",
-                "In which sense is k-means the limit of a mixture of bells?",
-                "Where do you meet the same bound again in lesson 70?"
+                "In which sense is k-means the limit of a mixture of bells?"
               ],
               "recallKeyPoints": [
                 "Likelihood = bound + KL",
@@ -22214,7 +22213,7 @@
                 "Which two things must be easy for a bend in a flow?"
               ],
               "cueQuestions": [
-                "Figures 18.1 and 18.2: why is half of the numbers left alone, and why are they swapped afterwards?",
+                "Figures 18.1 and 18.2: why are half of the numbers left alone, and why are they swapped afterwards?",
                 "Figure 18.4: which of the two is quick for dice, which for probabilities?",
                 "Figure 18.6: what happens if there are infinitely many tiny bends?"
               ],
@@ -22239,10 +22238,11 @@
                 "What has to be limited so that a copy teaches something?"
               ],
               "cueQuestions": [
-                "Figures 19.1 to 19.3: with which bends is it PCA, with which not?",
+                "Figures 19.1 to 19.3: one hidden layer gives only PCA, even with bends. What has to be added to get further?",
                 "Figure 19.5: how much of the photo does a masked autoencoder get to see?",
                 "Figure 19.8: what do encoder and decoder each do to the bound?",
-                "Figures 19.10 and 19.11: how does the slope get past the dice?"
+                "Figures 19.10 and 19.11: how does the slope get past the dice?",
+                "Equation 19.14: which part of the bound is lesson 70’s pull towards one large bell?"
               ],
               "recallKeyPoints": [
                 "Narrow, noisy or masked",
@@ -22303,16 +22303,16 @@
             {
               "id": "dlb-app-a",
               "title": "To look things up",
-              "pages": "pp. 609 to 625",
+              "pages": "pp. 609 to 624",
               "preQuestions": [
                 "Which identity makes the Kalman gain cheap?"
               ],
               "cueQuestions": [
                 "Equation A.7, the Woodbury identity: when is it worth it? Where did you use it in unit 8?",
-                "Which derivative of a matrix product would you look up here for backpropagation?",
+                "Equation A.20: how do you differentiate a product of two matrices, and why does the order matter?",
                 "What does a functional derivative vary, if not a number?",
                 "Figure C.1: why are the two slopes parallel at the best point on the line?",
-                "What do the KKT conditions add for “at most”?"
+                "What do the KKT conditions add if the condition is “at least” instead of “exactly”?"
               ],
               "recallKeyPoints": [
                 "Matrix identities and derivatives",
