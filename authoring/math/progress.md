@@ -19,7 +19,7 @@
 | 7 Numbers from chance | 17 | 73 | 14 (p69 to p82) | M-78 to M-94 | Sell your house | live |
 | 8 The bell curve and its neighbours | 20 | 94 | 15 (p83 to p97) | M-95 to M-114 | The long gap | live |
 | 9 Several at once | 25 | 100 | 22 (p98 to p119) | M-115 to M-139 | One alarm clock | live |
-| 10 In the long run | 25 | 98 | 25 (p120 to p144) | M-140 to M-164 | to record | live |
+| 10 In the long run | 25 | 98 | 25 (p120 to p144) | M-140 to M-164 | Five naira | live |
 
 ## Numbers in use
 Next problem `math-p145`, next notebook page `M-165`.

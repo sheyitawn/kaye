@@ -4096,5 +4096,491 @@
     ],
     "audioUrl": "audio/math-ep-one-alarm-clock.mp3",
     "seconds": 559.5
+  },
+  {
+    "id": "math-ep-five-naira",
+    "moduleId": "math",
+    "unitId": "math-u10",
+    "type": "primer",
+    "title": "Five naira",
+    "minutes": 9,
+    "preQuestion": "Each month a coin decides: your money grows by 80 percent, or it’s halved. On average that’s a gain of 15 percent a month. Do you play?",
+    "chapters": [
+      {
+        "title": "Nobody pays you back",
+        "startLine": 0
+      },
+      {
+        "title": "The average is rich, and you’re broke",
+        "startLine": 18
+      },
+      {
+        "title": "A hundred strangers",
+        "startLine": 39
+      },
+      {
+        "title": "Down, to get up",
+        "startLine": 51
+      },
+      {
+        "title": "Too tidy",
+        "startLine": 65
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 75
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "I’ve been tossing a coin all week. Because of you. You said the share of heads gets closer and closer to one half. And at the same time, the number by which one side’s ahead gets bigger and bigger. So which one is it?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How far did you get?",
+        "time": 14.18
+      },
+      {
+        "speaker": "HOST",
+        "text": "Forty tosses. Then my arm hurt.",
+        "time": 16.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then let’s do it in our heads. The first ten tosses, all heads. What does the coin owe you now?",
+        "time": 18.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ten tails.",
+        "time": 26.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Who’s keeping the book?",
+        "time": 27.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well, nobody. It’s a coin.",
+        "time": 29.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s a coin. It doesn’t know what happened before. So from here on, half heads, half tails, as always. After a thousand more tosses, what’s left of your ten?",
+        "time": 31.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "They’re still there. Nothing’s made up for them.",
+        "time": 41.81
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And how much do they matter, among a thousand?",
+        "time": 45.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "Hardly at all. Oh! It isn’t paid back. It’s watered down.",
+        "time": 48.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s all there is to it. A spoon of salt in a glass, and then you pour the glass into the lagoon. The salt’s still there. You just can’t taste it.",
+        "time": 52.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the lead gets bigger, because?",
+        "time": 64.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because new luck comes on top all the time. Sometimes it goes one way, sometimes the other. After a million tosses, it’s quite normal if one side’s ahead by a thousand.",
+        "time": 66.97
+      },
+      {
+        "speaker": "HOST",
+        "text": "A thousand! And the share?",
+        "time": 79.11
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Is one half, to within a tenth of a percent.",
+        "time": 81.22
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the man at the betting shop who says, red hasn’t come for ages, it’s due...",
+        "time": 85.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "He’s waiting for a payment that nobody owes him.",
+        "time": 91.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And now I’ll offer you a game. You give me a thousand naira. Every month we toss your coin. Heads, and your money grows by eighty percent. Tails, and it’s halved. Do you play?",
+        "time": 95.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "Plus eighty, minus fifty. That’s a gain, on average. Fifteen percent a month! Where do I sign?",
+        "time": 108.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Play two months with me first. One good, one bad.",
+        "time": 114.43
+      },
+      {
+        "speaker": "HOST",
+        "text": "A thousand. Plus eighty percent, that’s eighteen hundred. And then half. Nine hundred.",
+        "time": 118.14
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the other way round?",
+        "time": 123.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "Five hundred, and then eighty percent more. Nine hundred again. Hang on. One good month and one bad one, and I’ve lost a hundred?",
+        "time": 125.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Every time. After a hundred months, do you know what a typical player’s got left? Of his thousand?",
+        "time": 134.25
+      },
+      {
+        "speaker": "HOST",
+        "text": "Don’t say it.",
+        "time": 140.59
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Five naira.",
+        "time": 141.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "But you said fifteen percent a month!",
+        "time": 143.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You said it. And it’s even true. If a whole country plays, the average gets richer every month. Because somewhere, there’s one lucky soul who’s won nearly all the time, and he owns more than everyone else together. He carries the average. And you’re standing next to him, with five naira.",
+        "time": 146.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the average is true, and it’s no use to me.",
+        "time": 165.12
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s no use to you, because you don’t live a million lives at the same time. You live one, one month after the other. And then things aren’t added up. They’re multiplied.",
+        "time": 169.57
+      },
+      {
+        "speaker": "HOST",
+        "text": "My uncle lives like that. Whatever he earns, he puts straight back into the shop. All of it, every month.",
+        "time": 180.7
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And is it going well?",
+        "time": 187.05
+      },
+      {
+        "speaker": "HOST",
+        "text": "It was. Until one bad month.",
+        "time": 189.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One bad month multiplies everything that came before it. That’s why it hurts so much more than one good month helps.",
+        "time": 191.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I don’t play.",
+        "time": 199.26
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You do! But not with everything. Each month you put in a bit more than a third, and keep the rest under your pillow. Now a typical player grows by nearly three percent a month. It’s the same game, and the same coin.",
+        "time": 201.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if I put in more, because I’m brave?",
+        "time": 215.58
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you take a bigger risk, and you get less for it. Above three quarters, the brave ones go broke again.",
+        "time": 219.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s frightening. Is there anything you can rely on, with chance?",
+        "time": 228.1
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Strangers. You’re standing on the jetty, and sixty four crates have to go into the boat. No two of them weigh the same. Do you have to put every one on the scale?",
+        "time": 232.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "Somebody heavier, somebody lighter. It evens out. No! I’m not allowed to say that any more.",
+        "time": 244.6
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Here you nearly are. The total goes up with the number of crates. But the uncertainty goes up much more slowly. Four times as many crates, and only twice as much uncertainty.",
+        "time": 250.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "So a full boat is easier to predict than a single crate.",
+        "time": 262.91
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Compared with its weight, much easier. And there’s a small miracle on top. It doesn’t matter at all what a single crate looks like. Flat, lopsided, with two humps. Add enough of them, and what comes out is always the same shape.",
+        "time": 267.83
+      },
+      {
+        "speaker": "HOST",
+        "text": "The bell.",
+        "time": 283.12
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Always the bell. That’s why it’s everywhere. Not because nature likes it. Because nature adds things up.",
+        "time": 284.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "And where’s the catch? With you there’s always one.",
+        "time": 291.29
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "When does it go wrong with the crates?",
+        "time": 294.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "If they’re not strangers. If they’ve all been standing in the rain. Then every one’s heavier, and nothing evens out.",
+        "time": 298.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you’re back with the alarm clock from last time. So, before you trust a sum, ask whether the pieces know each other.",
+        "time": 305.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "My robot doesn’t add anything up, though. It wanders around. It works, it charges, it breaks down, it works again.",
+        "time": 314.26
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And you want to know how much of the time it’s broken. Do you need its diary?",
+        "time": 321.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "I suppose I need to know how it started.",
+        "time": 328.8
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Let it run for a day. Hour by hour, with chances for what comes next. After ten hours, nobody can tell any more whether it began the day broken or fresh. It’s forgotten its own beginning. What stays is a pattern. So much of its time at work, so much on the cable, so much in the workshop.",
+        "time": 332.46
+      },
+      {
+        "speaker": "HOST",
+        "text": "It never settles down, but the pattern does.",
+        "time": 353.07
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And somebody had a wonderful idea with that. If a wanderer always ends up in a pattern, then I can choose the pattern first, and build a wanderer to fit.",
+        "time": 356.42
+      },
+      {
+        "speaker": "HOST",
+        "text": "What for?",
+        "time": 366.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For questions where there are too many answers to try them all. You’ve got a small rescue boat and too many things for it. A battery, a tent, water, a pump. Which ones do you take?",
+        "time": 368.1
+      },
+      {
+        "speaker": "HOST",
+        "text": "The best one first, then the next best, until it’s full.",
+        "time": 379.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s a man in fog who only ever walks uphill. Where does he end up?",
+        "time": 384.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "On a hill.",
+        "time": 390.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On the nearest one. He’ll never find out that there’s a mountain behind it, because he’d have to go down first. So you let your wanderer take a step down, now and then. At the beginning often. Later less and less.",
+        "time": 391.78
+      },
+      {
+        "speaker": "HOST",
+        "text": "Like someone who’s wild when he’s young, and gets calmer.",
+        "time": 406.01
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It comes from the blacksmiths, in fact. If you let hot metal cool down slowly, everything inside it finds its place, and it comes out tough. If you throw it into cold water, it goes hard, and it may crack.",
+        "time": 409.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "So chance even helps you look for things. I’d like to see what it looks like, for once.",
+        "time": 424.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then wait until it starts to rain. The first drops on dry ground. What do you see?",
+        "time": 431.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "Dots. Nicely spread.",
+        "time": 437.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Look again. Look properly.",
+        "time": 439.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. There are three close together. And there’s a whole patch with nothing.",
+        "time": 441.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s what chance looks like. No drop knows where the others have landed. So nobody keeps a distance, and nobody fills the holes.",
+        "time": 447.05
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if it were nice and even?",
+        "time": 456.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then somebody’s arranged it. Trees in a plantation. Cars in a car park. If it’s too tidy, it isn’t chance.",
+        "time": 458.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "So if I see three breakdowns in one week, and then nothing for two months...",
+        "time": 467.11
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you count, before you call a meeting. Maybe there’s a reason. Maybe it’s only rain.",
+        "time": 473.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me sort that out for the way home. First. Chance pays nothing back. An old lead doesn’t disappear, it gets watered down.",
+        "time": 479.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two. If things add up, the average’s your friend. If they multiply, look at what happens to a typical person. And never put in everything.",
+        "time": 487.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "And three. Real chance has clumps and holes. If it’s too tidy, somebody’s been tidying.",
+        "time": 497.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And here’s something for next time. A robot wakes up in a long, dark corridor. It has no idea where it is. And it’s got one sensor, that can say just one word. Door.",
+        "time": 503.07
+      },
+      {
+        "speaker": "HOST",
+        "text": "That doesn’t help much. There’ll be a few doors.",
+        "time": 515.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And every now and then, the sensor’s wrong.",
+        "time": 519.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then it’s lost.",
+        "time": 522.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It rolls a bit further, and listens. A bit further, and listens again. And after a few steps, it’s almost sure where it is.",
+        "time": 523.74
+      },
+      {
+        "speaker": "HOST",
+        "text": "From one word, that’s sometimes wrong?",
+        "time": 532.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "From one word, and a good memory. Next time, we build a belief that learns.",
+        "time": 534.26
+      }
+    ],
+    "takeaways": [
+      "Chance pays nothing back: an old lead isn’t cancelled, only watered down.",
+      "Things that add up: trust the average. Things that multiply: look at the typical case, and never stake everything.",
+      "Real chance has clumps and holes. If it’s too tidy, somebody has arranged it."
+    ],
+    "showNotes": "Goes with unit 10, In the long run. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Blitzstein and Hwang, Introduction to Probability, 2nd edition, sections 10.2, 10.3, 11.1, 11.3, 12.1 and 13.3"
+      }
+    ],
+    "reviewNotes": [
+      "Heads minus tails after a million tosses spreads like √n = 1,000. The share spreads by 0.5/1,000 = 0.05 percentage points, so \"to within a tenth of a percent\" is two spreads (section 10.2, lesson 6).",
+      "The game: 1.8 · 0.5 = 0.9 for one good and one bad month; the average factor is 1.15; typical after 100 months 1000 · 0.9^50 = 5.15 naira. Best share 0.375 with 2.8 percent a month, break-even at 0.75 (own numbers, idea from section 10.3; lesson 10).",
+      "\"He owns more than everyone else together\" and \"a whole country plays\": an illustration of how the average is carried by very few paths, not a calculation for a particular country.",
+      "64 crates: the uncertainty grows like √n, so four times as many crates give twice as much (section 10.3, lesson 9).",
+      "The robot: lesson 14, chances 0.7, 0.2, 0.1 and so on. After ten hours the start is forgotten to within about 0.001.",
+      "The choice of things for the boat is the knapsack problem from section 12.1, with our own things (lesson 21). The fog is an illustration.",
+      "Slow cooling: the name simulated annealing comes from metalworking (section 12.1). Slow cooling makes metal tougher and softer, quenching makes it hard but brittle: a simplified picture.",
+      "Raindrops as a Poisson process on a plane: section 13.3, lesson 25.",
+      "The corridor with doors leads to the discrete Bayes filter (Labbe, chapter 3) in unit 11."
+    ],
+    "audioUrl": "audio/math-ep-five-naira.mp3",
+    "seconds": 540.1
   }
 ]
