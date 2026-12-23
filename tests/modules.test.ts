@@ -182,9 +182,10 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       expect(p.best, id).toBe(fewestTaps(p.vehicle as Vehicle, { x: p.goal.x, y: p.goal.y, phi: ((p.goal.turn ?? 0) * Math.PI) / 180 }))
   })
 
-  it('puzzles on the boards start unsolved and can be solved', () => {
+  // One test per unit, each with its own time limit: looking for a solution takes a while, and there are more puzzles with every unit.
+  it.each([...new Set(steps.map((s) => s.id.split('-l')[0]))])('puzzles on the boards of %s start unsolved and can be solved', (unit) => {
     const ignored: string[] = []
-    for (const { id, d } of steps.flatMap((s) => ('diagram' in s && s.diagram ? [{ id: s.id, d: s.diagram }] : []))) {
+    for (const { id, d } of steps.filter((s) => s.id.startsWith(`${unit}-l`)).flatMap((s) => ('diagram' in s && s.diagram ? [{ id: s.id, d: s.diagram }] : []))) {
       const read = new Set<string | symbol>(), given = d.params as Record<string, any>
       const p = given?.goal && typeof given.goal === 'object' ? { ...given, goal: new Proxy(given.goal, { get: (t, k) => (read.add(k), t[k]) }) } : given
       if (d.widget === 'eliminate') {
