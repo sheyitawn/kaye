@@ -1,4 +1,4 @@
-/* Live plots for maths units 6 and 7: what a base rate does, tries until one works, too much agreement, and noise that averages out. */
+/* Live plots for maths units 6 to 8: what a base rate does, tries until one works, too much agreement, noise that averages out, wear, and moments. */
 import type { PlotModel, Pt } from './plotModels'
 
 const span = (from: number, to: number, f: (x: number) => number, n = 200): Pt[] => Array.from({ length: n + 1 }, (_, i): Pt => { const x = from + ((to - from) * i) / n; return [x, f(x)] })
@@ -36,4 +36,21 @@ const fading: PlotModel = (input) => {
   return { line: Array.from({ length: p.to }, (_, i): Pt => [i + 1, at(i + 1)]), refs: p.shared ? [{ label: 'shared error', points: [[1, p.shared], [p.to, p.shared]] }] : [], dot: [p.n, at(p.n)], out: { n: p.n, off: at(p.n) } }
 }
 
-export const CHANCE_MODELS = { posterior, atleast, jury, fading }
+/** How likely a thing that has lasted until now fails in the next moment, in percent per hour (Weibull). */
+const hazard: PlotModel = (input) => {
+  const p = { k: 1, scale: 100, at: 50, to: 200, ...input }
+  const at = (t: number) => 100 * (p.k / p.scale) * (t / p.scale) ** (p.k - 1)
+  return { line: span(p.to / 200, p.to, at), dot: [p.at, at(p.at)], out: { rate: at(p.at), at: p.at } }
+}
+
+/** E(e^(tX)) and the polynomial that the first few moments make. which: 0 a wait with average 1, 1 the bell, 2 heads in two tosses. */
+const fingerprint: PlotModel = (input) => {
+  const p = { which: 0, terms: 1, t: 0.5, from: -1, to: 0.8, ...input }
+  const whole = [(t: number) => 1 / (1 - t), (t: number) => Math.exp((t * t) / 2), (t: number) => ((1 + Math.exp(t)) / 2) ** 2][p.which]
+  // Each moment already divided by n!.
+  const coefficient = (n: number) => { let c = 1; for (let i = 1; i <= n; i++) c /= i; return p.which === 0 ? 1 : p.which === 2 ? (n ? (0.5 + 2 ** n / 4) * c : 1) : n % 2 ? 0 : 2 ** (-n / 2) / Array.from({ length: n / 2 }, (_, i) => i + 1).reduce((a, b) => a * b, 1) }
+  const part = (t: number) => Array.from({ length: p.terms + 1 }, (_, n) => coefficient(n) * t ** n).reduce((a, b) => a + b, 0)
+  return { line: span(p.from, p.to, whole), refs: [{ label: 'from the moments', points: span(p.from, p.to, part) }], dot: [p.t, whole(p.t)], out: { whole: whole(p.t), part: part(p.t), terms: p.terms } }
+}
+
+export const CHANCE_MODELS = { posterior, atleast, jury, fading, hazard, fingerprint }

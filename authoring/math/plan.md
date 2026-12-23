@@ -179,23 +179,30 @@ Turn outcomes into numbers, and you can ask what to expect and how far off you w
 
 #### Unit 8: The bell curve and its neighbours
 
-Position, time and voltage can take any value. Then chance is an area, and one shape turns up more than any other. 13 lessons, 168 minutes.
+Position, time and voltage can take any value. Then chance is an area, and one shape turns up more than any other. 20 lessons, 273 minutes.
 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
-| 1. Chance as an area | 13 | Work with a density | apply | BH 5.1 |
-| 2. Anywhere, equally | 12 | Use the uniform distribution, shift it and scale it | apply | BH 5.2 |
-| 3. Every distribution from one | 13 | Make any distribution from a uniform one | apply | BH 5.3 |
-| 4. The bell curve | 14 | Use the normal distribution by standardising | apply | BH 5.4; LA 5.1^ 5.2 5.3 |
-| 5. One, two, three sigma | 13 | Turn a spread into a chance and back, by hand and in Python | apply | BH 5.4; LA 5.4~ 5.5 5.6 5.7~ |
-| 6. Waiting, with no memory | 13 | Use the exponential distribution | apply | BH 5.5 |
-| 7. Events in time | 14 | Move between counts and waiting times in a Poisson process | apply | BH 5.6 13.1 |
-| 8. Who comes first | 11 | Use symmetry instead of an integral | apply | BH 5.7 5.8~ |
-| 9. Mean, median, mode | 12 | Choose the centre that fits the question | understand | BH 6.1 |
-| 10. Lopsided and heavy | 13 | Read skewness and kurtosis, and say when the bell is the wrong shape | apply | BH 6.2 |
-| 11. From a sample to the truth | 13 | Estimate moments from data, and explain the n − 1 | apply | BH 6.3 |
-| 12. A fingerprint of a distribution | 14 | Use moment generating functions | apply | BH 6.4 6.5 |
-| 13. Adding independent numbers | 13 | Show why normals add up to a normal, and Poissons to a Poisson | apply | BH 6.6 6.7~ 6.8~ |
+| 1. Chance as an area | 13 | Work with a density | apply | BH 5.1; LA 5.1^ |
+| 2. Slope and area | 14 | Move between a density and its running total | apply | BH 5.1 |
+| 3. What to expect from a curve | 14 | Work out averages from a density | apply | BH 5.1 5.3 |
+| 4. Anywhere, equally | 13 | Use the uniform distribution, shift it and scale it | apply | BH 5.2 |
+| 5. Every distribution from one | 14 | Make any distribution from a uniform one | apply | BH 5.3 |
+| 6. The bell curve | 14 | Say what each part of the normal density does | understand | BH 5.4; LA 5.2 |
+| 7. Shift it, stretch it | 13 | Use the normal distribution by standardising | apply | BH 5.4; LA 5.3 5.4~ |
+| 8. One, two, three sigma | 15 | Turn a spread into a chance and back, by hand and in Python | apply | BH 5.4; LA 5.6 5.7~ |
+| 9. Waiting, with no memory | 14 | Use the exponential distribution | apply | BH 5.5 |
+| 10. Events in time | 14 | Move between counts and waiting times in a Poisson process | apply | BH 5.6 13.1 |
+| 11. Why you always get the long gap | 13 | Tell an average over gaps from an average over people | apply | BH 5.5 |
+| 12. The first and the last | 13 | Work out when the first and the last of several parts fail | apply | BH 5.6 |
+| 13. Who comes first | 12 | Use symmetry instead of an integral | apply | BH 5.7 5.8~ |
+| 14. Mean, median, mode | 13 | Choose the centre that fits the question | apply | BH 6.1 |
+| 15. Lopsided and heavy | 14 | Read skewness and kurtosis, and say when the bell is the wrong shape | apply | BH 6.2 |
+| 16. Not every curve is a bell | 14 | Choose between log-normal, Weibull and folded normal | apply | BH 5.4 6.5 |
+| 17. From a sample to the truth | 14 | Estimate moments from data, and explain the n − 1 | apply | BH 6.3 5.9~ 6.9~ |
+| 18. The most likely bell | 14 | Find the most likely parameters, and say why that is least squares | apply | BH 5.4; ST 4.3 |
+| 19. A fingerprint of a distribution | 14 | Use moment generating functions | apply | BH 6.4 6.5 |
+| 20. Adding independent numbers | 14 | Show why normals add up to a normal, and Poissons to a Poisson | apply | BH 6.6 6.7 6.8~; LA 5.5 |
 
 #### Unit 9: Several at once
 

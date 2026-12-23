@@ -28,6 +28,8 @@ export function Sample({ params }: { params: SampleSetup }) {
   const exact = useMemo(() => (params.truth ? kind.exact?.(params.set ?? {}) : undefined), [params, kind])
   const mean = params.truth ? kind.mean(params.set ?? {}) : undefined
   const bars = params.show !== 'mean'
+  // The numbers only name things, such as who came first: shares say something, an average doesn’t.
+  const named = Number.isNaN(kind.mean(params.set ?? {}))
   const share = s.count.map((c) => (s.n ? c / s.n : 0))
   const high = Math.max(0.1, ...share.slice(0, -1), ...(exact?.p ?? []))
   const top = Math.ceil(high * 10.4) / 10
@@ -84,11 +86,16 @@ export function Sample({ params }: { params: SampleSetup }) {
           <span>
             {s.n} {s.n === 1 ? 'try' : 'tries'}
           </span>
-          {s.n > 0 && (
+          {s.n > 0 && !named && (
             <span>
               average <b style={{ color: ON }}>{num(s.sum / s.n, 2)}</b>
             </span>
           )}
+          {named && share.slice(0, -1).map((h, v) => h > 0 && (
+            <span key={v}>
+              {v}: <b style={{ color: ON }}>{num(h, 2)}</b>
+            </span>
+          ))}
           {mean !== undefined && Number.isFinite(mean) && (
             <span>
               expected <b style={{ color: DOT }}>{num(mean, 2)}</b>

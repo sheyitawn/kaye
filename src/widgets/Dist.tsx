@@ -8,7 +8,6 @@ export type DistParams = DistSetup & {
   sliders?: Slider[]
   /** What is counted, for the axis: "late boats". */
   what: string
-  /** Show the average and the spread. */
   /** Show the average and the spread, or only the average. */
   mean?: boolean | 'alone'
   /** Shade what lies above the staircase: its area is the average. */

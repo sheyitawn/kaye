@@ -137,19 +137,26 @@ Let the computer roll | 14 | A | Check an answer by simulation in Python | BH 3.
     title: 'The bell curve and its neighbours',
     why: 'Position, time and voltage can take any value. Then chance is an area, and one shape turns up more than any other.',
     lessons: `
-Chance as an area | 13 | A | Work with a density | BH 5.1
-Anywhere, equally | 12 | A | Use the uniform distribution, shift it and scale it | BH 5.2
-Every distribution from one | 13 | A | Make any distribution from a uniform one | BH 5.3
-The bell curve | 14 | A | Use the normal distribution by standardising | BH 5.4; LA 5.1^ 5.2 5.3
-One, two, three sigma | 13 | A | Turn a spread into a chance and back, by hand and in Python | BH 5.4; LA 5.4~ 5.5 5.6 5.7~
-Waiting, with no memory | 13 | A | Use the exponential distribution | BH 5.5
+Chance as an area | 13 | A | Work with a density | BH 5.1; LA 5.1^
+Slope and area | 14 | A | Move between a density and its running total | BH 5.1
+What to expect from a curve | 14 | A | Work out averages from a density | BH 5.1 5.3
+Anywhere, equally | 13 | A | Use the uniform distribution, shift it and scale it | BH 5.2
+Every distribution from one | 14 | A | Make any distribution from a uniform one | BH 5.3
+The bell curve | 14 | U | Say what each part of the normal density does | BH 5.4; LA 5.2
+Shift it, stretch it | 13 | A | Use the normal distribution by standardising | BH 5.4; LA 5.3 5.4~
+One, two, three sigma | 15 | A | Turn a spread into a chance and back, by hand and in Python | BH 5.4; LA 5.6 5.7~
+Waiting, with no memory | 14 | A | Use the exponential distribution | BH 5.5
 Events in time | 14 | A | Move between counts and waiting times in a Poisson process | BH 5.6 13.1
-Who comes first | 11 | A | Use symmetry instead of an integral | BH 5.7 5.8~
-Mean, median, mode | 12 | U | Choose the centre that fits the question | BH 6.1
-Lopsided and heavy | 13 | A | Read skewness and kurtosis, and say when the bell is the wrong shape | BH 6.2
-From a sample to the truth | 13 | A | Estimate moments from data, and explain the n − 1 | BH 6.3
+Why you always get the long gap | 13 | A | Tell an average over gaps from an average over people | BH 5.5
+The first and the last | 13 | A | Work out when the first and the last of several parts fail | BH 5.6
+Who comes first | 12 | A | Use symmetry instead of an integral | BH 5.7 5.8~
+Mean, median, mode | 13 | A | Choose the centre that fits the question | BH 6.1
+Lopsided and heavy | 14 | A | Read skewness and kurtosis, and say when the bell is the wrong shape | BH 6.2
+Not every curve is a bell | 14 | A | Choose between log-normal, Weibull and folded normal | BH 5.4 6.5
+From a sample to the truth | 14 | A | Estimate moments from data, and explain the n − 1 | BH 6.3 5.9~ 6.9~
+The most likely bell | 14 | A | Find the most likely parameters, and say why that is least squares | BH 5.4; ST 4.3
 A fingerprint of a distribution | 14 | A | Use moment generating functions | BH 6.4 6.5
-Adding independent numbers | 13 | A | Show why normals add up to a normal, and Poissons to a Poisson | BH 6.6 6.7~ 6.8~`,
+Adding independent numbers | 14 | A | Show why normals add up to a normal, and Poissons to a Poisson | BH 6.6 6.7 6.8~; LA 5.5`,
   },
   {
     title: 'Several at once',

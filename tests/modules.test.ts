@@ -9,6 +9,7 @@ import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
 import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
 import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
+import { addupSound, densitySound, densityGoal, histogramGoal, throughGoal, arrivalsGoal, centresGoal, likelyGoal, estimateGoal, addupGoal, type DensitySetup, type HistogramSetup, type ThroughSetup, type ArrivalsSetup, type CentresSetup, type LikelySetup, type EstimateSetup, type AddupSetup } from '../src/engine/curves'
 import { carryFits, jointSound, stackGoal, distGoal, sampleGoal, balanceGoal, carryGoal, squaresGoal, jointGoal, type StackSetup, type DistSetup, type SampleSetup, type BalanceSetup, type CarrySetup, type SquaresSetup, type JointSetup } from '../src/engine/numbers'
 import { treeSound, pebblesGoal, crowdGoal, treeGoal, mosaicGoal, beliefGoal, chooseGoal, pascalGoal, roomsGoal, doorsGoal, triesGoal, tallyGoal, type PebbleSetup, type CrowdSetup, type TreeSetup, type MosaicSetup, type BeliefSetup, type ChooseSetup, type PascalSetup, type RoomsSetup, type DoorsSetup, type TriesSetup, type TallySetup } from '../src/engine/chance'
 import { slopeGoal, areaGoal, nearGoal, hillGoal, slicesGoal, patchGoal, vennGoal, ruleGoal, type SlopeSetup, type AreaSetup, type NearSetup, type HillSetup, type SlicesSetup, type PatchSetup, type VennSetup, type RuleSetup } from '../src/engine/calc'
@@ -198,6 +199,16 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'joint' && p.goal) expect(jointGoal(p as unknown as JointSetup), id).toBe('open')
       if (d.widget === 'joint') expect(jointSound(p as unknown as JointSetup), `${id}: the table must add up to 1`).toBe(true)
       if (d.widget === 'carry') expect(carryFits(p as unknown as CarrySetup), `${id}: every bar must land inside`).toBe(true)
+      if (d.widget === 'density' && p.goal) expect(densityGoal(p as unknown as DensitySetup), id).toBe('open')
+      if (d.widget === 'histogram' && p.goal) expect(histogramGoal(p as unknown as HistogramSetup), id).toBe('open')
+      if (d.widget === 'through' && p.goal) expect(throughGoal(p as unknown as ThroughSetup), id).toBe('open')
+      if (d.widget === 'arrivals' && p.goal) expect(arrivalsGoal(p as unknown as ArrivalsSetup), id).toBe('open')
+      if (d.widget === 'centres' && p.goal) expect(centresGoal(p as unknown as CentresSetup), id).toBe('open')
+      if (d.widget === 'likely' && p.goal) expect(likelyGoal(p as unknown as LikelySetup), id).toBe('open')
+      if (d.widget === 'estimate' && p.goal) expect(estimateGoal(p as unknown as EstimateSetup), id).toBe('open')
+      if (d.widget === 'addup' && p.goal) expect(addupGoal(p as unknown as AddupSetup), id).toBe('open')
+      if (d.widget === 'addup') expect(addupSound(p as unknown as AddupSetup), `${id}: both rows must add up to 1`).toBe(true)
+      if (d.widget === 'density') expect(densitySound(p as unknown as DensitySetup), `${id}: the picture must hold nearly all of the curve`).toBe(true)
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
       if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')

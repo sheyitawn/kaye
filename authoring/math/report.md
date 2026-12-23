@@ -72,3 +72,15 @@
 - The outline had 12 lessons, now 17: Fisher's test and the step from the hypergeometric to the binomial, the coupon collector with St. Petersburg, adding up the tails, the rules for spread, and sums of Poissons each got a lesson of their own.
 - The book's chapters 3 and 4 are covered in full. Only named, not proved: the details of Shannon's coding theorem. The code in R is replaced by Python.
 - Fisher's exact test, St. Petersburg, and Shannon's random codes are told as the book tells them, with our own numbers. All other examples (turtles, harbour guards, propellers, seals, crates) are ours and made up for practice, not measured.
+
+## Unit 8, The bell curve and its neighbours
+20 lessons, 273 minutes, 94 cards, 15 problems, 20 reading chunks, 37 diagrams.
+
+- New diagrams: `density` (a curve whose area is the chance: mark a piece with two ends, change its shape, lay a second one over it, read average, median, highest point, skewness, or see the running total below it), `histogram` (throw values into boxes that you make narrower), `through` (random heights go through the S-curve and come out in any shape you like), `arrivals` (count boats, measure gaps, or turn up at a random moment and wait), `centres` (pull points and see average and median part, or look for the cheapest spot), `likely` (push a bell over readings until they're as likely as possible), `estimate` (n against n − 1, sample after sample), `addup` (two tables of chances and their sum), and live plots for the risk per hour of something that wears out and for a generating function built from its moments.
+- Every puzzle in a diagram is tested: it starts unsolved, and it can be solved with what the diagram allows. All curves are tested against numerical areas, and the simulations against the exact chances.
+- 72 number answers and 332 numbers in explanations and solutions worked out a second time, apart from the app, with strips under the curve, tiny time steps and lists of all orders instead of the formulas. No number was wrong.
+- Found and fixed while checking: the picture with the bottles left out the gap after the last bottle of each watch. That favoured short gaps, and showed an average of 9 minutes instead of 10. A test now watches over it.
+- 1,431 texts drawn at phone width: four equations were too wide and now take two lines. All 37 diagrams looked at, and every puzzle solved in the running app.
+- The outline had 13 lessons, now 20: running total and density, averages from a density, the standard deviation rules with Python, the waiting paradox, first and last failure, skewness and kurtosis, and the most likely bell each got a lesson of their own.
+- The book's chapters 5 and 6 are covered in full, with section 13.1. Not proved, and said so: that two distributions with the same generating function are the same. The code in R is replaced by Python.
+- The two bus towns are told with our own numbers. All other examples (danfos, bottles, batteries, thrusters, ropes) are ours and made up for practice, not measured.

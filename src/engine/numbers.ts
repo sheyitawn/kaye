@@ -28,6 +28,8 @@ export const FAMILIES = {
   /** Failures before success number r. */
   negbin: { from: () => 0, to: () => Infinity, p: (k: number, s: Set) => choose(k + s.r - 1, s.r - 1) * s.p ** s.r * (1 - s.p) ** k },
   poisson: { from: () => 0, to: () => Infinity, p: (k: number, s: Set) => (Math.exp(-s.mean) * s.mean ** k) / fact(k) },
+  /** The heights of a bell at the whole numbers. Without a variance it scatters like a Poisson. */
+  bell: { from: () => 0, to: () => Infinity, p: (k: number, s: Set) => { const v = s.variance ?? s.mean; return Math.exp(-((k - s.mean) ** 2) / (2 * v)) / Math.sqrt(2 * Math.PI * v) } },
   uniform: { from: (s: Set) => s.a, to: (s: Set) => s.b, p: (_: number, s: Set) => 1 / (s.b - s.a + 1) },
 }
 export type Family = keyof typeof FAMILIES
@@ -37,6 +39,7 @@ export function momentsOf(kind: Family, s: Set): { mean: number; variance: numbe
   if (kind === 'binomial') { const p = s.mean === undefined ? s.p : s.mean / s.n; return { mean: s.n * p, variance: s.n * p * (1 - p) } }
   if (kind === 'hyper') { const [w, b] = urn(s), N = w + b; return { mean: (s.n * w) / N, variance: N > 1 ? (s.n * w * b * (N - s.n)) / (N * N * (N - 1)) : 0 } }
   if (kind === 'poisson') return { mean: s.mean, variance: s.mean }
+  if (kind === 'bell') return { mean: s.mean, variance: s.variance ?? s.mean }
   if (kind === 'uniform') return { mean: (s.a + s.b) / 2, variance: ((s.b - s.a + 1) ** 2 - 1) / 12 }
   const r = kind === 'negbin' ? s.r : 1
   return { mean: kind === 'first' ? 1 / s.p : (r * q) / s.p, variance: (r * q) / s.p ** 2 }
@@ -120,6 +123,10 @@ export const SAMPLERS = {
   higher: { run: (r, s) => Math.max(pick(r, s.n), pick(r, s.n)) + 1, exact: (s) => twoSided(s.n), mean: (s) => meanOf(twoSided(s.n)) },
   /** Bad ones opened before the first good one, none twice. */
   search: { run: (r, s) => mixed(r, s.w + s.b).findIndex((x) => x < s.w), exact: (s) => { const at = Array.from({ length: s.b + 1 }, (_, i) => i), left = (k: number) => choose(s.w + s.b - k, s.w) / choose(s.w + s.b, s.w); return { at, p: at.map((k) => left(k) - (k === s.b ? 0 : left(k + 1))) } }, mean: (s) => s.b / (s.w + 1) },
+  /** The place of the last of n values that all come from the same source: 1 is the smallest. */
+  rank: { run: (r, s) => mixed(r, s.n)[s.n - 1] + 1, exact: (s) => pmf('uniform', { a: 1, b: s.n }, s.n), mean: (s) => (s.n + 1) / 2 },
+  /** Who arrives first, 1, 2 or 3, if each waits without memory at its own rate? */
+  race: { run: (r, s) => { const t = [s.a, s.b, s.c].map((x) => -Math.log(1 - r()) / x); return t.indexOf(Math.min(...t)) + 1 }, exact: (s) => ({ at: [1, 2, 3], p: [s.a, s.b, s.c].map((x) => x / (s.a + s.b + s.c)) }), mean: () => NaN },
   empty: { run: (r, s) => { const b = Array(s.n).fill(0); for (let i = 0; i < s.k; i++) b[pick(r, s.n)]++; return b.filter((x) => !x).length }, mean: (s) => s.n * (1 - 1 / s.n) ** s.k },
 } satisfies Record<string, Sampler>
 export type SamplerName = keyof typeof SAMPLERS

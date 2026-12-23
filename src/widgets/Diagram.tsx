@@ -27,6 +27,15 @@ import { Four } from './Four'
 import type { FourSetup } from '../engine/solve'
 import { InOut, type InOutParams } from './InOut'
 import { Network, type NetworkParams } from './Network'
+import { Density, type DensityParams } from './Density'
+import { Histogram, type HistogramParams } from './Histogram'
+import { Through, type ThroughParams } from './Through'
+import { Arrivals, type ArrivalsParams } from './Arrivals'
+import { Centres, type CentresParams } from './Centres'
+import { Likely } from './Likely'
+import { Estimate, type EstimateParams } from './Estimate'
+import { Addup } from './Addup'
+import type { LikelySetup, AddupSetup } from '../engine/curves'
 import { Stack } from './Stack'
 import { Dist, type DistParams } from './Dist'
 import { Sample } from './Sample'
@@ -287,6 +296,30 @@ export function Diagram({
       break
     case 'joint':
       body = <Joint params={p as unknown as JointSetup} />
+      break
+    case 'density':
+      body = <Density params={p as unknown as DensityParams} />
+      break
+    case 'histogram':
+      body = <Histogram params={p as unknown as HistogramParams} />
+      break
+    case 'through':
+      body = <Through params={p as unknown as ThroughParams} />
+      break
+    case 'arrivals':
+      body = <Arrivals params={p as unknown as ArrivalsParams} />
+      break
+    case 'centres':
+      body = <Centres params={p as unknown as CentresParams} />
+      break
+    case 'likely':
+      body = <Likely params={p as unknown as LikelySetup} />
+      break
+    case 'estimate':
+      body = <Estimate params={p as unknown as EstimateParams} />
+      break
+    case 'addup':
+      body = <Addup params={p as unknown as AddupSetup} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />
