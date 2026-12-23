@@ -4636,5 +4636,516 @@
     ],
     "audioUrl": "audio/m1-ep-lost-and-drawing-a-map.mp3",
     "seconds": 562.6
+  },
+  {
+    "id": "m1-ep-pointing-isnt-going",
+    "moduleId": "m1",
+    "unitId": "m1-u12",
+    "type": "primer",
+    "title": "Pointing isn’t going",
+    "minutes": 9,
+    "preQuestion": "You point your boat straight at a light, all the way, with a current from the side. What way do you go, and why?",
+    "chapters": [
+      {
+        "title": "Straight at the light",
+        "startLine": 0
+      },
+      {
+        "title": "Don’t look at the front wheel",
+        "startLine": 14
+      },
+      {
+        "title": "The gap that stays",
+        "startLine": 30
+      },
+      {
+        "title": "The stern goes the other way",
+        "startLine": 45
+      },
+      {
+        "title": "Let the waves pass",
+        "startLine": 58
+      },
+      {
+        "title": "A hundred trips",
+        "startLine": 69
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "You left me on the water last time. There’s a light on the quay, I point her nose straight at it, all the way, and I still go in a big curve. And I come at it from the wrong side. I’ve drawn it three times now. You’re right, and I hate it.",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What did you draw?",
+        "time": 20.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "The boat, the light, and a current from the left. Every second the water carries me a bit to the right. So I turn a bit to the left, to point at the light again. And then it carries me again.",
+        "time": 22.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And at the end?",
+        "time": 37.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "At the end I’m to the right of the light, with my nose against the current, crawling up to it.",
+        "time": 39.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So that’s our question for today. How do you go straight, when everything under you is moving? And it matters because of what lies beside that curve. A sandbank. The ferry lane. A line on the map you can check at your desk. A curve that depends on today’s current, you can’t.",
+        "time": 47.24
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then how do people do it? They’ve been crossing rivers for ever.",
+        "time": 65.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Stand at the water in Lagos, and watch somebody who’s been taking a canoe across for thirty years. Where do they point?",
+        "time": 70.33
+      },
+      {
+        "speaker": "HOST",
+        "text": "Upstream. Not at the landing place at all.",
+        "time": 78.27
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And where do they go?",
+        "time": 81.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "Straight across.",
+        "time": 83.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "An aeroplane in a side wind does the same. It comes in to land and looks completely crooked. The nose points beside the runway, and it flies exactly along it.",
+        "time": 85.1
+      },
+      {
+        "speaker": "HOST",
+        "text": "Sideways, like a crab.",
+        "time": 96.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s really what it’s called. The crab angle. The angle between where the nose points, and where she goes.",
+        "time": 98.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "Fine. So how far upstream does she point?",
+        "time": 105.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "We’ll get there. First, forget the light. Draw a line to it, from the last point to the next. Now she doesn’t ask, where’s the light? She asks, how far am I beside my line?",
+        "time": 109.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then she turns, and goes straight back to it.",
+        "time": 120.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Straight back?",
+        "time": 124.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "The shortest way. Oh. No. Then she meets it at a right angle, and shoots across.",
+        "time": 125.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So where should she aim?",
+        "time": 132.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "At the line, but further on.",
+        "time": 134.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "At a point on the line, some way ahead of her. And it moves along with her. Now, how far ahead? Did you learn to ride a bicycle?",
+        "time": 137.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "Badly. Everybody kept shouting, don’t look at your front wheel.",
+        "time": 147.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What happens if you do?",
+        "time": 151.43
+      },
+      {
+        "speaker": "HOST",
+        "text": "You wobble. You correct every little thing, too late and too much.",
+        "time": 153.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if you only look at the far end of the road?",
+        "time": 157.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then it’s lovely and smooth. And I’m riding a metre too far to the left the whole way, and I don’t care.",
+        "time": 161.71
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the one number you have to choose. Look too close, and she weaves. Look too far, and she takes for ever to come back to her line.",
+        "time": 170.07
+      },
+      {
+        "speaker": "HOST",
+        "text": "And what decides it?",
+        "time": 180.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How quickly she can turn. A boat needs time to answer. So whoever gives the orders has to be patient. As a rule of thumb, the part that turns her should be five times quicker than the part that tells her where to go.",
+        "time": 182.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "So she looks ahead, she’s calm, she follows her line. And the current?",
+        "time": 197.6
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Say it’s a third as fast as she is, and she looks eight metres ahead. She’ll settle down nicely, and run along beside the line. Nearly three metres beside it. For ever.",
+        "time": 202.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "And she doesn’t notice?",
+        "time": 214.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "She does notice. She says, I’m three metres off, so I turn in by twenty degrees. And twenty degrees is just what it takes to hold against that current.",
+        "time": 215.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "So all of it gets used up.",
+        "time": 226.17
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Every bit.",
+        "time": 228.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "Wait. Then the mistake is what holds her. If the gap were gone, she’d point straight along the line, and she’d drift off again.",
+        "time": 230.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the whole secret. She needs the mistake, because it’s the only place where her twenty degrees come from.",
+        "time": 239.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then she has to get them from somewhere else.",
+        "time": 246.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "From where?",
+        "time": 249.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "From memory. If I’ve been to the right of my line for a whole minute, that’s not bad luck. Something’s pushing.",
+        "time": 251.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So she adds it up, slowly, and turns in a little more, until the gap is gone. Then the memory holds her, and not the mistake. There’s another way, too. She can learn the angle itself.",
+        "time": 259.43
+      },
+      {
+        "speaker": "HOST",
+        "text": "And at the next corner she turns round, and the current comes from the other side.",
+        "time": 271.8
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And her memory’s wrong twice over. So she has to forget at every corner. Or she remembers the right thing.",
+        "time": 278.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "The current. Not the angle. The current’s still the same, only she has turned.",
+        "time": 285.27
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now, the corner. When does she start to turn?",
+        "time": 290.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "When she’s there. No. Before. She needs room.",
+        "time": 293.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Good. And if there’s a quay wall on her left, and she turns to the right?",
+        "time": 297.3
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I’m fine. I’m turning away from it.",
+        "time": 303.76
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Your nose is. What does your stern do?",
+        "time": 307.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "It swings out. To the left. Into the wall!",
+        "time": 310.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "She doesn’t turn round her middle. She turns round a point far forward. So the nose moves away nicely, everybody’s looking at the nose, and at the back it goes crunch.",
+        "time": 314.19
+      },
+      {
+        "speaker": "HOST",
+        "text": "Like a long bus in a narrow street.",
+        "time": 325.1
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And there’s something else. She has two motors, and that’s all she has. What if you ask for full speed and a hard turn, both at once?",
+        "time": 328.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "She can’t do both.",
+        "time": 337.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So who loses? If nobody has thought about it, each motor simply stops at its limit, and what gets lost is some of the turn. In the middle of a corner.",
+        "time": 338.82
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I’d rather be slow.",
+        "time": 348.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So write that down. Turning first. Speed can wait, the corner can’t.",
+        "time": 351.04
+      },
+      {
+        "speaker": "HOST",
+        "text": "And all of that on a flat lagoon. Now there are waves. Her nose swings left, right, left, right.",
+        "time": 356.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What does she do about it?",
+        "time": 363.04
+      },
+      {
+        "speaker": "HOST",
+        "text": "Steer against it? No. It comes back by itself. She’d only wear out her motors.",
+        "time": 365.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So there are two kinds of push. The swing goes back by itself, and you let it pass. The drift never goes back, and that one you correct.",
+        "time": 370.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "But she has only got one compass. It shows me both in one number.",
+        "time": 379.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the hard part. A big ship has it easy. She’s so slow to steer that the waves are far too quick for her anyway. You smooth the compass a little, and they’re gone. But a small boat is nearly as quick as the waves.",
+        "time": 385.25
+      },
+      {
+        "speaker": "HOST",
+        "text": "So if I smooth enough to lose the waves, she’s late for everything.",
+        "time": 400.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And a boat that’s late starts to swing by herself. So she needs a better idea. Do you remember the ghost, the copy of the boat that runs along inside the computer?",
+        "time": 405.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "The guess at the helm.",
+        "time": 416.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Give it two parts. One is the boat, and it knows what the motors are doing. The other’s a wave, that just goes up and down. Now the compass moves. Was that me? I did order a turn, so this part is me. The rest goes back and forth every three seconds. That’s the sea.",
+        "time": 418.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "And she only steers by her own part.",
+        "time": 437.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "How would I ever know that all this works together?",
+        "time": 441.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You take her out. In the computer first. Once?",
+        "time": 445.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "Once says nothing. Maybe the current was kind.",
+        "time": 449.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So, a hundred times. Every time the current’s a bit different, she starts a bit crooked, the compass is a bit off. In our lesson she drives two long strips and one short one, and she has to stay within three metres of her line. On the first try, ten out of a hundred manage it.",
+        "time": 452.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ten!",
+        "time": 470.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And where do the others go wrong?",
+        "time": 471.98
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’d say in the current.",
+        "time": 474.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nearly all of them at the corners. So we let her start each turn a few metres earlier, and let her use the crab angle she measures. Then it’s ninety-eight.",
+        "time": 477.07
+      },
+      {
+        "speaker": "HOST",
+        "text": "So look where it breaks, before you repair anything.",
+        "time": 487.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the first of our three. And if a hundred trips go well, and not one goes wrong?",
+        "time": 491.06
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then she’s safe.",
+        "time": 497.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you may say, probably fewer than three in a hundred go wrong. For the boat in the computer.",
+        "time": 499.34
+      },
+      {
+        "speaker": "HOST",
+        "text": "Second. Pointing isn’t going. Follow the line, look some way ahead, and let her learn what pushes her.",
+        "time": 505.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And third. Correct what stays, and let pass what comes back by itself.",
+        "time": 512.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s not only for boats.",
+        "time": 517.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In unit twelve you’ll drag her about beside her line, you’ll send a hundred trips through a current, and you’ll see for yourself which way her stern goes when she turns.",
+        "time": 519.34
+      },
+      {
+        "speaker": "HOST",
+        "text": "So now she can go wherever I send her. We’re done, aren’t we?",
+        "time": 529.37
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Look out of the window. There’s another light, out on the water. It’s been there for a while. It isn’t moving to the left, and it isn’t moving to the right. It’s only getting brighter.",
+        "time": 534.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s good, isn’t it? It’s staying where it is.",
+        "time": 545.99
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. That’s the worst thing a light can do. And that’s the next one.",
+        "time": 549.95
+      }
+    ],
+    "takeaways": [
+      "Where the nose points and where she goes are two things. To go straight in a current, follow a line, aim at a point some way ahead on it, and hold up against the current.",
+      "If she only corrects by how far off she is, she needs that error to hold against the current, and a gap stays. Memory takes it out: let her learn what pushes her.",
+      "Correct what stays, let pass what comes back by itself. And before you repair anything, run many trips and look where they break."
+    ],
+    "showNotes": "Goes with unit 12, Guidance, navigation and control at sea. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Fossen, Handbook of Marine Craft Hydrodynamics and Motion Control, lecture slides, chapters 7, 11, 12, 13 and 15",
+        "url": "https://github.com/cybergalactic/FossenHandbook"
+      },
+      {
+        "title": "Triantafyllou & Hover, Maneuvering and Control of Marine Vehicles, MIT OpenCourseWare, sections 3 to 6"
+      }
+    ],
+    "reviewNotes": [
+      "The curve when you always point at the target: lesson 23 and lesson 26 (pure pursuit), worked out there.",
+      "The canoe crossing in Lagos, the bicycle and the bus are illustrations. No strength of current is given for Lagos.",
+      "The aeroplane in a side wind and the crab angle: Fossen’s slides, chapter 12.",
+      "Line of sight with a lookahead, weaving if it’s short, slow if it’s long: chapter 12, lessons 19 and 20. Five times quicker: rule of thumb for loops inside loops, chapter 15 and lesson 20.",
+      "Nearly three metres and twenty degrees: lesson 24, lookahead eight metres, current one third of her speed (2.83 m and 19.5 degrees).",
+      "Memory of the gap (integral line of sight) and learning the angle (adaptive line of sight): chapter 12, lessons 24 and 25. Forgetting at a corner: lessons 24 and 38.",
+      "The pivot point far forward and the stern swinging out: lesson 9; turning before the corner: lesson 21; turning first when the motors are at their limit: lesson 29.",
+      "Swing and drift, big ships and small boats, an observer with a wave in it: chapter 13, lesson 34. The ghost comes from the episode A guess at the helm.",
+      "A hundred trips, ten and then ninety-eight: lesson 39, simulated with invented but plausible surprises. Fewer than three in a hundred: the rule of three, with ninety-five per cent certainty, same lesson.",
+      "The hook for unit 13: a bearing that stays the same while the distance shrinks means a collision course."
+    ],
+    "audioUrl": "audio/m1-ep-pointing-isnt-going.mp3",
+    "seconds": 556
   }
 ]

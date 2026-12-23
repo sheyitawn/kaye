@@ -38,7 +38,7 @@
 | 9 Nonlinear fusion on the boat | 39 | 153 | 40 | recorded | live |
 | 10 State feedback and observers | 34 | 118 | 34 | recorded | live |
 | 11 Where am I? Localisation and maps | 41 | 128 | 41 | recorded | live |
-| 12 Guidance, navigation and control at sea | 39 | 130 | 39 | being recorded | live |
+| 12 Guidance, navigation and control at sea | 39 | 130 | 39 | recorded | live |
 
 ## Page offsets (PDF page minus printed page)
 Thrun 12 · Bishop 20 falling to 7 (blank pages are left out; see `BI_GAPS` in build-plan.mjs) · Lynch & Park 17 · Barfoot, first edition 16 · Labbe 1 · Feedback Systems numbers its pages by chapter (1-1 is PDF 14, 2-1 is PDF 42, 7-4 is PDF 235).

@@ -579,3 +579,5 @@ The corrections listed for units 5 to 10 were looked up on the pages as well. Th
 **Limits.** The boat’s numbers are invented but plausible. No measured current for the Lagos lagoon was found, so the lessons say “assume”. Fossen’s slides state no licence: they are paraphrased and credited, nothing of them is in the app. Three-dimensional guidance, towing, sliding mode and backstepping are only named.
 
 **Worth judging.** Lessons 19 to 25 go from “aim at a point ahead” to a law that learns the drift. Lesson 25 is the steepest step. Is the picture enough, or does it need one more worked example?
+
+**Episode.** "Pointing isn’t going", 9 minutes, 6 chapters: straight at the light and still in a curve, the front wheel of a bicycle, the gap that stays, the stern that swings into the wall, waves you leave alone, and a hundred trips. Speech recognition caught 78% of the words. The canoe, the bicycle and the bus are illustrations, marked as such in `reviewNotes`.
