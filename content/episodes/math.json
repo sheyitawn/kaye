@@ -2554,5 +2554,516 @@
     ],
     "audioUrl": "audio/math-ep-red-light.mp3",
     "seconds": 527.9
+  },
+  {
+    "id": "math-ep-sell-your-house",
+    "moduleId": "math",
+    "unitId": "math-u7",
+    "type": "primer",
+    "title": "Sell your house",
+    "minutes": 9,
+    "preQuestion": "We toss a coin until it comes up heads. Heads straight away pays two naira, and every tails doubles it. How much would you pay to play once?",
+    "chapters": [
+      {
+        "title": "Sell your house",
+        "startLine": 0
+      },
+      {
+        "title": "The number that never happens",
+        "startLine": 16
+      },
+      {
+        "title": "The sure thing",
+        "startLine": 33
+      },
+      {
+        "title": "Hands up",
+        "startLine": 45
+      },
+      {
+        "title": "How far off",
+        "startLine": 64
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 78
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "Last time you offered me a game. We toss a coin until it comes up heads. Heads straight away, and I get two naira. But every time it’s tails, the money doubles. I said I’d pay twenty naira, maybe thirty. And you said there’s a way of working it out that tells me to sell my house.",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Have you sold it?",
+        "time": 21.52
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ve been waiting for the catch.",
+        "time": 23.29
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then let’s work it out. I invite a thousand people, and they all play once. How many get heads on the first toss?",
+        "time": 25.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "Half of them. Five hundred.",
+        "time": 33.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two naira each. That costs me a thousand. How many get heads on the second?",
+        "time": 35.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "Two hundred and fifty. They get four naira each. That’s... a thousand again.",
+        "time": 40.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the next lot?",
+        "time": 45.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "A hundred and twenty five people, eight naira each. Another thousand! It’s always a thousand.",
+        "time": 47.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Half as many people, twice as much money. Every single time. And how many times does that go on?",
+        "time": 54.09
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well, for as long as somebody’s still tossing. But it could always go on. So it never stops.",
+        "time": 61.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A thousand and a thousand and a thousand, for ever. So on average, how much does each person win?",
+        "time": 67.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "More than any number you can name. It’s infinite?",
+        "time": 74.12
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what it says. So whatever I ask you to pay, a hundred naira, a million, your house, on average you’d come out ahead.",
+        "time": 77.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "And yet I’m not going to do it.",
+        "time": 85.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. And you’re right. So the question for today is, who’s wrong here? You, or the average?",
+        "time": 88.87
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me start at the beginning. What is an average? I mean, really?",
+        "time": 95.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Take a plank, and put weights on it. A heavy one at zero, a light one at one, another one at five. Now push your finger along underneath until the plank stays level. Where your finger is, that’s the average.",
+        "time": 100.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "So there doesn’t have to be a weight just there.",
+        "time": 114.77
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Hardly ever. If a boat needs no spare propeller one week and three the next, the average may be three quarters of a propeller. Nobody’s ever fitted three quarters of a propeller.",
+        "time": 118.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then what’s it good for?",
+        "time": 130.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For the year. In one week it tells you next to nothing. In fifty two weeks, it tells you what to order.",
+        "time": 132.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the average isn’t a promise about today. It’s a promise about very often.",
+        "time": 141.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s it. And now go back to the game. How often would you have to play, before the average is really worth thirty naira?",
+        "time": 146.77
+      },
+      {
+        "speaker": "HOST",
+        "text": "No idea. A few hundred times?",
+        "time": 154.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "With a thousand games, you’d typically get about ten naira a game. With a million games, about twenty. For thirty, you’d have to play about a thousand million times.",
+        "time": 157.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "At one minute a game!",
+        "time": 168.21
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The big money is real. But it sits so far out on the plank that you’ll never live to see it. And there’s something else. Who pays you?",
+        "time": 170.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "You do.",
+        "time": 181.17
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And I haven’t got endless money. Say I can pay a million at most. Then the whole game’s worth about twenty one naira.",
+        "time": 182.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s what I offered you!",
+        "time": 190.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I know. And if I were a thousand times as rich, it would be worth ten naira more.",
+        "time": 192.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the infinity was never in the coin. It was in your pocket.",
+        "time": 199.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right, but my cousin’s got a system, and his works. He bets a hundred naira on heads. If he loses, he bets two hundred. Then four hundred. He always doubles. And when heads comes, and it always comes, he’s got everything back, and a hundred on top.",
+        "time": 205.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s true. How much money does he take with him?",
+        "time": 220.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "Twelve thousand seven hundred. That’s enough for seven losses in a row. That practically never happens.",
+        "time": 225.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One evening in a hundred and twenty eight.",
+        "time": 231.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "You see? He wins on all the others!",
+        "time": 234.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "He does. A hundred naira, on a hundred and twenty seven evenings. That’s twelve thousand seven hundred. And on the last one?",
+        "time": 237.78
+      },
+      {
+        "speaker": "HOST",
+        "text": "He loses... oh. Twelve thousand seven hundred.",
+        "time": 246.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "To the last naira. The coin’s fair, every bet is fair, and however cleverly you put fair bets together, the average stays at nothing.",
+        "time": 249.34
+      },
+      {
+        "speaker": "HOST",
+        "text": "But he wins nearly every evening. He’s so happy about it!",
+        "time": 258.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what makes it dangerous. He asks, how often do I win? The plank asks two things. How often, and how far out?",
+        "time": 262.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "And one loss, very far out, balances a hundred and twenty seven little wins.",
+        "time": 270.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Think of that when somebody tells you their boat’s never had a problem. In a hundred and twenty seven trips.",
+        "time": 275.61
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now something that feels like cheating. A party in Lekki. At the door, everybody puts their phone in one big bag. At the end, somebody hands them out in the dark. How many people get their own phone back, on average?",
+        "time": 283.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "How many guests?",
+        "time": 298.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You choose.",
+        "time": 299.32
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ten.",
+        "time": 300.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One.",
+        "time": 301.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if it’s ten thousand?",
+        "time": 302.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One.",
+        "time": 304.46
+      },
+      {
+        "speaker": "HOST",
+        "text": "That can’t be right. With ten thousand people there are far more chances.",
+        "time": 305.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And each of them is far smaller. Look at one guest. How likely is it that she gets her own?",
+        "time": 309.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "One in ten thousand.",
+        "time": 317.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And how many guests are hoping?",
+        "time": 319.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ten thousand. Ten thousand times one in ten thousand. One! But wait. You can’t just add that up. They all depend on each other. If everybody else has got their own phone, then so have I.",
+        "time": 322.11
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They do depend on each other. And it doesn’t matter.",
+        "time": 334.38
+      },
+      {
+        "speaker": "HOST",
+        "text": "Why not?",
+        "time": 337.69
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Imagine we do it a thousand evenings, and write a big table. A row for each evening, a column for each guest, a tick for everyone who’s lucky. I count the ticks row by row. You count them column by column.",
+        "time": 338.9
+      },
+      {
+        "speaker": "HOST",
+        "text": "And of course we get the same.",
+        "time": 353.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Of course. And did either of us have to ask who depends on whom?",
+        "time": 356.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "No. We only counted ticks.",
+        "time": 362.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So averages always add up. Always. Even if everything’s tangled up with everything else. That’s why it’s the first thing to try when a question looks hopeless. Don’t ask how many. Ask everybody, one by one, how likely are you to put your hand up? And add.",
+        "time": 364.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the average is easy. But you’ve just told me not to trust it.",
+        "time": 383.07
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not on its own. Two ferries. Both take thirty minutes on average. One always takes thirty. The other takes ten, or fifty.",
+        "time": 388.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ve got a flight to catch. I’ll have the first one.",
+        "time": 397.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You need a second number. How far off is it, usually? And with that one, you do have to ask who depends on whom.",
+        "time": 402.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "How come?",
+        "time": 411.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You measure how deep the water is, and your sensor’s off by four centimetres or so. Sometimes too much, sometimes too little. What do you do?",
+        "time": 412.3
+      },
+      {
+        "speaker": "HOST",
+        "text": "Measure again, and take the middle. The mistakes cancel out.",
+        "time": 421.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They do, a bit. With four readings, you’re only half as far off. With a hundred readings, a tenth.",
+        "time": 425.83
+      },
+      {
+        "speaker": "HOST",
+        "text": "A hundred times the work, for ten times better? That’s a bad deal.",
+        "time": 432.33
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "But it’s an honest one. Now suppose the sensor’s crooked. It always shows one centimetre too much.",
+        "time": 436.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then every reading’s got the same mistake in it. I can measure all day, and it stays.",
+        "time": 443.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Mistakes only cancel out if they don’t know each other. If they all come from one place, they march in step.",
+        "time": 449.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s your ten red lights from one machine again.",
+        "time": 456.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It is. You’ll meet it in every unit from now on, in a different coat.",
+        "time": 460.05
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then let me bring it home. First. An average is where the plank balances. It’s not what will happen today. It’s a promise about very often.",
+        "time": 466.59
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two. Don’t only ask how often. Ask how far out. A rare disaster can weigh as much as a hundred and twenty seven good days.",
+        "time": 475.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "And three. Averages always add up, even if everything’s tangled. Mistakes only cancel out if they’re strangers.",
+        "time": 484.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So, will you play my game?",
+        "time": 492.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "For twenty naira. And my cousin’s not to hear about it.",
+        "time": 494.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Done. And while you’re getting your coin out, a question for next time. Where’s your boat right now?",
+        "time": 499.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "At the jetty. I can see it from here.",
+        "time": 506.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How likely is it that it’s exactly there? Not to the metre. Not to the millimetre. Exactly.",
+        "time": 510.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well, it is there. So, a hundred percent.",
+        "time": 516.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s nought.",
+        "time": 520.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "What do you mean, nought? It has to be somewhere!",
+        "time": 521.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It does. And every single place it could be has a chance of nought. Think about that on your way home.",
+        "time": 525.43
+      }
+    ],
+    "takeaways": [
+      "An average is where the plank balances. It isn’t what will happen today. It’s a promise about very often.",
+      "Don’t only ask how often something goes wrong. Ask how far out it throws you.",
+      "Averages always add up, even if everything is linked. Errors only cancel out if they have nothing to do with each other."
+    ],
+    "showNotes": "Goes with unit 7, Numbers from chance. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Blitzstein and Hwang, Introduction to Probability, 2nd edition, sections 4.1, 4.2, 4.3, 4.4 and 4.6"
+      }
+    ],
+    "reviewNotes": [
+      "The game is the St. Petersburg paradox, Example 4.3.14, in naira. The average is 1 + 1 + 1 + …, without end.",
+      "A bank that pays at most 2^20 (about a million) makes the game worth 21, one that pays 2^30 (about a thousand million) makes it worth 31. Worked out as in the book, with other numbers.",
+      "A thousand games: about 10 naira a game, a million: about 20, a thousand million: about 30. Rule of thumb, the binary logarithm of the number of games: our own estimate, not in the book. Single runs jump about a lot.",
+      "The cousin’s system: first bet 100, seven losses use up 12,700, chance 1 in 128. Average profit 100 · 127/128 − 12,700/128 = 0. The book has a similar bettor among the exercises of chapter 4.",
+      "The phones are the matching problem, Example 4.4.4: one on average for every number of guests. The table with rows and columns is the picture behind linearity, section 4.2.",
+      "Three quarters of a propeller: 0, 1, 2, 3 with 0.5, 0.3, 0.15, 0.05, as in lesson 8. Made up.",
+      "Four readings halve the error, a hundred make it a tenth: σ/√n, section 4.6 and lesson 14. The crooked sensor: lesson 14, the shared error stays.",
+      "Lekki, the cousin, the two ferries: illustrations.",
+      "The question at the end leads to unit 8: for a continuous quantity every single value has probability zero."
+    ],
+    "audioUrl": "audio/math-ep-sell-your-house.mp3",
+    "seconds": 533.9
   }
 ]
