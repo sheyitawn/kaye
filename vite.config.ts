@@ -46,5 +46,7 @@ export default defineConfig({
   test: {
     environment: 'node',
     include: ['tests/**/*.test.ts'],
+    // GitHub's machine is a few times slower than a laptop.
+    testTimeout: 20_000,
   },
 })

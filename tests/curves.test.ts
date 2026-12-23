@@ -42,7 +42,7 @@ describe('Chance as an area', () => {
   })
   it('draws from every curve', () => {
     const r = seeded(4)
-    for (const [kind, s] of SETS) { const x = Array.from({ length: 6000 }, () => drawFrom(kind, s, r)); const m = curve(kind).about(s); expect(Math.abs(averageOf(x) - m.mean)).toBeLessThan(0.06 * m.sd); for (const q of [0.1, 0.5, 0.9]) expect(Math.abs(x.filter((v) => v <= under(kind, s, q)).length / x.length - q)).toBeLessThan(0.02) }
+    for (const [kind, s] of SETS) { const x = Array.from({ length: 6000 }, () => drawFrom(kind, s, r)); const m = curve(kind).about(s); expect(Math.abs(averageOf(x) - m.mean)).toBeLessThan(0.06 * m.sd); for (const q of [0.1, 0.5, 0.9]) { const at = under(kind, s, q); expect(Math.abs(x.filter((v) => v <= at).length / x.length - q)).toBeLessThan(0.02) } }
   })
   it('judges areas', () => {
     const p: DensitySetup = { kind: 'normal', set: { mu: 0, sd: 1 }, from: -4, to: 4, snap: 0.1, start: [-4, 4], goal: { text: '', ends: [-1, 1] } }
