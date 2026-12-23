@@ -108,6 +108,7 @@
           {
             "id": "m1-u14-l1-s6",
             "type": "cloze",
+            "pick": true,
             "text": "You weigh 300 bottles and note size, colour and weight. Each bottle is one ___. Its size is a ___. If you want to predict the weight, the weighed weight is the ___. The formula you end up with is the ___.",
             "blanks": [
               [
@@ -1301,6 +1302,7 @@
           {
             "id": "m1-u14-l5-s11",
             "type": "cloze",
+            "pick": true,
             "text": "A bottle is 24 cm long and 8 cm wide, seen from close by. From twice as far it looks 12 by 4. Length alone changes with the ___. Length divided by width is ___ both times, so the ___ feature says more about the thing itself.",
             "blanks": [
               [
@@ -1604,6 +1606,7 @@
           {
             "id": "m1-u14-l6-s9",
             "type": "cloze",
+            "pick": true,
             "text": "For the neighbours, k is a ___. The slope of a fitted line is a ___. If you let the training choose k on its own examples, it would take k = ___, since each patch is its own nearest neighbour.",
             "blanks": [
               [
@@ -2809,6 +2812,7 @@
           {
             "id": "m1-u14-l11-s10",
             "type": "cloze",
+            "pick": true,
             "text": "From unit 13: with no accident in 39 trials you could only say “fewer than about ___ in 100”. For an exam that means: with only 18 canoes in it, even 18 right ones only prove that at most about ___% are missed.",
             "blanks": [
               [
@@ -3054,6 +3058,7 @@
           {
             "id": "m1-u14-l12-s5",
             "type": "cloze",
+            "pick": true,
             "text": "Rain and kilos have r = 0.7. If you give the rain in inches instead of millimetres, r becomes ___. If you swap the two axes, r becomes ___. If you turn the sign of one measurement, r becomes ___.",
             "blanks": [
               [
@@ -3319,6 +3324,7 @@
           {
             "id": "m1-u14-l13-s9",
             "type": "cloze",
+            "pick": true,
             "text": "With one column each, “creek” becomes (0, 1, 0). The distance from jetty to creek is then the same as from jetty to ___. With 12 places you get ___ columns. In each row exactly ___ of them is 1.",
             "blanks": [
               [
@@ -4353,6 +4359,7 @@
           {
             "id": "m1-u14-l16-s10",
             "type": "cloze",
+            "pick": true,
             "text": "After ten folds you have ten models. For the boat you take ___. The average of the ten marks belongs to the ___, not to one of the ten. If you’ve compared forty settings this way, the winner’s mark is a little too ___.",
             "blanks": [
               [
@@ -6588,6 +6595,7 @@
           {
             "id": "m1-u14-l24-s9",
             "type": "cloze",
+            "pick": true,
             "text": "A model says 60% again and again, and in 90% of these cases it’s plastic. It’s too ___. A model says 95%, and it’s true in 70%. It’s too ___. Both can have a perfect ___ of cases all the same.",
             "blanks": [
               [
@@ -7441,6 +7449,7 @@
           {
             "id": "m1-u14-l28-s5",
             "type": "cloze",
+            "pick": true,
             "text": "From unit 5: from one tick to the next, one number decides whether a system is stable. Here the distance to the best place is multiplied by the same factor at each step. With factor 0.8 it shrinks ___. With −0.6 it changes sides and ___. With −1.1 it ___.",
             "blanks": [
               [
@@ -8327,6 +8336,7 @@
           {
             "id": "m1-u14-l31-s4",
             "type": "cloze",
+            "pick": true,
             "text": "With a higher power the error on its own days ___. The error on fresh days first falls and then ___. A power that’s too low is called ___, one that’s too high overfitting.",
             "blanks": [
               [
@@ -11154,6 +11164,7 @@
           {
             "id": "m1-u14-l40-s10",
             "type": "cloze",
+            "pick": true,
             "text": "A pure box has Gini ___. The price of a cut is the average of both halves, weighted by their ___. CART is called greedy, since it never looks ___.",
             "blanks": [
               [
@@ -11465,6 +11476,7 @@
           {
             "id": "m1-u14-l41-s8",
             "type": "cloze",
+            "pick": true,
             "text": "A question looks at ___ at a time. So every border runs parallel to an axis, and a slanted one becomes a ___. If you turn the data, a tree changes, and a straight-line model ___.",
             "blanks": [
               [
@@ -14276,6 +14288,7 @@
           {
             "id": "m1-u14-l51-s10",
             "type": "cloze",
+            "pick": true,
             "text": "Rebuilding is only perfect if you keep ___ directions. With fewer, you lose the ones with the ___ spread. In measured data that’s often mostly ___.",
             "blanks": [
               [
@@ -15411,6 +15424,7 @@
           {
             "id": "m1-u14-l56-s4",
             "type": "cloze",
+            "pick": true,
             "text": "A find with enough neighbours within one step is a ___ point. One that lies near it but has too few itself belongs to the ___. One that’s near no core point is a ___.",
             "blanks": [
               [
@@ -15745,6 +15759,7 @@
           {
             "id": "m1-u14-l57-s8",
             "type": "cloze",
+            "pick": true,
             "text": "Maximum likelihood asks: with which numbers would the ___ have been most likely? MAP multiplies by a ___ first. With very many data, both give ___.",
             "blanks": [
               [
@@ -16299,6 +16314,7 @@
           {
             "id": "m1-u14-l59-s9",
             "type": "cloze",
+            "pick": true,
             "text": "BIC charges ___ per learned number, AIC charges ___. So with many data, ___ prefers the simpler model.",
             "blanks": [
               [

@@ -138,7 +138,7 @@ export function checkAnswer(step: Step, response: Response): CheckResult {
     }
     case 'cloze': {
       if (response.type !== 'texts') return wrong()
-      const parts = step.blanks.map((accepted, i) => accepted.some((a) => fuzzyEqual(response.values[i] ?? '', a)))
+      const parts = step.blanks.map((accepted, i) => (step.pick ? response.values[i] === accepted[0] : accepted.some((a) => fuzzyEqual(response.values[i] ?? '', a))))
       return fromParts(parts)
     }
     case 'typed': {

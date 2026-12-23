@@ -77,6 +77,11 @@ describe('checkAnswer', () => {
     expect(r.correct).toBe(false)
     expect(r.parts).toEqual([true, false])
   })
+  it('cloze with words to pick from: only the first of each list is right', () => {
+    const pick: Step = { ...cloze, blanks: [['50', '15'], ['10', '30']], pick: true } as Step
+    expect(checkAnswer(pick, { type: 'texts', values: ['50', '10'] }).correct).toBe(true)
+    expect(checkAnswer(pick, { type: 'texts', values: ['15', '10'] }).parts).toEqual([false, true])
+  })
   it('typed: accepted answers with typos, or keyword groups', () => {
     expect(checkAnswer(typed, { type: 'text', value: 'Retreival practice' }).correct).toBe(true)
     expect(checkAnswer(typed, { type: 'text', value: 'it would increase' }).correct).toBe(true)

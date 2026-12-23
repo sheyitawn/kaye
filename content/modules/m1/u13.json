@@ -189,6 +189,7 @@
           {
             "id": "m1-u13-l1-s7",
             "type": "cloze",
+            "pick": true,
             "text": "A yacht has her sails up, but her engine is running. She counts as a ___ vessel. A man trails two lines behind his motor boat. He counts as ___. You see a ship on the radar, but fog hides her. She’s ___.",
             "blanks": [
               [
@@ -904,6 +905,7 @@
           {
             "id": "m1-u13-l3-s11",
             "type": "cloze",
+            "pick": true,
             "text": "At night the camera finds unlit canoes from 30 m. Your boat needs 4 m to stop. For things that stand still that’s ___. For a ferry with proper lights what counts is how far you see ___.",
             "blanks": [
               [
@@ -1094,6 +1096,7 @@
           {
             "id": "m1-u13-l4-s4",
             "type": "cloze",
+            "pick": true,
             "text": "The bearing of a boat to starboard falls quickly, 60°, 50°, 40°. She’ll pass ___ of you. Another one’s bearing rises, 60°, 70°, 80°. She’ll pass ___. A third stays at 60° and gets larger. That’s ___.",
             "blanks": [
               [
@@ -1895,6 +1898,7 @@
           {
             "id": "m1-u13-l6-s11",
             "type": "cloze",
+            "pick": true,
             "text": "If she’s three times as far away, her bearing turns ___ as fast. If she’ll pass at twice the distance, it turns ___ as fast. In doubt you treat the risk as ___.",
             "blanks": [
               [
@@ -2006,6 +2010,7 @@
           {
             "id": "m1-u13-l7-s4",
             "type": "cloze",
+            "pick": true,
             "text": "You halve the error of her course: the width of the forecast ___. Half of the time has run off: the width ___. She comes twice as fast: the width ___.",
             "blanks": [
               [
@@ -3528,6 +3533,7 @@
           {
             "id": "m1-u13-l11-s11",
             "type": "cloze",
+            "pick": true,
             "text": "From unit 12: she follows a line in the channel, and a current sets to the side. Plain line of sight leaves a steady ___. With an integral she ___. So the line-keeping error of this lesson depends on the ___.",
             "blanks": [
               [
@@ -4874,6 +4880,7 @@
           {
             "id": "m1-u13-l15-s10",
             "type": "cloze",
+            "pick": true,
             "text": "From unit 2: starboard means turning ___, and in the frame with north, east and down that makes the heading ___. Head-on both turn that way, so each passes with the other on her ___ side.",
             "blanks": [
               [
@@ -5832,6 +5839,7 @@
           {
             "id": "m1-u13-l18-s10",
             "type": "cloze",
+            "pick": true,
             "text": "White over red is a ___. Red over white is ___. From astern of a tug you see ___ over white. By day an anchored vessel shows one ___.",
             "blanks": [
               [
@@ -6413,6 +6421,7 @@
           {
             "id": "m1-u13-l20-s10",
             "type": "cloze",
+            "pick": true,
             "text": "Stage 1: you ___ hold. Stage 2: you ___ act. Stage 3: you ___ act. When she’s on your port side, avoid turning to ___.",
             "blanks": [
               [
@@ -11213,6 +11222,7 @@
           {
             "id": "m1-u13-l36-s3",
             "type": "cloze",
+            "pick": true,
             "text": "The MASS Code has applied since July ___, for now as a ___ code. It’s meant for ___ ships. The collision rules ___ for them.",
             "blanks": [
               [

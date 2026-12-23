@@ -290,8 +290,9 @@ export const ClozeStep = z.object({
   type: z.literal('cloze'),
   /** Sentence with one or more blanks written as ___ */
   text: z.string().includes('___'),
-  /** One list of accepted answers per blank, in order. */
+  /** One list of accepted answers per blank, in order. With `pick`: the words to choose from, the right one first. */
   blanks: z.array(z.array(z.string()).min(1)).min(1),
+  pick: z.boolean().optional(),
 })
 export const TypedStep = z.object({
   ...scoredBase,
@@ -560,6 +561,7 @@ export function lintModule(m: Module): string[] {
         if (s.type === 'cloze') {
           const n = s.text.split('___').length - 1
           if (n !== s.blanks.length) problems.push(`Step ${s.id}: ${n} blanks in text but ${s.blanks.length} answer lists`)
+          if (s.pick && s.blanks.some((b) => b.length < 2 || new Set(b).size !== b.length)) problems.push(`Step ${s.id}: every blank needs at least two different words to pick from`)
         }
         if (s.type === 'typed' && s.accept.length === 0 && !s.keywords?.length && !s.number)
           problems.push(`Step ${s.id}: typed step needs accepted answers, keywords or a number`)

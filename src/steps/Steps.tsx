@@ -87,7 +87,69 @@ export function MultiInput({ step, revealed, onResponse }: StepInputProps<'multi
   )
 }
 
-export function ClozeInput({ step, revealed, result, onResponse }: StepInputProps<'cloze'>) {
+/** Blanks with a few words to choose from: tap a word, the next blank is up. */
+function PickInput({ step, revealed, result, onResponse }: StepInputProps<'cloze'>) {
+  const parts = step.text.split('___')
+  const orders = useMemo(() => step.blanks.map((b) => shuffledIndices(b.length)), [step.id]) // eslint-disable-line react-hooks/exhaustive-deps
+  const [values, setValues] = useState<string[]>(() => step.blanks.map(() => ''))
+  const [at, setAt] = useState(0)
+  const pick = (word: string) => {
+    const next = values.map((x, j) => (j === at ? word : x))
+    setValues(next)
+    const open = next.findIndex((x, j) => !x && j > at)
+    const first = next.findIndex((x) => !x)
+    if (open >= 0 || first >= 0) setAt(open >= 0 ? open : first)
+    onResponse(next.every(Boolean) ? { type: 'texts', values: next } : null)
+  }
+  return (
+    <div>
+      <div className="cloze-text">
+        {parts.map((p, i) => (
+          <span key={i}>
+            <Inline text={p} />
+            {i < parts.length - 1 && (
+              <>
+                <button
+                  type="button"
+                  className={`gap ${revealed ? (result?.parts?.[i] ? 'correct' : 'wrong') : ''}`}
+                  aria-label={`Blank ${i + 1}: ${values[i] ? plainText(values[i]) : 'empty'}`}
+                  aria-current={!revealed && i === at}
+                  disabled={revealed}
+                  onClick={() => setAt(i)}
+                >
+                  {values[i] ? <Inline text={values[i]} /> : '\u00a0'}
+                </button>
+                {revealed && !result?.parts?.[i] && (
+                  <span className="pill good">
+                    <Inline text={step.blanks[i][0]} />
+                  </span>
+                )}
+              </>
+            )}
+          </span>
+        ))}
+      </div>
+      {!revealed && (
+        <div className="chips" role="group" aria-label={`Words for blank ${at + 1}`} style={{ marginTop: 14 }}>
+          {orders[at].map((k) => {
+            const word = step.blanks[at][k]
+            return (
+              <button key={word} type="button" className="chip" aria-pressed={values[at] === word} onClick={() => pick(word)}>
+                <Inline text={word} />
+              </button>
+            )
+          })}
+        </div>
+      )}
+    </div>
+  )
+}
+
+export function ClozeInput(props: StepInputProps<'cloze'>) {
+  return props.step.pick ? <PickInput {...props} /> : <WriteInput {...props} />
+}
+
+function WriteInput({ step, revealed, result, onResponse }: StepInputProps<'cloze'>) {
   const parts = step.text.split('___')
   const [values, setValues] = useState<string[]>(() => step.blanks.map(() => ''))
   const set = (i: number, v: string) => {
