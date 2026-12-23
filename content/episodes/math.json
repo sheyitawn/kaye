@@ -4905,138 +4905,138 @@
       },
       {
         "speaker": "EXPERT",
-        "text": "Stanley Schmidt read it, at NASA. He saw what you could do with it, and it went into the navigation of the Apollo spacecraft. It needed so little memory that the computers of those days could just about manage. It doesn’t keep the old readings. Only two things. Where am I, and how sure am I.",
+        "text": "Stanley Schmidt, at NASA, came across it. He saw what you could do with it, and it went into the navigation of the Apollo spacecraft. It needed so little memory that the computers of those days could just about manage. It doesn’t keep the old readings. Only two things. Where am I, and how sure am I.",
         "time": 328.88
       },
       {
         "speaker": "HOST",
         "text": "How bad can the sensor be, before it gives up?",
-        "time": 348.84
+        "time": 349.37
       },
       {
         "speaker": "EXPERT",
         "text": "We tried that, in the lessons. A boat that goes along steadily, and a sensor that’s off by thirty metres. You’d throw it in the bin. And the filter’s off by five or six.",
-        "time": 353.15
+        "time": 353.68
       },
       {
         "speaker": "HOST",
         "text": "Because the guess is so good.",
-        "time": 365.06
+        "time": 365.59
       },
       {
         "speaker": "EXPERT",
         "text": "Because all those bad readings are talking about the same thing. And it even finds out things nobody measures. If I tell you ten metres, thirteen metres, sixteen metres, one second apart. What do you know?",
-        "time": 367.7
+        "time": 368.23
       },
       {
         "speaker": "HOST",
         "text": "Where it is.",
-        "time": 381.73
+        "time": 382.26
       },
       {
         "speaker": "EXPERT",
         "text": "And?",
-        "time": 383.04
+        "time": 383.57
       },
       {
         "speaker": "HOST",
         "text": "How fast it is! Three metres a second. You never told me that.",
-        "time": 384.13
+        "time": 384.66
       },
       {
         "speaker": "EXPERT",
         "text": "Nor did the sensor. It came through the back door.",
-        "time": 389.37
+        "time": 389.9
       },
       {
         "speaker": "HOST",
         "text": "So it gets better and better, the longer it runs.",
-        "time": 394.13
+        "time": 394.66
       },
       {
         "speaker": "EXPERT",
         "text": "And that’s the trap.",
-        "time": 398.18
+        "time": 398.71
       },
       {
         "speaker": "HOST",
         "text": "Of course there’s a trap.",
-        "time": 400.06
+        "time": 400.59
       },
       {
         "speaker": "EXPERT",
         "text": "Suppose you tell the filter, nothing ever happens that I don’t know about. No wind, no current. Then it gets surer with every reading. After a thousand readings, it moves by a thousandth of what it hears.",
-        "time": 402.25
+        "time": 402.78
       },
       {
         "speaker": "HOST",
         "text": "So it’s stopped listening.",
-        "time": 416.41
+        "time": 416.94
       },
       {
         "speaker": "EXPERT",
         "text": "And then the current changes. The sensor’s shouting, you’re drifting! And the filter smiles, and draws a smooth line, and says, I’m right, to within a hand’s width. In the books, that’s called a smug filter.",
-        "time": 418.17
+        "time": 418.7
       },
       {
         "speaker": "HOST",
         "text": "I’ve got an uncle who drives like that. He knows the way. He’s known it for thirty years. And one day the road was flooded, and he drove right in, because there’s never been water there.",
-        "time": 431.83
+        "time": 432.36
       },
       {
         "speaker": "EXPERT",
         "text": "What should he have done?",
-        "time": 445.58
+        "time": 446.11
       },
       {
         "speaker": "HOST",
         "text": "Left a bit of room for the idea that the world might have changed.",
-        "time": 447.87
+        "time": 448.4
       },
       {
         "speaker": "EXPERT",
         "text": "And that’s really how you cure the filter. At every step, you add a little doubt. On purpose. It looks a bit worse on paper, and it stays awake.",
-        "time": 453.47
+        "time": 454
       },
       {
         "speaker": "HOST",
         "text": "And how do I know if mine’s honest? They all say they’re sure.",
-        "time": 463.33
+        "time": 463.86
       },
       {
         "speaker": "EXPERT",
         "text": "You watch how surprised it is. If it says, I’m right to within five metres, and then it’s ten metres out, again and again, always on the same side? Then it doesn’t know something. And it doesn’t know that it doesn’t know.",
-        "time": 468.57
+        "time": 469.1
       },
       {
         "speaker": "HOST",
         "text": "All right. For the way home. First. One poor clue isn’t much. But a chain of poor clues, and a map, can tell you exactly where you are.",
-        "time": 483.69
+        "time": 484.22
       },
       {
         "speaker": "EXPERT",
         "text": "Two. Your guess is a witness, too. Mix it with what you see, and give more weight to whoever knows better right now.",
-        "time": 492.5
+        "time": 493.03
       },
       {
         "speaker": "HOST",
         "text": "And three. Always leave a bit of doubt. If you’re completely sure, you’ve stopped listening.",
-        "time": 501.48
+        "time": 502.01
       },
       {
         "speaker": "EXPERT",
         "text": "And that’s the end of our maths. We started with two arrows on a map, and now you know what’s going on inside a robot that finds its way in the dark.",
-        "time": 506.63
+        "time": 507.16
       },
       {
         "speaker": "HOST",
         "text": "So what do I do with it?",
-        "time": 518.45
+        "time": 518.98
       },
       {
         "speaker": "EXPERT",
         "text": "You build one. If you’d like to go on listening, take the first episode of Autonomy and Robotics. It begins with a boat that has to hold its course, all by itself, with nobody at the wheel.",
-        "time": 520.95
+        "time": 521.48
       }
     ],
     "takeaways": [
@@ -5062,6 +5062,6 @@
       "The hotel corridor, the uncle and the flooded road are illustrations, not real events."
     ],
     "audioUrl": "audio/math-ep-one-word.mp3",
-    "seconds": 534.8
+    "seconds": 535.3
   }
 ]
