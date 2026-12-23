@@ -3980,7 +3980,7 @@
         "minutes": 14,
         "summary": "Since 2023 Nigeria’s inland waterways have a text of their own. Most of it you already know. A few points are different, and they matter for a small boat with motors.",
         "notebookTask": {
-          "prompt": "Write the table for your program: in the rows the kinds of craft you expect on the lagoon, in the columns “from the left”, “from the right”, “ahead”, “I overtake her”. Fill in: hold, give way, leave room. Mark the cells where you aren’t sure, and turn them into questions for NIWA or LASWA.",
+          "prompt": "Write the table for your program: in the rows the kinds of craft you expect on the lagoon, in the columns “from the left”, “from the right”, “ahead”, “I overtake her”. Fill in: hold, give way, leave room. Mark the cells where you aren’t sure, and turn them into questions for NIWA.",
           "page": "A-333",
           "modelAnswer": "Passenger boat over 12 people: leave room in all four. Canoe with paddle: give way in all four. Small motor boat: hold, give way, both to starboard, I keep clear and pass to port. Another robot: like a small motor boat. Question marks: does my boat count as a small craft without anybody on board? May she be underway without a boatmaster? Which signals does she have to give?",
           "keyPoints": [
@@ -4007,8 +4007,8 @@
             "id": "m1-u13-l13-s2",
             "type": "concept",
             "title": "The text and its range",
-            "body": "The National Inland Waterways Authority, **NIWA**, issued the *Inland Waterways Transportation Regulations* in January 2023. They apply to vessels on Nigeria’s inland waterways.\n\nA **small craft** there has a hull under 20 m. Tugs, ferries and boats for **more than 12 passengers** don’t count as small, however short they are.\n\nYour boat is a small craft. The boat that takes 30 people to work isn’t.\n\nThis lesson is a reading of the text, **not legal advice**. And on Lagos waters the State’s own authority, LASWA, has a say as well. Before you launch, ask them both.",
-            "source": "NIWA, Inland Waterways Transportation Regulations 2023, reg. 2 and definitions; own example"
+            "body": "The National Inland Waterways Authority, **NIWA**, issued the *Inland Waterways Transportation Regulations* in January 2023. They apply to vessels on Nigeria’s inland waterways.\n\nA **small craft** there has a hull under 20 m. Tugs, ferries and boats for **more than 12 passengers** don’t count as small, however short they are.\n\nYour boat is a small craft. The boat that takes 30 people to work isn’t.\n\nThis lesson is a reading of the text, **not legal advice**. Lagos has an authority of its own, LASWA. But by a Supreme Court judgment of January 2024, licences on inland waterways are for NIWA alone. Ask there before you launch.",
+            "source": "NIWA, Inland Waterways Transportation Regulations 2023, reg. 2 and definitions; press reports on the Supreme Court’s judgment NIWA v. LASWA of 5 January 2024 (SC/CV/17/2018); own example"
           },
           {
             "id": "m1-u13-l13-s3",
@@ -4267,7 +4267,7 @@
               "Motor gives way to paddle and sail; among motors: starboard rule",
               "Stemming the tide gives way to tide astern",
               "Overtake to port as a rule",
-              "Not legal advice: ask NIWA and LASWA"
+              "Not legal advice: ask NIWA"
             ],
             "page": "A-333",
             "source": "Unit 13, lesson 13"
@@ -11302,8 +11302,8 @@
             "id": "m1-u13-l36-s7",
             "type": "concept",
             "title": "And in Nigeria?",
-            "body": "NIWA’s regulations of 2023 don’t mention craft without a crew. They assume that somebody is there:\n\n- a **boatmaster** has to be on board of every vessel underway (reg. 4)\n- she has to be steered by a qualified person of at least 18 (reg. 11)\n- whoever steers must have a clear view and hear signals (reg. 11)\n\nBy the letter, a boat that drives alone doesn’t fulfil this. So **ask before** the first trip on public water: NIWA, on Lagos waters LASWA as well, for the sea NIMASA.\n\nUntil then: closed water, or a qualified person on board. This is a reading of the text, not legal advice.",
-            "source": "NIWA, Inland Waterways Transportation Regulations 2023, reg. 4(5) and 11, p. B 4339"
+            "body": "NIWA’s regulations of 2023 don’t mention craft without a crew. They assume that somebody is there:\n\n- a **boatmaster** has to be on board of every vessel underway (reg. 4)\n- she has to be steered by a qualified person of at least 18 (reg. 11)\n- whoever steers must have a clear view and hear signals (reg. 11)\n\nBy the letter, a boat that drives alone doesn’t fulfil this. So **ask before** the first trip on public water: NIWA, and for the sea NIMASA.\n\nUntil then: closed water, or a qualified person on board. This is a reading of the text, not legal advice.",
+            "source": "NIWA, Inland Waterways Transportation Regulations 2023, reg. 4(5) and 11, pp. B 4338 to B 4340; press reports on the Supreme Court’s judgment NIWA v. LASWA of 5 January 2024 (SC/CV/17/2018)"
           },
           {
             "id": "m1-u13-l36-s8",
@@ -11383,7 +11383,7 @@
               "Collision rules stay in force, a human master stays responsible",
               "Envelope, fallback, override, log",
               "NIWA: boatmaster on board, qualified helmsman",
-              "Ask NIWA, LASWA, NIMASA first"
+              "Ask NIWA first, for the sea NIMASA"
             ],
             "page": "A-356",
             "source": "Unit 13, lesson 36"
@@ -12341,7 +12341,7 @@
       "id": "m1-p280",
       "type": "notebook",
       "prompt": "On the lagoon, NIWA’s rules. You’re a robot of 2 m with two motors. Each time a collision course. What do you do, and what would the international rules by the angles have said?\n\n1. Passenger boat, 14 m, 40 people, from the left.\n2. Canoe with an outboard motor, 8 m, 4 people, from the left.\n3. Canoe with a paddle, ahead of you, crossing slowly to the left.\n4. You want to overtake a barge. On which side, as a rule, and how do you ask?\n5. She answers with five short blasts.\n6. Which of these answers do you have to have confirmed before you drive?",
-      "solution": "**1.** She’s no small craft (more than 12 passengers): leave her room and require nothing. By the angles you’d have stood on.\n\n**2.** A small craft with a motor, like you: she has you to starboard and gives way, you hold. The same as Rule 15.\n\n**3.** A small craft without a motor: you keep clear. By the angles you’d have looked for the side first.\n\n**4.** As a rule to her **port**. Two long and two short blasts.\n\n**5.** “Overtaking is impossible.” Stay behind her. By the international rules five short ones mean doubt: with the same result.\n\n**6.** All of them, really: this is a reading of the text. Above all, if your boat counts as a small craft at all with nobody on board (lesson 36). Ask NIWA and LASWA.\n\n**Common slip:** judging the canoe by her shape. With an outboard she’s a motorised craft.",
+      "solution": "**1.** She’s no small craft (more than 12 passengers): leave her room and require nothing. By the angles you’d have stood on.\n\n**2.** A small craft with a motor, like you: she has you to starboard and gives way, you hold. The same as Rule 15.\n\n**3.** A small craft without a motor: you keep clear. By the angles you’d have looked for the side first.\n\n**4.** As a rule to her **port**. Two long and two short blasts.\n\n**5.** “Overtaking is impossible.” Stay behind her. By the international rules five short ones mean doubt: with the same result.\n\n**6.** All of them, really: this is a reading of the text. Above all, if your boat counts as a small craft at all with nobody on board (lesson 36). Ask NIWA.\n\n**Common slip:** judging the canoe by her shape. With an outboard she’s a motorised craft.",
       "tags": [
         "niwa",
         "local-rules"

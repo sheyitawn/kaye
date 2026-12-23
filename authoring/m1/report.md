@@ -634,7 +634,7 @@ The corrections listed for units 5 to 10 were looked up on the pages as well. Th
 
 **Sources.** The rules, the accident report, NIWA’s regulations and the code for autonomous ships were read in the original where lessons use them. Of the Norwegian group’s sea trials (Kufoalor et al. 2020) only the abstract was open, and the lessons claim no more than it says.
 
-**Limits.** This is no legal advice, and the lessons say so. NIWA’s text was read, not discussed with anybody there; whether a boat without people counts as a small craft at all is an open question that goes to NIWA, LASWA and NIMASA. The rebuilt accident is a simplification from courses and speeds in the report. The numbers for “early”, “large” and “safe” are choices for a small slow boat and are marked as such.
+**Limits.** This is no legal advice, and the lessons say so. NIWA’s text was read, not discussed with anybody there; whether a boat without people counts as a small craft at all is an open question that goes to NIWA and NIMASA. (The first version of the lessons also sent learners to LASWA. That was corrected in December 2026: by the Supreme Court’s judgment NIWA v. LASWA of 5 January 2024, read in press reports, licences on inland waterways are for NIWA alone.) The rebuilt accident is a simplification from courses and speeds in the report. The numbers for “early”, “large” and “safe” are choices for a small slow boat and are marked as such.
 
 **Worth judging.** Lessons 25 to 31 build the avoider step by step in the plane of velocities. Is the step from the map to that plane (lesson 25) gentle enough? And is lesson 13 what you meet on the lagoon in practice?
 
