@@ -12,7 +12,7 @@ describe('content files', () => {
     expect(content.catalog.modules).toHaveLength(14)
     const orders = content.catalog.modules.map((m) => m.order)
     expect(orders).toEqual([...orders].sort((a, b) => a - b))
-    expect(content.catalog.modules.filter((m) => m.status === 'live').map((m) => m.id)).toEqual(['m0', 'math', 'm1'])
+    expect(content.catalog.modules.filter((m) => m.status === 'live').map((m) => m.id)).toEqual(['m0', 'math', 'm1', 'nutr'])
   })
 
   it('M0 has 6 units, 13 lessons and about 35 cards', () => {

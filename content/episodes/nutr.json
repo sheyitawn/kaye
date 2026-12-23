@@ -1,0 +1,544 @@
+[
+  {
+    "id": "nutr-ep-spoon-in-the-stew",
+    "moduleId": "nutr",
+    "unitId": "nutr-u1",
+    "type": "primer",
+    "title": "A spoon in the stew",
+    "minutes": 10,
+    "preQuestion": "Forty-five people photograph everything they eat for a week, and a fifth of it is missing. Where is it?",
+    "chapters": [
+      {
+        "title": "The missing fifth",
+        "startLine": 0
+      },
+      {
+        "title": "A spoon in the stew",
+        "startLine": 14
+      },
+      {
+        "title": "The small column",
+        "startLine": 31
+      },
+      {
+        "title": "Four groups",
+        "startLine": 49
+      },
+      {
+        "title": "The scale that’s always wrong",
+        "startLine": 65
+      },
+      {
+        "title": "Seven days",
+        "startLine": 77
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "Forty-five people take a picture of everything they eat. For a week. Every plate, before and after. They know somebody’s going to check. So how much do you think is missing?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You tell me. Have a guess.",
+        "time": 11.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "They’ve got a camera. They know they’re being watched. I’d say, nothing. A biscuit, maybe.",
+        "time": 13.91
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A fifth.",
+        "time": 19.25
+      },
+      {
+        "speaker": "HOST",
+        "text": "A fifth of the biscuits?",
+        "time": 20.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A fifth of everything. Nearly six hundred calories a day. That’s a whole meal, every day, and it isn’t in the pictures.",
+        "time": 22.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "So they cheated.",
+        "time": 30.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I don’t think so. They were volunteers. They did it carefully. And still.",
+        "time": 31.99
+      },
+      {
+        "speaker": "HOST",
+        "text": "Hang on. How does anybody know? If it isn’t in the pictures, who saw it?",
+        "time": 36.65
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They drank a special kind of water. You can measure, afterwards, how much energy a body’s really used. It doesn’t ask you anything. It just measures.",
+        "time": 42.82
+      },
+      {
+        "speaker": "HOST",
+        "text": "So one side says, this is what I ate. And the other side says, this is what I burned.",
+        "time": 53.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And there’s a hole between them. And other studies find it on the same side, too much burned, too little written. I want to go looking for it. Because if you find out where that meal went, you’ve understood half of what there is to know about your own plate.",
+        "time": 60.74
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. Where do we look first?",
+        "time": 76.26
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In the pot.",
+        "time": 79.26
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’re having lunch. Rice and stew, a piece of chicken, some tomato. You write it down. What do you write?",
+        "time": 81.32
+      },
+      {
+        "speaker": "HOST",
+        "text": "Rice. Stew. Chicken. Tomato.",
+        "time": 88.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And what’s floating on top of the stew?",
+        "time": 90.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "The oil. Well, yes. But that’s in the stew.",
+        "time": 93.79
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How much?",
+        "time": 97.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "I don’t know. My auntie made it. A bit.",
+        "time": 98.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Say it’s two tablespoons that end up on your plate. That’s not a lot, in a proper stew. Two tablespoons of palm oil is about two hundred and forty calories.",
+        "time": 102.1
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the rice?",
+        "time": 112.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two big serving spoons of rice, a bit over two hundred. So there’s more in the oil than in the rice.",
+        "time": 114.33
+      },
+      {
+        "speaker": "HOST",
+        "text": "No. The rice is half the plate. The oil’s a shine.",
+        "time": 121.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s exactly why it goes missing. We write down what takes up room. But a gram of oil has nine calories, and a gram of starch or protein has four. And the rice you’re looking at is mostly water.",
+        "time": 125.55
+      },
+      {
+        "speaker": "HOST",
+        "text": "Boiled rice is water?",
+        "time": 139.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "About two thirds of it. A tomato, nearly all of it. You could eat six tomatoes and you still wouldn’t have one spoon of oil.",
+        "time": 141.07
+      },
+      {
+        "speaker": "HOST",
+        "text": "So my eyes are measuring the wrong thing.",
+        "time": 149.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Your eyes measure size. And they’re not bad at it. But size is mostly water, and water doesn’t count. If you remember three numbers from today, take these. Four for starch and sugar. Four for protein. Nine for fat.",
+        "time": 152.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "Four, four, nine. And I should take the oil out of the stew?",
+        "time": 169.19
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. Oil’s fine. You need some. I’m only saying, it’s there. Put the bottle on the scale before you cook, and again after. Then you know, and it’s got nothing to do with willpower.",
+        "time": 174.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "So that’s the pot. But a packet’s easy. It’s all written on the back.",
+        "time": 186.99
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then let’s take a malt drink. A cold bottle, on a hot day. You turn it round. What do you read first?",
+        "time": 192.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "The sugar. It says, eleven grams.",
+        "time": 201.11
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And you think?",
+        "time": 203.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "Eleven grams, that’s all right. Two or three teaspoons.",
+        "time": 204.77
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And how much of it are you going to drink?",
+        "time": 208.22
+      },
+      {
+        "speaker": "HOST",
+        "text": "The bottle. Obviously.",
+        "time": 211.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the eleven grams are for?",
+        "time": 213.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh, come on. For a hundred.",
+        "time": 216.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For a hundred millilitres. A few mouthfuls. And in the bottle there’s three hundred and thirty. So it’s more like thirty-six grams.",
+        "time": 218.99
+      },
+      {
+        "speaker": "HOST",
+        "text": "Which is how many spoons?",
+        "time": 227.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Between eight and nine.",
+        "time": 229.71
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’d never put nine spoons of sugar in anything.",
+        "time": 231.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And nobody asks you to. That’s the point. The number on the back is true. It just isn’t about you. It’s about a hundred, or it’s about one serving, and the maker decides what a serving is. So the first thing you read isn’t the sugar. It’s the little line above it. How much is this about?",
+        "time": 234.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then I do the sum.",
+        "time": 253.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And then you do the sum. It takes ten seconds. And you can turn the bottle back again, because the front’s no use to you at all.",
+        "time": 255.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "The front said, energy.",
+        "time": 266.05
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Energy is calories. It’s a very honest word, if you think about it.",
+        "time": 267.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "But calories aren’t everything. If I eat beans and you eat biscuits, and it’s the same number, then we haven’t eaten the same thing.",
+        "time": 273.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No, we haven’t. And there’s a second way of looking, that has nothing to do with numbers. Some researchers in Brazil said, let’s not ask what’s in it. Let’s ask what’s been done to it.",
+        "time": 281.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "Processed. Bad.",
+        "time": 293.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Slower. You peel a yam and you boil it. You’ve processed it. Nearly everything’s been processed. They made four groups. The first is food you’d recognise. Yam, eggs, beans, fish, spinach. Dried, frozen, boiled, that doesn’t matter.",
+        "time": 295.24
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the second?",
+        "time": 312.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Things nobody eats by the spoon. Oil, salt, sugar. You cook with them. And when you put the first and the second together, you get the third. Bread from a bakery, dried fish with salt, cheese. Food with a few things in it.",
+        "time": 313.73
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the fourth is the evil one.",
+        "time": 329.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The fourth is made in a factory, out of things you don’t have in your kitchen. And I’ll give you a test. You turn the packet round and read the list. And you ask, could I buy that at the market in Yaba?",
+        "time": 332.37
+      },
+      {
+        "speaker": "HOST",
+        "text": "Flour. Sugar. Salt. Palm oil. Yes, yes.",
+        "time": 348.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Glucose-fructose syrup?",
+        "time": 350.9
+      },
+      {
+        "speaker": "HOST",
+        "text": "No.",
+        "time": 352.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Emulsifier? Flavouring? Colour?",
+        "time": 353.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’d get some funny looks.",
+        "time": 356.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One of those is enough. Then it’s group four. And that doesn’t tell you it’s poison. It tells you what kind of thing it is. Whether it does something to you, that’s a separate question. Twenty people moved into a hospital for a month to find out. We’ll come to them.",
+        "time": 358.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "You can’t stop there.",
+        "time": 375.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I can. Because first we need to finish with the missing meal.",
+        "time": 377.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "Right. So we’ve got the oil. We’ve got the bottle that was three times as big as I thought. What else is missing?",
+        "time": 383.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The things on top and the things in between. There’s a study where they watched what people ate, and then asked them. The rice, the meat, that’s all there. What’s gone is the mustard. The tomato in the sandwich. The dressing. And what you tasted at the stove.",
+        "time": 392.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "So people leave out what they’re ashamed of.",
+        "time": 409.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what everybody expects. And it does happen, a bit. We like to look good, even in our own notebook. But somebody went through twenty-nine studies. And they didn’t find that it’s mostly the unhealthy things. It’s the things you can’t see.",
+        "time": 412.87
+      },
+      {
+        "speaker": "HOST",
+        "text": "Good. Then I’ll simply write for longer. Four weeks instead of one. Then it’ll even out.",
+        "time": 429.02
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Will it? Let’s say you’ve got a scale at home, and it’s wrong. Sometimes it’s a bit over, sometimes a bit under. You step on it thirty times. What happens?",
+        "time": 434.7
+      },
+      {
+        "speaker": "HOST",
+        "text": "It evens out.",
+        "time": 444.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if it always shows two kilos less?",
+        "time": 446.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I’ve got thirty times two kilos less.",
+        "time": 449.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And you’d be very happy, and it’d be very neat, and it would be wrong every single time. The rice you guess is the first scale. The oil you forget is the second one. You can write for a year, and the oil still won’t be in it.",
+        "time": 452.38
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what’s the use? If the log’s wrong, and it stays wrong?",
+        "time": 470.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Ask it a different question. Don’t ask, how many calories. Ask, when did I eat vegetables this week? Where does the sugar come from? What did I eat when I wasn’t hungry? It answers that very well.",
+        "time": 474.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what do I do tomorrow?",
+        "time": 488.77
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You take a notebook. Seven days, and there has to be a weekend in it, because you eat differently at the weekend. You write it down straight away, not in the evening. Because in the evening you’ll still remember the rice. You won’t remember the spoon.",
+        "time": 491.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "With a scale?",
+        "time": 507.11
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For a week. Guess first, then weigh. It’s not for the number. It’s so that your eyes learn something. Then put it away.",
+        "time": 508.43
+      },
+      {
+        "speaker": "HOST",
+        "text": "And everything goes in. The oil, the drinks, what I tasted.",
+        "time": 516.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And one word on why. Hungry. Bored. It was somebody’s birthday. And at the end of the week you count how often it says hungry.",
+        "time": 520.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if I start eating better, because I’m writing it down?",
+        "time": 529.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you’ve ruined the measurement and done yourself a favour. No, seriously. For this one week, eat as you always do. You want to see what’s there.",
+        "time": 534
+      },
+      {
+        "speaker": "HOST",
+        "text": "Is there anybody who shouldn’t do this?",
+        "time": 543.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes. If you’ve ever had trouble with food, with counting, with being afraid of eating, then leave the numbers out, or leave it. And if you notice in the first week that you can’t stop thinking about it, then close the notebook. It’s a tool. It isn’t a test.",
+        "time": 546.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me try to put it together. One. Four, four, nine. Oil’s small and it’s big.",
+        "time": 563.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes.",
+        "time": 569.34
+      },
+      {
+        "speaker": "HOST",
+        "text": "Two. On the packet, first look what the number’s about. Then the number.",
+        "time": 570.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And how much of it’s really yours.",
+        "time": 575.55
+      },
+      {
+        "speaker": "HOST",
+        "text": "And three. If something’s always missing, writing for longer doesn’t help. You have to go and look for it.",
+        "time": 578.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "With a scale, once, in the kitchen. And next time we’ll talk about those twenty people in the hospital. And how you find out who’s telling you the truth about food, and who’s only telling you a story.",
+        "time": 584.79
+      }
+    ],
+    "takeaways": [
+      "Four, four, nine: a gram of carbohydrate or protein has 4 kcal, a gram of fat 9, and water none. That’s why two spoons of oil outweigh two spoons of rice.",
+      "On a packet, read first what the number is about: 100 g, 100 ml or a “serving”. Then work out your own share.",
+      "What’s missing every day stays missing, however long you write. A food log is good for patterns, not for exact calories."
+    ],
+    "showNotes": "Goes with unit 1, Your plate in numbers. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Gibson and others, Principles of Nutritional Assessment, 3rd ed., chapters 3 and 4 (LibreTexts)",
+        "url": "https://med.libretexts.org/Bookshelves/Nutrition/Principles_of_Nutritional_Assessment_3e_(Gibson_et_al.)"
+      },
+      {
+        "title": "University of Hawai‘i at Mānoa, Human Nutrition: 2020 Edition, chapters 1 and 12",
+        "url": "https://pressbooks.oer.hawaii.edu/humannutrition2/"
+      },
+      {
+        "title": "Monteiro and others 2019, Ultra-processed foods: what they are and how to identify them",
+        "url": "https://doi.org/10.1017/S1368980018003762"
+      },
+      {
+        "title": "USDA FoodData Central: rice, palm oil, tomato, sugar",
+        "url": "https://fdc.nal.usda.gov/"
+      },
+      {
+        "title": "Levinson and others 2017 on calorie apps and eating disorders, read through Duke University’s page “The Trouble with Tracking”",
+        "url": "https://psychiatry.duke.edu/blog/trouble-tracking"
+      }
+    ],
+    "reviewNotes": [
+      "Illustrations, not reports: the lunch with the auntie’s stew, the malt drink (11 g sugar per 100 ml, the made-up label from lesson 3), the bathroom scale.",
+      "The missing fifth: Boushey and others 2017, as reported in Gibson, section 3.2: 45 adults, 7.5 days, 2,353 kcal a day from the photographs against 2,932 kcal used, measured with doubly labelled water; 580 kcal or 20%. The book calls them community-dwelling men and women. “Volunteers” and “carefully” are the episode’s words.",
+      "The gap could in part be real under-eating during the week, not only things left out. The episode says “isn’t in the pictures” for both; lesson 11 tells the two apart.",
+      "Two tablespoons of palm oil: 27.2 g × 8.84 = 240 kcal. Two serving spoons of boiled rice, 80 g each: 208 kcal. Boiled rice is 68% water. Six raw tomatoes of 100 g: 108 kcal, one tablespoon of oil: 120.",
+      "The bottle: 330 ml × 11 g per 100 ml = 36 g; a teaspoon of sugar weighs 4.2 g, so 8.6 teaspoons.",
+      "NOVA: Monteiro and others 2019. Flavourings, colours and emulsifiers mark group 4; preservatives alone don’t.",
+      "Left out most often: tomatoes, mustard, peppers and other additions (Gibson, section 4.2). The review of 29 studies: section 4.3.",
+      "Twenty people in a hospital: Hall and others 2019, 14 days on each of two diets, told in unit 2."
+    ],
+    "audioUrl": "audio/nutr-ep-spoon-in-the-stew.mp3",
+    "seconds": 598.2
+  }
+]

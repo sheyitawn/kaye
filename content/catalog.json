@@ -64,18 +64,17 @@
       "title": "Food Science, Nutrition & Lifestyle",
       "kind": "broad",
       "description": "How food, ultra-processing, exercise, sleep and stress change the body, read through the evidence.",
-      "hours": { "core": 85, "full": 90 },
-      "status": "coming-soon",
+      "hours": { "core": 110, "full": 110 },
+      "status": "live",
       "weeks": [2, 10],
       "books": [
-        { "title": "Understanding Nutrition, 17th ed.", "authors": "Whitney, Rolfes & Maier (2025)", "read": "S", "core": true },
-        { "title": "Exercise Physiology, 9th ed.", "authors": "McArdle, Katch & Katch (2023)", "read": "S", "core": true },
-        { "title": "Ultra-processed diet trial, Cell Metabolism 30(1)", "authors": "Hall et al. (2019)", "read": "F" },
-        { "title": "Ultra-Processed People", "authors": "Chris van Tulleken (2023)", "read": "F" },
-        { "title": "Burn", "authors": "Herman Pontzer (2021)", "read": "F" },
-        { "title": "Why Zebras Don't Get Ulcers, 3rd ed.", "authors": "Robert Sapolsky (2004)", "read": "S" },
-        { "title": "Why We Sleep (with Guzey's critique)", "authors": "Matthew Walker (2017)", "read": "K" },
-        { "title": "Outlive", "authors": "Peter Attia (2023)", "read": "S" }
+        { "title": "Human Nutrition: 2020 Edition", "authors": "University of Hawai‘i at Mānoa (2020)", "read": "S", "core": true },
+        { "title": "Open Textbook of Exercise Physiology", "authors": "MacIntosh, ed. (2025)", "read": "S", "core": true },
+        { "title": "Intermediate Nutrition", "authors": "Lindshield", "read": "S" },
+        { "title": "Principles of Nutritional Assessment, 3rd ed.", "authors": "Gibson and others (2026)", "read": "S" },
+        { "title": "Psychology 2e, chapters 4 and 14", "authors": "OpenStax (2020)", "read": "S" },
+        { "title": "Chemistry of Cooking", "authors": "Rodriguez-Velazquez", "read": "S" },
+        { "title": "Studies and official documents", "authors": "Hall, Monteiro, Pontzer and others", "read": "F" }
       ],
       "project": "A 4-week personal experiment: NOVA-sort a week of food, change diet and training, predict the deficit and compare."
     },

@@ -3714,6 +3714,84 @@ a.card.module-tile,
 .block-diagram .segmented {
   margin-bottom: 8px;
 }
+.meal-rows {
+  margin: 8px 0;
+}
+.meal-row {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+}
+.meal-row .btn {
+  min-width: 44px;
+  min-height: 40px;
+  padding: 0;
+  font-size: 1.2rem;
+}
+.meal-n {
+  min-width: 24px;
+  text-align: center;
+}
+.packet {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid var(--ink);
+  background: var(--surface);
+  font-size: 0.86rem;
+  margin-bottom: 4px;
+}
+.packet caption {
+  font-weight: 800;
+  text-align: left;
+  padding-bottom: 6px;
+}
+.packet th,
+.packet td {
+  padding: 6px 8px;
+  border-top: 1px solid var(--line);
+  text-align: right;
+}
+.packet th[scope='row'] {
+  text-align: left;
+}
+.packet-bar {
+  display: block;
+  height: 5px;
+  margin-top: 3px;
+  border-radius: 3px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+.packet-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+}
+.hunt {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--surface-2);
+  margin-bottom: 8px;
+}
+.hunt button {
+  min-height: 38px;
+  padding: 0 10px;
+  border: 2px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+  font-weight: 700;
+  cursor: pointer;
+}
+.hunt button[data-state='hit'] {
+  background: var(--soft-primary);
+  border-color: var(--plot-1);
+}
+.hunt button[data-state='miss'] {
+  border-style: dashed;
+  color: var(--ink-3);
+}
 .trace {
   margin-top: 8px;
 }

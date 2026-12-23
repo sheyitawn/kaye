@@ -1,0 +1,123 @@
+{
+  "id": "nutr",
+  "title": "Food Science, Nutrition & Lifestyle",
+  "kind": "broad",
+  "summary": "What food, movement, stress and sleep do to a body, and how anybody could know: from your own plate to a four-week experiment on yourself.",
+  "hours": {
+    "core": 110,
+    "full": 110
+  },
+  "books": [
+    {
+      "id": "human-nutrition",
+      "title": "Human Nutrition: 2020 Edition",
+      "authors": "University of Hawai‘i at Mānoa",
+      "year": 2020,
+      "role": "spine",
+      "read": "S",
+      "notes": "Free to read online. Each page names its licence: CC BY 4.0 or CC BY-NC-SA 4.0."
+    },
+    {
+      "id": "exercise-physiology",
+      "title": "Open Textbook of Exercise Physiology",
+      "authors": "MacIntosh (ed.)",
+      "year": 2025,
+      "role": "spine",
+      "read": "S",
+      "notes": "Free to read online, CC BY-NC 4.0. Five chapters aren’t written yet."
+    },
+    {
+      "id": "intermediate-nutrition",
+      "title": "Intermediate Nutrition",
+      "authors": "Lindshield",
+      "year": 2025,
+      "role": "support",
+      "read": "S",
+      "notes": "Free to read on LibreTexts, CC BY-NC-SA 4.0. The year is that of the page as read."
+    },
+    {
+      "id": "nutritional-assessment",
+      "title": "Principles of Nutritional Assessment, 3rd ed.",
+      "authors": "Gibson and others",
+      "year": 2026,
+      "role": "reference",
+      "read": "S",
+      "notes": "Free to read online, CC BY 4.0. Read on LibreTexts; the authors keep the newest version on nutritionalassessment.org."
+    },
+    {
+      "id": "psychology",
+      "title": "Psychology 2e, chapters 4 and 14",
+      "authors": "OpenStax",
+      "year": 2020,
+      "role": "support",
+      "read": "S",
+      "notes": "Free to read online, CC BY 4.0."
+    },
+    {
+      "id": "chemistry-of-cooking",
+      "title": "Chemistry of Cooking",
+      "authors": "Rodriguez-Velazquez",
+      "year": 2026,
+      "role": "support",
+      "read": "S",
+      "notes": "Free to read on LibreTexts, CC BY-NC-SA 4.0. The year is that of the page as read."
+    },
+    {
+      "id": "studies",
+      "title": "Studies and official documents",
+      "authors": "Hall, Monteiro, Pontzer and others",
+      "year": 2019,
+      "role": "support",
+      "read": "F",
+      "notes": "The original papers behind each contested claim, with links."
+    }
+  ],
+  "moduleMap": {
+    "prompt": "On one page, from memory: how do food, movement, stress and sleep work together in one body? Draw a day as a circle: eat, move, rest, sleep. Hang the eighteen units on it, each with its big idea, and mark which ones rest on strong evidence.",
+    "keyPoints": [
+      "Four, four, nine: a food’s energy comes from its grams of carbohydrate, protein and fat",
+      "A trial shows a cause; watching people shows only what goes together",
+      "Digestion takes food apart, absorption lets it in, the liver sorts it",
+      "Starch and sugar become glucose; fibre feeds the gut",
+      "The kind of fat matters more than the amount",
+      "Protein is built and broken down all day",
+      "Cells turn food and oxygen into ATP by three routes",
+      "Body weight follows the balance of energy, and both sides of it answer back",
+      "Water and salt: the kidney keeps the level",
+      "Vitamins and minerals: small amounts, large effects",
+      "Heat changes food: browning, setting, losing vitamins",
+      "Ultra-processed food made people eat more in a controlled trial",
+      "The heart delivers, the muscle extracts; training improves both",
+      "Overload, recovery, a little more: that’s training",
+      "Stress helps for minutes and harms over months",
+      "Two forces time sleep: the pressure of being awake and the body’s clock",
+      "Needs change from the womb to old age, and with place and money",
+      "One change, one measure, enough days: an experiment on yourself"
+    ]
+  },
+  "exam": {
+    "passMark": 0.8,
+    "draw": 54,
+    "pool": []
+  },
+  "capstone": [],
+  "coming": [
+    "Who says so?",
+    "From the plate to the blood",
+    "Sugar, starch and fibre",
+    "Fat",
+    "Protein",
+    "The engine",
+    "Energy in, energy out",
+    "Water and salt",
+    "Small but vital",
+    "What happens in the kitchen",
+    "Made to be eaten",
+    "Muscle, heart and breath",
+    "Training",
+    "Stress",
+    "Sleep",
+    "A whole life",
+    "Four weeks on yourself"
+  ]
+}

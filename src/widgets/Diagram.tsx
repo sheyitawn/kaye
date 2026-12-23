@@ -129,6 +129,12 @@ import { Modes } from './Modes'
 import { Programs } from './Programs'
 import { Qos, type QosParams } from './Qos'
 import { Watchdog, type WatchdogParams } from './Watchdog'
+import { Meal } from './Meal'
+import { Packet } from './Packet'
+import { Hunt } from './Hunt'
+import { Needs, type NeedsParams } from './Needs'
+import { Heap, type HeapParams } from './Heap'
+import type { HuntSetup, MealSetup, PacketSetup } from '../engine/food'
 import { Faulttree } from './Faulttree'
 import { Risk, type RiskParams } from './Risk'
 import { Envelope, type EnvelopeParams } from './Envelope'
@@ -959,6 +965,21 @@ export function Diagram({
       break
     case 'watchdog':
       body = <Watchdog params={p as unknown as WatchdogParams} />
+      break
+    case 'meal':
+      body = <Meal params={p as unknown as MealSetup} />
+      break
+    case 'packet':
+      body = <Packet params={p as unknown as PacketSetup} />
+      break
+    case 'hunt':
+      body = <Hunt params={p as unknown as HuntSetup} />
+      break
+    case 'needs':
+      body = <Needs params={p as unknown as NeedsParams} />
+      break
+    case 'heap':
+      body = <Heap params={p as unknown as HeapParams} />
       break
     case 'faulttree':
       body = <Faulttree params={p as unknown as FaultTreeSetup} />
