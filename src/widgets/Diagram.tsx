@@ -51,6 +51,22 @@ import { Stand, type StandParams } from './Stand'
 import { Ghost, type GhostParams } from './Ghost'
 import { Parts, type PartsParams } from './Parts'
 import { Lane, type LaneParams } from './Lane'
+import { Wobble, type WobbleParams } from './Wobble'
+import { Causes, type CausesParams } from './Causes'
+import { Scan, type ScanParams } from './Scan'
+import { Stamp, type StampParams } from './Stamp'
+import { Ring, type RingParams } from './Ring'
+import { Gates, type GatesParams } from './Gates'
+import { Stories, type StoriesParams } from './Stories'
+import { Harbour, type HarbourParams } from './Harbour'
+import { Gridmap, type GridmapParams } from './Gridmap'
+import { Hatch, type HatchParams } from './Hatch'
+import { Posts, type PostsParams } from './Posts'
+import { Slam, type SlamParams } from './Slam'
+import { Web, type WebParams } from './Web'
+import { Policy, type PolicyParams } from './Policy'
+import { Coast, type CoastParams } from './Coast'
+import { Places, type PlacesParams } from './Places'
 import { Pilot, type PilotParams } from './Pilot'
 import { Schedule, type ScheduleParams } from './Schedule'
 import { Blocks, type BlocksParams } from './Blocks'
@@ -637,6 +653,54 @@ export function Diagram({
       break
     case 'lane':
       body = <Lane params={p as unknown as LaneParams} />
+      break
+    case 'wobble':
+      body = <Wobble params={p as unknown as WobbleParams} />
+      break
+    case 'causes':
+      body = <Causes params={p as unknown as CausesParams} />
+      break
+    case 'scan':
+      body = <Scan params={p as unknown as ScanParams} />
+      break
+    case 'stamp':
+      body = <Stamp params={p as unknown as StampParams} />
+      break
+    case 'ring':
+      body = <Ring params={p as unknown as RingParams} />
+      break
+    case 'gates':
+      body = <Gates params={p as unknown as GatesParams} />
+      break
+    case 'stories':
+      body = <Stories params={p as unknown as StoriesParams} />
+      break
+    case 'harbour':
+      body = <Harbour params={p as unknown as HarbourParams} />
+      break
+    case 'gridmap':
+      body = <Gridmap params={p as unknown as GridmapParams} />
+      break
+    case 'hatch':
+      body = <Hatch params={p as unknown as HatchParams} />
+      break
+    case 'posts':
+      body = <Posts params={p as unknown as PostsParams} />
+      break
+    case 'slam':
+      body = <Slam params={p as unknown as SlamParams} />
+      break
+    case 'web':
+      body = <Web params={p as unknown as WebParams} />
+      break
+    case 'policy':
+      body = <Policy params={p as unknown as PolicyParams} />
+      break
+    case 'coast':
+      body = <Coast params={p as unknown as CoastParams} />
+      break
+    case 'places':
+      body = <Places params={p as unknown as PlacesParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

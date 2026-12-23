@@ -13,6 +13,8 @@ import { askGoal, type AskSetup, bentGoal, fixGoal, fanGoal, type BentSetup, typ
 import { dialGoal, swingGoal, helmGoal, voyageGoal, type DialSetup, type SwingSetup, type HelmSetup, type VoyageSetup } from '../src/engine/heading'
 import { combGoal, swarmGoal, voteGoal, tagsGoal, type CombSetup, type SwarmSetup, type VoteSetup, type TagsSetup } from '../src/engine/swarm'
 import { dockGoal, kicksGoal, loadsGoal, crossesGoal, standGoal, ghostGoal, partsGoal, laneGoal, type DockSetup, type KicksSetup, type LoadsSetup, type CrossesSetup, type StandSetup, type GhostSetup, type PartsSetup, type LaneSetup } from '../src/engine/steerPics'
+import { wobbleGoal, causesGoal, scanGoal, stampGoal, ringGoal, gatesGoal, storiesGoal, harbourGoal, type WobbleSetup, type CausesSetup, type ScanSetup, type StampSetup, type RingSetup, type GatesSetup, type StoriesSetup, type HarbourSetup } from '../src/engine/where'
+import { gridmapGoal, hatchGoal, postsGoal, slamGoal, webGoal, policyGoal, coastGoal, placesGoal, type PlacesSetup, type GridmapSetup, type HatchSetup, type PostsSetup, type SlamSetup, type WebSetup, type PolicySetup, type CoastSetup } from '../src/engine/drawmap'
 import { spinGoal, overlayGoal, relaxGoal, patternGoal, type SpinSetup, type OverlaySetup, type RelaxSetup, type PatternSetup } from '../src/engine/turns'
 import { pilotGoal, scheduleGoal, blocksGoal, springsGoal, tossGoal, suspectsGoal, fleetGoal, type PilotSetup, type ScheduleSetup, type BlocksSetup, type SpringsSetup, type TossSetup, type SuspectsSetup, type FleetSetup } from '../src/engine/kalman'
 import { cluesGoal, roundsGoal, bedGoal, pingGoal, bitsGoal, lostGoal, gateGoal, bananaGoal, beaconsGoal, ribbonGoal, mouldGoal, type CluesSetup, type RoundsSetup, type SeabedSetup, type PingSetup, type BitsSetup, type LostSetup, type GateSetup, type BananaSetup, type BeaconsSetup, type RibbonSetup, type MouldSetup } from '../src/engine/evidence'
@@ -310,6 +312,22 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'ghost' && p.goal) expect(ghostGoal(p as unknown as GhostSetup), id).toBe('open')
       if (d.widget === 'parts' && p.goal) expect(partsGoal(p as unknown as PartsSetup), id).toBe('open')
       if (d.widget === 'lane' && p.goal) expect(laneGoal(p as unknown as LaneSetup), id).toBe('open')
+      if (d.widget === 'wobble' && p.goal) expect(wobbleGoal(p as unknown as WobbleSetup), id).toBe('open')
+      if (d.widget === 'causes' && p.goal) expect(causesGoal(p as unknown as CausesSetup), id).toBe('open')
+      if (d.widget === 'scan' && p.goal) expect(scanGoal(p as unknown as ScanSetup), id).toBe('open')
+      if (d.widget === 'stamp' && p.goal) expect(stampGoal(p as unknown as StampSetup), id).toBe('open')
+      if (d.widget === 'ring' && p.goal) expect(ringGoal(p as unknown as RingSetup), id).toBe('open')
+      if (d.widget === 'gates' && p.goal) expect(gatesGoal(p as unknown as GatesSetup), id).toBe('open')
+      if (d.widget === 'stories' && p.goal) expect(storiesGoal(p as unknown as StoriesSetup), id).toBe('open')
+      if (d.widget === 'harbour' && p.goal) expect(harbourGoal(p as unknown as HarbourSetup), id).toBe('open')
+      if (d.widget === 'gridmap' && p.goal) expect(gridmapGoal(p as unknown as GridmapSetup), id).toBe('open')
+      if (d.widget === 'hatch' && p.goal) expect(hatchGoal(p as unknown as HatchSetup), id).toBe('open')
+      if (d.widget === 'posts' && p.goal) expect(postsGoal(p as unknown as PostsSetup), id).toBe('open')
+      if (d.widget === 'slam' && p.goal) expect(slamGoal(p as unknown as SlamSetup), id).toBe('open')
+      if (d.widget === 'web' && p.goal) expect(webGoal(p as unknown as WebSetup), id).toBe('open')
+      if (d.widget === 'policy' && p.goal) expect(policyGoal(p as unknown as PolicySetup), id).toBe('open')
+      if (d.widget === 'coast' && p.goal) expect(coastGoal(p as unknown as CoastSetup), id).toBe('open')
+      if (d.widget === 'places' && p.goal) expect(placesGoal(p as unknown as PlacesSetup), id).toBe('open')
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
       if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')

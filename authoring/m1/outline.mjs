@@ -307,17 +307,47 @@ One boat, from start to finish | 15 | C | Design, test and defend a whole contro
     title: 'Where am I? Localisation and maps',
     why: 'GPS drops out under bridges and beside tall quays. This unit covers finding the pose from sensors and a map.',
     lessons: `
-Motion models | 12 | A | Sample where a robot might be after a noisy move | TH 5.1~ 5.2 5.3
-Odometry and maps | 10 | U | Compare the odometry and velocity models | TH 5.4 5.5; LP 13.4~
-Beam models of a range sensor | 12 | U | Break a range reading into its four causes | TH 6.1 6.2 6.3; FD 2.5
-Likelihood fields and landmarks | 12 | A | Score a scan or a landmark against a map | TH 6.4 6.5~ 6.6 6.7; FD 2.6~
-Markov localisation | 12 | U | Classify a localisation problem and follow the belief through it | TH 7.1~ 7.2 7.3 7.4
-EKF localisation and matching landmarks | 14 | A | Localise from buoys, with and without knowing which is which | TH 7.5 7.6 7.7~ 7.8
-Monte Carlo localisation | 14 | A | Run MCL and choose the particle count | TH 8.1~ 8.2 8.3
-Getting lost and recovering | 12 | C | Detect a wrong belief and recover from it | TH 8.3 8.4 8.5
-Occupancy grids | 14 | A | Update a grid cell in log odds | TH 9.1 9.2 9.3~ 9.4~; FD 2.4 3.3~ 3.4
-SLAM | 14 | U | Explain why mapping and localising must be solved together | TH 10.1 10.2 10.3 11^ 12^ 13^ 14^
-Deciding under uncertainty | 12 | U | Weigh the cost of a wrong decision, not only its probability | TH 15^ 16^; FD 5.1~ 5.2 5.3~ 5.4^ 5.5^`,
+Three numbers for a place | 14 | U | Say what a motion model is, and why its noise should be too large | TH 5.1~ 5.2
+Shake the order, not the place | 14 | A | Sample where a boat may be after a noisy order | TH 5.3
+Could it have got there? | 13 | A | Judge a move by the order it would have needed | TH 5.3
+Turn, go, turn | 15 | A | Take a piece of log apart and sample with it | TH 5.4; LP 13.4~
+Not through the quay | 12 | U | Bring the map into the motion model | TH 5.5
+One reading, many worlds | 13 | U | Tell forward from inverse sensor models | TH 6.1 6.2; FD 2.5 2.6~
+Four reasons for a distance | 14 | U | Break a range reading into its four causes | TH 6.3
+Let the log set the numbers | 13 | A | Fit a sensor model to a log | TH 6.3
+A whole sweep at once | 14 | A | Score a sweep without getting too sure | TH 6.3 6.7
+A soft map | 13 | A | Score a sweep with a likelihood field | TH 6.4
+Lay the small map on the big one | 12 | U | Match a small map to a large one | TH 6.5~
+A buoy, a distance, a bearing | 13 | A | Turn a sighting of a landmark into poses | TH 6.6 6.7
+Three ways to be lost | 12 | U | Classify a localisation problem | TH 7.1~ 7.2
+Three gates | 14 | A | Follow the belief of a Markov localiser by hand | TH 7.3 7.4
+Big squares, stuck boat | 13 | A | Choose the size of the squares and count the work | TH 8.1~ 8.2
+Buoys with names | 13 | A | Localise with an EKF, landmark by landmark | TH 7.5
+Whose light is that? | 13 | A | Match landmarks by surprise, and know when not to | TH 7.6 7.8
+Two stories at once | 12 | U | Carry several hypotheses until the readings decide | TH 7.7~
+A swarm in the harbour | 13 | A | Run Monte Carlo localisation | TH 8.3
+How many guesses? | 12 | A | Choose the number of particles | TH 8.3
+Too good a sensor | 11 | U | Explain why a sharp sensor can kill the swarm | TH 8.3
+Somebody carried her off | 13 | C | Detect a wrong belief and recover from it | TH 8.3
+People on the quay | 12 | A | Leave out readings that somebody stood in the way of | TH 8.4
+Which way for which harbour? | 12 | C | Choose and test a localisation method | TH 7.8 8.5
+Ten thousand yes-or-no questions | 14 | A | Update a grid map in log odds | TH 9.1 9.2; FD 3.4
+What one beam says | 13 | A | Use and learn an inverse sensor model | TH 9.2 9.3~
+The door that vanished | 11 | U | Say what is lost when squares are treated one by one | TH 9.4~
+Two sensors, two maps | 11 | A | Join maps of sensors that see different things | TH 9.2; FD 2.5
+Things that move | 11 | U | Give the squares of a map a speed | FD 3.3~ 3.4
+Rooms and roads | 11 | U | Compare grids with maps of places | FD 2.4
+Hen and egg | 12 | U | Explain why mapping and localising must be solved together | TH 10.1
+One table for everything | 15 | A | Work out EKF SLAM on a line by hand | TH 10.2
+An old friend repairs everything | 12 | A | Say what a closed loop does to boat and map | TH 10.2 10.3
+Ghosts on the chart | 12 | A | Keep a landmark map free of ghosts and twins | TH 10.3
+Springs instead of doubts | 13 | A | Solve a small map as a net of springs | TH 11^
+Forgetting costs links | 11 | U | Explain what an online filter loses by forgetting poses | TH 12^
+Take turns | 13 | U | Describe EM mapping, step-by-step mapping and closing a ring | TH 13^ 14^
+What does a mistake cost? | 13 | A | Turn a belief and a price list into a decision | FD 5.1~ 5.2
+A plan for every place | 15 | A | Work out a policy by value iteration | TH 15^; FD 5.3~
+Look first, or go? | 14 | A | Work out what a look is worth before taking it | TH 16^
+The long way is safer | 14 | C | Plan a way that keeps the doubt small | TH 16^; FD 5.4^ 5.5^`,
   },
   {
     title: 'Guidance, navigation and control at sea',

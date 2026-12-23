@@ -150,7 +150,7 @@ One entry per unit: what was built, how the objectives are covered, and what to 
 
 **Numbers.** All 57 number answers and 77 figures from the last five lessons and the problems were worked out a second time by a separate script. The motion code has tests of its own.
 
-**Corrections to the book.** The tanker of example 5.8 has printed matrices that don't follow from its own parameters. The lesson uses the ones I worked out; the conclusion is the same. Figure 5.9 is a source, not a saddle. Both are in the errata table.
+**Corrections to the book.** The tanker of example 5.8 has printed matrices that don't follow from its own parameters. The lesson uses the ones I worked out; the conclusion is the same. The equations printed beside figure 5.9 have the eigenvalues 1 and 3, which makes a source; the picture shows a saddle, so the two don’t belong together. Both are in the errata table.
 
 **Episode.** "The ship that won’t go straight", 10 minutes, 6 chapters: what a state is, maps with arrows, the tanker, energy that only falls, and a lagoon that tips. Speech recognition caught 80% of the words, with the misses mostly in very short lines. The leaf, the broom, the marble and the village are illustrations, marked as such in `reviewNotes`.
 
@@ -445,3 +445,75 @@ Problem m1-p187 designs a whole heading autopilot, and uses the unit from end to
 **Worth judging.** Lessons 13 and 14 carry the Riccati equation. Is one worked line per step enough there, or would a second worked example help?
 
 **Episode.** "A guess at the helm", 8 minutes, 6 chapters: a broom on the palm of your hand, what a mistake is worth to you, a football match on the radio as a picture of the observer, why you may steer by a guess, and what no proof promises. Speech recognition caught 81% of the words. The broom and the football are illustrations, marked as such in `reviewNotes`.
+
+## Unit 11, Where am I? Localisation and maps
+
+41 lessons, 525 minutes, 534 steps, 128 cards, 41 problems with full solutions, 30 reading chunks.
+
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Say what a motion model is, and why its noise should be too large | l1 | typed, predict (wobble), multi, sort, mcq, typed (number), match | 3 | m1-p188 |
+| Sample where a boat may be after a noisy order | l2 | typed (number), predict (wobble), match, typed, mcq | 3 | m1-p189 |
+| Judge a move by the order it would have needed | l3 | sort, typed (number), predict (wobble), mcq | 3 | m1-p190 |
+| Take a piece of log apart and sample with it | l4 | typed (number), predict (wobble), order, mcq | 4 | m1-p191 |
+| Bring the map into the motion model | l5 | typed (number), predict (wobble), multi, mcq, typed | 3 | m1-p192 |
+| Tell forward from inverse sensor models | l6 | sort, predict (scan), match, typed (number), mcq, typed | 3 | m1-p193 |
+| Break a range reading into its four causes | l7 | match, sort, predict (causes), typed (number), mcq, multi, typed | 3 | m1-p194 |
+| Fit a sensor model to a log | l8 | typed (number), order, predict (causes), mcq, typed | 3 | m1-p195 |
+| Score a sweep without getting too sure | l9 | predict (scan), typed (number), multi, predict (plot), sort, typed | 3 | m1-p196 |
+| Score a sweep with a likelihood field | l10 | typed (number), predict (scan), sort, mcq, order, typed | 3 | m1-p197 |
+| Match a small map to a large one | l11 | mcq, predict (stamp), typed (number), multi, typed | 3 | m1-p198 |
+| Turn a sighting of a landmark into poses | l12 | typed (number), predict (ring), mcq, sort, typed | 3 | m1-p199 |
+| Classify a localisation problem | l13 | mcq, sort, predict (gates), match, multi, typed | 3 | m1-p200 |
+| Follow the belief of a Markov localiser by hand | l14 | typed (number), predict (gates), sort, mcq, typed | 3 | m1-p201 |
+| Choose the size of the squares and count the work | l15 | typed (number), predict (plot), mcq, multi | 3 | m1-p202 |
+| Localise with an EKF, landmark by landmark | l16 | typed (number), predict (fix), mcq, sort, typed | 3 | m1-p203 |
+| Match landmarks by surprise, and know when not to | l17 | typed (number), predict (gate), order, predict (tags), multi, mcq, typed | 3 | m1-p204 |
+| Carry several hypotheses until the readings decide | l18 | typed (number), predict (stories), mcq, multi, match, typed | 3 | m1-p205 |
+| Run Monte Carlo localisation | l19 | order, predict (harbour), typed (number), mcq, multi, typed | 3 | m1-p206 |
+| Choose the number of particles | l20 | typed (number), predict (plot), sort, multi, typed | 3 | m1-p207 |
+| Explain why a sharp sensor can kill the swarm | l21 | typed (number), predict (harbour), match, mcq, multi, typed | 3 | m1-p208 |
+| Detect a wrong belief and recover from it | l22 | predict (harbour), typed (number), mcq, predict (plot), multi, typed | 3 | m1-p209 |
+| Leave out readings that somebody stood in the way of | l23 | typed, typed (number), predict (plot), mcq, sort | 3 | m1-p210 |
+| Choose and test a localisation method | l24 | match, mcq, typed (number), order, multi, typed | 3 | m1-p211 |
+| Update a grid map in log odds | l25 | mcq, typed (number), typed, predict (gridmap), sort | 3 | m1-p212 |
+| Use and learn an inverse sensor model | l26 | sort, predict (plot), typed (number), mcq, predict (gridmap), order, typed | 3 | m1-p213 |
+| Say what is lost when squares are treated one by one | l27 | typed (number), predict (hatch), mcq, sort, multi, typed | 3 | m1-p214 |
+| Join maps of sensors that see different things | l28 | typed (number), predict (plot), sort, mcq, typed | 3 | m1-p215 |
+| Give the squares of a map a speed | l29 | typed (number), predict (plot), mcq, sort, typed | 3 | m1-p216 |
+| Compare grids with maps of places | l30 | typed (number), predict (places), order, typed, sort, match | 3 | m1-p217 |
+| Explain why mapping and localising must be solved together | l31 | mcq, predict (slam), typed (number), sort, match, typed | 3 | m1-p218 |
+| Work out EKF SLAM on a line by hand | l32 | typed (number), sort, predict (posts), mcq, typed | 3 | m1-p219 |
+| Say what a closed loop does to boat and map | l33 | predict (slam), order, mcq, typed (number), multi, typed | 3 | m1-p220 |
+| Keep a landmark map free of ghosts and twins | l34 | typed, predict (slam), typed (number), predict (plot), mcq, sort, multi | 3 | m1-p221 |
+| Solve a small map as a net of springs | l35 | typed (number), predict (web), mcq, sort, typed | 3 | m1-p222 |
+| Explain what an online filter loses by forgetting poses | l36 | predict (web), typed (number), mcq, match, multi, typed | 3 | m1-p223 |
+| Describe EM mapping, step-by-step mapping and closing a ring | l37 | order, typed (number), mcq, predict (relax), match, typed | 3 | m1-p224 |
+| Turn a belief and a price list into a decision | l38 | typed (number), match, predict (plot), multi, typed | 4 | m1-p225 |
+| Work out a policy by value iteration | l39 | sort, typed (number), order, predict (policy), typed | 4 | m1-p226 |
+| Work out what a look is worth before taking it | l40 | typed (number), predict (plot), multi, match, typed | 4 | m1-p227 |
+| Plan a way that keeps the doubt small | l41 | typed (number), predict (coast), predict (plot), mcq, sort, match, typed | 4 | m1-p228 |
+
+**Changed from the plan.** The unit grew to forty-one lessons. The sensor for distances got four lessons (one reading, four reasons, fitted to a log, a whole sweep), because everything after them rests on it. Losing her way has its own lessons: being carried off, people in the way, a sensor that is too good. SLAM comes in seven small steps, first with three numbers on a line, so that the ties between boat and posts can be worked out by hand. The last four lessons make decisions out of beliefs: what a mistake costs, a plan for every place, looking before going, and the longer way that is safer.
+
+**New in the app.** Sixteen diagrams: `wobble` (a shaken order and the cloud it leaves), `causes` (four reasons for one reading), `scan` (find the place that fits a sweep), `stamp` (lay the small map on the big one), `ring` (where may you be, if you see one mast), `gates` (a quay with three gates, belief by belief), `stories` (several bells at once), `harbour` (a swarm that finds itself, and gets carried off), `gridmap` (draw a map from sweeps), `hatch` (the door that a sonar closes), `posts` (pairs of lights and spots), `slam` (a round trip without a map), `web` (pins and springs, taken out one by one), `policy` (values and arrows on squares), `coast` (a way along the lights), `places` (rooms and roads), and twelve plot models.
+
+**Numbers.** All 100 number answers and 185 further figures from the lessons and problems were worked out a second time by a separate script that shares no code with the app; nothing had to be changed. Every puzzle was solved in the running app. That showed one fault: finding a boat that was carried off depended so much on the moment she was taken that a learner could have waited in vain. It now has more guesses and dice that work whenever she’s taken, and the text gives figures from twenty sets of dice. The Python in lesson 2 was read through but not run: there is no Python on this computer.
+
+**Corrections to the book.** This copy of *Probabilistic Robotics* is an early draft. Each of these was checked on the page itself, not only in the extracted text, which garbles some formulas. The reading guide points to most of them.
+- Table 5.4: the sampler is said to take a variance b, but multiplies by b/6. Twelve draws between −1 and 1 have the variance 4, so √b/2 is right. The product of two draws below it isn’t triangular.
+- Table 6.2 and equations (6.28), (6.29): the shares leave out the weights of the four parts. Lesson 8 puts them in.
+- Page 151: the ring round a landmark has the range as its **radius**, not its diameter.
+- Equation (7.15): all four slopes with respect to the place have the wrong sign. In table 7.2, line 11, two of the four do, and the last entry has to be −q, as the whole table is divided by q.
+- Table 7.2, lines 12 to 15: the gains of all landmarks come from the same forecast and are then added up. Two readings that say the same then move the robot too far. Lesson 16 takes the landmarks one after the other.
+- Equation (7.29): argmax should be argmin.
+- Table 8.4, line 4: adds up “hit”; equation (8.10) needs “short”.
+- Table 9.2, line 8: compares the square with the largest range; it has to be the reading.
+- Equation (9.8): calls the plain probability the log odds form.
+- Equations (16.15), (16.16): put in the second state’s probability and the sum of both, instead of the first’s and the second’s. So the value for the second step comes out too small: at p₁ = 0 it’s 38.88, not 7.776.
+
+The corrections listed for units 5 to 10 were looked up on the pages as well. They hold; only the wording for figure 5.9 in unit 5 was wrong, and is put right above.
+
+**Limits.** Harbours, sensors and trips are simulated, with invented but plausible figures. Three-dimensional maps and SLAM with cameras are only touched; unit 15 comes back to depth from pictures. Chapters 12 and 13 of the book are in overview.
+
+**Worth judging.** Lessons 31 to 36 build up SLAM from one line to a net of springs. Is the step from the table (lesson 32) to the springs (lesson 35) small enough?
