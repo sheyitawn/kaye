@@ -96,6 +96,34 @@ import { Islands, type IslandsParams } from './Islands'
 import { Unroll, type UnrollParams } from './Unroll'
 import { Tint, type TintParams } from './Tint'
 import { Bandit } from './Bandit'
+import { Neuron, type NeuronParams } from './Neuron'
+import { Nudge } from './Nudge'
+import { Hinges } from './Hinges'
+import { Blame } from './Blame'
+import { Playground, type PlaygroundParams } from './Playground'
+import { Race, type RaceParams } from './Race'
+import { Dropout, type DropoutParams } from './Dropout'
+import { Kernel, type KernelParams } from './Kernel'
+import { Pool, type PoolParams } from './Pool'
+import { Layers } from './Layers'
+import { Sight, type SightParams } from './Sight'
+import { Boxes } from './Boxes'
+import { Nms, type NmsParams } from './Nms'
+import { Ranked, type RankedParams } from './Ranked'
+import { Cells, type CellsParams } from './Cells'
+import { Far, type FarParams } from './Far'
+import { Look, type LookParams } from './Look'
+import { Badge, type BadgeParams } from './Badge'
+import { Mask, type MaskParams } from './Mask'
+import { Augment } from './Augment'
+import { Attend, type AttendParams } from './Attend'
+import { Noise, type NoiseParams } from './Noise'
+import { Squeeze, type SqueezeParams } from './Squeeze'
+import { Learner, type LearnerParams } from './Learner'
+import { Shapes, type ShapesParams } from './Shapes'
+import type { BlameSetup, HingesSetup, NudgeSetup } from '../engine/netPics'
+import type { BoxesSetup, LayersSetup } from '../engine/see'
+import type { AugmentSetup } from '../engine/seeMore'
 import type { MixupsSetup, PilesSetup, HuddleSetup, BanditSetup } from '../engine/machinePics'
 import { Trials, type TrialsParams } from './Trials'
 import { Conn, type ConnParams } from './Conn'
@@ -826,6 +854,81 @@ export function Diagram({
       break
     case 'bandit':
       body = <Bandit params={p as unknown as BanditSetup} />
+      break
+    case 'neuron':
+      body = <Neuron params={p as unknown as NeuronParams} />
+      break
+    case 'nudge':
+      body = <Nudge params={p as unknown as NudgeSetup} />
+      break
+    case 'hinges':
+      body = <Hinges params={p as unknown as HingesSetup} />
+      break
+    case 'blame':
+      body = <Blame params={p as unknown as BlameSetup} />
+      break
+    case 'playground':
+      body = <Playground params={p as unknown as PlaygroundParams} />
+      break
+    case 'race':
+      body = <Race params={p as unknown as RaceParams} />
+      break
+    case 'dropout':
+      body = <Dropout params={p as unknown as DropoutParams} />
+      break
+    case 'kernel':
+      body = <Kernel params={p as unknown as KernelParams} />
+      break
+    case 'pool':
+      body = <Pool params={p as unknown as PoolParams} />
+      break
+    case 'layers':
+      body = <Layers params={p as unknown as LayersSetup} />
+      break
+    case 'sight':
+      body = <Sight params={p as unknown as SightParams} />
+      break
+    case 'boxes':
+      body = <Boxes params={p as unknown as BoxesSetup} />
+      break
+    case 'nms':
+      body = <Nms params={p as unknown as NmsParams} />
+      break
+    case 'ranked':
+      body = <Ranked params={p as unknown as RankedParams} />
+      break
+    case 'cells':
+      body = <Cells params={p as unknown as CellsParams} />
+      break
+    case 'far':
+      body = <Far params={p as unknown as FarParams} />
+      break
+    case 'look':
+      body = <Look params={p as unknown as LookParams} />
+      break
+    case 'badge':
+      body = <Badge params={p as unknown as BadgeParams} />
+      break
+    case 'mask':
+      body = <Mask params={p as unknown as MaskParams} />
+      break
+    case 'augment':
+      body = <Augment params={p as unknown as AugmentSetup} />
+      break
+    case 'attend':
+      body = <Attend params={p as unknown as AttendParams} />
+      break
+    case 'noise':
+      body = <Noise params={p as unknown as NoiseParams} />
+      break
+    case 'squeeze':
+      body = <Squeeze params={p as unknown as SqueezeParams} />
+      break
+    case 'learner':
+      body = <Learner params={p as unknown as LearnerParams} />
+      break
+    case 'shapes':
+      body = <Shapes params={p as unknown as ShapesParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

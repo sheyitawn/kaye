@@ -26,7 +26,7 @@ export function useFilm(T: number, pace = 1, at = 0, unit = 's'): [number, React
     <div className="film" key="film">
       <button type="button" className="btn small ghost" onClick={press} aria-label={on ? 'Pause' : 'Play'}>{on ? 'Pause' : 'Play'}</button>
       <label className="plot-slider">
-        <span className="row between small"><span>Time</span><strong>{num(now, 1)} {unit}</strong></span>
+        <span className="row between small"><span>Time</span><strong>{num(now, unit === 's' || T < 20 ? 1 : 0)} {unit}</strong></span>
         <input type="range" min={0} max={T} step={T / 200} value={now} onChange={(e) => { setOn(false); setT(Number(e.target.value)) }} />
       </label>
     </div>,
