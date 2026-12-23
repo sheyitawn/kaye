@@ -17,7 +17,7 @@
 | 5 Slopes, sums and areas | 12 | 49 | 12 (p43 to p54) | M-50 to M-61 | Fog, a clock and a dial | live |
 | 6 Counting and belief | 16 | 70 | 14 (p55 to p68) | M-62 to M-77 | The red light | live |
 | 7 Numbers from chance | 17 | 73 | 14 (p69 to p82) | M-78 to M-94 | Sell your house | live |
-| 8 The bell curve and its neighbours | 20 | 94 | 15 (p83 to p97) | M-95 to M-114 | to record | live |
+| 8 The bell curve and its neighbours | 20 | 94 | 15 (p83 to p97) | M-95 to M-114 | The long gap | live |
 
 ## Numbers in use
 Next problem `math-p98`, next notebook page `M-115`.

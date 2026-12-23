@@ -3065,5 +3065,510 @@
     ],
     "audioUrl": "audio/math-ep-sell-your-house.mp3",
     "seconds": 533.9
+  },
+  {
+    "id": "math-ep-long-gap",
+    "moduleId": "math",
+    "unitId": "math-u8",
+    "type": "primer",
+    "title": "The long gap",
+    "minutes": 9,
+    "preQuestion": "Buses come at random, on average one every ten minutes. You turn up at any moment. How long do you wait on average, and why isn’t it five minutes?",
+    "chapters": [
+      {
+        "title": "Exactly there",
+        "startLine": 0
+      },
+      {
+        "title": "The bus that’s just left",
+        "startLine": 14
+      },
+      {
+        "title": "The dart",
+        "startLine": 32
+      },
+      {
+        "title": "The promise in the bell",
+        "startLine": 50
+      },
+      {
+        "title": "Pushing the bell",
+        "startLine": 70
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 80
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "You sent me home with a riddle. My boat’s at the jetty. I can see it. And you said, the chance that it’s exactly there is nought.",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Did you work it out?",
+        "time": 10.42
+      },
+      {
+        "speaker": "HOST",
+        "text": "I got annoyed. It is somewhere! So how can every single place have no chance at all?",
+        "time": 12.7
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Take a bucket of sand. Walk along the jetty and pour it out. A lot where you think the boat is, a little where it probably isn’t. When the bucket’s empty, all your belief’s lying there on the planks.",
+        "time": 18.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. A nice long heap.",
+        "time": 31.24
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now show me how much sand lies at exactly three metres.",
+        "time": 33.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well, there’s a bit just there. I can scoop it up.",
+        "time": 37.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you’ve scooped from just before three to just after three. I said exactly three. A line without any width.",
+        "time": 42.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "On a line without any width there’s... no sand.",
+        "time": 50.11
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "None. Not one grain. And is the heap gone?",
+        "time": 53.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "No! It’s lying there. So the sand is never at a place. It’s always between two places.",
+        "time": 56.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s the whole trick. Don’t ask, how likely is it exactly here? Ask, how likely is it between here and there? And then you simply weigh the sand.",
+        "time": 62.25
+      },
+      {
+        "speaker": "HOST",
+        "text": "So when my phone shows a blue dot...",
+        "time": 71.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The dot’s a lie. A friendly one. What it really knows is the heap. And today I want to show you what heaps do to you. Because one of them makes you wait at the bus stop every single day. And another one’s a promise that your boat shouldn’t believe.",
+        "time": 75.33
+      },
+      {
+        "speaker": "HOST",
+        "text": "Start with the bus stop. I’ve got complaints.",
+        "time": 91.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Go on.",
+        "time": 94.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "They say there’s a danfo every ten minutes. So if I turn up at any old time, I should wait five. Some days a bit more, some days a bit less. But I never wait five! It’s always ten, or more.",
+        "time": 95.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What if I told you you’re not unlucky? What if ten is exactly right?",
+        "time": 108.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "With a bus every ten minutes?",
+        "time": 114.21
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On average every ten. There’s no timetable in Obalende. They come when they come. Say they come completely at random, and none of them knows about the others.",
+        "time": 116.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "And I’ve been standing there for ten minutes already. So one’s due.",
+        "time": 127.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Who told the bus that you’ve been waiting?",
+        "time": 131.78
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nobody.",
+        "time": 135.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So how should it know that it’s due?",
+        "time": 136.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "You mean, I’ve stood there for ten minutes, and it doesn’t count for anything?",
+        "time": 139.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nothing at all. If they really come at random, then on average you wait ten more minutes. After ten minutes, ten more. After half an hour, ten more. Every moment’s like the first one.",
+        "time": 144.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s awful.",
+        "time": 156.95
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s called having no memory. And for some things, it’s rather good news. Take a log drifting down the river that might hit your boat. The boat’s gone a whole year without a hit. Is it due now?",
+        "time": 158.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "No. The log doesn’t know either.",
+        "time": 171.07
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So don’t swap a part just because it’s old, if the only thing that can break it comes from outside. A new one’s no safer. But a rope that rubs?",
+        "time": 173.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "That one remembers. Every day makes it thinner.",
+        "time": 183.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then swap it. That’s the question to ask about every part on board. Does it remember?",
+        "time": 186.52
+      },
+      {
+        "speaker": "HOST",
+        "text": "Hang on, though. Something’s wrong with your bus. You say I wait ten minutes from now on. But the last bus also left some time ago. How long, on average?",
+        "time": 192.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Look backwards, and it’s the same story. Ten minutes.",
+        "time": 202.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ten back, ten ahead. So I’m standing in a gap of twenty minutes. But the average gap is ten!",
+        "time": 206.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes.",
+        "time": 214.05
+      },
+      {
+        "speaker": "HOST",
+        "text": "That can’t both be true.",
+        "time": 215
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Take a long rope, and tie a knot in it for each bus. Some knots are close together, some are far apart. Now shut your eyes, and throw a dart at the rope. Which piece do you hit?",
+        "time": 216.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "A long one, most likely. There’s more of it to hit. Oh. Oh, I’m the dart.",
+        "time": 228.76
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’re the dart. Make it simple. The gaps take turns, two minutes, eighteen minutes, two, eighteen. The average?",
+        "time": 235.16
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ten.",
+        "time": 242.14
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And out of every twenty minutes, how many belong to the long gap?",
+        "time": 243.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "Eighteen. So nine times out of ten I turn up in the long one. And only once in ten in the short one. And that day I don’t even notice, because the bus is there straight away.",
+        "time": 248.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So the bus company says, half of our gaps are only two minutes. And the passengers say, we’re nearly always in the long one. Who’s lying?",
+        "time": 262.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nobody. They count buses. We count people.",
+        "time": 271.85
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Remember that one. It turns up everywhere. Ask a school how big its classes are, and then ask the children. The children will tell you bigger numbers.",
+        "time": 274.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "Because there are more children in the big ones to ask.",
+        "time": 285.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the best part’s free. If those same danfos kept their distance from each other, you’d wait five minutes. No extra bus. No extra driver. Just even gaps.",
+        "time": 289.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ll tell the next driver that.",
+        "time": 301.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Tell him gently.",
+        "time": 303.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "You said there’s a second heap. One my boat shouldn’t believe.",
+        "time": 305.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The famous one. Add up lots of small mistakes, all independent of each other, and the sand always piles up in the same shape. High in the middle, falling away smoothly to both sides. Like a bell.",
+        "time": 310.46
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s the one everybody draws.",
+        "time": 324.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because it comes with a promise. You only need two numbers. Where’s the middle, and how wide is it? Take one width to each side, and you’ve got about two thirds of the sand. Two widths, ninety five in a hundred. Three widths, nearly everything.",
+        "time": 326.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nearly. How much is missing?",
+        "time": 342.65
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One in three hundred and seventy.",
+        "time": 344.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s nothing! If a reading’s further out than three widths, I throw it away. It must be broken.",
+        "time": 346.99
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Your depth sensor gives you ten readings a second. How long is it before a perfectly healthy one’s out there?",
+        "time": 353.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "Three hundred and seventy readings, ten a second. Thirty seven seconds. So every half minute or so I’m throwing away a good one!",
+        "time": 360.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Rare isn’t the same as never. Not if you ask often enough. But that’s the harmless half. Now go further out. Five widths.",
+        "time": 368.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "How often?",
+        "time": 377.24
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One in nearly two million. At ten readings a second, about once in two days.",
+        "time": 378.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "Good. Then I’ll hardly ever see one.",
+        "time": 384.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And one morning you see three in an hour. What do you think?",
+        "time": 387.22
+      },
+      {
+        "speaker": "HOST",
+        "text": "That I’m having a very bad day?",
+        "time": 392.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what the bell tells you. And here’s what I’d think. The bell’s wrong.",
+        "time": 395.66
+      },
+      {
+        "speaker": "HOST",
+        "text": "The bell can be wrong?",
+        "time": 401.07
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The maths isn’t. But who said that your sensor keeps to it? A satellite signal bounces off a container ship, and you’re forty metres off. That isn’t lots of small mistakes. That’s one big one. The heap looks like a bell in the middle, and far out, there’s sand where there shouldn’t be any.",
+        "time": 403.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "And in the middle I can’t see the difference.",
+        "time": 422.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what makes it dangerous. You measure for an hour, it’s a lovely bell, you trust it. And the promise about the far end, the one you need when it matters, was never tested.",
+        "time": 425.64
+      },
+      {
+        "speaker": "HOST",
+        "text": "So how do I find out which bell it is? I’ve only got a few readings.",
+        "time": 437.81
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Put them on the jetty as pebbles. Then take a bell, and push it along until the pebbles look as unsurprising as possible.",
+        "time": 444.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "As unsurprising as possible. So I don’t ask, which bell’s true? I ask, under which bell would I have expected just this?",
+        "time": 452.6
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s exactly how it’s done. And do you know where the bell ends up?",
+        "time": 460.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "In the middle of the pebbles, I suppose. On the average.",
+        "time": 465.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On the average. And how wide is it?",
+        "time": 470.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "As wide as the pebbles lie apart.",
+        "time": 473.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Careful! A tiny bit wider. You put the bell in the middle of your own pebbles. Not in the middle of the truth. Your pebbles always look tidier than they are.",
+        "time": 477
+      },
+      {
+        "speaker": "HOST",
+        "text": "Because they’ve chosen their own middle.",
+        "time": 487.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "With three pebbles, that makes a lot of difference. With three hundred, you can forget it. So if somebody tells you their sensor’s wonderfully exact, ask them, how many pebbles?",
+        "time": 489.84
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then let me take it home. First. The dot on the map’s a friendly lie. A place has no chance. A stretch has.",
+        "time": 502.25
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two. If you turn up at random, you land in the long gap. You’re not unlucky. You’re the dart.",
+        "time": 511.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "And three. The bell’s a promise, and far out it may be broken. If something impossible happens twice, don’t wonder about your luck. Wonder about the bell.",
+        "time": 517.25
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nicely put. And something for the way home. Your boat may be five metres out, north or south. And five metres out, east or west. What shape is the patch of water where it might be?",
+        "time": 526.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "A square. Five up, five down, five left, five right.",
+        "time": 539.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It isn’t. And now somebody rings you up and says, I don’t know how far north it is, but it’s definitely too far east. And suddenly you know more about north, too.",
+        "time": 543.25
+      },
+      {
+        "speaker": "HOST",
+        "text": "How? They haven’t said a word about north!",
+        "time": 554.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. They haven’t. That’s for next time.",
+        "time": 557.19
+      }
+    ],
+    "takeaways": [
+      "A single place has no chance, a stretch has. Always ask \"between here and there\".",
+      "If you turn up at random, you land in the long gap. The company counts buses, you count people.",
+      "The bell promises a lot about far-out values. If something nearly impossible happens twice, doubt the bell, not your luck."
+    ],
+    "showNotes": "Goes with unit 8, The bell curve and its neighbours. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Blitzstein and Hwang, Introduction to Probability, 2nd edition, sections 5.1, 5.4, 5.5, 6.2 and 6.3"
+      },
+      {
+        "title": "Labbe, Kalman and Bayesian Filters in Python, chapter 5"
+      }
+    ],
+    "reviewNotes": [
+      "The sand is a density: area is the chance, a single value has the chance 0 (section 5.1, lesson 1).",
+      "Danfos at random with an average of ten minutes: exponential, memoryless, so ten minutes ahead and ten back (section 5.5, lessons 9 and 11). Real danfos aren’t completely random. The episode says \"say they come completely at random\".",
+      "Two and eighteen minutes in turn: 18 of 20 minutes lie in the long gap, 0.9. As in lesson 11, our own numbers.",
+      "Even gaps: five minutes instead of ten, half the average gap.",
+      "1, 2, 3 widths: 68%, 95%, 99.7%. Beyond three: 1 in 370, at ten readings a second every 37 seconds.",
+      "Beyond five widths: 1 in 1.74 million, at ten readings a second 174,000 seconds, about 48 hours.",
+      "The bounced satellite signal, forty metres: an illustration of heavy tails, not a measured value.",
+      "The bell that makes the pebbles least surprising is maximum likelihood, lesson 18. \"A tiny bit wider\": the estimate with n − 1, lesson 17.",
+      "Obalende, the jetty, the classes: illustrations.",
+      "The question at the end leads to unit 9: the uncertainty ellipse, and what linked errors tell you about each other."
+    ],
+    "audioUrl": "audio/math-ep-long-gap.mp3",
+    "seconds": 560.3
   }
 ]
