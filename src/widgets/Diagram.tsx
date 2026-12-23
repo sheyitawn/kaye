@@ -82,6 +82,21 @@ import { Navlights, type NavlightsParams } from './Navlights'
 import { Horn, type HornParams } from './Horn'
 import { Cone, type ConeParams } from './Cone'
 import { Fanout, type FanoutParams } from './Fanout'
+import { Verdict, type VerdictParams } from './Verdict'
+import { Cuts, type CutsParams } from './Cuts'
+import { Cutoff, type CutoffParams } from './Cutoff'
+import { Mixups } from './Mixups'
+import { Softmax, type SoftmaxParams } from './Softmax'
+import { Folds, type FoldsParams } from './Folds'
+import { Piles } from './Piles'
+import { Descent, type DescentParams } from './Descent'
+import { Price, type PriceParams } from './Price'
+import { Huddle } from './Huddle'
+import { Islands, type IslandsParams } from './Islands'
+import { Unroll, type UnrollParams } from './Unroll'
+import { Tint, type TintParams } from './Tint'
+import { Bandit } from './Bandit'
+import type { MixupsSetup, PilesSetup, HuddleSetup, BanditSetup } from '../engine/machinePics'
 import { Trials, type TrialsParams } from './Trials'
 import { Conn, type ConnParams } from './Conn'
 import { Pilot, type PilotParams } from './Pilot'
@@ -769,6 +784,48 @@ export function Diagram({
       break
     case 'conn':
       body = <Conn params={p as unknown as ConnParams} />
+      break
+    case 'verdict':
+      body = <Verdict params={p as unknown as VerdictParams} />
+      break
+    case 'cuts':
+      body = <Cuts params={p as unknown as CutsParams} />
+      break
+    case 'cutoff':
+      body = <Cutoff params={p as unknown as CutoffParams} />
+      break
+    case 'mixups':
+      body = <Mixups params={p as unknown as MixupsSetup} />
+      break
+    case 'softmax':
+      body = <Softmax params={p as unknown as SoftmaxParams} />
+      break
+    case 'folds':
+      body = <Folds params={p as unknown as FoldsParams} />
+      break
+    case 'piles':
+      body = <Piles params={p as unknown as PilesSetup} />
+      break
+    case 'descent':
+      body = <Descent params={p as unknown as DescentParams} />
+      break
+    case 'price':
+      body = <Price params={p as unknown as PriceParams} />
+      break
+    case 'huddle':
+      body = <Huddle params={p as unknown as HuddleSetup} />
+      break
+    case 'islands':
+      body = <Islands params={p as unknown as IslandsParams} />
+      break
+    case 'unroll':
+      body = <Unroll params={p as unknown as UnrollParams} />
+      break
+    case 'tint':
+      body = <Tint params={p as unknown as TintParams} />
+      break
+    case 'bandit':
+      body = <Bandit params={p as unknown as BanditSetup} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

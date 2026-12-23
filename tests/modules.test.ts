@@ -18,6 +18,7 @@ import { gridmapGoal, hatchGoal, postsGoal, slamGoal, webGoal, policyGoal, coast
 import { aimGoal, chaseGoal, crestsGoal, curvesGoal, driftGoal, followGoal, tripsGoal, type FollowSetup } from '../src/engine/sea'
 import { circleGoal, shareGoal, slantGoal } from '../src/engine/hullforces'
 import { coneGoal, connGoal, fanoutGoal, hornGoal, meetGoal, navlightsGoal, sectorGoal, trialsGoal, type ConnSetup, type HornSetup } from '../src/engine/road'
+import { banditGoal, cutoffGoal, cutsGoal, descentGoal, foldsGoal, huddleGoal, islandsGoal, mixupsGoal, pilesGoal, priceGoal, softmaxGoal, tintGoal, unrollGoal, verdictGoal } from '../src/engine/machinePics'
 import { spinGoal, overlayGoal, relaxGoal, patternGoal, type SpinSetup, type OverlaySetup, type RelaxSetup, type PatternSetup } from '../src/engine/turns'
 import { pilotGoal, scheduleGoal, blocksGoal, springsGoal, tossGoal, suspectsGoal, fleetGoal, type PilotSetup, type ScheduleSetup, type BlocksSetup, type SpringsSetup, type TossSetup, type SuspectsSetup, type FleetSetup } from '../src/engine/kalman'
 import { cluesGoal, roundsGoal, bedGoal, pingGoal, bitsGoal, lostGoal, gateGoal, bananaGoal, beaconsGoal, ribbonGoal, mouldGoal, type CluesSetup, type RoundsSetup, type SeabedSetup, type PingSetup, type BitsSetup, type LostSetup, type GateSetup, type BananaSetup, type BeaconsSetup, type RibbonSetup, type MouldSetup } from '../src/engine/evidence'
@@ -36,7 +37,7 @@ import { plotGoal, type PlotPuzzle } from '../src/engine/plotGoal'
 import { finished, fourGoal, inOutGoal, networkGoal, playOut, systemGoal, type EliminateSetup, type FourSetup, type InOutSetup, type NetworkSetup, type SystemSetup } from '../src/engine/solve'
 
 /** Every module that is written from books, unit by unit: the ones with an outline in authoring/. */
-const SEA: Record<string, (p: never) => string> = { follow: (p: FollowSetup & { many?: boolean }) => (p.many ? tripsGoal(p) : followGoal(p)), circle: circleGoal, slant: slantGoal, aim: aimGoal, drift: driftGoal, curves: curvesGoal, chase: chaseGoal, share: shareGoal, crests: crestsGoal, meet: meetGoal, sector: sectorGoal, navlights: navlightsGoal, cone: coneGoal, fanout: fanoutGoal, trials: trialsGoal }
+const SEA: Record<string, (p: never) => string> = { follow: (p: FollowSetup & { many?: boolean }) => (p.many ? tripsGoal(p) : followGoal(p)), circle: circleGoal, slant: slantGoal, aim: aimGoal, drift: driftGoal, curves: curvesGoal, chase: chaseGoal, share: shareGoal, crests: crestsGoal, meet: meetGoal, sector: sectorGoal, navlights: navlightsGoal, cone: coneGoal, fanout: fanoutGoal, trials: trialsGoal, verdict: verdictGoal, cuts: cutsGoal, cutoff: cutoffGoal, mixups: mixupsGoal, softmax: softmaxGoal, folds: foldsGoal, piles: pilesGoal, descent: descentGoal, price: priceGoal, huddle: huddleGoal, islands: islandsGoal, unroll: unrollGoal, tint: tintGoal, bandit: banditGoal }
 const outlines = import.meta.glob('../authoring/*/outline.mjs', { eager: true, import: 'units' }) as Record<string, { title: string }[]>
 const files = import.meta.glob('../content/modules/*/*.json', { eager: true, import: 'default' }) as Record<string, unknown>
 const ids = Object.keys(outlines).map((path) => path.split('/')[2])
