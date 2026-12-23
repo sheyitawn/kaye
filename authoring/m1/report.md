@@ -157,3 +157,21 @@ One entry per unit: what was built, how the objectives are covered, and what to 
 **Limits.** The boat's drag (4v + 16v² newtons), its roll and its mooring are invented but plausible values, not measurements. Replace them with the user's own after a push test.
 
 **Worth judging.** Lessons 12 to 14 are the most mathematical. Do they stay tied to something you can see?
+
+## Unit 6: Frequency and PID (23 December 2026)
+
+**What's in it.** 27 lessons (392 minutes), 116 cards, 20 worked problems, 25 reading chunks for chapters 9 to 14 of *Feedback Systems*, and one recorded episode. Section 12.4 waits for unit 10.
+
+**Changed from the plan.** Twelve lessons became twenty-seven. Transfer functions, Nyquist, margins, tuning, windup, writing PID as code, loop shaping, root locus, nested loops, robustness and fundamental limits each got room of their own.
+
+**New in the app.** `expo` (drag a point s and see what the system makes of it), `route` (light up the way through a loop), `bode` and `nyquist` (live curves with margins and the closed loop's answer), `sweep` (shake a boat rhythm by rhythm, then lay a model over your notes), `bump` (lay a ruler on a push test), `locus` (watch the poles move), and eight plot models: PID loops with limits and delay, a relay, windup, nested loops, the waterbed, a wrong-way start.
+
+**Numbers.** All 77 number answers and 104 further figures from the lessons and problems were worked out a second time by a separate script that shares no code with the app. Every puzzle was solved by hand in the running app.
+
+**Corrections to the book.** The stability margin the book gives for the loop 3/(s + 1)³ doesn't fit its own curve: it's 0.45, not 0.46. The lessons use their own numbers.
+
+**Episode.** "Half a swing late", 10 minutes, 6 chapters: a hotel shower, where a loop's swinging comes from, PID as now, past and trend, the push test of 1942, and the waterbed. Speech recognition caught 78% of the words. The shower and the wind that holds a boat two degrees off are illustrations.
+
+**Limits.** The boats' gains, lags and delays are invented but plausible. Replace them with the user's own after a push test.
+
+**Worth judging.** Lessons 9 to 12 (Nyquist, margins, Bode's law) are the steepest. Do they stay tied to the boat?

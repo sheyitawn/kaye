@@ -2199,5 +2199,426 @@
     ],
     "audioUrl": "audio/m1-ep-where-it-ends.mp3",
     "seconds": 601.1
+  },
+  {
+    "id": "m1-ep-half-a-swing-late",
+    "moduleId": "m1",
+    "unitId": "m1-u6",
+    "type": "primer",
+    "title": "Half a swing late",
+    "minutes": 10,
+    "preQuestion": "You turn up the gain of an autopilot, and the boat starts to swing left and right without end. Nothing is broken. Where does the swinging come from?",
+    "chapters": [
+      {
+        "title": "The shower",
+        "startLine": 0
+      },
+      {
+        "title": "Half a swing late",
+        "startLine": 14
+      },
+      {
+        "title": "Now, yesterday, tomorrow",
+        "startLine": 30
+      },
+      {
+        "title": "Half a minute of testing",
+        "startLine": 46
+      },
+      {
+        "title": "The waterbed",
+        "startLine": 56
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 66
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "You turn up the gain on your autopilot. The boat gets sharper, and sharper, and then it starts to swing by itself, left and right, and it won’t stop. Nothing’s broken. So where does the swinging come from?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ve done it yourself, many times. In a strange hotel, under the shower.",
+        "time": 12.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "Go on.",
+        "time": 17.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The water’s too cold. You turn the tap. What happens?",
+        "time": 19
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nothing. So I turn it a bit more.",
+        "time": 22.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And then?",
+        "time": 26.01
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then it’s boiling, and I jump out of the way, and turn it all the way back. And then it’s freezing.",
+        "time": 27.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if you’re impatient, you can keep that up for quite a while. Hot, cold, hot, cold. Now tell me, what’s wrong with that shower?",
+        "time": 35.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nothing’s wrong with it. The hot water needs a few seconds to come up the pipe.",
+        "time": 44.14
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And what’s wrong with you?",
+        "time": 50.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’m too eager, for a pipe that long.",
+        "time": 52.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There’s your autopilot. The tap’s fine, the water’s fine, you’re fine. But you’re all in a loop, and somebody in it is late. And this matters, because that same swing has to be kept out of every drone, every ship’s autopilot, every heating system. If you know where it comes from, you can stop it on paper, before anybody gets wet.",
+        "time": 56.05
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the answer is, be less eager.",
+        "time": 78.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s one answer. It works, and it makes everything slow. Let’s see if we can do better.",
+        "time": 81.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then tell me exactly how late is too late. My boat swings left and right, once in about three and a half seconds. The camera needs a third of a second. That’s nothing.",
+        "time": 88.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The camera’s not the only one who’s late. You order the boat to turn. Does the heading change?",
+        "time": 99.1
+      },
+      {
+        "speaker": "HOST",
+        "text": "Not at once. The boat has to start turning first.",
+        "time": 105.24
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So the heading always comes after the turning. That alone costs a quarter of a swing, whatever you do. Next, the boat’s heavy. It doesn’t turn at once either, it gets going. Say that’s another sixth. And then your camera. A third of a second out of three and a half, that’s about a twelfth. Now add them up.",
+        "time": 109.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "A quarter, a sixth, and a twelfth. That’s three, and two, and one, out of twelve. That’s a half.",
+        "time": 129.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Half a swing late. So picture it. The boat’s too far left. The order goes out, turn right. When does it arrive?",
+        "time": 136.74
+      },
+      {
+        "speaker": "HOST",
+        "text": "Half a swing later. And by then the boat has gone over to the right, by itself.",
+        "time": 144.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And you’re pushing it further right.",
+        "time": 150.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "So my correction isn’t a correction any more. It’s a push. With the best intentions.",
+        "time": 153.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s all of it. At one particular rhythm, everything in the loop adds up to half a swing. And there, helping turns into pushing. Now it only depends on how hard you push. If each round gives back less than went in, the swing dies. If it gives back more, it grows.",
+        "time": 159.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "And exactly the same?",
+        "time": 177.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then it swings for ever. And that’s when you’d have to answer my next question. What if it’s more than one, but at some other rhythm, a slower one?",
+        "time": 179.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then it grows as well, surely. More comes back than went in.",
+        "time": 188.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what good engineers thought, about a hundred years ago. They built telephone amplifiers with feedback, where far more than one came back. By that thinking, they should’ve howled. And they didn’t. It was a real puzzle, until a man named Harry Nyquist solved it.",
+        "time": 193.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "And what had they missed?",
+        "time": 210.8
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "At the slow rhythms, it isn’t half a swing late. So what comes back is large, but it’s pointing the right way. It helps. Being strong is no crime. Being strong and half a swing late, that’s the crime.",
+        "time": 212.98
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I want to be strong, but not late. How do I do that?",
+        "time": 227.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What does your autopilot look at? Only how far off you are, right now?",
+        "time": 232.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "Yes. The further off, the harder it steers.",
+        "time": 237.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So give it two more eyes. One looks back. If there’s wind from the side, and you’re two degrees off, all the time, what does the first eye say?",
+        "time": 241.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "It says two degrees. So it pushes a little. And that’s just enough to hold against the wind, so it stays two degrees off.",
+        "time": 250.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The second eye remembers. It adds up every moment you’ve been wrong, and pushes a bit harder with each one. It can’t rest until the error’s really gone. And the third one looks at where you’re heading. You’re still off to the left, but coming back fast. What should you do?",
+        "time": 260.03
+      },
+      {
+        "speaker": "HOST",
+        "text": "Stop pushing. Maybe even brake.",
+        "time": 277.33
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So it acts before you arrive. It isn’t late, it’s early. And with that you’ve bought back some of your half a swing.",
+        "time": 279.66
+      },
+      {
+        "speaker": "HOST",
+        "text": "Now, the past, and the trend. That’s PID, isn’t it?",
+        "time": 288.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Three letters, for proportional, integral, derivative. When somebody looked at more than eleven thousand controllers in refineries and paper mills, nearly all of them were of that kind. Ninety seven in a hundred.",
+        "time": 292.1
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then it can’t have many weak spots.",
+        "time": 306.85
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It has a nasty one. That memory. Imagine a car on cruise control, on a very steep hill. The engine’s giving everything, and it still loses speed. What does the memory do?",
+        "time": 309.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "It adds. Too slow, too slow, too slow.",
+        "time": 322.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the engine can’t give any more. So the memory’s shouting, and nobody hears it. Then you come over the top.",
+        "time": 325.55
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh no. Now it’s got all that stored up.",
+        "time": 332.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And it shoots down the other side, far too fast, until it has paid off every second. On your boat, that’s a big turn at full power. It sails right past the heading. The cure’s one line of code. Tell the memory what the motor really did.",
+        "time": 336.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I need three numbers. One for each eye. Where do I get them, if I’ve got no formula for my boat?",
+        "time": 353.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Take it out on calm water, go at a steady speed, and give it a bit more thrust. All at once. Then don’t touch it, and watch.",
+        "time": 362.03
+      },
+      {
+        "speaker": "HOST",
+        "text": "And what am I looking for?",
+        "time": 372.25
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two things. How long it waits before it answers. And how steeply it climbs after that. Lay a ruler on the steepest part of the curve. That’s all you need for a first guess.",
+        "time": 374.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "That sounds a bit too easy.",
+        "time": 386.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two engineers, Ziegler and Nichols, came up with it in the nineteen forties. They tried it on little models that ran on air pressure, and on a mechanical computer at a university in Boston. People still learn it today. And since then, others have written more than seventeen hundred recipes.",
+        "time": 389.16
+      },
+      {
+        "speaker": "HOST",
+        "text": "Seventeen hundred? So the first one wasn’t good.",
+        "time": 408.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It was good at what they wanted. They wanted a push to be fought hard. But the loops it gives you swing. They stand very near the edge. In the unit you’ll compare it with a gentler one, on the same boat. The old one’s so close that a slightly slower camera would tip it over.",
+        "time": 412.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "So whatever recipe I take, I should check how much room is left.",
+        "time": 429.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Always. Ask yourself, how much later could everything be, before it swings? If the answer is a few hundredths of a second, don’t go out on the lagoon.",
+        "time": 435
+      },
+      {
+        "speaker": "HOST",
+        "text": "So with a good recipe, a fast camera, and enough patience, I can get rid of every wobble.",
+        "time": 445.7
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. And it’s not that nobody’s found out how. It can’t be done. Have you ever pushed down on a waterbed?",
+        "time": 451.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "It goes down here, and it comes up over there.",
+        "time": 458.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s a law for loops as well. Take the waves on your lagoon. You tune your autopilot so that slow swell hardly moves the bow. Then some quicker waves will move it more than if you’d switched the autopilot off.",
+        "time": 463
+      },
+      {
+        "speaker": "HOST",
+        "text": "More than with nothing? That’s a bad deal.",
+        "time": 476.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s the only deal there is. You can choose where the hump goes. You can make it long and flat, if your motors are quick. But you can’t get rid of it.",
+        "time": 480.42
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if somebody wants it anyway?",
+        "time": 492.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you say no, and that’s a real skill. There was a ferry in two thousand and four, going into a harbour in the north of Sweden. It ran aground. Afterwards somebody did the sums. The wind had pushed harder than the propellers and the rudder ever could. Not even a tug would’ve been enough.",
+        "time": 495.22
+      },
+      {
+        "speaker": "HOST",
+        "text": "So there was nothing to tune.",
+        "time": 514.65
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nothing at all. No recipe makes a motor stronger, or a camera faster. So do that sum first, on the back of an envelope. Sometimes the answer is a better loop. And sometimes it’s a different boat.",
+        "time": 517.37
+      },
+      {
+        "speaker": "HOST",
+        "text": "Three things to take home. First. A loop swings because it’s late. At the rhythm where everything adds up to half a swing, helping turns into pushing. So look for who’s late, before you blame the gain.",
+        "time": 532.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Second. Look at now, at the past, and at the trend. The trend buys you time. The past gets rid of the last two degrees. But tell it when the motor’s flat out, or it’ll keep on counting.",
+        "time": 545.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "And third. Calm in one place is paid for in another. So check what’s possible, before you tune.",
+        "time": 558.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In unit six, you can shake a boat with your finger, and see how late it answers. And you’ll turn the gain up yourself, until it sings.",
+        "time": 565.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 575.12
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time, your satellite receiver says you’re here, and your speed says you’re over there. Both of them are wrong. So how can two wrong answers tell you more than either one alone?",
+        "time": 576.55
+      }
+    ],
+    "takeaways": [
+      "A loop swings because it’s late. At the rhythm where all the lateness adds up to half a swing, helping turns into pushing. Look for who’s late before you blame the gain.",
+      "PID looks at now, at the past and at the trend. The trend buys time, the past removes the last error, but it must be told when the motor is flat out.",
+      "The waterbed: calm at one rhythm is paid for at another. Work out what’s possible before you tune."
+    ],
+    "showNotes": "Goes with unit 6, Frequency and PID. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Åström & Murray, Feedback Systems, chapters 10 and 11, sections 14.2 and 14.6"
+      }
+    ],
+    "reviewNotes": [
+      "Quarter, sixth, twelfth: lesson 9. The boat 0.2/(s(s + 1)) with a delay of 0.3 s is half a turn late at 1.74 rad/s, one swing in 3.6 s. The lateness is 90° (integrating), 60° (the lag) and 30° (the delay).",
+      "Large gain around the loop and still calm, a puzzle for the early telephone engineers: the opening quote of chapter 10 (Nyquist, 1956) and §10.6. His criterion was published in 1932. \"About a hundred years ago\" and \"should’ve howled\" are loose wording.",
+      "Ninety seven in a hundred, more than eleven thousand controllers in refining, chemicals and pulp and paper: opening quote of chapter 11 (Desborough and Miller, 2002).",
+      "The car on the steep hill: Example 11.5, cruise control with windup.",
+      "Ziegler and Nichols: §11.3 and §11.6. Published in 1942; pneumatic simulators and Vannevar Bush’s differential analyzer at MIT (Cambridge, next to Boston). More than 1730 tuning rules: O’Dwyer’s collection, same section.",
+      "\"So close that a slightly slower camera would tip it over\": lesson 17. The 1942 table leaves a distance of 0.14 to the critical point for the trash boat, the gentle rule 0.6.",
+      "The waterbed: Bode’s integral, §14.2.",
+      "The ferry entering Umeå in 2004: §14.6. Wind forces of 600 kN and more, a tug of 260 kN could not have helped.",
+      "Illustrations, not sourced facts: the shower, the waterbed scene, the wind that holds the boat two degrees off."
+    ],
+    "audioUrl": "audio/m1-ep-half-a-swing-late.mp3",
+    "seconds": 588.5
   }
 ]
