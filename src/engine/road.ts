@@ -246,6 +246,6 @@ export type Order = keyof typeof ORDERS
 export interface Watch { text: string; her: Ship; kind?: number; set?: Set; right: Order[]; why: string }
 export interface ConnSetup { r: number; at?: Pt; own?: Ship; set?: Set; rounds: Watch[]; night?: boolean }
 const DO: Record<Order, Set> = { hold: {}, starboard: { turn: 60, back: 1 }, port: { turn: -60, back: 1 }, slow: { slow: 0, back: 1 } }
-export const connRun = (p: Pick<ConnSetup, 'own' | 'set'>, w: Pick<Watch, 'her' | 'set'>, o: Order) => meetAt({ own: p.own ?? [0, 0, 0, 1.5], her: w.her, set: { when: 2, safe: 20, ...p.set, ...w.set, ...DO[o] } }, {})
+export const connRun = (p: Pick<ConnSetup, 'own' | 'set'>, w: Pick<Watch, 'her' | 'set'>, o: Order) => meetAt({ own: p.own ?? [0, 0, 0, 1.5], her: w.her, set: { when: 2, safe: 20, ...DO[o], ...p.set, ...w.set } }, {})
 /** Every meeting must have a right and a wrong answer, and no right answer may end too close. */
 export const connGoal = (p: ConnSetup) => (p.rounds.length && p.rounds.every((w) => w.right.length > 0 && w.right.length < 4 && w.right.every((o) => { const q = connRun(p, w, o); return q.out.d >= q.s.safe })) ? 'open' : 'impossible')

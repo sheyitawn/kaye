@@ -66,7 +66,7 @@ Checked against three outside courses, so the module is not just whatever the bo
 | G4 | Heading autopilot, reference models, LOS and integral LOS | Fossen slides ch. 11, 12, 13, 15; Fossen, Pettersen & Galeazzi 2015, *IEEE Trans. Control Systems Technology* |
 | G5 | A simulated small vessel | MSS (MIT, runs in Octave), `SIMotter.m`: https://github.com/cybergalactic/MSS · Python Vehicle Simulator (MIT), `otter.py`: https://github.com/cybergalactic/PythonVehicleSimulator · Fossen's guides *How to build your own 6-DOF marine craft model with waves* and *How to simulate ocean waves in MSS* (both 24 November 2026) |
 | G6 | The collision rules | US Coast Pilot 4, app. A, Navigation Rules, 20 December 2026: international and inland text side by side. The lessons teach the **international** text: https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp4/CPB4_AppendixA_WEB.pdf |
-| G7 | Collision-avoidance research | Burmeister & Constapel 2021, *Frontiers in Robotics and AI*: https://pmc.ncbi.nlm.nih.gov/articles/PMC8481591/ · the 2022 review in *Journal of Automation and Intelligence* |
+| G7 | Collision-avoidance research | Kuwata, Wolf, Zarzhitsky & Huntsberger 2011, *Safe Maritime Navigation with COLREGS Using Velocity Obstacles*, IROS: https://www-robotics.jpl.nasa.gov/media/documents/Kuwata11IROS_final_v3.pdf · Burmeister & Constapel 2021, *Frontiers in Robotics and AI* 8:739013 · Hu, Hu, Naeem & Wang 2022, *Journal of Automation and Intelligence* 1:100003 · Eriksen, Bitar, Breivik & Lekkas 2020, *Frontiers in Robotics and AI* 7:11 |
 | G8 | Rules for autonomous ships | IMO MASS Code, MSC.595(111), adopted 21 May 2026, and the IMO FAQ |
 | G9 | Current robot middleware | ROS 2 documentation; release dates from https://endoflife.date/ros-2 |
 | G10 | Pictures of rubbish on water | Cheng et al. 2021, *FloW*, ICCV: 2,000 images, 5,271 labelled objects |
@@ -75,8 +75,10 @@ Checked against three outside courses, so the module is not just whatever the bo
 | G13 | Inertial navigation with rotation errors | Barfoot, 2nd ed. 2024, ch. 9.4: https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser24.pdf |
 | G15 | Local conditions | Commodore Channel studies: tides are semi-diurnal, about 1 m mean range and 1.5 m at springs. **No published current speed found**, so examples will say "assume" |
 | G17 | Stability rules after Wilson | IMO MSC.1/Circ.1627 (approved November 2020, interim, still under review) |
-| G18 | Nigerian law on uncrewed craft | **Nothing specific found.** The lesson says so and lists what to ask NIMASA and NIWA. It is not legal advice |
+| G18 | Nigerian law on uncrewed craft | **Nothing specific found.** NIWA’s regulations of 2023 (G21) ask for a boatmaster on board every vessel underway. The lesson says so and lists what to ask NIMASA, NIWA and LASWA. It is not legal advice |
 | G19 | Blending a gyro with an accelerometer; what a sensor chip’s own filter costs in delay | AHRS documentation, *Complementary Filter*: https://ahrs.readthedocs.io/en/latest/filters/complementary.html · MPU-6050 register table: https://www.i2cdevlib.com/devices/mpu6050 |
+| G20 | One collision, minute by minute | NTSB, *Collision between US Navy Destroyer Fitzgerald and Philippine-Flag Container Ship ACX Crystal*, MAR-20/02, 2020 |
+| G21 | Rules on Nigeria’s inland waterways | NIWA, *Inland Waterways Transportation Regulations*, 2023: https://niwa.gov.ng/wp-content/uploads/2026/07/INLAND-WATERWAYS-TRANS-REG-2023.pdf |
 
 G14 and G16 were merged into G2 and the errata table.
 
@@ -552,19 +554,47 @@ Where control and estimation meet your hull. None of the books here covers this,
 
 #### Unit 13: Rules of the road
 
-The boat shares the water with ferries, fishing boats and tankers. These rules decide who moves, and code has to respect them. 9 lessons, 117 minutes.
+The boat shares the water with ferries, fishing boats and tankers. These rules decide who moves, and code has to respect them. 37 lessons, 511 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
-| 1. Look-out and safe speed | 12 | Apply Rules 4 to 6 to a boat whose look-out is a camera | understand | G6 |
-| 2. Risk of collision | 14 | Compute closest approach and use the constant-bearing test | apply | G6 |
-| 3. Action to avoid collision | 12 | Judge whether a manoeuvre is early, large and clear enough | apply | G6 |
-| 4. Narrow channels and traffic lanes | 12 | Say who must keep clear in Rules 9 and 10 | apply | G6 G15 |
-| 5. Overtaking, head-on and crossing | 14 | Classify an encounter from relative bearing | apply | G6 |
-| 6. Give way or stand on | 14 | Decide the action for each vessel, including when to stop standing on | analyse or create | G6 |
-| 7. Who yields to whom, and restricted visibility | 12 | Order vessels by Rule 18 and apply Rule 19 | remember | G6 |
-| 8. From rule to code | 15 | Turn the encounter classes into velocity-obstacle constraints | analyse or create | G6 G7 |
-| 9. What the research has not solved | 12 | Judge a claim that a system is COLREGs-compliant | analyse or create | G7 |
+| 1. Whose rules? | 13 | Say which rules apply where, and use the rules’ own words | understand | G6 G21 |
+| 2. Somebody has to look | 14 | Work out how far a camera sees a boat, and what Rule 5 asks for besides | apply | G6 |
+| 3. How fast is safe? | 14 | Choose a speed from stopping distance, sight and closing speed | apply | G6 |
+| 4. The light that only gets brighter | 13 | Use the constant-bearing test | apply | G6 |
+| 5. How close will she come? | 15 | Compute time and distance of the closest approach by hand | apply | G6 G7 |
+| 6. Steady, until it’s too late | 13 | Say how slowly a bearing changes when she’ll pass close | apply | G6 |
+| 7. What if her course is a guess? | 14 | Put a doubt on the closest distance and act on it | apply | G6 G20 |
+| 8. Early, large, clear | 13 | Judge whether a manoeuvre is early, large and clear enough | apply | G6 |
+| 9. Turn or slow down? | 14 | Choose between course and speed for a given meeting | analyse or create | G6 |
+| 10. Out of the big ones’ way | 13 | Apply “shall not impede” in a channel | apply | G6 |
+| 11. Keep to the right | 13 | Follow Rule 9 in a narrow channel | apply | G6 |
+| 12. Straight across the lanes | 13 | Cross a traffic lane with the right heading | apply | G6 |
+| 13. The lagoon has its own rules | 14 | Name what Nigeria’s inland rules add and change | apply | G15 G18 G21 |
+| 14. Coming up from behind | 13 | Tell overtaking from crossing and act on it | apply | G6 |
+| 15. Nose to nose | 12 | Recognise a head-on meeting and act on it | apply | G6 |
+| 16. The one on your right | 13 | Decide who gives way when courses cross, and how | apply | G6 |
+| 17. Red, green, white | 14 | Read a vessel’s course off her lights | apply | G6 |
+| 18. Lights that say “I can’t” | 14 | Name vessels by their lights and shapes | remember | G6 |
+| 19. Which rule is it? | 15 | Write a classifier for two-vessel encounters | apply | G6 G7 |
+| 20. Stand on, but not forever | 14 | Decide when the stand-on vessel may and must act | analyse or create | G6 G7 |
+| 21. Eight minutes off Japan | 15 | Find the decisions that led to a collision | analyse or create | G20 |
+| 22. One short, five short | 13 | Give and understand sound signals | remember | G6 |
+| 23. Nets, sails and a broken engine | 14 | Order vessels by Rule 18 and settle two sails by Rule 12 | remember | G6 |
+| 24. When nobody sees anybody | 14 | Apply Rule 19 when vessels are not in sight of one another | apply | G6 |
+| 25. Velocities that end in a crash | 15 | Build a velocity obstacle and use it | apply | G7 |
+| 26. When does it matter? | 13 | Cut a velocity obstacle off in time | apply | G7 |
+| 27. Half of the water is forbidden | 14 | Turn the encounter classes into forbidden velocities | apply | G6 G7 |
+| 28. When her speed is a guess | 13 | Widen a velocity obstacle for what isn’t known | apply | G7 |
+| 29. Don’t change your mind every second | 14 | Add hysteresis to a rule selector | apply | G7 |
+| 30. Pick the best of 4,096 | 15 | Search a grid of velocities with hard limits and a price | analyse or create | G7 |
+| 31. Two ferries at once | 14 | Handle several vessels, and notice when no way is left | analyse or create | G6 G7 |
+| 32. She can’t jump to a new speed | 15 | Compare whole plans instead of velocities | analyse or create | G7 |
+| 33. A hundred meetings | 14 | Test an avoidance program over all encounters | analyse or create | G7 |
+| 34. What has been tried, and what hasn’t | 14 | Name what the research covers and what is open | analyse or create | G7 |
+| 35. “Fully COLREGs-compliant” | 14 | Judge a claim that a system follows the rules | analyse or create | G6 G7 |
+| 36. Who’s the master on an empty boat? | 14 | Say what the law asks of an uncrewed boat, and what it doesn’t say | analyse or create | G8 G18 G21 |
+| 37. Take the watch | 15 | Decide the action in mixed encounters | analyse or create | G6 |
 
 #### Unit 14: Machine learning that holds up
 

@@ -12,10 +12,10 @@ import { play } from '../ui/sound'
 export type ConnParams = ConnSetup & { goal?: { text: string } }
 
 function Round({ p, i, on }: { p: ConnParams; i: number; on: (right: boolean) => void }) {
-  const w = p.rounds[i], { r, at = [0, 0], own = [0, 0, 0, 1.5] as Ship } = p, [order, setOrder] = useState<Order | null>(null), q = useMemo(() => connRun(p, w, order ?? 'hold'), [p, w, order]), [t, controls] = useFilm(q.s.T, 8), m = mapper(r)
+  const w = p.rounds[i], { r, at = [0, 0], own = [0, 0, 0, 1.5] as Ship } = p, [order, setOrder] = useState<Order | null>(null), q = useMemo(() => connRun(p, w, order ?? 'hold'), [p, w, order]), [t, controls, run] = useFilm(q.s.T, 8), m = mapper(r)
   const past = q.film.filter((f) => f.t <= t + 1e-9), now = order ? past.at(-1)! : q.film[0], X = (e: number) => m.x(e - at[0]), Y = (n: number) => m.y(n - at[1]), line = (who: 'a' | 'b') => q.film.filter((_, k) => k % 4 === 0).map((f, k) => `${k ? 'L' : 'M'}${X(f[who][0]).toFixed(1)},${Y(f[who][1]).toFixed(1)}`).join('')
   const right = order && w.right.includes(order), tip = (s: Ship): Pt => { const l = Math.min(0.4 * r, 0.16 * r + 0.03 * r * s[3]); return [s[0] - at[0] + l * Math.sin(s[2] * RAD), s[1] - at[1] + l * Math.cos(s[2] * RAD)] }
-  const choose = (o: Order) => { setOrder(o); const ok = w.right.includes(o); play(ok ? 'correct' : 'wrong'); on(ok) }
+  const choose = (o: Order) => { setOrder(o); run(); const ok = w.right.includes(o); play(ok ? 'correct' : 'wrong'); on(ok) }
   return (
     <>
       <p className="small" style={{ margin: 0 }}><b>{i + 1} of {p.rounds.length}.</b> {w.text}</p>
@@ -40,7 +40,7 @@ function Round({ p, i, on }: { p: ConnParams; i: number; on: (right: boolean) =>
 
 /** A row of meetings: decide, then watch what comes of it. */
 export function Conn({ params }: { params: ConnParams }) {
-  const [i, setI] = useState(0), [marks, setMarks] = useState<boolean[]>([]), [go, setGo] = useState(0), all = params.rounds.length, right = marks.filter(Boolean).length, over = marks.length === all, need = Math.ceil(0.8 * all)
+  const [i, setI] = useState(0), [marks, setMarks] = useState<boolean[]>([]), [go, setGo] = useState(0), all = params.rounds.length, right = marks.filter(Boolean).length, over = marks.length === all, need = Math.ceil(0.75 * all)
   const again = () => { setI(0); setMarks([]); setGo(go + 1) }
   return (
     <div className="plot">

@@ -4,7 +4,7 @@ import type { PlotModel, Pt } from './plotModels'
 import { seeded } from './filters'
 
 const RAD = Math.PI / 180
-const flat = (label: string, a: number, b: number, y: number, more = {}) => ({ label, points: [[a, y], [b, y]] as Pt[], ...more })
+const flat = (label: string, a: number, b: number, y: number, more: { near?: number; below?: boolean } = {}) => ({ label, points: [[a, y], ...(more.near === undefined ? [] : [[more.near, y]]), [b, y]] as Pt[], ...more })
 const across = (a: number, b: number, f: (x: number) => number, n = 200) => Array.from({ length: n + 1 }, (_, i): Pt => { const x = a + ((b - a) * i) / n; return [x, f(x)] })
 
 /** How far she runs until she stands: thinking first, then drag alone or drag and motors astern. */
@@ -48,7 +48,7 @@ const notice: PlotModel = (input) => {
   const p = { turn: 30, parts: 1, gap: 8, noise: 5, sure: 15, T: 80, seed: 4, ...input }, dice = seeded(p.seed), start = 10, real = (t: number) => (t < start ? 0 : (p.turn / p.parts) * Math.min(p.parts, Math.floor((t - start) / p.gap) + 1)), dots = Array.from({ length: p.T + 1 }, (_, t): Pt => [t, real(t) + p.noise * bell(dice)])
   // She believes it once the mean of her last five readings is off by `sure`.
   const at = dots.find((_, i) => i >= 5 && dots.slice(i - 4, i + 1).reduce((s, d) => s + d[1], 0) / 5 >= p.sure)?.[0]
-  return { line: across(0, p.T, real, 800), refs: [flat('she believes it from here', 0, p.T, p.sure, { near: 24, below: false })], dots, dot: at === undefined ? undefined : [at, p.sure], out: { sees: at === undefined ? 999 : at - start, step: p.turn / p.parts } }
+  return { line: across(0, p.T, real, 800), refs: [flat('she believes it from here', 0, p.T, p.sure, { near: 27, below: false })], dots, dot: at === undefined ? undefined : [at, p.sure], out: { sees: at === undefined ? 999 : at - start, step: p.turn / p.parts } }
 }
 /** Straight across a lane in a current that runs along it: minutes in the lane, by how far the nose points into the current. */
 const lanecross: PlotModel = (input) => {
@@ -59,14 +59,14 @@ const lanecross: PlotModel = (input) => {
 const hazy: PlotModel = (input) => {
   const p = { D: 45, V: 8, left: 60, sig: 5, safe: 30, ...input }, s = Math.max(1e-6, p.V * p.left * p.sig * RAD), pdf = (x: number) => Math.exp(-(((x - p.D) / s) ** 2) / 2) / (s * Math.sqrt(2 * Math.PI)), Phi = (z: number) => { const t = 1 / (1 + 0.2316419 * Math.abs(z)), q = 0.3989422804 * Math.exp((-z * z) / 2) * t * (0.31938153 + t * (-0.356563782 + t * (1.781477937 + t * (-1.821255978 + t * 1.330274429)))); return z > 0 ? 1 - q : q }, high = pdf(p.D)
   const risk = Phi((p.safe - p.D) / s) - Phi((-p.safe - p.D) / s)
-  return { line: across(-200, 200, (x) => (100 * pdf(x))), refs: [{ label: 'safe', points: [[p.safe, 0], [p.safe, 100 * high]] }, { label: '', points: [[-p.safe, 0], [-p.safe, 100 * high]] }], out: { risk: 100 * risk, sd: s, D: p.D } }
+  return { line: across(-200, 200, (x) => (100 * pdf(x))), refs: [{ label: 'too close up to here', points: [[p.safe, 0], [p.safe, 100 * high]] }, { label: 'and on the other side', points: [[-p.safe, 0], [-p.safe, 100 * high]] }], out: { risk: 100 * risk, sd: s, D: p.D } }
 }
 /** The closest distance as the filter reports it each second, and a rule that switches on below one line and off above another. */
 const flipflop: PlotModel = (input) => {
   const p = { on: 30, gap: 0, noise: 4, T: 60, D: 31, seed: 6, ...input }, dice = seeded(p.seed), off = p.on + p.gap, line = Array.from({ length: p.T + 1 }, (_, t): Pt => [t, p.D + p.noise * bell(dice)])
   let state = false, flips = 0
   const act: Pt[] = []
-  for (const [t, d] of line) { const next: boolean = state ? d < off : d < p.on; if (next !== state) flips++; state = next; act.push([t, state ? 4 : 0]) }
+  for (const [t, d] of line) { const next: boolean = state ? d < off : d < p.on; if (next !== state) flips++; state = next; act.push([t, state ? 1 : 0]) }
   return { line, refs: [flat(p.gap ? 'on' : 'on and off', 0, p.T, p.on, { near: 6, below: true }), ...(p.gap ? [flat('off', 0, p.T, off, { near: 6 })] : [])], second: act, out: { flips, gap: p.gap } }
 }
 /** So many tests without a single failure: how bad may it still be? */

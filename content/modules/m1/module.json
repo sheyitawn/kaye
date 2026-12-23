@@ -117,6 +117,60 @@
       "role": "support",
       "read": "S",
       "notes": "Free slides from the author’s page. Slide numbers stand in the corner."
+    },
+    {
+      "id": "navigation-rules",
+      "title": "Navigation Rules, International and Inland",
+      "authors": "US Coast Pilot 4, appendix A",
+      "year": 2026,
+      "role": "spine",
+      "read": "F",
+      "notes": "Free. The lessons use the international text."
+    },
+    {
+      "id": "velocity-obstacles",
+      "title": "Safe Maritime Navigation with COLREGS Using Velocity Obstacles",
+      "authors": "Kuwata, Wolf, Zarzhitsky & Huntsberger",
+      "year": 2011,
+      "role": "support",
+      "read": "F",
+      "notes": "Free paper from JPL, seven pages."
+    },
+    {
+      "id": "fitzgerald-report",
+      "title": "Collision between US Navy Destroyer Fitzgerald and Container Ship ACX Crystal",
+      "authors": "NTSB, report MAR-20/02",
+      "year": 2020,
+      "role": "support",
+      "read": "S",
+      "notes": "Free from ntsb.gov. Page numbers are the printed ones."
+    },
+    {
+      "id": "niwa-regulations",
+      "title": "Inland Waterways Transportation Regulations",
+      "authors": "NIWA, Nigeria",
+      "year": 2023,
+      "role": "support",
+      "read": "S",
+      "notes": "Free from niwa.gov.ng. Pages are those of the gazette."
+    },
+    {
+      "id": "colregs-survey",
+      "title": "Autonomous Collision Avoidance at Sea: A Survey",
+      "authors": "Burmeister & Constapel",
+      "year": 2021,
+      "role": "support",
+      "read": "S",
+      "notes": "Open access."
+    },
+    {
+      "id": "mass-code",
+      "title": "International Code of Safety for Maritime Autonomous Surface Ships",
+      "authors": "IMO, resolution MSC.595(111)",
+      "year": 2026,
+      "role": "reference",
+      "read": "K",
+      "notes": "Free from imo.org. Pages are those of the annex."
     }
   ],
   "moduleMap": {
@@ -135,7 +189,6 @@
   },
   "capstone": [],
   "coming": [
-    "Rules of the road",
     "Machine learning that holds up",
     "Vision for floating debris",
     "A boat you can trust"

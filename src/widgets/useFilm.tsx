@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { num } from './Sliders'
 
-/** A moment in a run of T seconds: play it, or drag it. `pace`: seconds of the run in one second of yours. */
-export function useFilm(T: number, pace = 1, at = 0, unit = 's'): [number, ReactNode] {
+/** A moment in a run of T seconds: play it, or drag it. `pace`: seconds of the run in one second of yours. The third part starts it from the beginning. */
+export function useFilm(T: number, pace = 1, at = 0, unit = 's'): [number, ReactNode, () => void] {
   const [t, setT] = useState(at)
   const [on, setOn] = useState(false)
   const from = useRef(0)
@@ -30,5 +30,6 @@ export function useFilm(T: number, pace = 1, at = 0, unit = 's'): [number, React
         <input type="range" min={0} max={T} step={T / 200} value={now} onChange={(e) => { setOn(false); setT(Number(e.target.value)) }} />
       </label>
     </div>,
+    () => { from.current = 0; setT(0); setOn(true) },
   ]
 }

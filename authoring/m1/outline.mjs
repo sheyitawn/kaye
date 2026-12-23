@@ -398,15 +398,43 @@ One trip, a hundred times | 15 | C | Test a guidance system in simulation before
     title: 'Rules of the road',
     why: 'The boat shares the water with ferries, fishing boats and tankers. These rules decide who moves, and code has to respect them.',
     lessons: `
-Look-out and safe speed | 12 | U | Apply Rules 4 to 6 to a boat whose look-out is a camera | G6
-Risk of collision | 14 | A | Compute closest approach and use the constant-bearing test | G6
-Action to avoid collision | 12 | A | Judge whether a manoeuvre is early, large and clear enough | G6
-Narrow channels and traffic lanes | 12 | A | Say who must keep clear in Rules 9 and 10 | G6 G15
-Overtaking, head-on and crossing | 14 | A | Classify an encounter from relative bearing | G6
-Give way or stand on | 14 | C | Decide the action for each vessel, including when to stop standing on | G6
-Who yields to whom, and restricted visibility | 12 | R | Order vessels by Rule 18 and apply Rule 19 | G6
-From rule to code | 15 | C | Turn the encounter classes into velocity-obstacle constraints | G6 G7
-What the research has not solved | 12 | C | Judge a claim that a system is COLREGs-compliant | G7`,
+Whose rules? | 13 | U | Say which rules apply where, and use the rules’ own words | G6 G21
+Somebody has to look | 14 | A | Work out how far a camera sees a boat, and what Rule 5 asks for besides | G6
+How fast is safe? | 14 | A | Choose a speed from stopping distance, sight and closing speed | G6
+The light that only gets brighter | 13 | A | Use the constant-bearing test | G6
+How close will she come? | 15 | A | Compute time and distance of the closest approach by hand | G6 G7
+Steady, until it’s too late | 13 | A | Say how slowly a bearing changes when she’ll pass close | G6
+What if her course is a guess? | 14 | A | Put a doubt on the closest distance and act on it | G6 G20
+Early, large, clear | 13 | A | Judge whether a manoeuvre is early, large and clear enough | G6
+Turn or slow down? | 14 | C | Choose between course and speed for a given meeting | G6
+Out of the big ones’ way | 13 | A | Apply “shall not impede” in a channel | G6
+Keep to the right | 13 | A | Follow Rule 9 in a narrow channel | G6
+Straight across the lanes | 13 | A | Cross a traffic lane with the right heading | G6
+The lagoon has its own rules | 14 | A | Name what Nigeria’s inland rules add and change | G15 G18 G21
+Coming up from behind | 13 | A | Tell overtaking from crossing and act on it | G6
+Nose to nose | 12 | A | Recognise a head-on meeting and act on it | G6
+The one on your right | 13 | A | Decide who gives way when courses cross, and how | G6
+Red, green, white | 14 | A | Read a vessel’s course off her lights | G6
+Lights that say “I can’t” | 14 | R | Name vessels by their lights and shapes | G6
+Which rule is it? | 15 | A | Write a classifier for two-vessel encounters | G6 G7
+Stand on, but not forever | 14 | C | Decide when the stand-on vessel may and must act | G6 G7
+Eight minutes off Japan | 15 | C | Find the decisions that led to a collision | G20
+One short, five short | 13 | R | Give and understand sound signals | G6
+Nets, sails and a broken engine | 14 | R | Order vessels by Rule 18 and settle two sails by Rule 12 | G6
+When nobody sees anybody | 14 | A | Apply Rule 19 when vessels are not in sight of one another | G6
+Velocities that end in a crash | 15 | A | Build a velocity obstacle and use it | G7
+When does it matter? | 13 | A | Cut a velocity obstacle off in time | G7
+Half of the water is forbidden | 14 | A | Turn the encounter classes into forbidden velocities | G6 G7
+When her speed is a guess | 13 | A | Widen a velocity obstacle for what isn’t known | G7
+Don’t change your mind every second | 14 | A | Add hysteresis to a rule selector | G7
+Pick the best of 4,096 | 15 | C | Search a grid of velocities with hard limits and a price | G7
+Two ferries at once | 14 | C | Handle several vessels, and notice when no way is left | G6 G7
+She can’t jump to a new speed | 15 | C | Compare whole plans instead of velocities | G7
+A hundred meetings | 14 | C | Test an avoidance program over all encounters | G7
+What has been tried, and what hasn’t | 14 | C | Name what the research covers and what is open | G7
+“Fully COLREGs-compliant” | 14 | C | Judge a claim that a system follows the rules | G6 G7
+Who’s the master on an empty boat? | 14 | C | Say what the law asks of an uncrewed boat, and what it doesn’t say | G8 G18 G21
+Take the watch | 15 | C | Decide the action in mixed encounters | G6`,
   },
   {
     title: 'Machine learning that holds up',

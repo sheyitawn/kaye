@@ -22,7 +22,7 @@ export function Fanout({ params }: { params: FanoutParams }) {
       <svg viewBox="0 0 340 104" role="img" aria-label="The price of every plan: a row for each speed, a column for each turn">
         {speeds.map((v, i) => <text key={v} x={30} y={18 + i * 25} textAnchor="end" className="svg-text" fontSize={10}>{v === 1 ? 'full' : v ? 'half' : 'stop'}</text>)}
         {plans.map((q, i) => { const [row, col] = [Math.floor(i / cols), i % cols]; return <g key={i}><rect x={34 + col * k + 1} y={3 + row * 25} width={k - 2} height={23} rx={3} fill={q.d < s.safe ? 'var(--plot-1)' : q.breach ? 'var(--plot-3)' : 'var(--ink-3)'} fillOpacity={0.15 + (0.65 * Math.min(q.J, 12)) / end} stroke={q === best ? 'var(--ink)' : 'none'} strokeWidth={2.2} />{q === best && <circle cx={34 + col * k + k / 2} cy={14.5 + row * 25} r={3.6} fill="var(--ink)" />}</g> })}
-        {[-90, 0, 90].map((a) => <text key={a} x={34 + ((a + 90) / 180) * (cols - 1) * k + k / 2} y={91} textAnchor="middle" className="svg-text" fontSize={10}>{a ? `${a < 0 ? 'port ' : 'stb. '}90°` : 'straight on'}</text>)}
+        {[-90, 0, 90].map((a) => <text key={a} x={34 + ((a + 90) / 180) * cols * k} y={91} textAnchor={a > 0 ? 'end' : a < 0 ? 'start' : 'middle'} className="svg-text" fontSize={10}>{a ? `${a < 0 ? 'port ' : 'stb. '}90°` : 'straight on'}</text>)}
       </svg>
       <div className="plot-legend">
         <span><i style={{ background: 'var(--ink)' }} />the cheapest plan</span>

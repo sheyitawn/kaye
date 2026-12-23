@@ -39,7 +39,7 @@ export function Board({ r, snap, handles, children, label, half, bare }: { r: nu
     h.move([clip(h.at[0] + by[0] * snap), clip(h.at[1] + by[1] * snap)])
   }
   const lines = Array.from({ length: 2 * Math.floor(r) + 1 }, (_, i) => i - Math.floor(r))
-  const every = r > 12 ? 5 : r > 6 ? 2 : 1
+  const every = r > 240 ? 50 : r > 120 ? 20 : r > 60 ? 10 : r > 12 ? 5 : r > 6 ? 2 : 1
   const label2 = (r > 12 ? 10 : r > 6 ? 4 : r > 2.5 ? 2 : 1) * (half && r <= 6 ? 2 : 1)
   return (
     <svg ref={svg} viewBox={`0 0 ${SIZE} ${SIZE}`} role="group" aria-label={label}>

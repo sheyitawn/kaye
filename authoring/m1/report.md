@@ -581,3 +581,59 @@ The corrections listed for units 5 to 10 were looked up on the pages as well. Th
 **Worth judging.** Lessons 19 to 25 go from “aim at a point ahead” to a law that learns the drift. Lesson 25 is the steepest step. Is the picture enough, or does it need one more worked example?
 
 **Episode.** "Pointing isn’t going", 9 minutes, 6 chapters: straight at the light and still in a curve, the front wheel of a bicycle, the gap that stays, the stern that swings into the wall, waves you leave alone, and a hundred trips. Speech recognition caught 78% of the words. The canoe, the bicycle and the bus are illustrations, marked as such in `reviewNotes`.
+
+## Unit 13, Rules of the road
+
+37 lessons, 511 minutes, 449 steps, 119 cards, 37 problems with full solutions, 13 reading chunks.
+
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Say which rules apply where, and use the rules’ own words | l1 | predict (conn), mcq, sort, cloze, multi, typed, match | 4 | m1-p268 |
+| Work out how far a camera sees a boat, and what Rule 5 asks for besides | l2 | multi, typed (number), predict (plot), order, mcq | 3 | m1-p269 |
+| Choose a speed from stopping distance, sight and closing speed | l3 | mcq, typed (number), predict (plot), multi, cloze | 3 | m1-p270 |
+| Use the constant-bearing test | l4 | predict (meet), cloze, typed (number), mcq, typed | 3 | m1-p271 |
+| Compute time and distance of the closest approach by hand | l5 | typed (number), predict (meet), mcq, order, multi, match | 4 | m1-p272 |
+| Say how slowly a bearing changes when she’ll pass close | l6 | typed (number), predict (plot), mcq, predict (meet), sort, cloze | 3 | m1-p273 |
+| Put a doubt on the closest distance and act on it | l7 | typed (number), cloze, predict (plot), mcq, sort, typed | 3 | m1-p274 |
+| Judge whether a manoeuvre is early, large and clear enough | l8 | match, predict (plot), typed (number), mcq, order | 3 | m1-p275 |
+| Choose between course and speed for a given meeting | l9 | predict (plot), sort, predict (meet), typed (number), mcq, multi, typed | 3 | m1-p276 |
+| Apply “shall not impede” in a channel | l10 | mcq, typed (number), predict (meet), multi, sort, typed | 3 | m1-p277 |
+| Follow Rule 9 in a narrow channel | l11 | multi, typed (number), predict (meet), mcq, order, cloze | 3 | m1-p278 |
+| Cross a traffic lane with the right heading | l12 | mcq, predict (plot), typed (number), predict (meet), sort | 3 | m1-p279 |
+| Name what Nigeria’s inland rules add and change | l13 | sort, predict (conn), match, typed, multi, mcq, typed (number) | 4 | m1-p280 |
+| Tell overtaking from crossing and act on it | l14 | predict (sector), typed (number), mcq, predict (meet), sort, typed | 3 | m1-p281 |
+| Recognise a head-on meeting and act on it | l15 | predict (meet), mcq, predict (sector), sort, typed (number), cloze | 3 | m1-p282 |
+| Decide who gives way when courses cross, and how | l16 | predict (meet), multi, typed (number), predict (sector), order, typed | 3 | m1-p283 |
+| Read a vessel’s course off her lights | l17 | predict (navlights), match, typed (number), mcq, multi | 4 | m1-p284 |
+| Name vessels by their lights and shapes | l18 | predict (navlights), match, sort, mcq, cloze, typed | 4 | m1-p285 |
+| Write a classifier for two-vessel encounters | l19 | mcq, typed (number), predict (sector), order, sort, typed | 3 | m1-p286 |
+| Decide when the stand-on vessel may and must act | l20 | mcq, predict (meet), typed (number), order, multi, cloze, typed | 3 | m1-p287 |
+| Find the decisions that led to a collision | l21 | typed (number), predict (meet), match, order, sort, typed | 3 | m1-p288 |
+| Give and understand sound signals | l22 | predict (horn), match, typed (number), sort, mcq, typed | 4 | m1-p289 |
+| Order vessels by Rule 18 and settle two sails by Rule 12 | l23 | order, predict (conn), multi, mcq, sort, typed, typed (number) | 3 | m1-p290 |
+| Apply Rule 19 when vessels are not in sight of one another | l24 | sort, predict (conn), typed (number), predict (horn), mcq, typed | 4 | m1-p291 |
+| Build a velocity obstacle and use it | l25 | typed (number), predict (cone), order, sort, mcq, typed | 3 | m1-p292 |
+| Cut a velocity obstacle off in time | l26 | predict (cone), typed (number), sort, mcq, typed | 3 | m1-p293 |
+| Turn the encounter classes into forbidden velocities | l27 | typed (number), predict (cone), match, mcq, sort, typed | 3 | m1-p294 |
+| Widen a velocity obstacle for what isn’t known | l28 | typed (number), predict (cone), sort, mcq, typed | 3 | m1-p295 |
+| Add hysteresis to a rule selector | l29 | predict (plot), typed (number), match, mcq, sort, typed | 3 | m1-p296 |
+| Search a grid of velocities with hard limits and a price | l30 | typed (number), multi, predict (cone), order, mcq, typed | 3 | m1-p297 |
+| Handle several vessels, and notice when no way is left | l31 | predict (cone), typed (number), order, sort, mcq, typed | 3 | m1-p298 |
+| Compare whole plans instead of velocities | l32 | predict (fanout), typed (number), match, sort, mcq, typed | 3 | m1-p299 |
+| Test an avoidance program over all encounters | l33 | predict (trials), typed (number), match, predict (plot), sort, typed | 3 | m1-p300 |
+| Name what the research covers and what is open | l34 | order, typed (number), multi, match, sort, mcq, typed | 3 | m1-p301 |
+| Judge a claim that a system follows the rules | l35 | sort, mcq, typed (number), order, typed | 3 | m1-p302 |
+| Say what the law asks of an uncrewed boat, and what it doesn’t say | l36 | cloze, match, multi, sort, mcq, typed | 4 | m1-p303 |
+| Decide the action in mixed encounters | l37 | order, predict (conn), typed (number), match, sort, typed | 3 | m1-p304 |
+
+**Changed from the plan.** The unit grew from nine lessons to thirty-seven. None of the course books covers it, so it rests on six free sources that are now in the library: the navigation rules themselves (US Coast Pilot 4, appendix A, 2026; the lessons use the international text), NIWA’s regulations of 2023 for Nigeria’s inland waterways, the paper of the JPL group on velocity obstacles, a survey of 48 methods, the US accident report on the destroyer Fitzgerald, and the IMO’s code for autonomous ships of May 2026. New against the plan: how far a camera sees, a safe speed in numbers, closest approach by hand, doubt in metres, lights and shapes, sounds, fog, an accident minute by minute, sticking to a decision, several vessels, 400 meetings on one chart, what “compliant” can mean, and who’s responsible for an empty boat.
+
+**New in the app.** Eight diagrams: `meet` (two vessels and a film of what happens), `sector` (drag her round and see which rule it is), `navlights` (what she shows by night and day), `horn` (give the signal), `cone` (velocities that end in a crash, with the side the rules forbid), `fanout` (39 plans driven ahead and priced), `trials` (400 meetings on a chart), `conn` (decide, then watch), and eleven plot models. Large maps got a coarser grid.
+
+**Numbers.** All 53 number answers and 178 further figures were worked out a second time by a separate script that shares no code with the app. 93 settings of the encounter pictures were driven again with a second simulation: the closest distance differed by 0.35 m at most. That check changed three texts: the table of early turns now says that the turn itself takes no time, and two passing distances were corrected. Every puzzle was solved in the running app, each round of meetings and each horn signal included. The Python in lessons 5 to 31 was read through but not run: there is no Python on this computer.
+
+**Sources.** The rules, the accident report, NIWA’s regulations and the code for autonomous ships were read in the original where lessons use them. Of the Norwegian group’s sea trials (Kufoalor et al. 2020) only the abstract was open, and the lessons claim no more than it says.
+
+**Limits.** This is no legal advice, and the lessons say so. NIWA’s text was read, not discussed with anybody there; whether a boat without people counts as a small craft at all is an open question that goes to NIWA, LASWA and NIMASA. The rebuilt accident is a simplification from courses and speeds in the report. The numbers for “early”, “large” and “safe” are choices for a small slow boat and are marked as such.
+
+**Worth judging.** Lessons 25 to 31 build the avoider step by step in the plane of velocities. Is the step from the map to that plane (lesson 25) gentle enough? And is lesson 13 what you meet on the lagoon in practice?
