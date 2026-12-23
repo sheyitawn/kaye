@@ -13,7 +13,7 @@ export function Watchdog({ params: p }: { params: WatchdogParams }) {
   return (
     <div className="plot">
       <svg viewBox="0 0 340 142" role="img" aria-label={`${barks.length} false alarms, the real one after ${num(s.wait, 1)} seconds of silence`}>
-        <path d={`M8,${top}H332`} stroke="var(--red)" strokeWidth={1.4} strokeDasharray="5 4" /><text x={332} y={top - 14} textAnchor="end" className="svg-text" fontSize={11}>it barks at {num(s.wait, 1)} s of silence</text>
+        <path d={`M8,${top}H332`} stroke="var(--red)" strokeWidth={1.4} strokeDasharray="5 4" /><text x={332} y={top - 14} textAnchor="end" className="svg-text" fontSize={11}>it barks at {String(Number(s.wait.toFixed(2)))} s of silence</text>
         <path d={rise} fill="none" stroke="var(--plot-1)" strokeWidth={1.8} />
         <path d={`M8,${low}H332`} stroke="var(--edge)" />
         {heard.filter((h) => h <= t).map((h) => <path key={h} d={`M${x(h)},${low + 2}v10`} stroke="var(--plot-2)" strokeWidth={2} />)}

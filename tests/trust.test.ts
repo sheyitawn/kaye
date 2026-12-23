@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { cutSets, envelopeAt, fails, LOGS, logbookGoal, modesGoal, modesNext, narrowAt, narrowGoal, programsAt, programsGoal, qosAt, RISKS, riskAt, spottedAt, stopperAt, topChance, watchdogAt, type Fault, type ModesSetup, type ProgramsSetup } from '../src/engine/trust'
+import { cutSets, envelopeAt, fails, LOGS, logbookGoal, modesGoal, modesNext, narrowAt, narrowGoal, programsAt, programsGoal, programsSolved, qosAt, RISKS, riskAt, spottedAt, stopperAt, topChance, watchdogAt, type Fault, type ModesSetup, type ProgramsSetup } from '../src/engine/trust'
 import { drillAt, gazeAt, guardianAt } from '../src/engine/drill'
 import { MODELS } from '../src/engine/plotModels'
 
@@ -13,8 +13,9 @@ describe('modes', () => {
   it('puzzles can be solved, or not, within so many events', () => { expect(modesGoal(p)).toBe('open'); expect(modesGoal({ ...p, goal: { ...p.goal!, most: 1 } })).toBe('impossible') })
 })
 describe('programs', () => {
-  const p: ProgramsSetup = { nodes: [{ id: 'gps', label: 'GPS', x: 0, y: 0 }, { id: 'odo', label: 'log', x: 0, y: 0 }, { id: 'filter', label: 'filter', x: 0, y: 0, needs: [['fix', 'speed']] }, { id: 'motor', label: 'motor', x: 0, y: 0, needs: [['pose']] }], topics: [{ name: 'fix', from: ['gps'], to: ['filter'] }, { name: 'speed', from: ['odo'], to: ['filter'] }, { name: 'pose', from: ['filter'], to: ['motor'] }], goal: { text: '', quiet: ['motor'], alive: ['filter'], most: 1 } }
+  const p: ProgramsSetup = { nodes: [{ id: 'gps', label: 'GPS', x: 0, y: 0 }, { id: 'odo', label: 'log', x: 0, y: 0 }, { id: 'filter', label: 'filter', x: 0, y: 0, needs: [['fix', 'speed']] }, { id: 'motor', label: 'motor', x: 0, y: 0, needs: [['pose']] }], topics: [{ name: 'fix', from: ['gps'], to: ['filter'] }, { name: 'speed', from: ['odo'], to: ['filter'] }, { name: 'pose', from: ['filter'], to: ['motor'] }], goal: { text: '', quiet: ['motor'], alive: ['gps'], most: 1 } }
   it('one of two sources is enough; without both everybody behind them starves', () => { expect(programsAt(p, ['gps']).starved).toEqual([]); expect(programsAt(p, ['gps', 'odo']).starved.sort()).toEqual(['filter', 'motor']) })
+  it('switching a program off doesn’t count as starving it', () => { expect(programsSolved(p, ['motor'])).toBe(false); expect(programsSolved(p, ['filter'])).toBe(true); expect(programsGoal({ ...p, goal: { ...p.goal!, alive: ['filter'] } })).toBe('impossible') })
   it('knows what can’t be done', () => { expect(programsGoal(p)).toBe('open'); expect(programsGoal({ ...p, goal: { ...p.goal!, quiet: ['motor'], alive: ['motor'] } })).toBe('impossible') })
 })
 describe('two ends of a topic', () => {
@@ -65,9 +66,11 @@ describe('plots', () => {
   it('the middle one shrugs off one liar, but not twins', () => { for (const kind of [0, 1, 2]) { expect(o('trio', { how: 2, kind }).bad).toBeLessThan(0.4); expect(o('trio', { how: 2, kind, twin: 1 }).bad).toBeGreaterThan(1.4) } })
   it('two out of three: 10% becomes 2.8%', () => expect(o('outvoted').wrong).toBeCloseTo(2.8))
   it('five percent shared causes make two parts six times worse', () => expect(o('bothfail').times).toBeCloseTo(5.9, 1))
-  it('turns round while there is enough for the way back', () => { expect(o('homeward', { stream: 0 }).turn).toBeCloseTo(106.67, 1); expect(o('homeward', { stream: 0.3 }).turn).toBeCloseTo(85.33, 1) })
+  it('turns round while there is enough for the way back', () => { expect(o('homeward', { stream: 0 }).turn).toBeCloseTo(73.85, 1); expect(o('homeward', { stream: 0.3 }).turn).toBeCloseTo(59.08, 1) })
   it('the MIT rule finds the gain, and goes wild if it hurries', () => { expect(Math.abs(o('mitrule', { gamma: 0.1 }).gain - 2)).toBeLessThan(0.15); expect(o('mitrule', { gamma: 8 }).big).toBeGreaterThan(4) })
   it('forgetting finds the change faster, but shakes more', () => { const a = o('learnon', { keep: 0.8 }), b = o('learnon', { keep: 0.98 }); expect(a.there).toBeLessThan(b.there); expect(a.shaky).toBeGreaterThan(b.shaky) })
-  it('without shaking the push two numbers can’t be told apart', () => { expect(o('shaken', { how: 0 }).off).toBeGreaterThan(0.1); expect(o('shaken', { how: 1 }).off).toBeLessThan(0.02); expect(o('shaken', { how: 2 }).off).toBeGreaterThan(0.1) })
+  it('without shaking the push two numbers can’t be told apart', () => { expect(o('shaken', { how: 0 }).off).toBeGreaterThan(0.1); expect(o('shaken', { how: 2 }).off).toBeLessThan(0.02); expect(o('shaken', { how: 1 }).off).toBeGreaterThan(0.1) })
+  it('knowing the lag in advance allows more gain without swinging', () => { expect(o('smith', { pred: 0, kp: 1.5, lag: 1.5 }).over).toBeGreaterThan(30); expect(o('smith', { pred: 1, kp: 1.5, lag: 1.5 }).over).toBeLessThan(5); expect(o('smith', { pred: 1, kp: 3, lag: 1.5, guess: 0.5 }).over).toBeGreaterThan(30) })
+  it('small swings find the speed that needs the least per metre, but not if they are too small', () => { const a = o('seeker', { amp: 0.1, period: 40, gain: 4, stream: 0.3 }), b = o('seeker', { amp: 0.02, period: 40, gain: 1, stream: 0.3 }); expect(a.there).toBeLessThan(60); expect(Math.abs(a.end - a.best)).toBeLessThan(0.12); expect(b.there).toBeGreaterThan(600) })
   it('two senses pull at each other only while they are close', () => { expect(o('onecause', { gap: 5 }).one).toBeGreaterThan(75); expect(o('onecause', { gap: 40 }).one).toBeLessThan(1); expect(o('onecause', { gap: 15 }).pull).toBeGreaterThan(o('onecause', { gap: 25 }).pull) })
 })

@@ -826,3 +826,87 @@ The corrections listed for units 5 to 10 were looked up on the pages as well. Th
 **Worth judging.** For your boat, lessons 1 to 60 and 75 are the path. Lessons 61 to 74 follow the books further than a debris detector needs; they can wait.
 
 **Episode.** "The wolf in the snow", 11 minutes, 6 chapters: a list of a million numbers, a painted wall seen through paper tubes, who told whom, the snow behind the wolf, a bottle six dots wide, and why the camera can’t be trusted on its own. Speech recognition caught 80% of the words. The wall, the paper tubes and the bottle photos from the pier are illustrations, marked as such in `reviewNotes`; the dates and shares follow the books and papers listed with the episode.
+
+## Unit 16, A boat you can trust
+
+63 lessons, 813 minutes, 702 steps, 189 cards, 42 problems with full solutions, 40 reading chunks.
+
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Say why a boat was hit although everything on board worked, and split the watch from the machine | l1 | typed (number), multi, order, sort, mcq, typed | 3 | m1-p392 |
+| Work out from how far off a small boat can be seen, and how much time that leaves | l2 | typed (number), predict (spotted), sort, mcq, typed | 3 | m1-p392 |
+| Write who watches, who steers, and how the watch is handed over | l3 | predict (plot), typed (number), sort, mcq, typed | 3 | m1-p393 |
+| Split the boat into layers and say what each owns | l4 | label, typed (number), sort, mcq, match, typed | 3 | m1-p394 |
+| Break a mission into operations, tasks and actions with conditions before and after | l5 | sort, predict (modes), mcq, order, typed | 3 | m1-p394 |
+| Write down what each layer promises and assumes | l6 | sort, typed (number), match, mcq, typed | 3 | m1-p394 |
+| Draw a table of modes and find its holes | l7 | predict (modes), multi, typed, order, mcq | 3 | m1-p395 |
+| Write a rule as “always” or “some day”, and check it on a trace | l8 | sort, match, predict (modes), typed (number), mcq, typed | 3 | m1-p395 |
+| Let the smallest wish win, without windup | l9 | predict (plot), typed (number), mcq, sort | 3 | m1-p396 |
+| Say what mid-ranging, disturbance observer, predictor and filter pair are good for | l10 | typed (number), mcq, predict (plot), match | 3 | m1-p397 |
+| Find the best speed with small swings | l11 | typed (number), match, predict (plot), sort, mcq, typed | 3 | m1-p398 |
+| Spot integrators that fight, and share the load | l12 | typed (number), predict (plot), sort, mcq, typed | 3 | m1-p400 |
+| Work out the relative gain and choose the pairing | l13 | cloze, typed (number), predict (plot), match, mcq, typed | 3 | m1-p399 |
+| Compare one agent with several, and say what situation awareness is | l14 | sort, order, match, mcq, typed | 3 | (understand level, none needed) |
+| Follow a service from the advert to the answer | l15 | sort, match, order, predict (modes), mcq, typed | 3 | (understand level, none needed) |
+| Lay the boat out as nodes and topics | l16 | label, typed (number), cloze, predict (programs), sort, mcq, typed | 3 | m1-p401 |
+| Choose between topic, service and action, and set parameters | l17 | sort, predict (modes), typed (number), multi, mcq, typed | 3 | m1-p401 |
+| Set the quality of a connection so that both ends agree | l18 | match, predict (qos), sort, order, mcq, typed | 3 | m1-p401 |
+| Notice silence with a deadline and a heartbeat, and start nodes in order | l19 | match, predict (watchdog), typed (number), predict (modes), order, mcq, typed | 3 | m1-p405 |
+| Keep frames and conventions apart | l20 | typed (number), match, label, mcq, typed | 3 | m1-p402 |
+| Plan what’s recorded, and play it back | l21 | order, typed (number), predict (bars), multi, typed | 3 | m1-p403 |
+| Draw the whole boat as nodes | l22 | predict (programs), sort, typed, match, mcq | 3 | m1-p401 |
+| Tell fault, error and failure apart | l23 | sort, order, match, mcq, typed | 3 | m1-p404 |
+| Set a watchdog’s patience | l24 | mcq, predict (watchdog), typed (number), multi, match, typed | 3 | m1-p405 |
+| Find contradictions between sensors, and weigh delay against false alarms | l25 | match, predict (plot), typed (number), mcq, typed | 3 | m1-p406 |
+| Work out what a vote of three brings | l26 | predict (plot), typed (number), sort, mcq, typed | 3 | m1-p407 |
+| Work out what a common cause does to two of a kind | l27 | match, predict (plot), typed (number), sort, mcq, typed | 3 | m1-p407 |
+| Build a fault tree and read its cut sets | l28 | sort, predict (faulttree), typed (number), multi | 3 | m1-p408 |
+| Go through a command with guidewords | l29 | match, sort, typed (number), order, mcq, multi, typed | 3 | m1-p409 |
+| Judge a risk without made-up numbers | l30 | predict (risk), sort, match, typed (number), mcq, typed | 3 | m1-p410 |
+| Test a safeguard with five questions | l31 | match, typed (number), sort, mcq, typed | 3 | m1-p410 |
+| Choose the safe state for each place | l32 | match, predict (drill), typed (number), sort, order, mcq, typed | 3 | m1-p411 |
+| Tell envelope, degraded state, fallback and contingency apart | l33 | sort, predict (envelope), match, typed (number), mcq, typed | 3 | m1-p412 |
+| Put a simple guard behind a clever program | l34 | match, predict (guardian), typed (number), sort, mcq, typed | 3 | m1-p413 |
+| Drive so that a detector may be wrong | l35 | predict (plot), sort, order, typed (number), mcq, typed | 3 | m1-p413 |
+| Build a stop that needs nothing | l36 | predict (stopper), match, mcq, typed (number), order, typed | 3 | m1-p414 |
+| Rank the messages for a thin link, and write a ladder for silence | l37 | predict (narrow), typed (number), predict (modes), mcq, sort, typed | 3 | m1-p415 |
+| Repair a plan or make a new one | l38 | match, predict (modes), typed (number), sort, mcq, typed | 3 | m1-p432 |
+| Work out when to turn for home | l39 | typed (number), predict (plot), mcq, sort, typed | 3 | m1-p416 |
+| Give every sensor and actuator failure a safe response | l40 | predict (drill), match, typed (number), sort, order, mcq, typed | 3 | m1-p419 |
+| Write a requirement that can fail | l41 | match, sort, cloze, mcq, typed (number), multi, typed | 3 | m1-p417 |
+| Fit tests to the floors of the V | l42 | label, sort, match, typed (number), order, mcq, typed | 3 | m1-p418 |
+| Write a use case with its second path | l43 | sort, order, match, typed (number), mcq, typed | 3 | m1-p433 |
+| Write tests for a part, a pair and the whole | l44 | typed (number), match, sort, mcq, typed | 3 | m1-p418 |
+| Put faults in on purpose, in every phase | l45 | predict (drill), match, order, typed (number), mcq, sort, typed | 3 | m1-p419 |
+| Work out how many trips prove a rate | l46 | predict (plot), typed (number), mcq, match, typed | 3 | m1-p420 |
+| Plan the steps from simulator to open water | l47 | sort, mcq, match, typed (number), order, typed | 3 | m1-p421 |
+| Plan the first hour on the water | l48 | order, multi, typed (number), match, mcq, typed | 3 | m1-p422 |
+| Find the first link of a chain in a log | l49 | sort, typed, predict (logbook), match, mcq, typed (number) | 3 | m1-p423 |
+| Write a report that others can learn from | l50 | predict (logbook), sort, mcq, typed | 3 | m1-p423 |
+| Say what the MASS Code covers and what it doesn’t | l51 | sort, order, mcq, match, typed (number), multi, typed | 3 | (understand level, none needed) |
+| Write a ConOps for one trip | l52 | match, label, typed, sort, mcq, cloze | 3 | m1-p424 |
+| Say what to ask NIWA, the NCC and the people of the bay, and in which order | l53 | match, sort, typed, mcq, order, multi | 3 | m1-p425 |
+| Protect commands with signatures, and notice a false position | l54 | label, sort, typed (number), predict (plot), match, mcq, typed | 3 | m1-p426 |
+| Give a language model a job that it can’t break anything with | l55 | sort, typed, order, match, typed (number), mcq, multi | 3 | m1-p426 |
+| Say what a self-tuning gain does, and put it on a leash | l56 | label, predict (plot), typed (number), match, multi, typed, mcq | 3 | m1-p427 |
+| Learn the boat’s numbers on the way, with forgetting | l57 | typed (number), predict (plot), order, mcq, sort, typed | 3 | m1-p428 |
+| Say when a boat learns nothing, and shake her on purpose | l58 | typed (number), predict (plot), mcq, sort, match, typed | 3 | m1-p428 |
+| Choose where to look next | l59 | typed (number), predict (gaze), match, sort, mcq, typed | 3 | m1-p430 |
+| Pass on belief instead of verdicts | l60 | label, typed (number), mcq, order, sort, typed, multi | 3 | m1-p429 |
+| Decide whether two readings have one cause | l61 | predict (plot), typed (number), match, mcq, sort, typed | 3 | m1-p429 |
+| Say what’s solid and what’s open | l62 | sort, match, mcq, typed, multi | 3 | (understand level, none needed) |
+| Put the whole boat together, and find its weakest place | l63 | order, match, predict (drill), typed (number), sort, typed, mcq | 3 | m1-p431 |
+
+**Changed from the plan.** The unit grew to sixty-three lessons, about thirteen and a half hours. It covers chapter 15 of *Feedback Systems*, all of Insaurralde’s book on marine autonomy, and the last chapters of Ferreira & Dias. Where the books are silent it uses the IMO’s code for ships without crews (2026), the American report on the yellow boat run over on Lake Erie, a method for judging risk written by DNV for the European Maritime Safety Agency, the Fault Tree Handbook of 1981, Nigeria’s waterway and radio rules, and the documentation of ROS 2.
+
+**New in the app.** Fourteen diagrams: `spotted` (would you see her?), `modes` (drive a table of modes with events), `programs` (stop a node and see who starves), `qos`, `watchdog`, `faulttree`, `risk`, `envelope`, `stopper` (a stop circuit), `guardian` (a simple guard over a clever planner), `drill` (a practice trip with a fault), `narrow` (ranks on a thin link), `logbook` (find the first link) and `gaze`. And sixteen plot models.
+
+**Proofreading.** Six separate readers: four for the lessons, one for the problems, one for the reading guide. Their task was to recompute the numbers and to compare the texts with the sources. They found about 190 points, among them real mistakes: a marked answer that contradicted its own explanation, a laser mounted so high that it would have looked over a swimmer’s head, a test that let 41 of 100 poor boats pass where the lesson said 22, two ROS commands that no longer work or test the wrong thing, a stop test that couldn’t find a stuck relay, and a boat that used 90 W in one lesson and 127 W in another. All were corrected or, in a few cases, decided against with a reason.
+
+**Numbers.** All 78 number answers in the lessons and 45 further figures were worked out a second time by a separate script. All 49 puzzles were solved in the running app. One of them could be solved with half of what it asked for; its goal has been changed. The ROS code was compared with the documentation but not run: ROS isn’t installed on this computer.
+
+**Sources that could not be read.** The ROS documentation site refuses automated reading; the lessons follow its text as published on GitHub. The full judgments of the Supreme Court on inland waterways weren’t found, only press reports, and the lesson says so. The British report on the collision of September 2025 is an interim one, without causes.
+
+**Limits.** Lesson 53 is no legal advice. It says whom to ask and what to ask, and that the picture has changed twice in three years. No rule was found that was written for a boat without a crew.
+
+**Worth judging.** Lessons 1 to 3, 7, 24, 28 to 37 and 44 to 50 are the ones to read before anything goes into the water. Lessons 10, 14, 15 and 56 to 62 follow the books further than your first boat needs.

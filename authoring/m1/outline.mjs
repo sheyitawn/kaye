@@ -587,12 +587,68 @@ The debris detector, start to finish | 15 | C | Carry a detector from the photos
     title: 'A boat you can trust',
     why: 'Algorithms do not make a system. This unit is architecture, faults, testing and the law.',
     lessons: `
-Architecture | 12 | C | Split the boat into layers and say what each owns | IN 2.1~ 2.2~ 2.3~ 3.1 3.2 3.3~ 3.4~ 3.5~ 3.6~; AM 15.1 15.2 15.3 15.4
-From requirement to test | 12 | A | Write a requirement that can fail and the test for it | IN 1.4~ 1.5^ 1.6^ 4.1 4.2~ 4.3~ 4.4^ 6.1 6.2
-ROS 2 in one lesson | 12 | A | Lay the boat out as nodes, topics and services | IN 5.1; G9
-Faults and fallbacks | 14 | C | Give every sensor and actuator failure a safe response | IN 3.2 6.3; AM 15.5
-Simulation, dock, lagoon | 12 | A | Plan the steps from simulator to open water | IN 5.2 5.3 5.4 6.3 6.4 7^ A^ B^ C^ D^ E^ F^
-What the law says | 12 | U | Say what the MASS Code covers, what it does not, and what to ask NIMASA and NIWA | G8 G18
-Adaptation, perception and open questions | 12 | R | Know where Bayesian perception and adaptive control go next | AM 15.6^ 15.7^; FD 1.4^ 4^ 7^ 8^ 9^ A^`,
+A yellow boat nobody saw | 13 | C | Say why a boat was hit although everything on board worked, and split the watch from the machine | G23
+Would you see her? | 12 | A | Work out from how far off a small boat can be seen, and how much time that leaves | G23
+Who’s watching? | 12 | A | Write who watches, who steers, and how the watch is handed over | G8 G22 G23
+One program that does everything? | 13 | C | Split the boat into layers and say what each owns | AM 15.1 15.2 15.3; IN 3.1
+Mission, operation, task, action | 13 | A | Break a mission into operations, tasks and actions with conditions before and after | IN 3.1 3.2
+What each layer promises the next | 13 | C | Write down what each layer promises and assumes | AM 15.3
+The boat’s modes | 13 | A | Draw a table of modes and find its holes | AM 15.3 15.4
+Always, and some day | 13 | A | Write a rule as “always” or “some day”, and check it on a trace | AM 15.3
+The smallest wish wins | 12 | A | Let the smallest wish win, without windup | AM 15.4
+Ready-made pieces | 15 | U | Say what mid-ranging, disturbance observer, predictor and filter pair are good for | AM 15.4
+Wiggle, and find the best | 12 | A | Find the best speed with small swings | AM 15.4
+Two motors that fight | 13 | C | Spot integrators that fight, and share the load | AM 15.5
+Who steers what? | 14 | A | Work out the relative gain and choose the pairing | AM 15.5
+One brain or several? | 13 | U | Compare one agent with several, and say what situation awareness is | IN 2.1~ 2.2~ 2.3~ 3.2 3.3~ 3.4~ 3.5~
+Who asks whom? | 14 | U | Follow a service from the advert to the answer | IN 4.2~ 4.3~ 4.4^ 5.1 B^ C^ D^
+Small programs that talk | 13 | A | Lay the boat out as nodes and topics | IN 5.1; G9
+Ask, or order a long job | 13 | A | Choose between topic, service and action, and set parameters | IN 5.1; G9
+The connection that never was | 13 | A | Set the quality of a connection so that both ends agree | G9
+Is anyone still there? | 13 | A | Notice silence with a deadline and a heartbeat, and start nodes in order | G9
+Where is “forward”? | 14 | A | Keep frames and conventions apart | IN E^; G9
+Record everything | 12 | A | Plan what’s recorded, and play it back | G8 G9
+The boat as nodes | 13 | C | Draw the whole boat as nodes | IN 5.1; G9
+Fault, error, failure | 13 | U | Tell fault, error and failure apart | IN 3.2 4.4^; G8 G22
+The dog that has to be fed | 13 | A | Set a watchdog’s patience | IN 3.2 4.4^
+Does it add up? | 14 | A | Find contradictions between sensors, and weigh delay against false alarms | IN 3.2 4.4^
+Two out of three | 13 | A | Work out what a vote of three brings | G8 G22
+When both fail together | 13 | A | Work out what a common cause does to two of a kind | G22
+What has to go wrong together? | 14 | A | Build a fault tree and read its cut sets | G22
+What can go wrong with every command? | 13 | C | Go through a command with guidewords | G22
+How bad, how often, how well caught? | 13 | A | Judge a risk without made-up numbers | G22
+Does this safeguard really count? | 14 | C | Test a safeguard with five questions | G22
+Stop isn’t always safe | 13 | C | Choose the safe state for each place | G8 G22
+Inside, degraded, fallback | 13 | U | Tell envelope, degraded state, fallback and contingency apart | G8
+A simple one that watches the clever one | 13 | C | Put a simple guard behind a clever program | AM 15.3; G22
+A detector you don’t have to trust | 13 | C | Drive so that a detector may be wrong | G22
+The stop button | 13 | A | Build a stop that needs nothing | G8
+When the radio goes quiet | 13 | C | Rank the messages for a thin link, and write a ladder for silence | G8 G23
+Mend the plan, or make a new one? | 12 | A | Repair a plan or make a new one | IN 3.2 6.3
+Enough for the way home? | 13 | A | Work out when to turn for home | AM 15.4
+The table of bad days | 14 | C | Give every sensor and actuator failure a safe response | IN 4.4^ 5.4 6.3
+A sentence that can fail | 13 | A | Write a requirement that can fail | IN 1.4~ 4.1 6.1
+Down the V and up again | 12 | U | Fit tests to the floors of the V | AM 15.2; IN 3.6~ 6.1 6.2; G8
+Use cases and bad days | 12 | A | Write a use case with its second path | IN 4.1 4.4^ F^
+Test a part, a pair, the whole | 13 | A | Write tests for a part, a pair and the whole | IN 5.2 6.2
+Break it on purpose | 13 | C | Put faults in on purpose, in every phase | IN 5.4 6.3; G8
+How many trips prove it? | 13 | A | Work out how many trips prove a rate | G8
+Simulator, dock, lagoon | 13 | A | Plan the steps from simulator to open water | IN 1.5^ 1.6^ 5.2 5.3 6.3 6.4; G8 G9
+The first hour on the water | 12 | A | Plan the first hour on the water | IN 6.4
+What really stopped her? | 13 | C | Find the first link of a chain in a log | G23
+Write down what happened | 12 | A | Write a report that others can learn from | G23
+A code for big ships | 12 | U | Say what the MASS Code covers and what it doesn’t | G8
+Write your ConOps | 12 | A | Write a ConOps for one trip | G8
+Whom to ask in Lagos? | 13 | A | Say what to ask NIWA, the NCC and the people of the bay, and in which order | G18 G21 G24
+Keep strangers out | 13 | A | Protect commands with signatures, and notice a false position | G8 G24
+A chatbot at the helm? | 13 | C | Give a language model a job that it can’t break anything with | G24
+The gain that tunes itself | 13 | U | Say what a self-tuning gain does, and put it on a leash | AM 15.6^
+Learn the boat while she sails | 13 | A | Learn the boat’s numbers on the way, with forgetting | AM 15.6^
+Shake it or learn nothing | 12 | C | Say when a boat learns nothing, and shake her on purpose | AM 15.6^
+Look where you know least | 13 | U | Choose where to look next | FD 1.4^ 8^
+Layers of belief | 12 | A | Pass on belief instead of verdicts | FD 4^ 7^
+Two senses, one cause? | 12 | A | Decide whether two readings have one cause | FD 4^
+What nobody can do yet | 12 | R | Say what’s solid and what’s open | AM 15.7^; IN 7^ A^; FD 9^ A^
+The boat, start to finish | 14 | C | Put the whole boat together, and find its weakest place | G8 G22`,
   },
 ]

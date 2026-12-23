@@ -17,8 +17,8 @@ export const num = (v: number, digits = 2) => {
   const s = v.toFixed(digits)
   return (Number(s) === 0 ? (0).toFixed(digits) : s).replace('-', '−')
 }
-/** % and ° sit against the number, other units after a space. */
-export const withUnit = (text: string, unit?: string) => (unit ? `${text}${unit === '%' || unit === '°' ? '' : ' '}${unit}` : text)
+/** %, ° and ′ sit against the number, other units after a space. */
+export const withUnit = (text: string, unit?: string) => (unit ? `${text}${/^[%°′]( |$)/.test(unit) ? '' : ' '}${unit}` : text)
 
 export const startValues = (sliders: Slider[]) => Object.fromEntries(sliders.map((s) => [s.param, s.value]))
 

@@ -75,10 +75,13 @@ Checked against three outside courses, so the module is not just whatever the bo
 | G13 | Inertial navigation with rotation errors | Barfoot, 2nd ed. 2024, ch. 9.4: https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser24.pdf |
 | G15 | Local conditions | Commodore Channel studies: tides are semi-diurnal, about 1 m mean range and 1.5 m at springs. **No published current speed found**, so examples will say "assume" |
 | G17 | Stability rules after Wilson | IMO MSC.1/Circ.1627 (approved November 2020, interim, still under review) |
-| G18 | Nigerian law on uncrewed craft | **Nothing specific found.** NIWA’s regulations of 2023 (G21) ask for a boatmaster on board every vessel underway. The lesson says so and lists what to ask NIMASA, NIWA and LASWA. It is not legal advice |
+| G18 | Nigerian law on uncrewed craft | **Nothing specific found.** NIWA’s regulations of 2023 (G21) ask for a boatmaster on board every vessel underway. The lesson says so and lists what to ask. Since the Supreme Court’s judgment NIWA v. LASWA (5 January 2024, SC/CV/17/2018, read in press reports) licences on inland waterways are for NIWA alone, so LASWA is no longer on the list. It is not legal advice |
 | G19 | Blending a gyro with an accelerometer; what a sensor chip’s own filter costs in delay | AHRS documentation, *Complementary Filter*: https://ahrs.readthedocs.io/en/latest/filters/complementary.html · MPU-6050 register table: https://www.i2cdevlib.com/devices/mpu6050 |
 | G20 | One collision, minute by minute | NTSB, *Collision between US Navy Destroyer Fitzgerald and Philippine-Flag Container Ship ACX Crystal*, MAR-20/02, 2020 |
 | G21 | Rules on Nigeria’s inland waterways | NIWA, *Inland Waterways Transportation Regulations*, 2023: https://niwa.gov.ng/wp-content/uploads/2026/07/INLAND-WATERWAYS-TRANS-REG-2023.pdf |
+| G22 | How to judge risks, and how to guard a clever program | EMSA/DNV, *RBAT method description*, rev. 4.2, 2025; US NRC, *Fault Tree Handbook*, NUREG-0492, 1981; Sha, *Using Simplicity to Control Complexity*, IEEE Software 18(4), 2001 |
+| G23 | What happened to real boats without people on board | NTSB, MIR-26-32 (Lake Erie), 2026; MAIB, interim report on *Iceni Legend* and *X18*, 2026; ProMare, IBM and press on the *Mayflower Autonomous Ship*, 2021 to 2022 |
+| G24 | Radio rules, false commands, false positions, language models | NCC, *Guidelines on the Use of Short Range Devices*; MAVLink, *Message Signing*; University of Texas at Austin, 29 July 2013 (spoofed yacht); ROS 2 design article on DDS security; OWASP LLM01 and LLM06, 2025 |
 
 G14 and G16 were merged into G2 and the errata table.
 
@@ -749,17 +752,73 @@ From one neuron to a detector that finds trash on the water, with a test plan wr
 
 #### Unit 16: A boat you can trust
 
-Algorithms do not make a system. This unit is architecture, faults, testing and the law. 7 lessons, 86 minutes.
+Algorithms do not make a system. This unit is architecture, faults, testing and the law. 63 lessons, 813 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
-| 1. Architecture | 12 | Split the boat into layers and say what each owns | analyse or create | IN 2.1~ 2.2~ 2.3~ 3.1 3.2 3.3~ 3.4~ 3.5~ 3.6~ · AM 15.1 15.2 15.3 15.4 |
-| 2. From requirement to test | 12 | Write a requirement that can fail and the test for it | apply | IN 1.4~ 1.5^ 1.6^ 4.1 4.2~ 4.3~ 4.4^ 6.1 6.2 |
-| 3. ROS 2 in one lesson | 12 | Lay the boat out as nodes, topics and services | apply | IN 5.1 · G9 |
-| 4. Faults and fallbacks | 14 | Give every sensor and actuator failure a safe response | analyse or create | IN 3.2 6.3 · AM 15.5 |
-| 5. Simulation, dock, lagoon | 12 | Plan the steps from simulator to open water | apply | IN 5.2 5.3 5.4 6.3 6.4 7^ A^ B^ C^ D^ E^ F^ |
-| 6. What the law says | 12 | Say what the MASS Code covers, what it does not, and what to ask NIMASA and NIWA | understand | G8 G18 |
-| 7. Adaptation, perception and open questions | 12 | Know where Bayesian perception and adaptive control go next | remember | AM 15.6^ 15.7^ · FD 1.4^ 4^ 7^ 8^ 9^ A^ |
+| 1. A yellow boat nobody saw | 13 | Say why a boat was hit although everything on board worked, and split the watch from the machine | analyse or create | G23 |
+| 2. Would you see her? | 12 | Work out from how far off a small boat can be seen, and how much time that leaves | apply | G23 |
+| 3. Who’s watching? | 12 | Write who watches, who steers, and how the watch is handed over | apply | G8 G22 G23 |
+| 4. One program that does everything? | 13 | Split the boat into layers and say what each owns | analyse or create | AM 15.1 15.2 15.3 · IN 3.1 |
+| 5. Mission, operation, task, action | 13 | Break a mission into operations, tasks and actions with conditions before and after | apply | IN 3.1 3.2 |
+| 6. What each layer promises the next | 13 | Write down what each layer promises and assumes | analyse or create | AM 15.3 |
+| 7. The boat’s modes | 13 | Draw a table of modes and find its holes | apply | AM 15.3 15.4 |
+| 8. Always, and some day | 13 | Write a rule as “always” or “some day”, and check it on a trace | apply | AM 15.3 |
+| 9. The smallest wish wins | 12 | Let the smallest wish win, without windup | apply | AM 15.4 |
+| 10. Ready-made pieces | 15 | Say what mid-ranging, disturbance observer, predictor and filter pair are good for | understand | AM 15.4 |
+| 11. Wiggle, and find the best | 12 | Find the best speed with small swings | apply | AM 15.4 |
+| 12. Two motors that fight | 13 | Spot integrators that fight, and share the load | analyse or create | AM 15.5 |
+| 13. Who steers what? | 14 | Work out the relative gain and choose the pairing | apply | AM 15.5 |
+| 14. One brain or several? | 13 | Compare one agent with several, and say what situation awareness is | understand | IN 2.1~ 2.2~ 2.3~ 3.2 3.3~ 3.4~ 3.5~ |
+| 15. Who asks whom? | 14 | Follow a service from the advert to the answer | understand | IN 4.2~ 4.3~ 4.4^ 5.1 B^ C^ D^ |
+| 16. Small programs that talk | 13 | Lay the boat out as nodes and topics | apply | IN 5.1 · G9 |
+| 17. Ask, or order a long job | 13 | Choose between topic, service and action, and set parameters | apply | IN 5.1 · G9 |
+| 18. The connection that never was | 13 | Set the quality of a connection so that both ends agree | apply | G9 |
+| 19. Is anyone still there? | 13 | Notice silence with a deadline and a heartbeat, and start nodes in order | apply | G9 |
+| 20. Where is “forward”? | 14 | Keep frames and conventions apart | apply | IN E^ · G9 |
+| 21. Record everything | 12 | Plan what’s recorded, and play it back | apply | G8 G9 |
+| 22. The boat as nodes | 13 | Draw the whole boat as nodes | analyse or create | IN 5.1 · G9 |
+| 23. Fault, error, failure | 13 | Tell fault, error and failure apart | understand | IN 3.2 4.4^ · G8 G22 |
+| 24. The dog that has to be fed | 13 | Set a watchdog’s patience | apply | IN 3.2 4.4^ |
+| 25. Does it add up? | 14 | Find contradictions between sensors, and weigh delay against false alarms | apply | IN 3.2 4.4^ |
+| 26. Two out of three | 13 | Work out what a vote of three brings | apply | G8 G22 |
+| 27. When both fail together | 13 | Work out what a common cause does to two of a kind | apply | G22 |
+| 28. What has to go wrong together? | 14 | Build a fault tree and read its cut sets | apply | G22 |
+| 29. What can go wrong with every command? | 13 | Go through a command with guidewords | analyse or create | G22 |
+| 30. How bad, how often, how well caught? | 13 | Judge a risk without made-up numbers | apply | G22 |
+| 31. Does this safeguard really count? | 14 | Test a safeguard with five questions | analyse or create | G22 |
+| 32. Stop isn’t always safe | 13 | Choose the safe state for each place | analyse or create | G8 G22 |
+| 33. Inside, degraded, fallback | 13 | Tell envelope, degraded state, fallback and contingency apart | understand | G8 |
+| 34. A simple one that watches the clever one | 13 | Put a simple guard behind a clever program | analyse or create | AM 15.3 · G22 |
+| 35. A detector you don’t have to trust | 13 | Drive so that a detector may be wrong | analyse or create | G22 |
+| 36. The stop button | 13 | Build a stop that needs nothing | apply | G8 |
+| 37. When the radio goes quiet | 13 | Rank the messages for a thin link, and write a ladder for silence | analyse or create | G8 G23 |
+| 38. Mend the plan, or make a new one? | 12 | Repair a plan or make a new one | apply | IN 3.2 6.3 |
+| 39. Enough for the way home? | 13 | Work out when to turn for home | apply | AM 15.4 |
+| 40. The table of bad days | 14 | Give every sensor and actuator failure a safe response | analyse or create | IN 4.4^ 5.4 6.3 |
+| 41. A sentence that can fail | 13 | Write a requirement that can fail | apply | IN 1.4~ 4.1 6.1 |
+| 42. Down the V and up again | 12 | Fit tests to the floors of the V | understand | AM 15.2 · IN 3.6~ 6.1 6.2 · G8 |
+| 43. Use cases and bad days | 12 | Write a use case with its second path | apply | IN 4.1 4.4^ F^ |
+| 44. Test a part, a pair, the whole | 13 | Write tests for a part, a pair and the whole | apply | IN 5.2 6.2 |
+| 45. Break it on purpose | 13 | Put faults in on purpose, in every phase | analyse or create | IN 5.4 6.3 · G8 |
+| 46. How many trips prove it? | 13 | Work out how many trips prove a rate | apply | G8 |
+| 47. Simulator, dock, lagoon | 13 | Plan the steps from simulator to open water | apply | IN 1.5^ 1.6^ 5.2 5.3 6.3 6.4 · G8 G9 |
+| 48. The first hour on the water | 12 | Plan the first hour on the water | apply | IN 6.4 |
+| 49. What really stopped her? | 13 | Find the first link of a chain in a log | analyse or create | G23 |
+| 50. Write down what happened | 12 | Write a report that others can learn from | apply | G23 |
+| 51. A code for big ships | 12 | Say what the MASS Code covers and what it doesn’t | understand | G8 |
+| 52. Write your ConOps | 12 | Write a ConOps for one trip | apply | G8 |
+| 53. Whom to ask in Lagos? | 13 | Say what to ask NIWA, the NCC and the people of the bay, and in which order | apply | G18 G21 G24 |
+| 54. Keep strangers out | 13 | Protect commands with signatures, and notice a false position | apply | G8 G24 |
+| 55. A chatbot at the helm? | 13 | Give a language model a job that it can’t break anything with | analyse or create | G24 |
+| 56. The gain that tunes itself | 13 | Say what a self-tuning gain does, and put it on a leash | understand | AM 15.6^ |
+| 57. Learn the boat while she sails | 13 | Learn the boat’s numbers on the way, with forgetting | apply | AM 15.6^ |
+| 58. Shake it or learn nothing | 12 | Say when a boat learns nothing, and shake her on purpose | analyse or create | AM 15.6^ |
+| 59. Look where you know least | 13 | Choose where to look next | understand | FD 1.4^ 8^ |
+| 60. Layers of belief | 12 | Pass on belief instead of verdicts | apply | FD 4^ 7^ |
+| 61. Two senses, one cause? | 12 | Decide whether two readings have one cause | apply | FD 4^ |
+| 62. What nobody can do yet | 12 | Say what’s solid and what’s open | remember | AM 15.7^ · IN 7^ A^ · FD 9^ A^ |
+| 63. The boat, start to finish | 14 | Put the whole boat together, and find its weakest place | analyse or create | G8 G22 |
 
 <!-- outline:end -->
 

@@ -67,7 +67,7 @@ export function programsAt(p: Pick<ProgramsSetup, 'nodes' | 'topics'>, off: stri
   }
   return { ok, starved: p.nodes.map((n) => n.id).filter((id) => !ok.has(id) && !off.includes(id)), flows: (t: ProgramsSetup['topics'][number], from: string) => ok.has(from) && t.from.includes(from) }
 }
-export const programsSolved = (p: ProgramsSetup, off: string[]) => { if (!p.goal) return false; const { ok } = programsAt(p, off); return off.length <= (p.goal.most ?? 1) && (p.goal.quiet ?? []).every((id) => !ok.has(id)) && (p.goal.alive ?? []).every((id) => ok.has(id)) }
+export const programsSolved = (p: ProgramsSetup, off: string[]) => { if (!p.goal) return false; const { ok } = programsAt(p, off); return off.length <= (p.goal.most ?? 1) && (p.goal.quiet ?? []).every((id) => !ok.has(id) && !off.includes(id)) && (p.goal.alive ?? []).every((id) => ok.has(id)) }
 export const programsGoal = (p: ProgramsSetup): Verdict => judge(programsSolved(p, []), () => { const ids = p.nodes.map((n) => n.id); for (let m = 1; m < 2 ** ids.length; m++) if (programsSolved(p, ids.filter((_, i) => m & (1 << i)))) return true; return false })
 
 /* ---------- Two ends of a topic ---------- */

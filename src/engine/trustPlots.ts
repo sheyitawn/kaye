@@ -40,6 +40,19 @@ const smallest: PlotModel = (input) => {
   return { line: across(0, 60, f, 240), refs: [{ label: 'wish', points: across(0, 60, wish), near: 6 }, { label: 'battery', points: across(0, 60, battery), near: 34 }, { label: 'waves', points: across(0, 60, waves), near: 36, below: true }], dot: [p.t, f(p.t)], out: { over, now: f(p.t), rule: 1 + all(p.t).indexOf(Math.min(...all(p.t))) } }
 }
 
+/** Speed control with a measurement that comes `lag` seconds late. pred 1: a copy of the boat in the computer tells what the late sensor will say (Smith predictor); guess: how well it knows the delay. At 25 s a headwind takes 0.3 m/s. */
+const smith: PlotModel = (input) => {
+  const p = { pred: 0, lag: 1.5, kp: 1.5, guess: 1, ...input }, h = 0.05, T = 2.2, Ti = 2.2, n = Math.round(p.lag / h), m = Math.round((p.lag * p.guess) / h), line: Pt[] = [], ys: number[] = [], ms: number[] = []; let y = 0, x = 0, I = 0, over = 0, late = 0, dip = 0
+  for (let i = 0; i <= 50 / h; i++) { const t = i * h; ys.push(y); ms.push(x); const seen = ys[Math.max(0, i - n)], e = 1 - (p.pred ? x + seen - ms[Math.max(0, i - m)] : seen), u = p.kp * e + I; if (i % 5 === 0) line.push([t, Math.max(-1, Math.min(3, y))]); if (t < 25) { over = Math.max(over, y - 1); if (Math.abs(y - 1) > 0.05) late = t } else dip = Math.max(dip, 1 - y); I += (p.kp / Ti) * e * h; y = Math.max(-20, Math.min(20, y + ((u - (t >= 25 ? 0.3 : 0) - y) * h) / T)); x = Math.max(-20, Math.min(20, x + ((u - x) * h) / T)) }
+  return { line, refs: [flat('wanted', 0, 50, 1, { near: 44 })], out: { over: 100 * over, late: late > 24.5 ? 9999 : late, dip } }
+}
+/** Which speed gets her furthest per watt-hour? Nobody tells her: she wiggles the speed a little and feels whether it got better. At 600 s a current of `stream` m/s starts against her. */
+const seeker: PlotModel = (input) => {
+  const p = { amp: 0.1, period: 40, gain: 1, stream: 0.3, start: 1.4, ...input }, far = (v: number, c: number) => (3600 * (v - c)) / (15 + 50 * v * v), best = (c: number) => (c + Math.sqrt(c * c + 0.3)), h = 0.5, dice = seeded(9), line: Pt[] = [], w = (2 * Math.PI) / p.period; let r = p.start, v = r, slow = far(v, 0), away = 0, n = 0, lost = 0, there = 9999
+  for (let i = 0; i <= 1800 / h; i++) { const t = i * h, c = t < 600 ? 0 : p.stream, s = Math.sin(w * t); v += ((r + p.amp * s - v) * h) / 2.2; const J = far(v, c) + 4 * bell(dice); slow += ((J - slow) * h) / p.period; r = Math.max(0.3, Math.min(2, r + 0.0015 * p.gain * (J - slow) * s * h)); if (i % 8 === 0) line.push([t, r + p.amp * s]); if (there === 9999 && t > 600 && Math.abs(r - best(c)) < 0.05) there = t - 600; if (t > 1200) { away += Math.abs(r - best(c)); lost += 1 - far(v, c) / far(best(c), c); n++ } }
+  return { line, refs: [{ label: 'best speed', points: [[0, best(0)], [600, best(0)], [600, best(p.stream)], [1300, best(p.stream)], [1800, best(p.stream)]] as Pt[], near: 1300, below: true }], out: { away: away / n, lost: (100 * lost) / n, end: r, best: best(p.stream), there } }
+}
+
 /* ---------- Faults ---------- */
 /** Three sensors for one number. One of them jumps, sticks or drifts from 20 s on; twin 1: the second does the same (one cause for both). how 0 only the first, 1 the average, 2 the middle one, 3 average of those that agree. */
 const trio: PlotModel = (input) => {
@@ -59,8 +72,8 @@ const offbeat: PlotModel = (input) => {
 }
 /** Battery left, and what the way home would cost from here, for a boat that sails away from the dock at 1.5 m/s. stream: against her on the way back. */
 const homeward: PlotModel = (input) => {
-  const p = { cap: 400, stream: 0.3, watts: 90, spare: 20, t: 60, ...input }, out = 1.5 + p.stream, back = 1.5 - p.stream, left = (t: number) => p.cap - (p.watts * t) / 60, need = (t: number) => (p.watts * ((t * out) / back)) / 60 + (p.cap * p.spare) / 100, turn = (p.cap * (1 - p.spare / 100) * 60) / (p.watts * (1 + out / back))
-  return { line: across(0, 180, (t) => Math.max(0, left(t))), refs: [{ label: 'needed to get home', points: across(0, 180, need), near: 60 }], dot: [p.t, Math.max(0, left(p.t))], out: { turn, far: (turn * 60 * out) / 1000, left: (100 * left(p.t)) / p.cap, ok: left(p.t) >= need(p.t) ? 1 : 0 } }
+  const p = { cap: 400, stream: 0.3, watts: 130, spare: 20, t: 40, ...input }, out = 1.5 + p.stream, back = 1.5 - p.stream, left = (t: number) => p.cap - (p.watts * t) / 60, need = (t: number) => (p.watts * ((t * out) / back)) / 60 + (p.cap * p.spare) / 100, turn = (p.cap * (1 - p.spare / 100) * 60) / (p.watts * (1 + out / back))
+  return { line: across(0, 180, (t) => Math.max(0, left(t))), refs: [{ label: 'needed to get home', points: across(0, 180, need), near: 125 }], dot: [p.t, Math.max(0, left(p.t))], out: { turn, far: (turn * 60 * out) / 1000, left: (100 * left(p.t)) / p.cap, ok: left(p.t) >= need(p.t) ? 1 : 0 } }
 }
 
 /* ---------- A boat that adapts ---------- */
@@ -76,12 +89,12 @@ const learnon: PlotModel = (input) => {
   for (let t = 0; t <= 240; t++) { const u = 1.2 + 0.5 * Math.sin(t / 5) + 0.3 * Math.sin(t / 2.3), y = truth(t) * u + p.noise * bell(dice); S = p.keep * S + u * u; b = p.keep * b + u * y; const est = b / S; line.push([t, est]); if (t > 45 && t < 100) late.push(est - 1); if (t > 100 && est < 0.75 && there === 9999) there = t - 100 }
   return { line, refs: [{ label: 'true', points: across(0, 240, truth, 240), near: 200, below: true }], out: { shaky: Math.sqrt(mean(late.map((v) => v * v))), there, end: line.at(-1)![1] } }
 }
-/** Two numbers of a boat, a (how much of her speed she keeps) and b (what the motor adds), learnt while she sails. how 0: the push never changes; 1: the push is shaken now and then; 2: only her own controller moves the motor, and only gusts move her. */
+/** Two numbers of a boat, a (how much of her speed she keeps) and b (what the motor adds), learnt while she sails. how 0: the push never changes; 1: only her own controller moves the motor, and only gusts move her; 2: the push is shaken now and then. */
 const shaken: PlotModel = (input) => {
   const p = { how: 0, shake: 0.5, ...input }, dice = seeded(12), a = 0.9, b = 0.3, line: Pt[] = [], second: Pt[] = []; let v = 1.5, th = [0.5, 0.5], P = [[100, 0], [0, 100]]
   for (let t = 0; t <= 200; t++) {
-    const u = p.how === 0 ? 0.5 : p.how === 1 ? 0.5 + p.shake * (Math.floor(t / 7) % 2 ? 1 : -1) * (Math.floor(t / 19) % 2 ? 1 : 0.5) : 0.5 - 0.8 * (v - 1.5), next = a * v + b * u + 0.02 * bell(dice)
-    const x = p.how === 2 ? [v - 1.5, u - 0.5] : [v, u], y = p.how === 2 ? next - 1.5 : next, Px = [P[0][0] * x[0] + P[0][1] * x[1], P[1][0] * x[0] + P[1][1] * x[1]], s = 0.98 + x[0] * Px[0] + x[1] * Px[1], K = [Px[0] / s, Px[1] / s], e = y - th[0] * x[0] - th[1] * x[1]
+    const u = p.how === 0 ? 0.5 : p.how === 2 ? 0.5 + p.shake * (Math.floor(t / 7) % 2 ? 1 : -1) * (Math.floor(t / 19) % 2 ? 1 : 0.5) : 0.5 - 0.8 * (v - 1.5), next = a * v + b * u + 0.02 * bell(dice)
+    const x = p.how === 1 ? [v - 1.5, u - 0.5] : [v, u], y = p.how === 1 ? next - 1.5 : next, Px = [P[0][0] * x[0] + P[0][1] * x[1], P[1][0] * x[0] + P[1][1] * x[1]], s = 0.98 + x[0] * Px[0] + x[1] * Px[1], K = [Px[0] / s, Px[1] / s], e = y - th[0] * x[0] - th[1] * x[1]
     th = [th[0] + K[0] * e, th[1] + K[1] * e]; P = P.map((r, i) => r.map((q, j) => Math.min(1e6, (q - K[i] * Px[j]) / 0.98))); line.push([t, th[0]]); second.push([t, th[1]]); v = next
   }
   return { line, second, refs: [flat('true', 0, 200, a, { near: 150 })], out: { a: th[0], b: th[1], off: Math.max(Math.abs(th[0] - a), Math.abs(th[1] - b)) } }
@@ -92,4 +105,4 @@ const onecause: PlotModel = (input) => {
   const w = 1 / p.s1 ** 2 / (1 / p.s1 ** 2 + 1 / p.s2 ** 2), pull = (g: number) => (one(g) / 100) * w * g
   return { line: across(0, 60, one), second: across(0, 60, pull), dot: [p.gap, one(p.gap)], out: { one: one(p.gap), pull: pull(p.gap), weight: 100 * w } }
 }
-export const TRUST_MODELS = { glances, onewatch, tugofwar, pairing, smallest, trio, outvoted, bothfail, offbeat, homeward, mitrule, learnon, shaken, onecause } satisfies Record<string, PlotModel>
+export const TRUST_MODELS = { glances, onewatch, tugofwar, pairing, smallest, smith, seeker, trio, outvoted, bothfail, offbeat, homeward, mitrule, learnon, shaken, onecause } satisfies Record<string, PlotModel>
