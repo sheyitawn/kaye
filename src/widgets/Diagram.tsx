@@ -27,6 +27,13 @@ import { Four } from './Four'
 import type { FourSetup } from '../engine/solve'
 import { InOut, type InOutParams } from './InOut'
 import { Network, type NetworkParams } from './Network'
+import { Bode, type BodeParams } from './Bode'
+import { Nyquist, type NyquistParams } from './Nyquist'
+import { Locus, type LocusParams } from './Locus'
+import { Expo, type ExpoParams } from './Expo'
+import { Route, type RouteParams } from './Route'
+import { Sweep, type SweepParams } from './Sweep'
+import { Bump, type BumpParams } from './Bump'
 import { Track, type TrackParams } from './Track'
 import { YourCall, type YourCallParams } from './YourCall'
 import { Hall, type HallParams } from './Hall'
@@ -441,6 +448,27 @@ export function Diagram({
       break
     case 'refit':
       body = <Refit params={p as unknown as RefitParams} />
+      break
+    case 'bode':
+      body = <Bode params={p as unknown as BodeParams} />
+      break
+    case 'nyquist':
+      body = <Nyquist params={p as unknown as NyquistParams} />
+      break
+    case 'locus':
+      body = <Locus params={p as unknown as LocusParams} />
+      break
+    case 'expo':
+      body = <Expo params={p as unknown as ExpoParams} />
+      break
+    case 'route':
+      body = <Route params={p as unknown as RouteParams} />
+      break
+    case 'sweep':
+      body = <Sweep params={p as unknown as SweepParams} />
+      break
+    case 'bump':
+      body = <Bump params={p as unknown as BumpParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

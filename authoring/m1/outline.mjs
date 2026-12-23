@@ -120,17 +120,33 @@ A straight-line boat | 15 | A | Linearise a nonlinear model about a cruising spe
     title: 'Frequency and PID',
     why: 'PID runs most of the world, including your heading autopilot. This is how to design it instead of guessing.',
     lessons: `
-Transfer functions | 12 | A | Go between a differential equation and a transfer function | AM 9.1 9.2 9.3
-Block diagrams, poles and zeros | 12 | A | Reduce a loop to one transfer function and read its poles | AM 9.4 9.5
-Bode plots | 14 | A | Sketch and read a Bode plot | AM 9.6
-Nyquist: will the loop be stable? | 14 | A | Judge closed-loop stability from the open loop | AM 10.1 10.2
-Margins and delay | 12 | C | Find the gain, phase and delay margins, and why the numbers can mislead | AM 10.3 10.4 10.5~
-What P, I and D each do | 12 | U | Predict how each term changes the response | AM 11.1
-PID by placing poles | 12 | A | Choose gains for a first- or second-order boat model | AM 11.2
-Tuning on the water | 12 | C | Tune from a step or relay test and check the margins afterwards | AM 11.3
-Integral windup | 10 | A | Explain windup and add anti-windup | AM 11.4
-PID in code | 12 | A | Write a discrete PID with filtered derivative, limits and smooth switching | AM 11.5
-Loop shaping, robustness and hard limits | 14 | U | Say what no controller can achieve, and why | AM 12.1~ 12.2~ 12.3~ 12.5^ 12.6^ 13^ 14^`,
+One number for every signal | 14 | U | Say what a transfer function is, and use it on one signal | AM 9.1 9.2
+Read it off the equation | 15 | A | Go between a differential equation and a transfer function | AM 9.2
+Algebra instead of calculus | 14 | A | Use the Laplace transform to find a response and where it ends | AM 9.3
+Boxes that multiply | 15 | A | Reduce a loop to one transfer function | AM 9.4
+Poles and zeros | 15 | A | Read a system from its poles and zeros, and spot what cancelling hides | AM 9.5
+Two curves, one system | 14 | A | Read gain and lag off a Bode plot | AM 9.6
+Sketch it with a ruler | 15 | A | Sketch a Bode plot from its corners | AM 9.6
+Let the boat draw it | 14 | A | Get a model, delay included, from a frequency test | AM 9.6
+Where the swinging comes from | 14 | U | Explain how gain and delay together make a loop swing | AM 10.1
+Around minus one | 15 | A | Judge a closed loop with the Nyquist curve | AM 10.2
+How much can go wrong? | 15 | A | Find the gain, phase, delay and stability margins | AM 10.3
+Steep means late | 14 | C | Say why gain can’t fall steeply, and what a wrong-way start costs | AM 10.4
+Swinging that feeds itself | 14 | A | Predict the swing of an on-off loop, and say when gains can’t build up | AM 10.5
+P, I and D at work | 14 | U | Predict how each term changes the response | AM 11.1
+Choose the poles, get the gains | 15 | A | Work out I and PI gains for a first-order boat | AM 11.2
+A heading autopilot | 15 | A | Work out PD and PID gains for a boat that turns | AM 11.2
+Push it, then tune it | 15 | A | Tune from a push test and check the margins | AM 11.3
+Make it swing, then tune it | 14 | C | Tune from a relay test, and choose between the methods | AM 11.3
+When the motor is flat out | 14 | A | Explain windup and add anti-windup | AM 11.4
+PID for the real world | 15 | A | Filter the D, weigh the target, and switch without a kick | AM 11.4 11.5
+PID in twenty lines | 15 | A | Write a PID that runs on a computer | AM 11.5
+Four curves to judge a loop | 15 | C | Read the four sensitivities and say what a controller costs | AM 12.1 12.2
+Bend the loop into shape | 15 | C | Shape a loop with lead and lag | AM 12.3
+Watch the poles move | 14 | A | Read a root locus and choose a gain from it | AM 12.5
+A loop inside a loop | 14 | C | Split a hard problem into a fast and a slow loop | AM 12.6
+Wrong model, good loop | 14 | C | Say how wrong a model may be | AM 13.1 13.2 13.3~ 13.4^
+What no controller can do | 15 | C | Name the limits set by delay, wrong-way starts, falling over and weak motors | AM 14.1 14.2 14.3 14.4~ 14.5~ 14.6`,
   },
   {
     title: 'Belief',

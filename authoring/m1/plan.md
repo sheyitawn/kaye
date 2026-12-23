@@ -261,21 +261,37 @@ Control and filtering both need a model. This unit builds one, tests whether it 
 
 #### Unit 6: Frequency and PID
 
-PID runs most of the world, including your heading autopilot. This is how to design it instead of guessing. 11 lessons, 136 minutes.
+PID runs most of the world, including your heading autopilot. This is how to design it instead of guessing. 27 lessons, 392 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
-| 1. Transfer functions | 12 | Go between a differential equation and a transfer function | apply | AM 9.1 9.2 9.3 |
-| 2. Block diagrams, poles and zeros | 12 | Reduce a loop to one transfer function and read its poles | apply | AM 9.4 9.5 |
-| 3. Bode plots | 14 | Sketch and read a Bode plot | apply | AM 9.6 |
-| 4. Nyquist: will the loop be stable? | 14 | Judge closed-loop stability from the open loop | apply | AM 10.1 10.2 |
-| 5. Margins and delay | 12 | Find the gain, phase and delay margins, and why the numbers can mislead | analyse or create | AM 10.3 10.4 10.5~ |
-| 6. What P, I and D each do | 12 | Predict how each term changes the response | understand | AM 11.1 |
-| 7. PID by placing poles | 12 | Choose gains for a first- or second-order boat model | apply | AM 11.2 |
-| 8. Tuning on the water | 12 | Tune from a step or relay test and check the margins afterwards | analyse or create | AM 11.3 |
-| 9. Integral windup | 10 | Explain windup and add anti-windup | apply | AM 11.4 |
-| 10. PID in code | 12 | Write a discrete PID with filtered derivative, limits and smooth switching | apply | AM 11.5 |
-| 11. Loop shaping, robustness and hard limits | 14 | Say what no controller can achieve, and why | understand | AM 12.1~ 12.2~ 12.3~ 12.5^ 12.6^ 13^ 14^ |
+| 1. One number for every signal | 14 | Say what a transfer function is, and use it on one signal | understand | AM 9.1 9.2 |
+| 2. Read it off the equation | 15 | Go between a differential equation and a transfer function | apply | AM 9.2 |
+| 3. Algebra instead of calculus | 14 | Use the Laplace transform to find a response and where it ends | apply | AM 9.3 |
+| 4. Boxes that multiply | 15 | Reduce a loop to one transfer function | apply | AM 9.4 |
+| 5. Poles and zeros | 15 | Read a system from its poles and zeros, and spot what cancelling hides | apply | AM 9.5 |
+| 6. Two curves, one system | 14 | Read gain and lag off a Bode plot | apply | AM 9.6 |
+| 7. Sketch it with a ruler | 15 | Sketch a Bode plot from its corners | apply | AM 9.6 |
+| 8. Let the boat draw it | 14 | Get a model, delay included, from a frequency test | apply | AM 9.6 |
+| 9. Where the swinging comes from | 14 | Explain how gain and delay together make a loop swing | understand | AM 10.1 |
+| 10. Around minus one | 15 | Judge a closed loop with the Nyquist curve | apply | AM 10.2 |
+| 11. How much can go wrong? | 15 | Find the gain, phase, delay and stability margins | apply | AM 10.3 |
+| 12. Steep means late | 14 | Say why gain can’t fall steeply, and what a wrong-way start costs | analyse or create | AM 10.4 |
+| 13. Swinging that feeds itself | 14 | Predict the swing of an on-off loop, and say when gains can’t build up | apply | AM 10.5 |
+| 14. P, I and D at work | 14 | Predict how each term changes the response | understand | AM 11.1 |
+| 15. Choose the poles, get the gains | 15 | Work out I and PI gains for a first-order boat | apply | AM 11.2 |
+| 16. A heading autopilot | 15 | Work out PD and PID gains for a boat that turns | apply | AM 11.2 |
+| 17. Push it, then tune it | 15 | Tune from a push test and check the margins | apply | AM 11.3 |
+| 18. Make it swing, then tune it | 14 | Tune from a relay test, and choose between the methods | analyse or create | AM 11.3 |
+| 19. When the motor is flat out | 14 | Explain windup and add anti-windup | apply | AM 11.4 |
+| 20. PID for the real world | 15 | Filter the D, weigh the target, and switch without a kick | apply | AM 11.4 11.5 |
+| 21. PID in twenty lines | 15 | Write a PID that runs on a computer | apply | AM 11.5 |
+| 22. Four curves to judge a loop | 15 | Read the four sensitivities and say what a controller costs | analyse or create | AM 12.1 12.2 |
+| 23. Bend the loop into shape | 15 | Shape a loop with lead and lag | analyse or create | AM 12.3 |
+| 24. Watch the poles move | 14 | Read a root locus and choose a gain from it | apply | AM 12.5 |
+| 25. A loop inside a loop | 14 | Split a hard problem into a fast and a slow loop | analyse or create | AM 12.6 |
+| 26. Wrong model, good loop | 14 | Say how wrong a model may be | analyse or create | AM 13.1 13.2 13.3~ 13.4^ |
+| 27. What no controller can do | 15 | Name the limits set by delay, wrong-way starts, falling over and weak motors | analyse or create | AM 14.1 14.2 14.3 14.4~ 14.5~ 14.6 |
 
 #### Unit 7: Belief
 

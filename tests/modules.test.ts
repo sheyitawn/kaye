@@ -9,6 +9,7 @@ import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
 import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
 import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
+import { expoGoal, locusGoal, loopGoal, sweepGoal, type ExpoSetup, type LocusSetup, type LoopSetup, type SweepSetup } from '../src/engine/loops'
 import { trackGoal, blendGoal, hallGoal, bellsGoal, cycleGoal, stateGoal, cloudsGoal, refitGoal, hallSound, type TrackSetup, type BlendSetup, type HallSetup, type BellsSetup, type CycleSetup, type StateSetup, type CloudsSetup, type RefitSetup } from '../src/engine/filters'
 import { bendGoal, stacksGoal, settleGoal, rainGoal, sumsGoal, stakeGoal, coverGoal, type BendSetup, type StacksSetup, type SettleSetup, type RainSetup, type SumsSetup, type StakeSetup, type CoverSetup } from '../src/engine/longrun'
 import { wanderGoal, pagesGoal, metroGoal, traceGoal, cargoGoal, gibbsGoal, streamsGoal, fieldGoal, wanderSound, type WanderSetup, type PagesSetup, type MetroSetup, type TraceSetup, type CargoSetup, type GibbsSetup, type StreamsSetup, type FieldSetup } from '../src/engine/wander'
@@ -249,6 +250,11 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'meld' && p.goal) expect(cloudsGoal(p as unknown as CloudsSetup), id).toBe('open')
       if (d.widget === 'refit' && p.goal) expect(refitGoal(p as unknown as RefitSetup), id).toBe('open')
       if (d.widget === 'hall') expect(hallSound(p as unknown as HallSetup), `${id}: chances must add up to 1`).toBe(true)
+      if (d.widget === 'bode' && p.goal) expect(loopGoal(p as unknown as LoopSetup), id).toBe('open')
+      if (d.widget === 'nyquist' && p.goal) expect(loopGoal(p as unknown as LoopSetup), id).toBe('open')
+      if (d.widget === 'locus' && p.goal) expect(locusGoal(p as unknown as LocusSetup), id).toBe('open')
+      if (d.widget === 'expo' && p.goal) expect(expoGoal(p as unknown as ExpoSetup), id).toBe('open')
+      if (d.widget === 'sweep' && p.goal) expect(sweepGoal(p as unknown as SweepSetup), id).toBe('open')
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
       if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')
