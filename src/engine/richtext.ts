@@ -1,5 +1,5 @@
 /*
- * The small text format used by content: paragraphs, lists, **bold**, `code`, fenced code blocks,
+ * The small text format used by content: paragraphs, lists, **bold**, *italic*, `code`, fenced code blocks,
  * tables (| a | b |, with a line of dashes under the first row) and equations ($inline$ and $$on their own line$$). Write \$ for a dollar sign. No HTML.
  */
 
@@ -13,13 +13,15 @@ export type Block =
 export type Span =
   | { kind: 'text'; text: string }
   | { kind: 'bold'; spans: Span[] }
+  | { kind: 'italic'; spans: Span[] }
   | { kind: 'code'; text: string }
   | { kind: 'math'; tex: string }
 
 const FENCE = /```([a-z]*)\n([\s\S]*?)\n?```/g
 const DISPLAY = /(?<!\\)\$\$([\s\S]+?)\$\$/g
 // A dollar pair is an equation only when it hugs its text and no digit follows, so "$5 or $6" stays money.
-const INLINE = /\\\$|`([^`]+)`|\$(?!\s)((?:\\.|[^$\\])+)(?<!\s)\$(?!\d)|\*\*((?:\$(?:\\.|[^$\\])+\$|[^*])+)\*\*/g
+// Single stars are italics only when they hug their words from outside: 3*4*5 and "a * b" stay as they are.
+const INLINE = /\\\$|`([^`]+)`|\$(?!\s)((?:\\.|[^$\\])+)(?<!\s)\$(?!\d)|\*\*((?:\$(?:\\.|[^$\\])+\$|[^*])+)\*\*|(?<![\w*)])\*(?![\s*])((?:\$(?:\\.|[^$\\])+\$|\*\*[^*]+\*\*|[^*])+)(?<!\s)\*(?![\w*(])/g
 
 /** Cuts text at each match, turning matches into blocks and handing the rest to `rest`. */
 function cut(text: string, re: RegExp, block: (m: RegExpMatchArray) => Block, rest: (s: string) => Block[]): Block[] {
@@ -71,6 +73,7 @@ export function parseInline(s: string): Span[] {
     if (m[1] !== undefined) out.push({ kind: 'code', text: m[1] })
     else if (m[2] !== undefined) out.push({ kind: 'math', tex: m[2] })
     else if (m[3] !== undefined) out.push({ kind: 'bold', spans: parseInline(m[3]) })
+    else if (m[4] !== undefined) out.push({ kind: 'italic', spans: parseInline(m[4]) })
     else text('$')
     at = m.index + m[0].length
   }
@@ -81,7 +84,7 @@ export function parseInline(s: string): Span[] {
 /** Every equation in a piece of text, for checking content. */
 export function equationsIn(text: string): { tex: string; display: boolean }[] {
   const spans = (ss: Span[]): { tex: string; display: boolean }[] =>
-    ss.flatMap((x) => (x.kind === 'math' ? [{ tex: x.tex, display: false }] : x.kind === 'bold' ? spans(x.spans) : []))
+    ss.flatMap((x) => (x.kind === 'math' ? [{ tex: x.tex, display: false }] : 'spans' in x ? spans(x.spans) : []))
   return parseBlocks(text).flatMap((b) => {
     if (b.kind === 'math') return [{ tex: b.tex, display: true }]
     if (b.kind === 'code') return []
@@ -93,6 +96,6 @@ export function equationsIn(text: string): { tex: string; display: boolean }[] {
 /** The text without its markup, for places that can only show plain text (menus, labels). */
 export function plainText(s: string): string {
   return parseInline(s)
-    .map((x) => (x.kind === 'math' ? x.tex : x.kind === 'bold' ? plainText(x.spans.map((y) => ('text' in y ? y.text : 'tex' in y ? y.tex : '')).join('')) : x.text))
+    .map((x) => (x.kind === 'math' ? x.tex : 'spans' in x ? plainText(x.spans.map((y) => ('text' in y ? y.text : 'tex' in y ? y.tex : '')).join('')) : x.text))
     .join('')
 }

@@ -2799,7 +2799,7 @@
             "id": "m1-u6-l10-s5",
             "type": "concept",
             "title": "Keep it on your left",
-            "body": "Here’s Nyquist’s rule for an ordinary loop, one where neither the boat nor the controller runs away by itself:\n\n> The closed loop is calm if the curve, with its mirror image, doesn’t go around −1.\n\nFor a quick look you don’t need the mirror. Walk along the curve from slow to fast. If you pass **−1 on your left**, it’s calm. If −1 ends up on your right, it runs away.\n\nWhat’s so useful about it: $L$ is a plain product you can measure or sketch. The closed loop, the difficult part, is judged without ever computing it.",
+            "body": "Here’s Nyquist’s rule for an ordinary loop, one where neither the boat nor the controller runs away by itself:\n\n*The closed loop is calm if the curve, with its mirror image, doesn’t go around −1.*\n\nFor a quick look you don’t need the mirror. Walk along the curve from slow to fast. If you pass **−1 on your left**, it’s calm. If −1 ends up on your right, it runs away.\n\nWhat’s so useful about it: $L$ is a plain product you can measure or sketch. The closed loop, the difficult part, is judged without ever computing it.",
             "source": "Åström & Murray, Feedback Systems, §10.2, p. 10-5"
           },
           {

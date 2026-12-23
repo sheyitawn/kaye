@@ -17,6 +17,13 @@ describe('rich text', () => {
     expect(parseInline('a **b** `c` $d$').filter((s) => s.kind !== 'text')).toHaveLength(3)
     expect(plainText('a **b** `c`')).toBe('a b c')
   })
+  it('reads single stars as italics, and leaves products alone', () => {
+    expect(parseInline('the *dev set*, or (*sample*)').filter((s) => s.kind === 'italic')).toHaveLength(2)
+    expect(parseInline('*a $x*y$ b*')[0].kind).toBe('italic')
+    expect(parseInline('*You can **see** it.*')).toHaveLength(1)
+    expect(plainText('**Grid:** the *false alarm* rate')).toBe('Grid: the false alarm rate')
+    for (const s of ['3*4*5', 'a * b * c', '2* or *3']) expect(parseInline(s), s).toEqual([{ kind: 'text', text: s }])
+  })
 })
 
 describe('number answers', () => {

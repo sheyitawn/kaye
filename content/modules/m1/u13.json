@@ -11081,7 +11081,7 @@
             "id": "m1-u13-l35-s7",
             "type": "concept",
             "title": "And if she has learned it?",
-            "body": "Networks that learn by reward handle crowded meetings that nobody can write down as rules any more. The survey names what stands against it:\n\n- they **can’t explain** why they turned\n- there’s **no guarantee** for cases outside the training\n- they’re hard to tune\n- nearly everything so far is **simulation**\n\nA middle way that follows from this unit: let the network **propose**, and let the cone and the rules **check**. A proposal that lies inside the cone is struck out, and the simple program takes over.\n\nThen you only have to prove the simple part. In unit 14 you’ll train networks yourself.",
+            "body": "Networks that learn by reward handle crowded meetings that nobody can write down as rules any more. The survey names what stands against it:\n\n- they **can’t explain** why they turned\n- there’s **no guarantee** for cases outside the training\n- they’re hard to tune\n- nearly everything so far is **simulation**\n\nA middle way that follows from this unit: let the network **propose**, and let the cone and the rules **check**. A proposal that lies inside the cone is struck out, and the simple program takes over.\n\nThen you only have to prove the simple part. In unit 15 you’ll train networks yourself.",
             "source": "Hu, Hu, Naeem & Wang, review of COLREGs-compliant navigation, Journal of Automation and Intelligence 1, 2022, p. 8; worked out here from there"
           },
           {

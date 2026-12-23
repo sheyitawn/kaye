@@ -1,7 +1,7 @@
 import { Fragment, memo, useEffect, useState, type ReactNode } from 'react'
 import { parseBlocks, parseInline, type Span } from '../engine/richtext'
 
-/** Content text: paragraphs, lists, tables, bold, code and equations (see engine/richtext.ts). */
+/** Content text: paragraphs, lists, tables, bold, italics, code and equations (see engine/richtext.ts). */
 export const Rich = memo(function Rich({ text, className = '' }: { text: string; className?: string }) {
   return (
     <div className={`rich ${className}`}>
@@ -59,6 +59,7 @@ function inline(s: string): ReactNode {
 function show(spans: Span[]): ReactNode {
   return spans.map((x, i) => {
     if (x.kind === 'bold') return <strong key={i}>{show(x.spans)}</strong>
+    if (x.kind === 'italic') return <em key={i}>{show(x.spans)}</em>
     if (x.kind === 'code') return <code key={i}>{x.text}</code>
     if (x.kind === 'math') return <Equation key={i} tex={x.tex} />
     return <Fragment key={i}>{x.text}</Fragment>

@@ -3496,7 +3496,7 @@
             "id": "m1-u5-l11-s8",
             "type": "concept",
             "title": "The rule",
-            "body": "Draw each eigenvalue on a plane, real part to the right and imaginary part upwards. Then\n\n> **All of them left of the vertical line: it comes back.\n> One of them to the right: it leaves.**\n\nHow far left says how quickly it calms down. How far up or down says how quickly it swings.\n\nExactly on the line, look twice. A single pair gives rings, like the undamped boat. But two zeros can drift away: a boat with no drag at all keeps the speed you gave it, and leaves.",
+            "body": "Draw each eigenvalue on a plane, real part to the right and imaginary part upwards. Then\n\n**All of them left of the vertical line: it comes back.**\n**One of them to the right: it leaves.**\n\nHow far left says how quickly it calms down. How far up or down says how quickly it swings.\n\nExactly on the line, look twice. A single pair gives rings, like the undamped boat. But two zeros can drift away: a boat with no drag at all keeps the speed you gave it, and leaves.",
             "example": "Boat without drag: A = [0, 1; 0, 0]. Both eigenvalues are 0, nothing grows by itself, and still it’s off the map in the end.",
             "source": "Åström & Murray, Feedback Systems, §5.3, p. 5-13"
           },
