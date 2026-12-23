@@ -124,6 +124,21 @@ import { Shapes, type ShapesParams } from './Shapes'
 import type { BlameSetup, HingesSetup, NudgeSetup } from '../engine/netPics'
 import type { BoxesSetup, LayersSetup } from '../engine/see'
 import type { AugmentSetup } from '../engine/seeMore'
+import { Spotted, type SpottedParams } from './Spotted'
+import { Modes } from './Modes'
+import { Programs } from './Programs'
+import { Qos, type QosParams } from './Qos'
+import { Watchdog, type WatchdogParams } from './Watchdog'
+import { Faulttree } from './Faulttree'
+import { Risk, type RiskParams } from './Risk'
+import { Envelope, type EnvelopeParams } from './Envelope'
+import { Stopper, type StopperParams } from './Stopper'
+import { Narrow, type NarrowParams } from './Narrow'
+import { Logbook } from './Logbook'
+import { Drill, type DrillParams } from './Drill'
+import { Guardian, type GuardianParams } from './Guardian'
+import { Gaze, type GazeParams } from './Gaze'
+import type { FaultTreeSetup, LogbookSetup, ModesSetup, ProgramsSetup } from '../engine/trust'
 import type { MixupsSetup, PilesSetup, HuddleSetup, BanditSetup } from '../engine/machinePics'
 import { Trials, type TrialsParams } from './Trials'
 import { Conn, type ConnParams } from './Conn'
@@ -929,6 +944,48 @@ export function Diagram({
       break
     case 'shapes':
       body = <Shapes params={p as unknown as ShapesParams} />
+      break
+    case 'spotted':
+      body = <Spotted params={p as unknown as SpottedParams} />
+      break
+    case 'modes':
+      body = <Modes params={p as unknown as ModesSetup} />
+      break
+    case 'programs':
+      body = <Programs params={p as unknown as ProgramsSetup} />
+      break
+    case 'qos':
+      body = <Qos params={p as unknown as QosParams} />
+      break
+    case 'watchdog':
+      body = <Watchdog params={p as unknown as WatchdogParams} />
+      break
+    case 'faulttree':
+      body = <Faulttree params={p as unknown as FaultTreeSetup} />
+      break
+    case 'risk':
+      body = <Risk params={p as unknown as RiskParams} />
+      break
+    case 'envelope':
+      body = <Envelope params={p as unknown as EnvelopeParams} />
+      break
+    case 'stopper':
+      body = <Stopper params={p as unknown as StopperParams} />
+      break
+    case 'narrow':
+      body = <Narrow params={p as unknown as NarrowParams} />
+      break
+    case 'logbook':
+      body = <Logbook params={p as unknown as LogbookSetup} />
+      break
+    case 'drill':
+      body = <Drill params={p as unknown as DrillParams} />
+      break
+    case 'guardian':
+      body = <Guardian params={p as unknown as GuardianParams} />
+      break
+    case 'gaze':
+      body = <Gaze params={p as unknown as GazeParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />
