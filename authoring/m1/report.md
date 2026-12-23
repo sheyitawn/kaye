@@ -382,3 +382,5 @@ Problem m1-p153 designs the whole filter of the trash robot, and uses the unit f
 **Limits.** Sensor figures and trips are simulated, with invented but plausible noise. The test for “can it be found at all?” is shown by footprints here. The proper test comes in unit 10. Landmarks that are mapped along the way come in unit 11.
 
 **Worth judging.** Lessons 31 to 34 are the most abstract ones of the module so far. Do the ball and the banana carry them, or do they need one more example from the boat?
+
+**Episode.** "The wrong way round", 9 minutes, 6 chapters: halfway between 359° and 1°, a ruler on a football, asking a few places instead of one, four hundred boats that each think they’re the real one, and a canoe in front of a quay wall. Speech recognition caught 78% of the words, which is normal for these voices.

@@ -3407,5 +3407,404 @@
     ],
     "audioUrl": "audio/m1-ep-bet-before-you-look.mp3",
     "seconds": 532.9
+  },
+  {
+    "id": "m1-ep-the-wrong-way-round",
+    "moduleId": "m1",
+    "unitId": "m1-u9",
+    "type": "primer",
+    "title": "The wrong way round",
+    "minutes": 9,
+    "preQuestion": "Halfway between 359 degrees and 1 degree isn’t 180. If the simplest sum can turn your boat round, what else on board isn’t as straight as it looks?",
+    "chapters": [
+      {
+        "title": "The wrong way round",
+        "startLine": 0
+      },
+      {
+        "title": "A ruler on a football",
+        "startLine": 14
+      },
+      {
+        "title": "Ask around",
+        "startLine": 26
+      },
+      {
+        "title": "Four hundred boats",
+        "startLine": 35
+      },
+      {
+        "title": "Who’s talking?",
+        "startLine": 48
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 58
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "Last time you left me with a compass. It says three hundred and fifty nine degrees. Then it says one degree. I add them up, divide by two, and get a hundred and eighty. And my boat turns round and heads back to the jetty. So here’s my question. If the simplest sum in the world can do that to me, what else on this boat isn’t as straight as it looks?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nearly everything. But let’s do the compass first. Have you got a clock on the wall?",
+        "time": 27.64
+      },
+      {
+        "speaker": "HOST",
+        "text": "I have.",
+        "time": 32.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What’s halfway between eleven and one?",
+        "time": 34
+      },
+      {
+        "speaker": "HOST",
+        "text": "Twelve.",
+        "time": 36.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not six?",
+        "time": 37.3
+      },
+      {
+        "speaker": "HOST",
+        "text": "No, of course not.",
+        "time": 38.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "But eleven and one make twelve, and half of that is six.",
+        "time": 40.48
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh. You did the sum, and I looked at the clock.",
+        "time": 45.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You saw two hands, and you pointed in between. That’s how a boat must do it, too. Don’t add up the numbers. Add up the arrows. One arrow for each reading. Then look where they point together. With three hundred and fifty nine and one, that’s straight north.",
+        "time": 49.16
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if one arrow points north and the other south?",
+        "time": 66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then they cancel out, and what’s left has no length. That’s honest. It tells you, these two don’t agree on anything.",
+        "time": 70.27
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the length of the arrow says how much they agree.",
+        "time": 77.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Exactly. A plain number could never have told you that.",
+        "time": 82.42
+      },
+      {
+        "speaker": "HOST",
+        "text": "Good. Angles go round. What else is bent?",
+        "time": 86.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Distances. Say there’s a beacon on the quay, and your sonar tells you how far it is. The beacon’s right beside you, ten metres off to the side. You move one metre along. How much does the distance change?",
+        "time": 90.27
+      },
+      {
+        "speaker": "HOST",
+        "text": "By about a metre?",
+        "time": 104.26
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "By five centimetres. You’re moving past it, not towards it. But far down the quay, one metre along really is nearly one metre more. So the same step gives you a different answer in every place.",
+        "time": 106.24
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the filter we built can’t take that.",
+        "time": 119.69
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It only knows straight rules. So now take a football and a ruler. Lay the ruler on the ball. Where does it touch?",
+        "time": 123.25
+      },
+      {
+        "speaker": "HOST",
+        "text": "At one point.",
+        "time": 130.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "But very close to that point, you’d hardly see the gap. So that’s the trick. You find the place where you think you are. You lay a ruler against the curve, just there. And for one short moment, you pretend that the world is that ruler. At the next moment you lay it again, at the new place.",
+        "time": 132.04
+      },
+      {
+        "speaker": "HOST",
+        "text": "That sounds almost too cheap. A flat ruler, for a round world?",
+        "time": 150.29
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s what NASA did. Stanley Schmidt, the engineer from last time, needed it, because nothing about a flight to the Moon is straight. It’s called the extended filter. And it’s still the first thing most boats should try.",
+        "time": 154.43
+      },
+      {
+        "speaker": "HOST",
+        "text": "When does it let me down?",
+        "time": 168.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "When you know too little. If you’re sure of your place to within a metre, you only use a tiny piece of the ball, and the ruler fits. If you might be anywhere within twenty metres, you’re using half the ball. Then the ruler sticks out into the air. And the filter won’t tell you. It’ll be wrong, and quite sure of itself.",
+        "time": 171.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what do I do, if I’m that unsure?",
+        "time": 191.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Don’t lay a ruler. Ask around. Pick a handful of places. The one where you think you are, and a few on either side. Ask each one, what would you read, if I were you? Then average their answers.",
+        "time": 195.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "And that’s better than a ruler?",
+        "time": 208.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The ruler only knows one point. These stand on both sides, so they notice that the ground bends. And you don’t need any slope, so you don’t need any calculus. You just need to be able to ask.",
+        "time": 211.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "Has it got a name?",
+        "time": 223.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The unscented filter.",
+        "time": 225.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "Unscented? As in soap?",
+        "time": 227.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "As in deodorant. The story goes that one of its inventors named it after one. The point was that we take names for granted, and never ask where they come from.",
+        "time": 229.43
+      },
+      {
+        "speaker": "HOST",
+        "text": "And I’d have gone looking for the deep meaning.",
+        "time": 240.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now something worse. Your robot wakes up in the harbour. Somebody’s carried it there. It has no idea where it is. It hears one beacon, fifteen metres away. Where is it?",
+        "time": 244.81
+      },
+      {
+        "speaker": "HOST",
+        "text": "Fifteen metres from the beacon. But that could be anywhere on a circle.",
+        "time": 256.7
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Right. And where’s the middle of a circle?",
+        "time": 261.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "At the beacon. The one place where it can’t be.",
+        "time": 264.77
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So a best guess is no use here. Not with a ruler, and not with a few points. So do this. Imagine four hundred boats, scattered all over the harbour. Each one says, perhaps I’m the real one. Now the robot drives a bit, and all four hundred drive along. Then it listens to the beacon. And each of the four hundred is asked, would you have heard that?",
+        "time": 269.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "And most of them say no.",
+        "time": 292.24
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Those fade away. The few that fit get copied. Move, ask, copy. After a few rounds the crowd has pulled together in one place. And there’s your boat.",
+        "time": 294.9
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s lovely. It’s like a rumour that turns out to be true.",
+        "time": 305.74
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It can also be a rumour that’s false. Think about the copying. What if the robot lies still for an hour, and goes on copying at random?",
+        "time": 310.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "Some get lost each time. And nobody new ever comes.",
+        "time": 319.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In the end, all four hundred are copies of a single one. The crowd is completely sure. And it’s heard nothing at all.",
+        "time": 323.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "I know meetings like that.",
+        "time": 331.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So you always let in a few strangers. A few fresh boats, thrown in anywhere. Most of the time they’re a waste. But the day somebody carries the robot off, one of them is the only one who’s right.",
+        "time": 333.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "So by now I’ve got a ruler, a few points, and a crowd. Am I safe?",
+        "time": 347.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "From the bends, yes. Not from the liars. Say you’re on the water off Ikorodu, and your scanner looks at a quay wall. A dozen dots. But a canoe’s lying in front of it, and four of the dots are canoe. You draw the best line through all of them. What do you get?",
+        "time": 354.24
+      },
+      {
+        "speaker": "HOST",
+        "text": "Something between the wall and the canoe.",
+        "time": 371.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Where there’s nothing but water. So don’t average. Hold a vote. Pick any two dots, and draw a line through them. Then ask the others, who’s on this line? Do that a few times, and keep the line with the most votes.",
+        "time": 374.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "But two of them might both be canoe.",
+        "time": 388.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then they get few votes, because the canoe’s small. If two are wall, most of the wall votes for them. The nice thing is, a dot that’s miles off doesn’t pull any harder. It just has one vote, like everybody else.",
+        "time": 392.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "So shouting doesn’t help.",
+        "time": 406.59
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And here’s the one that catches people who know all this. The sensor’s fine. The reading’s fine. But it’s the wrong beacon. There are ten that look the same, and you’ve picked the one next door.",
+        "time": 408.43
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the filter pulls me over there, and gets surer.",
+        "time": 420.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes. A reading that you leave out makes you a little less sure. A reading that you give to the wrong beacon makes you sure of the wrong thing. If you can’t tell, leave it out.",
+        "time": 424.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me try, then. First. Before you add anything up, ask if it’s straight. Angles are arrows, and so is noon on my clock.",
+        "time": 439.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Second. When the world bends, you can lay a ruler, ask a few points, or send out a crowd. How unsure you are decides which one. If you nearly know, the ruler will do. If you’ve no idea at all, take the crowd.",
+        "time": 447.46
+      },
+      {
+        "speaker": "HOST",
+        "text": "And third. Ask who’s talking, before you listen. A wrong match is worse than no reading.",
+        "time": 462.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In unit nine you’ll build the filter that really goes on your boat. Compass, satellites, gyro, and an antenna that isn’t where the boat is. You’ll drive a circle to find the iron on board. And you’ll pull a whole crooked trip straight, just because you came back to the same bollard.",
+        "time": 467.84
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 485.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "By then your boat knows where she is. She still doesn’t do anything about it. So next time we close the loop. She takes everything she knows, all at once, and steers with it. And you’ll find out what happens when you feed a boat with a guess, instead of the truth.",
+        "time": 486.81
+      },
+      {
+        "speaker": "HOST",
+        "text": "Is that allowed?",
+        "time": 505.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the beautiful part. Listen to the next one.",
+        "time": 507.35
+      }
+    ],
+    "takeaways": [
+      "Before you add anything up, ask if it’s straight. Angles are arrows: point in between, don’t average the numbers.",
+      "When the world bends, lay a ruler, ask a few points, or send out a crowd. How unsure you are decides which one.",
+      "Ask who’s talking before you listen. A reading given to the wrong landmark is worse than no reading."
+    ],
+    "showNotes": "Goes with unit 9, Nonlinear fusion on the boat. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Barfoot, State Estimation for Robotics, second edition, sections 4.2, 5.4 and 5.5"
+      },
+      {
+        "title": "Labbe, Kalman and Bayesian Filters in Python (current edition), chapters 9 to 12",
+        "url": "https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python"
+      },
+      {
+        "title": "Thrun, Burgard & Fox, Probabilistic Robotics, sections 3.3, 4.2 and 4.3"
+      }
+    ],
+    "reviewNotes": [
+      "The wall clock is the everyday picture for averaging angles (lesson 10). Eleven and one: plain average six, arrows twelve.",
+      "The beacon ten metres to the side: moving one metre along changes the distance from 10 to the root of 101, 10.05 m, so five centimetres (lessons 1 and 4).",
+      "The ruler on a football is a picture for the tangent. \"Half the ball\" is a manner of speaking. The rule behind it, bend times the square of the doubt, is lesson 8.",
+      "Schmidt extended Kalman’s filter to bent models by taking the slope at the best estimate: Barfoot, section 4.2.3.",
+      "\"It’s still the first thing most boats should try\" is the advice of lesson 26, not a statistic.",
+      "The name unscented: Barfoot (footnote in section 4.2) reports that Simon Julier apparently named it after a deodorant, to show that names are taken for granted. Labbe tells it as a joke about not stinking. The episode says \"the story goes\".",
+      "The crowd of four hundred boats: the particle filter, lessons 22 to 25. Copying at rest until one ancestor is left: Thrun, section 4.3. Fresh guesses: lesson 25.",
+      "The wall and the canoe, four of twelve dots: lesson 28. The wrong match: lesson 27.",
+      "The bollard and the crooked trip: lesson 38. The circle that finds the iron on board: lesson 12.",
+      "The hook for unit 10: steering with an estimated state in place of the true one, and why that works."
+    ],
+    "audioUrl": "audio/m1-ep-the-wrong-way-round.mp3",
+    "seconds": 511
   }
 ]
