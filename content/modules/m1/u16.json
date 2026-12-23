@@ -2626,7 +2626,7 @@
           {
             "id": "m1-u16-l10-s12",
             "type": "match",
-            "prompt": "Which brick fits?",
+            "prompt": "Which ready-made brick of control fits?",
             "pairs": [
               [
                 "One motor, two sensors, one of them quick",
@@ -3627,7 +3627,7 @@
           {
             "id": "m1-u16-l14-s8",
             "type": "match",
-            "prompt": "Into which drawer does it go?",
+            "prompt": "A program sorts its thoughts into beliefs, desires and intentions. Into which drawer does it go?",
             "pairs": [
               [
                 "“The dock is at (0, 0), I’m at (30, 12) ± 1 m”",
@@ -6409,7 +6409,7 @@
           {
             "id": "m1-u16-l23-s8",
             "type": "match",
-            "prompt": "Which detector notices it?",
+            "prompt": "Something on board goes wrong. Which detector notices it?",
             "pairs": [
               [
                 "The planner has hung since 14:02",
@@ -6784,7 +6784,7 @@
           {
             "id": "m1-u16-l25-s3",
             "type": "match",
-            "prompt": "Which comparison gives it away?",
+            "prompt": "Something on board lies or drags. Which comparison gives it away?",
             "pairs": [
               [
                 "Weed in the left propeller",
@@ -8316,7 +8316,7 @@
           {
             "id": "m1-u16-l30-s6",
             "type": "match",
-            "prompt": "What do you do?",
+            "prompt": "You’ve judged a risk. What do you do?",
             "pairs": [
               [
                 "Risk high, and no money for a second sensor",
@@ -9041,7 +9041,7 @@
           {
             "id": "m1-u16-l33-s6",
             "type": "match",
-            "prompt": "Which state is it?",
+            "prompt": "Which state is the boat in?",
             "pairs": [
               [
                 "GNSS gone for 10 s, she’s going on by gyro and speed",
@@ -12575,7 +12575,7 @@
           {
             "id": "m1-u16-l46-s8",
             "type": "match",
-            "prompt": "What does the number tell you?",
+            "prompt": "You read the logs of many trips. What does the number tell you?",
             "pairs": [
               [
                 "Guard took over: 9 times per trip, up from 1",
@@ -13322,7 +13322,7 @@
           {
             "id": "m1-u16-l50-s5",
             "type": "sort",
-            "prompt": "Which measure lasts?",
+            "prompt": "You’ve found out what went wrong. Which measure lasts?",
             "categories": [
               "Lasts",
               "Is forgotten in 3 weeks"
@@ -18350,7 +18350,7 @@
       "id": "m1-p433",
       "type": "notebook",
       "prompt": "Use case **“Hand over a full net”**. Ada stands on the quay and empties the net. Market canoes use the same quay.\n\n1. Draw the border. Who or what is outside? Name at least four, and for each say what crosses the border.\n2. Write the good story in seven steps, from “net full” to “back at work”. People’s steps count, too.\n3. Take the step in which she comes in, and the step in which the net’s emptied. Write three “if nots” for each. At least two of the six shouldn’t be technical faults.\n4. Take one of them and write the second path to its end: who notices, by what, what happens then, and where does it lead back into the good story?\n5. Which question comes up on the way that nobody’s answered yet? Turn the answer into a requirement that can fail.\n6. Seven steps with three “if nots” each: how long do the tests take, at 6 minutes each? Which do you try out first?",
-      "solution": "One possible answer:\n\n**1.** Ada (hands, the word “free”). The operator (reports, orders). Market canoes (hulls in the berth, voices). Children on the steps (legs in the water). Wind and current (push). The net with its rubbish goes out, an empty one comes in.\n\n**2.** (1) The boat reports “net full, coming”. (2) Ada answers “berth’s free”. (3) The boat comes in slowly and stops one metre off the quay. (4) The stop relay opens, and a lamp shows it. (5) Ada puts a line on her and empties the net. (6) Ada takes the line off, steps back and presses “free”. (7) The horn sounds, 10 s go by, and the boat backs out to work.\n\n**3.** Coming in: a canoe lies in the berth after all; a gust pushes her on too fast; children are sitting on the steps. Emptying: the net’s caught; Ada’s been called away; somebody else wants to help and reaches in.\n\n**4.** *Ada’s been called away.* The **boat** notices, because no answer comes to step 1 within 60 s. She doesn’t come in, but holds 20 m off the quay and reports “nobody at the berth”. The operator rings Ada. If the answer comes, it goes on at step 3. If none comes within 15 minutes, she goes to her night berth with the full net.\n\n**5.** *May the motors turn again while somebody’s reaching into the net?* As a requirement: “From the moment the relay opens at the berth, the propellers don’t turn until ‘free’ has been pressed on the quay. Tested 50 times, among them with a restart of the program and with the radio switched off. Passed: 0 of 50.”\n\n**6.** 21 · 6 = 126 minutes, **a good two hours**. First whatever may cost a finger: everything around steps 4 to 6. Try it with a carrot on a long stick. Last whatever only costs time, such as the net that’s caught.\n\n**Common slip:** writing only the steps in which a program does something. Then Ada isn’t in the story, and nobody asks what happens when she’s having lunch.",
+      "solution": "One possible answer:\n\n**1.** Ada (hands, the word “free”). The operator (reports, orders). Market canoes (hulls in the berth, voices). Children on the steps (legs in the water). Wind and current (push). The net with its rubbish goes out, an empty one comes in.\n\n**2.** (1) The boat reports “net full, coming”. (2) Ada answers “berth’s free”. (3) The boat comes in slowly and stops one metre off the quay. (4) The stop relay opens, and a lamp shows it. (5) Ada puts a line on her and empties the net. (6) Ada takes the line off, steps back and presses “free”. (7) The horn sounds, 10 s go by, and the boat backs out to work.\n\n**3.** Coming in: a canoe lies in the berth after all; a gust pushes her on too fast; children are sitting on the steps. Emptying: the net’s caught; Ada’s been called away; somebody else wants to help and reaches in.\n\n**4.** *Ada’s been called away.* The **boat** notices, because no answer comes to step 1 within 60 s. She doesn’t come in, but holds 20 m off the quay and reports “nobody at the berth”. The operator rings Ada. If the answer comes, it goes on at step 3. If none comes within 15 minutes, she goes to her night berth with the full net.\n\n**5.** *May the motors turn again while somebody’s reaching into the net?* As a requirement: “From the moment the relay opens at the berth, the propellers don’t turn until ‘free’ has been pressed on the quay. Tested 50 times, among them with a restart of the program and with the radio switched off. Passed if they turned in none of the 50.”\n\n**6.** 21 · 6 = 126 minutes, **a good two hours**. First whatever may cost a finger: everything around steps 4 to 6. Try it with a carrot on a long stick. Last whatever only costs time, such as the net that’s caught.\n\n**Common slip:** writing only the steps in which a program does something. Then Ada isn’t in the story, and nobody asks what happens when she’s having lunch.",
       "tags": [
         "use-case",
         "scenarios",

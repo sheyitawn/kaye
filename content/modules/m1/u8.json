@@ -7787,7 +7787,7 @@
           {
             "id": "m1-u8-l24-s14",
             "type": "sort",
-            "prompt": "Which habit helps?",
+            "prompt": "The numbers in a Kalman filter go wrong. Which habit helps?",
             "categories": [
               "Long form, symmetric",
               "Solve, or one by one",
@@ -8799,7 +8799,7 @@
           {
             "id": "m1-u8-l27-s12",
             "type": "sort",
-            "prompt": "Which finding needs which answer?",
+            "prompt": "You test a filter with two numbers in its state on many made-up trips. ε is the mean NEES. Which finding needs which answer?",
             "categories": [
               "Repair the program",
               "Repair Q, R or the model",
@@ -10416,7 +10416,7 @@
           {
             "id": "m1-u8-l31-s13",
             "type": "sort",
-            "prompt": "Which tool?",
+            "prompt": "Which way of estimating fits the job?",
             "categories": [
               "Filter",
               "Filter and way back",
@@ -10951,7 +10951,7 @@
               ],
               "cueQuestions": [
                 "Follow the algebra from the product of bells to x + K·y. Which line does it stop looking like a product?",
-                "For the thermometer: where do R and Q come from, and what would you do differently after lesson 6?",
+                "For the thermometer: where do R and Q come from, and what would you do differently after lesson 6? The noise is made with randn() · variance. Which spread does that really give?",
                 "The book makes the process noise tiny and then watches the filter lag. Which of your three tests would have shown it?",
                 "What does the last section say about two sensors, one of them far worse? Work out one case with lesson 5.",
                 "It says that many readings are bell-shaped because of the central limit theorem. Why isn’t that a proof?"
@@ -11004,7 +11004,7 @@
                 "Copy the book’s picture of place and speed. What do the two ellipses mean, and where’s the new belief?",
                 "What does the book call “unobserved”? Which numbers in your boat’s filter are?",
                 "Write the five equations next to your own five lines. Which marks does the book use for “before the reading”?",
-                "In one place the sign of the residual is turned round. Which sign fits the update line?",
+                "On the next page the five lines come again, with := and without the raised minus. What gets lost, and why is it still no mistake?",
                 "Check the sizes of all matrices for a state of 4 and a reading of 2."
               ],
               "recallKeyPoints": [
@@ -11023,7 +11023,7 @@
                 "How do you go from a problem to F, H, Q and R?"
               ],
               "cueQuestions": [
-                "Compare the book’s update with yours. Which line for P does it use, and why?",
+                "Compare the book’s update with yours. Which line for P does it use, and why? Later it tells the filter in five short steps. What’s missing in the fifth?",
                 "Which matrices have preset values? What happens if you forget to set R?",
                 "Follow the design steps for the dog. Where would you do something else for a boat?",
                 "The book says that H·P·Hᵀ moves P into the space of the readings. What does the same words mean for F·P·Fᵀ, and why is the comparison lame?",
@@ -11087,7 +11087,7 @@
               ],
               "cueQuestions": [
                 "The book wants a correlation of 0.2 for variances of 2 and 6. Which corner would be right? What does its own corner really mean?",
-                "P = 500: how large is the spread, and how does the book’s sentence put it? Correct it.",
+                "P = 500: how large is the spread, and how far off may the first guess be? Follow the book’s sum with three spreads.",
                 "Why does the filter’s line jump at the start with a large P, and why is that no mistake?",
                 "Do the question about the two rows of ellipses yourself before you turn the page.",
                 "Find the misprint in the long form for P in the walk through the code. Which letter doesn’t belong there?"

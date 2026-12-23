@@ -310,7 +310,7 @@ Problem m1-p113 designs the filter of a ferry from start to finish and uses less
 **Numbers.** All 93 number answers and 276 further figures from the lessons and problems were worked out a second time by a separate script that shares no code with the app, several of them by simulation. Every puzzle was solved in the running app. The Python in lessons 6, 23, 24, 25, 27, 29 and in problem m1-p103 was read through but not run: there is no Python on this computer. The four rounds that lesson 23 prints were worked out by the script.
 
 **Corrections to the books.** The reading guide asks about most of these.
-- Labbe, the PDF: writes a spread where a variance belongs, and the other way round, in several places (p. 94, p. 168, p. 207). Example 7.12 multiplies variances to get a link. The Joseph form on p. 179 is misprinted. The two signs for “before” and “after” are swapped on p. 186.
+- Labbe, the PDF: writes a spread where a variance belongs, and the other way round, in two places (p. 99, p. 207). Section 7.12 multiplies variances to get a link (p. 167). The fifth step on p. 139 leaves out the old position. The Joseph form on p. 179 is misprinted. The two signs for “before” and “after” are swapped on p. 186.
 - Labbe, the current edition: an honest average of the squared error is about the number of states, not below it. A box gate lets in twice as much as the ellipse in three dimensions, not in five. The gate must be drawn with S, not with P.
 - Barfoot, p. 79: “no other unbiased estimator can do better” needs the word linear.
 - Thrun puts the filter in the 1950s. The paper is from 1960.
@@ -512,7 +512,7 @@ Problem m1-p187 designs a whole heading autopilot, and uses the unit from end to
 - Equation (9.8): calls the plain probability the log odds form.
 - Equations (16.15), (16.16): put in the second state’s probability and the sum of both, instead of the first’s and the second’s. So the value for the second step comes out too small: at p₁ = 0 it’s 38.88, not 7.776.
 
-The corrections listed for units 5 to 10 were looked up on the pages as well. They hold; only the wording for figure 5.9 in unit 5 was wrong, and is put right above.
+The corrections listed for units 5 to 10 were looked up on the pages as well. The wording for figure 5.9 in unit 5 was wrong, and is put right above. For Labbe’s book this was only done properly in December 2026, page by page. Two claims didn’t hold: page 168 is right (the extracted text had lost a root sign), and no sign of a residual is turned round. Two questions in the reading guide asked about these mistakes that don’t exist; they’re replaced.
 
 **Limits.** Harbours, sensors and trips are simulated, with invented but plausible figures. Three-dimensional maps and SLAM with cameras are only touched; unit 15 comes back to depth from pictures. Chapters 12 and 13 of the book are in overview.
 
@@ -912,3 +912,45 @@ The corrections listed for units 5 to 10 were looked up on the pages as well. Th
 **Worth judging.** Lessons 1 to 3, 7, 24, 28 to 37 and 44 to 50 are the ones to read before anything goes into the water. Lessons 10, 14, 15 and 56 to 62 follow the books further than your first boat needs.
 
 **Episode.** "A bang on the iron", 11 minutes, 6 chapters: the yellow boat nobody saw, the man at the gate, where stopping isn’t safe, the learner and the teacher with the second brake, three hundred quiet trips, and what to do before she goes out. Speech recognition caught 82% of the words. The man at the gate and the driving lesson are illustrations, marked as such in `reviewNotes`; the two boats and the rules follow the reports listed with the episode.
+
+## Exam, Module Map and projects
+551 lessons, 7,444 minutes (124 hours), 1,939 cards, 433 problems and 383 reading chunks in all, with 16 episodes. The 385 hours of the plan include the reading, the notebook work, the reviews and the four projects.
+
+- Exam: 1,101 questions, two from nearly every lesson, read through one by one. Taken out: questions that lean on the picture, the numbers or the story of the step before, and the ones that name another lesson. Forty-seven very short questions got a few words of context, in the lessons as well. Every exam draws 48, three from each unit, and never two from the same lesson.
+- Tried in the running app: stopped at question 13, reloaded, carried on, finished all 48 and saw the result.
+- Module Map: 32 key points, two for each unit.
+- Four projects, from the learning plan. Each one starts with a requirement on paper and ends with a page on what the thing can’t do.
+
+| Project | Units | What it brings together |
+| --- | --- | --- |
+| 1 Where am I? | 5 to 9 | a filter for place, heading and gyro bias, checked on 200 trips, then broken: GNSS gone, a toolbox next to the compass |
+| 2 Hold that line | 5, 6, 10, 12 | find K and T from a noisy log, an autopilot, six strips in a current, then delay, a poor model and a crooked motor |
+| 3 Out of her way | 13 | an avoider against 396 meetings: she does her part, does nothing, or does the wrong thing; then with noise |
+| 4 Is that a bottle? | 14, 15 | a detector from your own photos, an exam that counts events, and what the count proves |
+
+- Teach-back: explain to a ferry skipper on the lagoon how a boat with nobody on board gets across.
+
+**Changed from the plan.** The plan had the avoidance project “in MSS”. It now starts on a simple boat you write yourself, since that needs neither MATLAB nor Octave; Fossen’s MSS is the step after it. In project 1 a phone log is enough, and in project 4 a phone on a stick: neither needs a boat.
+
+**Two independent readers** rebuilt all four projects in programs of their own, from the texts alone. Projects 1 and 4 came out the same. In project 2 they found a real mistake of mine: the crooked motor was simulated too gently (31% of the time on the line; 17% is right). They also showed that at 1.6 m/s of current the program breaks instead of holding the line. In project 3 the text left out rules that my program used, and the charts hid something: a boat that acts early often turns aside although the other one is already giving way. I rebuilt that simulation with every setting written down, ran the noisy cases five times each, and gave the trade-off a table of its own. Some of their numbers for project 3 still differ from mine, since their program chose other settings where the text was silent; the corrected version hasn’t been rebuilt by anybody else.
+
+**Numbers.** Every figure in the worked answers of projects 1 to 3 comes from simulations that were run for this, in JavaScript. The Python in the text was not run, since Python isn’t installed on this computer. In project 4 the exam log and the table of rounds are made up, and say so; the limits (11.0%, 7.75 and so on) were worked out exactly.
+
+**What the simulations taught the author.** Five results weren’t expected, and are now the point of the projects: a gate makes a compass that’s 12° off more harmful, not less; the integral in the guidance learns the wrong thing on strips that go up and down; fitting to the orders instead of the real helm spoils T; the memory of the avoider is useless without noise and vital with it; and the earlier a boat stops trusting the other one, the less it can be trusted itself.
+
+**Ideas for ten more episodes** (none is recorded; each has its sources in the module):
+
+1. The innocent sensor. A toolbox lies next to the compass, and the filter blames the satellites. (project 1, units 8 and 9)
+2. The strip that learned the wrong thing. Why a clever integral fails when you mow up and down. (project 2, unit 12)
+3. A calm mind and a late one. Memory, smoothing, and an avoider that changes its mind 52 times. (project 3, unit 13)
+4. Ninety-three percent, and not proven. What an exam with 150 bottles may say. (project 4, units 14 and 16)
+5. The inclining test. How you find a ship’s most important number with a weight and a pendulum. (unit 3)
+6. The current nobody measures. How a filter finds what no sensor sees. (units 8 and 10)
+7. Springs in the map. Why coming home repairs the whole trip. (units 9 and 11)
+8. The camera on the stick. How many dots a bottle needs, and why it decides more than the network. (unit 15)
+9. Who’s the master on an empty boat? The code for ships without crews, and what it leaves open. (units 13 and 16)
+10. Blind spots. What a boat can’t know about herself, however good her sensors are. (units 9 and 10)
+
+**Left open in the whole module.** Nobody but speech recognition has listened to the episodes. The Python in units 14 and 15 and in the projects hasn’t been run. Nothing here has been tried on a real boat. The rules for vessels without a crew are moving: lessons 16.51 to 16.53 carry a date and should be looked at again in a year.
+
+**Worth judging.** Is an exam of 48 questions, many with a sum to do, too long for one sitting? It can be left and picked up within a day. Are the projects the right size? They’re meant for several evenings each.

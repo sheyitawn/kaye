@@ -9869,7 +9869,7 @@
           {
             "id": "m1-u9-l32-s13",
             "type": "match",
-            "prompt": "What does each of these do?",
+            "prompt": "Turns in space: what does each of these do?",
             "pairs": [
               [
                 "exp",

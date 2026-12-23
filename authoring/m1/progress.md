@@ -1,6 +1,6 @@
 # M1 progress
 
-**Now:** All 16 units are live, and so is the whole Maths On-Ramp (see `authoring/math/`). Next: the module exam, the Module Map and the four capstone projects.
+**Now:** The module is complete: 16 units, the module exam, the Module Map, four projects and a teach-back. So is the Maths On-Ramp (see `authoring/math/`). Next: the other modules, beginning with nutrition.
 
 ## Done
 - Text and contents of the books in `authoring/raw/m1/` (local only).
@@ -22,11 +22,12 @@
 - Unit 14, Machine learning that holds up: 62 lessons, 198 cards, 45 problems, 18 reading chunks; fourteen new diagrams (`verdict`, `cuts`, `cutoff`, `mixups`, `softmax`, `folds`, `piles`, `descent`, `price`, `huddle`, `islands`, `unroll`, `tint`, `bandit`) and 38 plot models. Italics in all texts.
 - Unit 15, Vision for floating debris: 75 lessons, 238 cards, 42 problems, 63 reading chunks; twenty-five new diagrams (`neuron`, `nudge`, `hinges`, `blame`, `playground`, `race`, `dropout`, `kernel`, `pool`, `layers`, `shapes`, `sight`, `boxes`, `nms`, `ranked`, `cells`, `far`, `look`, `badge`, `mask`, `augment`, `attend`, `noise`, `squeeze`, `learner`) and 23 plot models. Fill-in questions with words to pick from.
 - Unit 16, A boat you can trust: 63 lessons, 189 cards, 42 problems, 40 reading chunks; fourteen new diagrams (`spotted`, `modes`, `programs`, `qos`, `watchdog`, `faulttree`, `risk`, `envelope`, `stopper`, `guardian`, `drill`, `narrow`, `logbook`, `gaze`) and sixteen plot models.
+- Module exam (1,101 questions, 48 drawn), Module Map (32 key points), four projects with worked answers, teach-back. The projects were rebuilt by two independent readers and corrected.
 - Listen: episode list, player, transcript, sleep timer, offline downloads, listening log. Episodes play as recordings; one without a recording is read by the device's own voices.
 - Episode 1, Put a loop around it (12 min, recorded with computer-made voices).
 
 ## Next
-1. The exam pool, the key points of the Module Map, and the capstone projects.
+1. Small things left over: run the Python of units 14, 15 and the projects once on a computer that has it; a second look at unit 8, lessons 30 to 32; dark letters on gold in unit 15.
 
 ## Unit status
 | Unit | Lessons | Cards | Problems | Episode | Status |

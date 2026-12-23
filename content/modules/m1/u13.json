@@ -10645,7 +10645,7 @@
           {
             "id": "m1-u13-l33-s10",
             "type": "sort",
-            "prompt": "What does it tell you?",
+            "prompt": "How much does it tell you about an avoider?",
             "categories": [
               "Something useful",
               "Nearly nothing"

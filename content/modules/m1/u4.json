@@ -2808,7 +2808,7 @@
           {
             "id": "m1-u4-l9-s13",
             "type": "match",
-            "prompt": "Match the words.",
+            "prompt": "Time and frequency: match the words.",
             "pairs": [
               [
                 "Time domain",

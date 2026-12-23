@@ -3726,7 +3726,7 @@
           {
             "id": "m1-u11-l13-s9",
             "type": "match",
-            "prompt": "What does each case call for?",
+            "prompt": "A robot has trouble finding herself on the map. What does each case call for?",
             "pairs": [
               [
                 "Everything looks the same from two places",
@@ -5882,7 +5882,7 @@
           {
             "id": "m1-u11-l21-s8",
             "type": "match",
-            "prompt": "Who proposes, who weighs?",
+            "prompt": "A swarm of guesses gets new ones in every tick. Who proposes, who weighs?",
             "pairs": [
               [
                 "Ordinary guess",

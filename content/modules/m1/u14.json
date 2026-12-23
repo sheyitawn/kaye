@@ -195,7 +195,7 @@
           {
             "id": "m1-u14-l1-s10",
             "type": "multi",
-            "prompt": "Which sentences are true?",
+            "prompt": "Learning from examples: which sentences are true?",
             "options": [
               "A model can only be as good as its examples",
               "More features always help",
@@ -2585,7 +2585,7 @@
           {
             "id": "m1-u14-l10-s10",
             "type": "multi",
-            "prompt": "Which sentences are true?",
+            "prompt": "RMSE and MAE: which sentences are true?",
             "options": [
               "The RMSE is never smaller than the MAE",
               "If all misses have the same size, both are equal",
@@ -5608,7 +5608,7 @@
           {
             "id": "m1-u14-l21-s7",
             "type": "sort",
-            "prompt": "What comes first here?",
+            "prompt": "Missing something, or raising a false alarm: what comes first here?",
             "categories": [
               "Recall first",
               "Precision first"
@@ -8742,7 +8742,7 @@
           {
             "id": "m1-u14-l32-s5",
             "type": "sort",
-            "prompt": "What helps?",
+            "prompt": "You look at a model’s error on its own examples and on fresh ones. What helps?",
             "categories": [
               "More flexible model or better features",
               "More data or hold it back"
@@ -10370,7 +10370,7 @@
           {
             "id": "m1-u14-l37-s10",
             "type": "sort",
-            "prompt": "Which price for which task?",
+            "prompt": "Which cost for a mistake goes with which task?",
             "categories": [
               "Squared miss",
               "Minus the logarithm"
@@ -10877,7 +10877,7 @@
           {
             "id": "m1-u14-l39-s9",
             "type": "match",
-            "prompt": "What corresponds to what?",
+            "prompt": "A decision tree is like twenty questions. What corresponds to what?",
             "pairs": [
               [
                 "Root",
@@ -12577,7 +12577,7 @@
           {
             "id": "m1-u14-l45-s7",
             "type": "match",
-            "prompt": "What’s random where?",
+            "prompt": "Many trees, each a bit different: what’s random where?",
             "pairs": [
               [
                 "Bagging",
@@ -13381,7 +13381,7 @@
           {
             "id": "m1-u14-l48-s8",
             "type": "match",
-            "prompt": "Which team fits the sentence?",
+            "prompt": "Which kind of team of models fits the sentence?",
             "pairs": [
               [
                 "Many different ones vote",
@@ -14501,7 +14501,7 @@
           {
             "id": "m1-u14-l52-s8",
             "type": "sort",
-            "prompt": "Which tool?",
+            "prompt": "You want fewer columns, or a flat picture. Which tool?",
             "categories": [
               "PCA",
               "Unroll (LLE, t-SNE, UMAP)",
@@ -15043,7 +15043,7 @@
           {
             "id": "m1-u14-l54-s9",
             "type": "match",
-            "prompt": "Whom do you ask?",
+            "prompt": "You sort finds into k groups. Whom do you ask?",
             "pairs": [
               [
                 "How tight are the groups for this k?",
@@ -17122,7 +17122,7 @@
           {
             "id": "m1-u14-l62-s10",
             "type": "match",
-            "prompt": "Which trap lies at which stop?",
+            "prompt": "A learning project has its traps. Which one lies at which stop?",
             "pairs": [
               [
                 "Frames of a bottle in two piles",

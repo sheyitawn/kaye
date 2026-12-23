@@ -972,7 +972,7 @@
           {
             "id": "m1-u10-l3-s9",
             "type": "match",
-            "prompt": "What stays out of reach, and why?",
+            "prompt": "Which part of the state can’t be steered, and why?",
             "pairs": [
               [
                 "A pump moves water between two tanks",
@@ -3111,7 +3111,7 @@
           {
             "id": "m1-u10-l10-s9",
             "type": "match",
-            "prompt": "Who does what?",
+            "prompt": "A controller follows a wish and also adds up its error. Who does what?",
             "pairs": [
               [
                 "k_f",
@@ -8763,7 +8763,7 @@
           {
             "id": "m1-u10-l27-s9",
             "type": "match",
-            "prompt": "What do you turn if…",
+            "prompt": "The boat follows a plan: a push worked out in advance, plus feedback. What do you turn if…",
             "pairs": [
               [
                 "the motor is overloaded in every trip, even in calm water",

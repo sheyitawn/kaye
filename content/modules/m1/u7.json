@@ -578,7 +578,7 @@
           {
             "id": "m1-u7-l2-s12",
             "type": "match",
-            "prompt": "What’s wrong with the filter?",
+            "prompt": "A g-h filter follows a boat. What’s wrong with its settings?",
             "pairs": [
               [
                 "The estimate swings slowly around a straight course",
@@ -1857,7 +1857,7 @@
           {
             "id": "m1-u7-l6-s11",
             "type": "match",
-            "prompt": "Which repair is it?",
+            "prompt": "Two readings share an error. Which repair is it?",
             "pairs": [
               [
                 "The compass offset becomes part of the state and is estimated",
@@ -2886,7 +2886,7 @@
           {
             "id": "m1-u7-l9-s10",
             "type": "order",
-            "prompt": "One tick, from start to end.",
+            "prompt": "Boat and filter: one tick, from start to end.",
             "items": [
               "The belief after tick 6",
               "Order no. 7 goes to the motors",
@@ -3830,7 +3830,7 @@
           {
             "id": "m1-u7-l12-s10",
             "type": "match",
-            "prompt": "What’s the suspect?",
+            "prompt": "You look at the surprises of a filter. What’s the suspect?",
             "pairs": [
               [
                 "Surprises: +, +, +, +, +, +",
@@ -4734,7 +4734,7 @@
           {
             "id": "m1-u7-l15-s9",
             "type": "match",
-            "prompt": "Which test catches which mistake?",
+            "prompt": "You test the code of a grid filter. Which test catches which mistake?",
             "pairs": [
               [
                 "“− 1” is missing in j",
@@ -5634,7 +5634,7 @@
           {
             "id": "m1-u7-l18-s11",
             "type": "match",
-            "prompt": "How many bits?",
+            "prompt": "How unsure are you? Give it in bits.",
             "pairs": [
               [
                 "One of 8 berths, all equally likely",

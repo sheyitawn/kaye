@@ -4923,7 +4923,7 @@
           {
             "id": "m1-u5-l15-s12",
             "type": "sort",
-            "prompt": "Two ways to tip. Which one is it?",
+            "prompt": "There are two ways for a system to tip over. Which one is it?",
             "categories": [
               "It jumps, and going back a little doesn’t help",
               "It changes gently from the edge on, and can be undone"
