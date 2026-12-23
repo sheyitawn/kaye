@@ -5147,5 +5147,532 @@
     ],
     "audioUrl": "audio/m1-ep-pointing-isnt-going.mp3",
     "seconds": 556
+  },
+  {
+    "id": "m1-ep-the-light-that-doesnt-move",
+    "moduleId": "m1",
+    "unitId": "m1-u13",
+    "type": "primer",
+    "title": "The light that doesn’t move",
+    "minutes": 10,
+    "preQuestion": "A light on the water moves neither left nor right and gets brighter. What does that mean, and who has to do something?",
+    "chapters": [
+      {
+        "title": "The light that doesn’t move",
+        "startLine": 0
+      },
+      {
+        "title": "The dance in the corridor",
+        "startLine": 12
+      },
+      {
+        "title": "Eight minutes off Japan",
+        "startLine": 28
+      },
+      {
+        "title": "The one who was in the right",
+        "startLine": 45
+      },
+      {
+        "title": "A map of what you could do",
+        "startLine": 59
+      },
+      {
+        "title": "Four hundred meetings",
+        "startLine": 73
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "That light is still there. You said it’s the worst thing a light can do, and I’ve been thinking about it all week. It doesn’t go left, it doesn’t go right. It only gets brighter. Why is that bad?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Do you know the feeling at a crossing in flat country? Two straight roads, nothing else for miles. You look left, you look right, and there’s nobody.",
+        "time": 15.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then there’s a car.",
+        "time": 24.48
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It was there the whole time. Behind the post of your windscreen.",
+        "time": 26.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "The whole time? But I was moving. And so was the car.",
+        "time": 30.81
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s just it. Run the film backwards from the crash. One second before, the car is a little way off, over there. Two seconds before, it’s twice as far. And in which direction?",
+        "time": 35.83
+      },
+      {
+        "speaker": "HOST",
+        "text": "The same one. Over there.",
+        "time": 48.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Ten seconds before?",
+        "time": 50.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "Still the same. So if we’re going to hit each other, it stays behind that post all the way.",
+        "time": 52.25
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if it moves out from behind the post, you’ll miss each other. By a little, or by a lot. It’s even written into the rules of the sea. The direction stays, the distance shrinks. Then there’s a risk of a crash.",
+        "time": 59.32
+      },
+      {
+        "speaker": "HOST",
+        "text": "So my light out there is a ship. And she’s coming for me.",
+        "time": 73.57
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And here’s our question for today. Two boats, one crash, and they can’t talk to each other. How do both of them know who moves? It matters, because the third boat out there will be yours, and there’s nobody on board.",
+        "time": 78.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well, I’d just get out of her way.",
+        "time": 92.99
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Which way?",
+        "time": 95.81
+      },
+      {
+        "speaker": "HOST",
+        "text": "To the left. No, wait. She might do the same.",
+        "time": 97.05
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You know that from any corridor. Somebody comes towards you. You step to one side, they step to the same side. You both step back.",
+        "time": 101.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then you laugh. And do it a third time.",
+        "time": 109.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two ships don’t laugh. So there’s an agreement, and it’s much the same all over the world. Nose to nose, both go to the right.",
+        "time": 113.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if she comes from the side?",
+        "time": 122.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "If she’s on your right, you keep clear, and you go behind her. If she’s on your left, she keeps clear.",
+        "time": 125.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "And I do what I like.",
+        "time": 133.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No! You do nothing. You hold your course and your speed. That’s a duty too.",
+        "time": 135.71
+      },
+      {
+        "speaker": "HOST",
+        "text": "Why’s that a duty?",
+        "time": 140.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because she’s working out how to get round you. If you start to help, you’re back in the corridor.",
+        "time": 142.42
+      },
+      {
+        "speaker": "HOST",
+        "text": "And when I come up from behind?",
+        "time": 150.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you keep clear, whoever you are. And on the lagoon there’s one more. A small boat leaves room for the big ones, whatever side they come from.",
+        "time": 153.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s not so hard. Five sentences. My robot could learn that in an afternoon.",
+        "time": 162.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then let me tell you about two ships that knew them all.",
+        "time": 168.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "June, twenty seventeen. Half past one in the morning, off the coast of Japan. The air’s clear, the sea is calm. A warship is on her way south, a destroyer, the Fitzgerald. A container ship is on her way to Tokyo. And the destroyer has the container ship on her right.",
+        "time": 173.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the destroyer keeps clear.",
+        "time": 193.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes. Eleven minutes before, they’re more than six miles apart. And on the destroyer’s bridge there’s a number. The other ship will pass three quarters of a mile behind us.",
+        "time": 195.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it’s fine.",
+        "time": 206.61
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s one number, at one moment. And at about the same time the destroyer changes course. By ten degrees, to the right. A little nudge.",
+        "time": 208.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "Why?",
+        "time": 217.58
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nobody could say, later. The investigators asked. They worked out that without that nudge she’d have passed half a mile ahead. Not good, but no crash. With it, the two of them were going to the same spot.",
+        "time": 218.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ten degrees. And did nobody see it?",
+        "time": 232.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Somebody on the bridge said, slow down. They talked about it, and decided against it. Somebody thought of turning right, and passing behind her. But there was land on that side.",
+        "time": 235.07
+      },
+      {
+        "speaker": "HOST",
+        "text": "How far away?",
+        "time": 246.81
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Eight miles.",
+        "time": 248.06
+      },
+      {
+        "speaker": "HOST",
+        "text": "Eight miles! That’s plenty.",
+        "time": 249.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The captain should have been called. That was his own order. Nobody called him. And below deck there was a whole room full of people with radars, and they reported nothing close.",
+        "time": 251.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "So everybody had a piece of it.",
+        "time": 262.61
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And nobody had all of it. In the last minute there was an order to the right, and it was taken back, and then hard to the left. Seven sailors died, trapped in the room where they slept.",
+        "time": 265.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s terrible.",
+        "time": 277.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes. And nothing was broken. The engines were fine, the rudders were fine, the weather was fine.",
+        "time": 279.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the other ship? She didn’t do anything wrong.",
+        "time": 286.59
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What did she have to do?",
+        "time": 290.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nothing. Hold her course.",
+        "time": 293.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the first half of the rule. Five minutes before the end, the officer on the container ship sees a green light, three miles off. He knows what it means. She has to give way. So he waits.",
+        "time": 294.81
+      },
+      {
+        "speaker": "HOST",
+        "text": "And she doesn’t.",
+        "time": 307.69
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "He takes a lamp and flashes it at her. No answer. He flashes again. He’s expecting her to turn. She has to, he’s in the right.",
+        "time": 309.16
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then?",
+        "time": 318.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "About a minute before the end he starts to turn. Too late, and too little. You see, the rule has a second half. Hold your course. But once it’s clear that the other one isn’t doing her part, you may act. And once she can’t save it alone any more, you must.",
+        "time": 319.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "So being in the right isn’t enough.",
+        "time": 335.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It never was. And the rules have a sound for the moment when you start to doubt. Five short blasts on the horn. It means, I don’t understand you, or I don’t think you’re doing enough. Neither of them gave it.",
+        "time": 338.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what would you tell my robot?",
+        "time": 352.33
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Give the doubt a clock. For a small slow boat it might be this. Forty seconds before the crash, blow the horn. Thirty seconds before, stop waiting, and move. Whoever’s right.",
+        "time": 355.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "Because after that she can’t get out of the way any more.",
+        "time": 367.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And check every change of course against everybody around you. Also the little ones. Also when they come from your own plan. That was the ten degrees.",
+        "time": 372.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. The horn’s gone, and she’s still coming. Now I have to choose. There are a hundred ways to go.",
+        "time": 382.88
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Draw them. But not on a map of places. Draw a map of speeds. Every dot on it is something you could do now. This way, that fast.",
+        "time": 391.11
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the dot in the middle is, stand still.",
+        "time": 400.05
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And further out is faster. Now take one ferry, and colour in every dot that ends in a crash with her.",
+        "time": 403.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s a mess of dots.",
+        "time": 410.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s a wedge. A clean wedge, like a slice of cake. That’s the lovely thing about it. Inside the slice you crash, outside you don’t. Then colour in the dots the rules don’t want. If she’s on your right, that’s everything that takes you across in front of her.",
+        "time": 412.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then I take what’s left.",
+        "time": 429.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The dot that’s closest to where you wanted to go.",
+        "time": 432.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "But then I just scrape past the edge of the slice.",
+        "time": 436.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So make the slice fatter. You don’t know her speed so well. And she doesn’t know what you’re up to. What does she see of you, if you turn by five degrees?",
+        "time": 440.81
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nothing.",
+        "time": 452.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And then another five, and another five. So, one turn. Early, and so big that she can see it from her own deck. At night, too.",
+        "time": 453.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then keep to it.",
+        "time": 462.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Oh, yes. A program can change its mind ten times a second. She’s in front. No, she’s on the right. No, in front. And the boat waggles, and nobody can read her. So once she has decided, let her stay decided for a while.",
+        "time": 464.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "And how do I know that it works? I’ve tried it with three ferries, and it was lovely.",
+        "time": 481.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’d thought of those three when you wrote it. So make a chart. She comes from every side, at every speed. Four hundred squares, and in every one you crash if nobody does anything. Let the program loose on all of them, and colour in what goes wrong.",
+        "time": 488.9
+      },
+      {
+        "speaker": "HOST",
+        "text": "And I count.",
+        "time": 505.26
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You look where. The holes come in patches. One corner where she comes up slowly from behind, say. And every patch has a reason. Then you make a second chart. Now nobody keeps to the rules.",
+        "time": 506.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ouch.",
+        "time": 519.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "If your boat only holds her course and waits, more than half of it goes wrong. That’s being in the right, two hundred times on one page.",
+        "time": 520.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "So, my three. First. If the direction stays and the distance shrinks, we’ll crash. Don’t look at whether it’s far away. Look at whether it moves.",
+        "time": 530.01
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Second?",
+        "time": 539.11
+      },
+      {
+        "speaker": "HOST",
+        "text": "If I have to keep clear, I do it early, and big enough to see. And if she has to, I hold. But I hold with a clock in my hand.",
+        "time": 540.27
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the third is for the one who writes the program.",
+        "time": 551.9
+      },
+      {
+        "speaker": "HOST",
+        "text": "Check every little turn. Also the ones I didn’t make because of her.",
+        "time": 556.48
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In unit thirteen you’ll drag ships about and see which rule it is, you’ll read their lights by night, blow the horn, and take the watch yourself.",
+        "time": 560.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "One thing. All of this starts with, there’s a ferry. Who tells my boat that it’s a ferry?",
+        "time": 569.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A camera, and a program that has seen ten thousand pictures.",
+        "time": 576.97
+      },
+      {
+        "speaker": "HOST",
+        "text": "And it’s good?",
+        "time": 581.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On those ten thousand, it never makes a mistake.",
+        "time": 582.34
+      },
+      {
+        "speaker": "HOST",
+        "text": "You’re saying that in a funny voice.",
+        "time": 585.91
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because that should worry you. And that’s the next one.",
+        "time": 588.84
+      }
+    ],
+    "takeaways": [
+      "If the direction to another vessel stays the same while the distance shrinks, you’ll collide. If the direction moves, you’ll miss each other.",
+      "Whoever has to keep clear does it early, and so large that the other one can see it. Whoever has to hold does so with a clock: doubt aloud, then act.",
+      "Check every change of course against everybody around you, also the small ones that come from your own plan. And test on hundreds of meetings, not on three."
+    ],
+    "showNotes": "Goes with unit 13, Rules of the road. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Navigation rules (COLREGS), US Coast Pilot 4, appendix A",
+        "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp4/CPB4_AppendixA_WEB.pdf"
+      },
+      {
+        "title": "National Transportation Safety Board, Collision between US Navy Destroyer Fitzgerald and Philippine-Flag Container Ship ACX Crystal, NTSB/MAR-20/02"
+      },
+      {
+        "title": "Inland Waterways Transportation Regulations 2023 (NIWA)",
+        "url": "https://niwa.gov.ng/wp-content/uploads/2026/07/INLAND-WATERWAYS-TRANS-REG-2023.pdf"
+      },
+      {
+        "title": "Kuwata, Wolf, Zarzhitsky & Huntsberger, Safe Maritime Navigation with COLREGS Using Velocity Obstacles, 2011",
+        "url": "https://www-robotics.jpl.nasa.gov/media/documents/Kuwata11IROS_final_v3.pdf"
+      }
+    ],
+    "reviewNotes": [
+      "Constant direction and falling distance: Rule 7(d)(i), lesson 4. The car behind the windscreen post and the corridor are illustrations; the geometry holds for steady speeds on straight roads.",
+      "Nose to nose, from the right, from behind, holding course: Rules 13 to 17, lessons 14 to 16 and 20. On the lagoon small craft leave room for the others: NIWA regulations 79 and 80, lesson 13. The episode leaves out the ranking (nets, sails, broken down) and fog, which have their own lessons.",
+      "The accident: report pages 7 to 11 and 21 to 33. Six and a half miles at 0119, collision at 0130:32; three quarters of a mile behind her by the plotting aid; ten degrees at 0122, reason not revealed; half a mile ahead without the turn; land 8.2 miles away; slowing down rejected; the captain not called; the green light at about three miles and about five minutes before; the lamp at 0127:35; the container ship’s turn from 0129:25. Weather, steering and propulsion were not factors. Seven sailors died in their berthing compartment.",
+      "All miles are nautical miles. No person is named or described, only what the report says about each bridge.",
+      "Five short blasts: Rule 34(d). May act and shall act: Rule 17, lesson 20. Forty and thirty seconds are the lesson’s own choice for a slow small boat, not from the rules.",
+      "The map of speeds is the velocity obstacle, lessons 25 to 29: the wedge, the side forbidden by the rules, a rim for what isn’t known, a memory for the decision (Kuwata and others, 2011).",
+      "Four hundred meetings, and more than half going wrong if nobody else does their part: lesson 33, simulated. “Two hundred times on one page” is a figure of speech for that half.",
+      "The hook for unit 14: a program without a mistake on the pictures it has learned from says little about new ones."
+    ],
+    "audioUrl": "audio/m1-ep-the-light-that-doesnt-move.mp3",
+    "seconds": 593.4
   }
 ]
