@@ -27,6 +27,14 @@ import { Four } from './Four'
 import type { FourSetup } from '../engine/solve'
 import { InOut, type InOutParams } from './InOut'
 import { Network, type NetworkParams } from './Network'
+import { Track, type TrackParams } from './Track'
+import { YourCall, type YourCallParams } from './YourCall'
+import { Hall, type HallParams } from './Hall'
+import { Bells, type BellsParams } from './Bells'
+import { Cycle, type CycleParams } from './Cycle'
+import { State, type StateParams } from './State'
+import { Meld, type MeldParams } from './Meld'
+import { Refit, type RefitParams } from './Refit'
 import { Bend, type BendParams } from './Bend'
 import { Stacks, type StacksParams } from './Stacks'
 import { Settle, type SettleParams } from './Settle'
@@ -409,6 +417,30 @@ export function Diagram({
       break
     case 'field':
       body = <Field params={p as unknown as FieldParams} />
+      break
+    case 'track':
+      body = <Track params={p as unknown as TrackParams} />
+      break
+    case 'yourcall':
+      body = <YourCall params={p as unknown as YourCallParams} />
+      break
+    case 'hall':
+      body = <Hall params={p as unknown as HallParams} />
+      break
+    case 'bells':
+      body = <Bells params={p as unknown as BellsParams} />
+      break
+    case 'cycle':
+      body = <Cycle params={p as unknown as CycleParams} />
+      break
+    case 'state':
+      body = <State params={p as unknown as StateParams} />
+      break
+    case 'meld':
+      body = <Meld params={p as unknown as MeldParams} />
+      break
+    case 'refit':
+      body = <Refit params={p as unknown as RefitParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

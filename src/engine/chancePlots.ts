@@ -1,4 +1,4 @@
-/* Live plots for maths units 6 to 8: what a base rate does, tries until one works, too much agreement, noise that averages out, wear, and moments. */
+/* Live plots for maths units 6 to 10: what a base rate does, tries until one works, too much agreement, noise that averages out, wear, and moments. */
 import { Phi } from './curves'
 import type { PlotModel, Pt } from './plotModels'
 

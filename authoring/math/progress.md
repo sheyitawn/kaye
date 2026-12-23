@@ -1,11 +1,10 @@
 # Maths On-Ramp progress
 
-**Now:** units 1 to 10 are live. Unit 11 shows as coming soon; the exam, Module Map and completion stay closed until all 11 are in.
+**Now:** all 11 units are live, so the exam, the Module Map and completion are open. Their own questions, key points and capstone come next.
 
 ## Next
-1. Unit 11, one batch each, each with an episode. Each goes live as soon as it is made: add `uN.json`, run `node authoring/coming.mjs math`, look at it with `authoring/look.js`, check, commit, push, `bash authoring/live.sh math uN`.
-2. Then the exam pool, the Module Map and the capstone.
-3. Then back to Autonomy & Robotics, unit 6.
+1. The exam pool, the Module Map and the capstone.
+2. Then back to Autonomy & Robotics, unit 6.
 
 ## Unit status
 | Unit | Lessons | Cards | Problems | Pages | Episode | Status |
@@ -20,9 +19,10 @@
 | 8 The bell curve and its neighbours | 20 | 94 | 15 (p83 to p97) | M-95 to M-114 | The long gap | live |
 | 9 Several at once | 25 | 100 | 22 (p98 to p119) | M-115 to M-139 | One alarm clock | live |
 | 10 In the long run | 25 | 98 | 25 (p120 to p144) | M-140 to M-164 | Five naira | live |
+| 11 A belief that learns | 26 | 98 | 26 (p145 to p170) | M-165 to M-190 | to record | live |
 
 ## Numbers in use
-Next problem `math-p145`, next notebook page `M-165`.
+Next problem `math-p171`, next notebook page `M-191`.
 
 ## Page offsets (PDF page minus printed page)
 Strang 11 · Blitzstein & Hwang 17 · Labbe 1. Strang's text is read by machine from a scan, so matrices in it are garbled: work every number out again.

@@ -270,20 +270,36 @@ One toss says nothing. A million say a great deal. Here is how much, and what ha
 
 #### Unit 11: A belief that learns
 
-Everything comes together: predict with a matrix, spread with a covariance, correct with Bayes. That is a Kalman filter. 10 lessons, 139 minutes.
+Everything comes together: predict with a matrix, spread with a covariance, correct with Bayes. That is a Kalman filter. 26 lessons, 349 minutes.
 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
-| 1. Between a guess and a reading | 14 | Blend a prediction with a measurement in a g-h filter | apply | LA 2.1 2.2 2.3 |
-| 2. How far to believe | 13 | Choose g and h, and foresee what goes wrong | create or judge | LA 2.4 2.5~ 2.6 2.7 2.8 2.9 2.10 2.11~ |
-| 3. A belief on a grid | 14 | Update a histogram of positions with a noisy reading | apply | LA 3.1 3.2 3.3 |
-| 4. Moving makes it blurry | 13 | Predict by convolution | apply | LA 3.4 3.5 |
-| 5. Predict, update, repeat | 14 | Run a discrete Bayes filter and judge it | apply | LA 3.6 3.7 3.8 3.9~ 3.10~ |
-| 6. Two bells make a narrower one | 15 | Derive the product of two Gaussians | apply | LA 6.3 |
-| 7. Your first Kalman filter | 14 | Run predict and update by hand | apply | LA 6.1^ 6.2 6.3 6.4 6.5 |
-| 8. What the gain is telling you | 13 | Predict what a change of noise does to the filter | create or judge | LA 6.6~ 6.7 6.8~ 6.9~ 6.10^ 6.11~ |
-| 9. Speed out of nowhere | 14 | Explain how a covariance lets a filter estimate what nobody measures | apply | LA 7.1 7.2 7.3 |
-| 10. The whole thing in NumPy | 15 | Build and check the module’s project | create or judge | LA 7.4^ 7.5^ 8.1^ |
+| 1. Between two readings | 12 | Blend two readings of unequal quality, and say why the answer lies between them | apply | LA 2.1 |
+| 2. Guess, read, correct | 13 | Blend a prediction with a reading, using one number for trust | apply | LA 2.1 |
+| 3. Learn the speed as well | 14 | Run a g-h filter by hand and in code | apply | LA 2.1 2.2 2.3 2.5~ |
+| 4. A calm filter or a quick one | 13 | Choose g and h for a job | create or judge | LA 2.4 2.9 2.10 |
+| 5. Three ways to go wrong | 13 | Recognise ringing, lag and leftover noise, and name the cause of each | understand | LA 2.6 2.7 2.8 2.11 |
+| 6. One word, and a map | 12 | Narrow down a position with a perfect sensor and a few steps | apply | LA 3.1 3.2 |
+| 7. A sensor that sometimes lies | 14 | Update a histogram of positions: multiply, then make it add up to 1 | apply | LA 3.3 |
+| 8. Evidence that adds up | 13 | Turn multiplications into sums with logarithms | apply | LA 3.3; BH 2.6 |
+| 9. Moving makes it blurry | 13 | Predict a histogram of positions after an uncertain step | apply | LA 3.4 3.5 |
+| 10. Feel, roll, feel, roll | 14 | Run a discrete Bayes filter, and say how it gets over a wrong reading | apply | LA 3.6 3.7 |
+| 11. Two humps can be honest | 12 | Decide between a grid and a single bell, and work out what a grid costs | create or judge | LA 3.8 3.9~ 3.10~ |
+| 12. Multiply two bells | 14 | Derive the product of two Gaussians by hand | apply | LA 6.3; ST 8.6 |
+| 13. Narrower every time | 13 | Explain why a second reading always narrows the belief, even when it disagrees | understand | LA 6.3 |
+| 14. One reading at a time | 14 | Update an average and a line without keeping the old readings | apply | LA 6.1^ 6.2 6.4; ST 4.3 |
+| 15. Ninety-five in a hundred, this time | 13 | Say what a belief promises about this one case, and what a confidence interval promises | understand | LA 6.4; BH 10.4 |
+| 16. Moving adds doubt | 12 | Predict a bell: shift it, and add the variances | apply | LA 6.5 |
+| 17. Your first Kalman filter | 15 | Run predict and update by hand and in code | apply | LA 6.5 6.6~ |
+| 18. The gain is a ratio | 13 | Work out the gain from two variances, and link it to g | apply | LA 6.7 |
+| 19. Where the doubt settles | 13 | Find the variance a filter settles at, and spot a smug filter | apply | LA 6.7 6.8~ |
+| 20. Set the two knobs | 14 | Choose R from a log at rest, and Q by checking the surprises | create or judge | LA 6.8 6.9~ |
+| 21. What a filter can’t do | 13 | Foresee how a filter copes with a bad start, heavy noise and a bend | create or judge | LA 6.10^ 6.11~ |
+| 22. Two clouds make a smaller one | 14 | Combine two beliefs in the plane | apply | LA 7.2; ST 8.6 |
+| 23. Guess with a matrix | 14 | Predict a state and its covariance with a matrix | apply | LA 7.1 7.2 8.1^ |
+| 24. Speed out of nowhere | 14 | Explain how a covariance lets a filter estimate what nobody measures | understand | LA 7.3 |
+| 25. Five lines | 15 | Run the matrix form of the Kalman filter by hand | apply | LA 7.4^ 7.5^ |
+| 26. Is it honest? | 15 | Build the module’s project in NumPy, and test whether the filter knows how wrong it is | create or judge | LA 7.4^ 7.5^ 8.1^; ST 6.4 |
 
 <!-- outline:end -->
 

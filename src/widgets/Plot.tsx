@@ -1,5 +1,7 @@
 import { useMemo, useState, type KeyboardEvent, type PointerEvent } from 'react'
 import { MODELS, ticks, type PlotModelName, type PlotResult, type Pt } from '../engine/plotModels'
+import { reached, type PlotPuzzle } from '../engine/plotGoal'
+import { Goal } from './Goal'
 import { Sliders, num, startValues, withUnit, type Slider } from './Sliders'
 
 interface Axis {
@@ -21,6 +23,8 @@ export interface PlotParams {
   read?: { out: string; label: string; unit?: string; digits?: number }[]
   /** One line of readings for all curves together, when they'd all say the same. */
   readOnce?: boolean
+  /** Bring these numbers into these ranges with the sliders. */
+  goal?: PlotPuzzle['goal']
 }
 
 const COLORS = ['var(--plot-1)', 'var(--plot-2)', 'var(--plot-3)']
@@ -62,6 +66,7 @@ export function Plot({ params }: { params: PlotParams }) {
       {params.second && <Panel {...panel} axis={params.second} xAxis={params.x} runs={runs} pick={(r) => r.second ?? []} last />}
       {(params.read ?? []).length > 0 && (
         <div className="plot-read" aria-live="polite">
+          {params.goal && <Goal goal={params.goal} solved={reached(params.goal, runs[0].out)} />}
           {(params.readOnce ? runs.slice(0, 1) : runs).map((r, i) => (
             <div key={i}>
               {runs.length > 1 && !params.readOnce && <i style={{ background: COLORS[i] }} />}

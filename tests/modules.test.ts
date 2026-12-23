@@ -9,6 +9,7 @@ import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
 import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
 import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
+import { trackGoal, blendGoal, hallGoal, bellsGoal, cycleGoal, stateGoal, cloudsGoal, refitGoal, hallSound, type TrackSetup, type BlendSetup, type HallSetup, type BellsSetup, type CycleSetup, type StateSetup, type CloudsSetup, type RefitSetup } from '../src/engine/filters'
 import { bendGoal, stacksGoal, settleGoal, rainGoal, sumsGoal, stakeGoal, coverGoal, type BendSetup, type StacksSetup, type SettleSetup, type RainSetup, type SumsSetup, type StakeSetup, type CoverSetup } from '../src/engine/longrun'
 import { wanderGoal, pagesGoal, metroGoal, traceGoal, cargoGoal, gibbsGoal, streamsGoal, fieldGoal, wanderSound, type WanderSetup, type PagesSetup, type MetroSetup, type TraceSetup, type CargoSetup, type GibbsSetup, type StreamsSetup, type FieldSetup } from '../src/engine/wander'
 import { columnsSound, cloudGoal, quadsGoal, carpetGoal, learnGoal, smearGoal, stretchGoal, columnsGoal, type CloudSetup, type QuadsSetup, type CarpetSetup, type LearnSetup, type SmearSetup, type StretchSetup, type ColumnsSetup } from '../src/engine/pairs'
@@ -18,6 +19,7 @@ import { treeSound, pebblesGoal, crowdGoal, treeGoal, mosaicGoal, beliefGoal, ch
 import { slopeGoal, areaGoal, nearGoal, hillGoal, slicesGoal, patchGoal, vennGoal, ruleGoal, type SlopeSetup, type AreaSetup, type NearSetup, type HillSetup, type SlicesSetup, type PatchSetup, type VennSetup, type RuleSetup } from '../src/engine/calc'
 import { eigenGoal, orbitGoal, complexGoal, chainGoal, energyGoal, svdGoal, pixelsGoal, type EigenSetup, type OrbitSetup, type ComplexSetup, type ChainSetup, type EnergySetup, type SvdSetup, type PixelsSetup } from '../src/engine/stay'
 import { axesGoal, cornersGoal, fitGoal, fuseGoal, shadowGoal, type AxesSetup, type CornersSetup, type FitSetup, type FuseSetup, type Part, type ShadowSetup } from '../src/engine/nearest'
+import { plotGoal, type PlotPuzzle } from '../src/engine/plotGoal'
 import { finished, fourGoal, inOutGoal, networkGoal, playOut, systemGoal, type EliminateSetup, type FourSetup, type InOutSetup, type NetworkSetup, type SystemSetup } from '../src/engine/solve'
 
 /** Every module that is written from books, unit by unit: the ones with an outline in authoring/. */
@@ -166,6 +168,7 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'space') expect(spaceGoal(p as SpaceSetup), id).toBe('open')
       if (d.widget === 'system') expect(systemGoal(p as unknown as SystemSetup), id).toBe('open')
       if (d.widget === 'inout') expect(inOutGoal(p as unknown as InOutSetup), id).toBe('open')
+      if (d.widget === 'plot' && p.goal) expect(plotGoal(p as unknown as PlotPuzzle), id).toBe('open')
       if (d.widget === 'eigen' && p.goal) expect(eigenGoal(p as unknown as EigenSetup), id).toBe('open')
       if (d.widget === 'orbit' && p.goal) expect(orbitGoal(p as unknown as OrbitSetup), id).toBe('open')
       if (d.widget === 'complex' && p.goal) expect(complexGoal(p as unknown as ComplexSetup), id).toBe('open')
@@ -236,6 +239,15 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'streams' && p.goal) expect(streamsGoal(p as unknown as StreamsSetup), id).toBe('open')
       if (d.widget === 'field' && p.goal) expect(fieldGoal(p as unknown as FieldSetup), id).toBe('open')
       if (d.widget === 'wander') expect(wanderSound(p as unknown as WanderSetup), `${id}: every row must add up to 1`).toBe(true)
+      if (d.widget === 'track' && p.goal) expect(trackGoal(p as unknown as TrackSetup), id).toBe('open')
+      if (d.widget === 'yourcall' && p.goal) expect(blendGoal(p as unknown as BlendSetup), id).toBe('open')
+      if (d.widget === 'hall' && p.goal) expect(hallGoal(p as unknown as HallSetup), id).toBe('open')
+      if (d.widget === 'bells' && p.goal) expect(bellsGoal(p as unknown as BellsSetup), id).toBe('open')
+      if (d.widget === 'cycle' && p.goal) expect(cycleGoal(p as unknown as CycleSetup), id).toBe('open')
+      if (d.widget === 'state' && p.goal) expect(stateGoal(p as unknown as StateSetup), id).toBe('open')
+      if (d.widget === 'meld' && p.goal) expect(cloudsGoal(p as unknown as CloudsSetup), id).toBe('open')
+      if (d.widget === 'refit' && p.goal) expect(refitGoal(p as unknown as RefitSetup), id).toBe('open')
+      if (d.widget === 'hall') expect(hallSound(p as unknown as HallSetup), `${id}: chances must add up to 1`).toBe(true)
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
       if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')

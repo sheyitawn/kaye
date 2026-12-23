@@ -222,16 +222,32 @@ Events on a map | 15 | A | Work with random points on a plane, and find the near
     title: 'A belief that learns',
     why: 'Everything comes together: predict with a matrix, spread with a covariance, correct with Bayes. That is a Kalman filter.',
     lessons: `
-Between a guess and a reading | 14 | A | Blend a prediction with a measurement in a g-h filter | LA 2.1 2.2 2.3
-How far to believe | 13 | C | Choose g and h, and foresee what goes wrong | LA 2.4 2.5~ 2.6 2.7 2.8 2.9 2.10 2.11~
-A belief on a grid | 14 | A | Update a histogram of positions with a noisy reading | LA 3.1 3.2 3.3
-Moving makes it blurry | 13 | A | Predict by convolution | LA 3.4 3.5
-Predict, update, repeat | 14 | A | Run a discrete Bayes filter and judge it | LA 3.6 3.7 3.8 3.9~ 3.10~
-Two bells make a narrower one | 15 | A | Derive the product of two Gaussians | LA 6.3
-Your first Kalman filter | 14 | A | Run predict and update by hand | LA 6.1^ 6.2 6.3 6.4 6.5
-What the gain is telling you | 13 | C | Predict what a change of noise does to the filter | LA 6.6~ 6.7 6.8~ 6.9~ 6.10^ 6.11~
-Speed out of nowhere | 14 | A | Explain how a covariance lets a filter estimate what nobody measures | LA 7.1 7.2 7.3
-The whole thing in NumPy | 15 | C | Build and check the module’s project | LA 7.4^ 7.5^ 8.1^`,
+Between two readings | 12 | A | Blend two readings of unequal quality, and say why the answer lies between them | LA 2.1
+Guess, read, correct | 13 | A | Blend a prediction with a reading, using one number for trust | LA 2.1
+Learn the speed as well | 14 | A | Run a g-h filter by hand and in code | LA 2.1 2.2 2.3 2.5~
+A calm filter or a quick one | 13 | C | Choose g and h for a job | LA 2.4 2.9 2.10
+Three ways to go wrong | 13 | U | Recognise ringing, lag and leftover noise, and name the cause of each | LA 2.6 2.7 2.8 2.11
+One word, and a map | 12 | A | Narrow down a position with a perfect sensor and a few steps | LA 3.1 3.2
+A sensor that sometimes lies | 14 | A | Update a histogram of positions: multiply, then make it add up to 1 | LA 3.3
+Evidence that adds up | 13 | A | Turn multiplications into sums with logarithms | LA 3.3; BH 2.6
+Moving makes it blurry | 13 | A | Predict a histogram of positions after an uncertain step | LA 3.4 3.5
+Feel, roll, feel, roll | 14 | A | Run a discrete Bayes filter, and say how it gets over a wrong reading | LA 3.6 3.7
+Two humps can be honest | 12 | C | Decide between a grid and a single bell, and work out what a grid costs | LA 3.8 3.9~ 3.10~
+Multiply two bells | 14 | A | Derive the product of two Gaussians by hand | LA 6.3; ST 8.6
+Narrower every time | 13 | U | Explain why a second reading always narrows the belief, even when it disagrees | LA 6.3
+One reading at a time | 14 | A | Update an average and a line without keeping the old readings | LA 6.1^ 6.2 6.4; ST 4.3
+Ninety-five in a hundred, this time | 13 | U | Say what a belief promises about this one case, and what a confidence interval promises | LA 6.4; BH 10.4
+Moving adds doubt | 12 | A | Predict a bell: shift it, and add the variances | LA 6.5
+Your first Kalman filter | 15 | A | Run predict and update by hand and in code | LA 6.5 6.6~
+The gain is a ratio | 13 | A | Work out the gain from two variances, and link it to g | LA 6.7
+Where the doubt settles | 13 | A | Find the variance a filter settles at, and spot a smug filter | LA 6.7 6.8~
+Set the two knobs | 14 | C | Choose R from a log at rest, and Q by checking the surprises | LA 6.8 6.9~
+What a filter can’t do | 13 | C | Foresee how a filter copes with a bad start, heavy noise and a bend | LA 6.10^ 6.11~
+Two clouds make a smaller one | 14 | A | Combine two beliefs in the plane | LA 7.2; ST 8.6
+Guess with a matrix | 14 | A | Predict a state and its covariance with a matrix | LA 7.1 7.2 8.1^
+Speed out of nowhere | 14 | U | Explain how a covariance lets a filter estimate what nobody measures | LA 7.3
+Five lines | 15 | A | Run the matrix form of the Kalman filter by hand | LA 7.4^ 7.5^
+Is it honest? | 15 | C | Build the module’s project in NumPy, and test whether the filter knows how wrong it is | LA 7.4^ 7.5^ 8.1^; ST 6.4`,
   },
 ]
 
