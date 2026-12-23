@@ -28,7 +28,7 @@
 | 4 Signals | 18 | 76 | 7 | recorded | live |
 | 5 Models that move | 18 | 79 | 12 | recorded | live |
 | 6 Frequency and PID | 27 | 116 | 20 | recorded | live |
-| 7 Belief | 30 | 117 | 27 | being recorded | live |
+| 7 Belief | 30 | 117 | 27 | recorded | live |
 
 ## Page offsets (PDF page minus printed page)
 Thrun 12 · Bishop 20 falling to 7 (blank pages are left out; see `BI_GAPS` in build-plan.mjs) · Lynch & Park 17 · Barfoot, first edition 16 · Labbe 1 · Feedback Systems numbers its pages by chapter (1-1 is PDF 14, 2-1 is PDF 42, 7-4 is PDF 235).

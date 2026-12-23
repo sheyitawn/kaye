@@ -2620,5 +2620,413 @@
     ],
     "audioUrl": "audio/m1-ep-half-a-swing-late.mp3",
     "seconds": 588.5
+  },
+  {
+    "id": "m1-ep-two-wrong-answers",
+    "moduleId": "m1",
+    "unitId": "m1-u7",
+    "type": "primer",
+    "title": "Two wrong answers",
+    "minutes": 9,
+    "preQuestion": "Your satellite receiver says you’re here, your speed says you’re over there, and both are wrong. How can two wrong answers tell you more than either one alone?",
+    "chapters": [
+      {
+        "title": "Two wrong answers",
+        "startLine": 0
+      },
+      {
+        "title": "Who told you that?",
+        "startLine": 12
+      },
+      {
+        "title": "The dark canal",
+        "startLine": 24
+      },
+      {
+        "title": "Nothing there",
+        "startLine": 38
+      },
+      {
+        "title": "In the middle of the lagoon",
+        "startLine": 48
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 62
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "Your satellite receiver says you’re here. Your speed says you’re over there. Both of them are wrong. So how can two wrong answers tell you more than either one alone?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Have you ever lost your car in a really big car park?",
+        "time": 10.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "More often than I’d like to admit.",
+        "time": 15.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then let’s look for it. You call the two friends who came with you. The first one says, it was about thirty rows from the gate. Give or take three. The second one says, more like thirty four. Give or take four. Where do you go?",
+        "time": 18.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "To thirty. The first friend sounds surer.",
+        "time": 33.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So you hang up on the second one.",
+        "time": 35.87
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well, yes. Why listen to somebody who knows less?",
+        "time": 38.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because knowing less isn’t knowing nothing. You go to a bit more than thirty one. Two thirds of the way you trust the first one, and one third the second. And now the nice part. That spot is good to about two and a half rows. Better than the first friend. Better than anybody you asked.",
+        "time": 42.18
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s odd. I’ve mixed good advice with worse advice, and it got better.",
+        "time": 61.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Think about what has to happen for you to be far off. One friend being wrong isn’t enough any more. Both of them have to be wrong, on the same evening, in the same direction. How often does that happen?",
+        "time": 65.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "Not often. As long as they’ve each got their own reasons for being wrong.",
+        "time": 78.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Keep that sentence. Everything hangs on it. And this isn’t about cars. A robot never knows where it is. It only has sensors that are all a bit wrong. If it can’t do this, it drives into the wall. If it can, it knows more than any part it’s built from.",
+        "time": 83.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then let me ask a third friend. A fourth. A tenth. In the end I’ll find my car to the centimetre.",
+        "time": 101.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The third one says, row thirty. Now you’re even surer. Then it turns out that she wasn’t there. She’d asked the first one.",
+        "time": 108.34
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh. Then she hasn’t told me anything new.",
+        "time": 116.39
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nothing at all. But if you count her as new, you believe that you know it better. And you don’t. That’s the most expensive mistake in this whole business, because nothing looks wrong. The robot isn’t lost. It’s sure. It’s just sure of the wrong place.",
+        "time": 119.84
+      },
+      {
+        "speaker": "HOST",
+        "text": "And where does that happen on a boat?",
+        "time": 136.05
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ve got ten depth soundings, and all of them use the same tide table. If the table’s off by a hand, all ten are off by a hand. Take a thousand, it stays a hand. So before you add up evidence, ask where it’s been. Who told you that?",
+        "time": 139.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. No friends any more. I’ve got the key in my hand. I press the button, and the car should beep. And I hear nothing.",
+        "time": 155.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So what have you learned?",
+        "time": 165.3
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nothing. It didn’t beep.",
+        "time": 167.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Really? If the car was in the next row, would you have heard it?",
+        "time": 169.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "Of course. Ah. So it isn’t in the next row.",
+        "time": 174.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Silence is a message, whenever you should’ve heard something. A camera that sees no bottle. A sonar with no echo. It’s easy to throw that away. Your robot shouldn’t. It should ask one question, for each place it might be. If I were there, how likely is it that I’d hear what I’m hearing now? And that includes hearing nothing.",
+        "time": 178.78
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let’s put the boat in the water. At night, in a canal, and the satellite signal’s gone. What’s it got left?",
+        "time": 201.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A map of the depths, and a sounder. The sounder says, three metres. Where are you?",
+        "time": 208.19
+      },
+      {
+        "speaker": "HOST",
+        "text": "Wherever the canal is three metres deep.",
+        "time": 213.58
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On your map, that’s five places. So how sure are you?",
+        "time": 216.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "One in five. That’s not much of an answer.",
+        "time": 219.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s an honest one. Don’t throw any of the five away. Now drive on, ten metres. And ask again. Two metres, says the sounder.",
+        "time": 223.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I look at each of my five places, and check if it’s two metres deep, ten metres further on. And maybe that’s only true for one of them.",
+        "time": 232.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And now you know where you are. Not because the sounder got any better. It was the driving that told the five places apart. If you’d stayed where you were, you could’ve listened all night.",
+        "time": 244.25
+      },
+      {
+        "speaker": "HOST",
+        "text": "So driving makes me surer.",
+        "time": 256.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Careful. The driving by itself makes you less sure. Maybe the current pushed you a bit. Each of your five places gets a little blurred while you move. And then you look, and it gets sharp again. Blur, sharpen. Blur, sharpen. That’s the heartbeat of every robot that knows where it is.",
+        "time": 258.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "And that’s new, I suppose. From the age of computers.",
+        "time": 276.99
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The computing is. The problem’s about four thousand years old. The early sailors had it. How far north am I? That was fairly easy, they could measure how high the pole star stood. How far east or west? That was terribly hard, for centuries. What was missing was a clock that kept good time on a rolling ship. The first really good one was built in seventeen sixty four.",
+        "time": 281.07
+      },
+      {
+        "speaker": "HOST",
+        "text": "A clock, to find out where you are.",
+        "time": 306.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The sky looks different from different places, at the same moment. So you’ve got to know the moment. Look, and know how you’ve moved. It’s always those two.",
+        "time": 309.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "Back to the car park. I’ve walked along one whole row, and it wasn’t there. So I cross it off.",
+        "time": 320.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Was there any light?",
+        "time": 328.24
+      },
+      {
+        "speaker": "HOST",
+        "text": "No, it was pitch dark. I may have walked right past it.",
+        "time": 330.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then don’t cross it off. Make it less likely, that’s all. How much less depends on how well you could see. In a bright row, nearly to nothing. In a dark one, maybe only by half.",
+        "time": 335.19
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then all the other rows get more likely, although I haven’t been there.",
+        "time": 347.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Exactly. You’ve learned something about places you’ve never looked at. And now, where do you look next?",
+        "time": 352.85
+      },
+      {
+        "speaker": "HOST",
+        "text": "Where it’s most likely to be.",
+        "time": 359.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Even if it’s pitch dark there?",
+        "time": 362.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "No. Then I’d probably miss it anyway.",
+        "time": 365.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So multiply. How likely is it there, and how likely would I see it, if it was? A less likely row with good light can be the better one. That’s how your robot should look for something it has lost. Clear water first, sometimes, even if the weeds are the better guess.",
+        "time": 367.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "So far this sounds as if it always works. Collect, multiply, get surer.",
+        "time": 386.39
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then let me break it. Two friends again. You’re all in the same car, and you’re lost. One says, we’re in Ikeja. I’m sure, to within a street or two. The other one’s just as sure, and says Lekki. What does your robot do?",
+        "time": 391.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "It meets them in the middle?",
+        "time": 406.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Do you know what’s in the middle, between Ikeja and Lekki?",
+        "time": 408.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "The lagoon. Oh no. So my robot stands in the water.",
+        "time": 413.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And it’s proud of it. It’s surer than either friend. The usual arithmetic only looks at how sure they both are. It never notices that they contradict each other.",
+        "time": 417.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "That can’t be how they build these things.",
+        "time": 427.95
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It is, with a guard at the door. Before a message gets in, the guard asks, how far is that from what I expected? Not in metres. Compared with how unsure I am. If you hardly know where you are, a big surprise is quite normal. If you know it to a hand, and somebody’s fifty metres off, then that message stays outside.",
+        "time": 431.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "Good. So the guard fixes it.",
+        "time": 453.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Mostly. Imagine it’s you who’s wrong. And very sure of it.",
+        "time": 456.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then every true message looks like nonsense. And the guard throws them all out. For ever.",
+        "time": 460.21
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So give the guard one more rule. One strange message, the message is wrong. Ten in a row, that all say the same thing?",
+        "time": 466.1
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I’m wrong.",
+        "time": 474.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s a good rule for robots. I won’t say anything about people.",
+        "time": 475.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "Three things to take home. First. Two wrong answers beat one, if each has its own reasons for being wrong. So always ask, who told you that?",
+        "time": 480.65
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Second. Look, and move, and look again. Moving blurs what you know, and looking sharpens it. And silence counts as looking, if you should’ve heard something.",
+        "time": 489.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "And third. Being sure isn’t being right. Put a guard at the door, and listen when ten in a row disagree with you.",
+        "time": 500
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In unit seven you’ll find a boat in a dark canal, with nothing but its depth sounder. You’ll search a basin for something that’s lost. And you’ll put yourself at the door, and decide who gets in.",
+        "time": 508.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 520.77
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time, a few lines of arithmetic that flew to the Moon. They came with the lander, and they had one job. To say where it was, again and again, from measurements that were all a bit wrong. And under the right conditions, nobody can do it better. Why not?",
+        "time": 522.2
+      }
+    ],
+    "takeaways": [
+      "Two wrong answers beat one, if each has its own reasons for being wrong. Before you add up evidence, ask where it came from.",
+      "Look, move, look again: moving blurs what you know, looking sharpens it. Silence is evidence too, if you should have heard something.",
+      "Being sure isn’t being right. Compare each surprise with how unsure you are, and doubt yourself when ten in a row disagree."
+    ],
+    "showNotes": "Goes with unit 7, Belief. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Thrun, Burgard & Fox, Probabilistic Robotics, chapter 2 and section 4.1"
+      },
+      {
+        "title": "Barfoot, State Estimation for Robotics, second edition, section 1.1 and chapter 2"
+      },
+      {
+        "title": "Labbe, Kalman and Bayesian Filters in Python, chapters 2 and 3"
+      }
+    ],
+    "reviewNotes": [
+      "The two friends: 30 ± 3 and 34 ± 4 give 31.4 ± 2.4 with the weights 0.64 and 0.36. Same numbers as lesson 1. \"A bit more than thirty one\", \"two thirds, one third\" and \"about two and a half\" are rounded.",
+      "The third friend who asked the first one: lesson 6, counting the same evidence twice. \"The most expensive mistake in this whole business\" is an opinion.",
+      "The tide table: lesson 6 and problem 59.",
+      "Silence as evidence: lessons 3 and 4.",
+      "The dark canal with five places that are three metres deep: an illustration of lesson 14 with its own numbers.",
+      "About 4,000 years of navigation, latitude from the pole star, and Harrison’s clock of 1764: Barfoot, section 1.1.",
+      "Searching with chance times visibility: lesson 19.",
+      "Ikeja and Lekki: an illustration. The point halfway between the two lies in the Lagos Lagoon. The product of two bells that contradict each other: lesson 22.",
+      "The guard at the door is the gate of lesson 26. The rule of ten in a row is a suggestion from that lesson, not a standard.",
+      "The filter on the Moon lander: Barfoot, section 1.1, says that the Kalman filter was used on the lunar module of Apollo 11."
+    ],
+    "audioUrl": "audio/m1-ep-two-wrong-answers.mp3",
+    "seconds": 540
   }
 ]

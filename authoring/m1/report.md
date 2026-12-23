@@ -259,3 +259,5 @@ Problem m1-p82 is one full round by hand and uses lessons 22 to 26 together.
 **Limits.** Chances for cameras, alarms and sonars are invented but plausible. The user's own logs should replace them.
 
 **Worth judging.** Lessons 11 (why the filter is right) and 30 (Gaussian processes) go furthest from the boat. Is the way back clear enough?
+
+**Episode.** "Two wrong answers", 9 minutes, 6 chapters: two friends who disagree, evidence counted twice, a dark canal with five places of the same depth, silence as evidence, and why two sure friends put you in the lagoon. Speech recognition caught 77% of the words, with the misses mostly in very short lines. The friends, the canal and the two districts are illustrations, marked as such in `reviewNotes`.
