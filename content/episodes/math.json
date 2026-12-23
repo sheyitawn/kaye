@@ -4582,5 +4582,486 @@
     ],
     "audioUrl": "audio/math-ep-five-naira.mp3",
     "seconds": 540.1
+  },
+  {
+    "id": "math-ep-one-word",
+    "moduleId": "math",
+    "unitId": "math-u11",
+    "type": "primer",
+    "title": "One word in the dark",
+    "minutes": 9,
+    "preQuestion": "A robot stands in a dark corridor. Its only sensor can say one word, \"door\", and sometimes it’s wrong. How can it find out where it is?",
+    "chapters": [
+      {
+        "title": "A corridor in the dark",
+        "startLine": 0
+      },
+      {
+        "title": "Never say never",
+        "startLine": 16
+      },
+      {
+        "title": "Two bad witnesses",
+        "startLine": 30
+      },
+      {
+        "title": "How much do you listen?",
+        "startLine": 49
+      },
+      {
+        "title": "The one who’s always sure",
+        "startLine": 66
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 78
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "So there’s this robot. It wakes up in a long, dark corridor. It’s got no idea where it is, and its only sensor can say one single word. Door. And last time you told me that after a few steps, it’s almost sure where it is. I’ve been thinking about it all week. How?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Has the power ever gone off while you were in a hotel?",
+        "time": 17.52
+      },
+      {
+        "speaker": "HOST",
+        "text": "In Lagos? You’re asking me that?",
+        "time": 22.61
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In the corridor, at night. Pitch dark. You put your hand on the wall. What are you looking for?",
+        "time": 24.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "A door handle. But that doesn’t help much. There’s a handle everywhere.",
+        "time": 32.27
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not everywhere. Let’s say there are eight places in this corridor, and only three of them have a door. You feel a handle. What do you know?",
+        "time": 36.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "That I’m at one of the three.",
+        "time": 46.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One touch, and five places are gone. Now you take a step, and you feel bare wall.",
+        "time": 49.64
+      },
+      {
+        "speaker": "HOST",
+        "text": "Fine. So I’m next to one of the three. That’s no news at all.",
+        "time": 55.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. But keep it in your head. Another step. And there’s a handle again.",
+        "time": 60.87
+      },
+      {
+        "speaker": "HOST",
+        "text": "Door, wall, door. Two doors with exactly one place in between. Oh! There may be only one spot in the whole corridor like that.",
+        "time": 65.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s where you are.",
+        "time": 74.42
+      },
+      {
+        "speaker": "HOST",
+        "text": "But none of those three words told me that.",
+        "time": 76.65
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "None of them. The order did. A single word fits many places. A little story fits only one.",
+        "time": 80.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it isn’t the sensor that’s clever.",
+        "time": 87.2
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The sensor’s as dumb as a doorbell. What’s clever is that you didn’t forget anything on the way.",
+        "time": 90.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "But you said the sensor’s wrong now and then.",
+        "time": 97.24
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It is. At a door, it says door eight times out of ten. And at a bare wall, it still says door one time in ten.",
+        "time": 100.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I can’t cross anything out any more.",
+        "time": 110.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Exactly right. You don’t cross out. You weigh. Imagine that every place in the corridor has a small pile of pebbles. That’s how much you believe in it. Now the sensor says door. What do you do with the piles?",
+        "time": 114.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "At the doors, I leave most of them. And at the walls, I take most of them away.",
+        "time": 128.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Most of them. Not all.",
+        "time": 135.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "Why not all? The sensor says it’s a door!",
+        "time": 137.85
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because it lies sometimes. If you take away the very last pebble, there’s nothing left that could ever grow again. The robot could be standing right there, and hear the truth a hundred times, and it wouldn’t believe it.",
+        "time": 141.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "I know people like that.",
+        "time": 155.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So do I. So here’s the first rule of a good belief. Make things unlikely. Never make them impossible.",
+        "time": 157.74
+      },
+      {
+        "speaker": "HOST",
+        "text": "And when it does lie?",
+        "time": 165.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then the right pile shrinks. It hurts. But the next honest word makes it grow again by the same factor. As long as it tells the truth more often than it lies, the right place wins.",
+        "time": 167.46
+      },
+      {
+        "speaker": "HOST",
+        "text": "And when it moves? The wheels slip, don’t they?",
+        "time": 180.07
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then every pile spills over a little, into the places next to it. Rolling makes you less sure. Listening makes you more sure. Roll, listen, roll, listen. It’s like breathing.",
+        "time": 183.97
+      },
+      {
+        "speaker": "HOST",
+        "text": "My boat isn’t in a corridor, though. It’s out on the lagoon, and there aren’t any doors.",
+        "time": 197.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What does it have?",
+        "time": 203.59
+      },
+      {
+        "speaker": "HOST",
+        "text": "A satellite receiver. It’s off by about ten metres.",
+        "time": 205.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And what else?",
+        "time": 209.09
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nothing else.",
+        "time": 210.27
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It does. Where was it a minute ago?",
+        "time": 211.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "At the jetty.",
+        "time": 214.95
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And how fast is it, roughly?",
+        "time": 216.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "Two metres a second. So it should be about a hundred and twenty metres out. But that’s only a guess.",
+        "time": 218.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How good is it?",
+        "time": 226.59
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well. Also to about ten metres, I’d say.",
+        "time": 228.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you’ve got two witnesses. The receiver, and your own guess. Both of them are bad, and both are equally bad. One says a hundred and twenty, the other says a hundred and thirty. What do you write down?",
+        "time": 231.34
+      },
+      {
+        "speaker": "HOST",
+        "text": "A hundred and twenty five.",
+        "time": 244.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And how good is that?",
+        "time": 246.55
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ten metres. They’re both ten metres.",
+        "time": 248.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Seven.",
+        "time": 251.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "How can that be? I’ve mixed two bad things, and I’ve got something better?",
+        "time": 252.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because they aren’t wrong together. When one’s too far out, the other one often isn’t. So part of the error cancels. A guess isn’t the opposite of a measurement. It’s a second measurement, and it costs nothing.",
+        "time": 257.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ve been throwing that away all this time.",
+        "time": 271.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now it gets interesting. What if the receiver’s much better than your guess?",
+        "time": 275.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I listen to it more.",
+        "time": 280.57
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if you’re going under the bridge, and it jumps about like mad?",
+        "time": 283.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I’d rather stick to my guess.",
+        "time": 288.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So all the time you’re asking yourself one question. Who’s better informed right now, me or the sensor? And the answer’s one number, between nothing and everything. It tells you how far you let yourself be moved.",
+        "time": 291.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "And who sets that number?",
+        "time": 305.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the beautiful part. In nineteen sixty, a man called Rudolf Kalman wrote a paper about it. You don’t set the number at all. The filter knows how unsure it is itself. It knows how unsure the sensor is. So it works the number out, fresh, every single time.",
+        "time": 308.16
+      },
+      {
+        "speaker": "HOST",
+        "text": "And that was a big thing?",
+        "time": 326.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Stanley Schmidt read it, at NASA. He saw what you could do with it, and it went into the navigation of the Apollo spacecraft. It needed so little memory that the computers of those days could just about manage. It doesn’t keep the old readings. Only two things. Where am I, and how sure am I.",
+        "time": 328.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "How bad can the sensor be, before it gives up?",
+        "time": 348.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "We tried that, in the lessons. A boat that goes along steadily, and a sensor that’s off by thirty metres. You’d throw it in the bin. And the filter’s off by five or six.",
+        "time": 353.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "Because the guess is so good.",
+        "time": 365.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because all those bad readings are talking about the same thing. And it even finds out things nobody measures. If I tell you ten metres, thirteen metres, sixteen metres, one second apart. What do you know?",
+        "time": 367.7
+      },
+      {
+        "speaker": "HOST",
+        "text": "Where it is.",
+        "time": 381.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And?",
+        "time": 383.04
+      },
+      {
+        "speaker": "HOST",
+        "text": "How fast it is! Three metres a second. You never told me that.",
+        "time": 384.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nor did the sensor. It came through the back door.",
+        "time": 389.37
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it gets better and better, the longer it runs.",
+        "time": 394.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s the trap.",
+        "time": 398.18
+      },
+      {
+        "speaker": "HOST",
+        "text": "Of course there’s a trap.",
+        "time": 400.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Suppose you tell the filter, nothing ever happens that I don’t know about. No wind, no current. Then it gets surer with every reading. After a thousand readings, it moves by a thousandth of what it hears.",
+        "time": 402.25
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it’s stopped listening.",
+        "time": 416.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And then the current changes. The sensor’s shouting, you’re drifting! And the filter smiles, and draws a smooth line, and says, I’m right, to within a hand’s width. In the books, that’s called a smug filter.",
+        "time": 418.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ve got an uncle who drives like that. He knows the way. He’s known it for thirty years. And one day the road was flooded, and he drove right in, because there’s never been water there.",
+        "time": 431.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What should he have done?",
+        "time": 445.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "Left a bit of room for the idea that the world might have changed.",
+        "time": 447.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s really how you cure the filter. At every step, you add a little doubt. On purpose. It looks a bit worse on paper, and it stays awake.",
+        "time": 453.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "And how do I know if mine’s honest? They all say they’re sure.",
+        "time": 463.33
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You watch how surprised it is. If it says, I’m right to within five metres, and then it’s ten metres out, again and again, always on the same side? Then it doesn’t know something. And it doesn’t know that it doesn’t know.",
+        "time": 468.57
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. For the way home. First. One poor clue isn’t much. But a chain of poor clues, and a map, can tell you exactly where you are.",
+        "time": 483.69
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two. Your guess is a witness, too. Mix it with what you see, and give more weight to whoever knows better right now.",
+        "time": 492.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "And three. Always leave a bit of doubt. If you’re completely sure, you’ve stopped listening.",
+        "time": 501.48
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s the end of our maths. We started with two arrows on a map, and now you know what’s going on inside a robot that finds its way in the dark.",
+        "time": 506.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what do I do with it?",
+        "time": 518.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You build one. If you’d like to go on listening, take the first episode of Autonomy and Robotics. It begins with a boat that has to hold its course, all by itself, with nobody at the wheel.",
+        "time": 520.95
+      }
+    ],
+    "takeaways": [
+      "One poor clue says little. A chain of poor clues, together with a map, can tell you exactly where you are.",
+      "Your guess is a witness, too. Mix it with the reading, and give more weight to whoever knows better right now.",
+      "Always leave some doubt. A filter that’s completely sure has stopped listening."
+    ],
+    "showNotes": "Goes with unit 11, A belief that learns. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Labbe, Kalman and Bayesian Filters in Python, chapters 2, 3, 6 and 7",
+        "url": "https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python"
+      }
+    ],
+    "reviewNotes": [
+      "The corridor: eight places with doors at 1, 4 and 6, as in lesson 6. \"Door, wall, door\" fits only one start, place 4. With other maps it can take longer, hence \"may be\".",
+      "Sensor right 8 times out of 10 at a door, wrong once in 10 at a wall: our own numbers (lesson 7). \"By the same factor\" holds for these numbers when the lie is a wrong \"door\" and the honest word a \"door\" at a door.",
+      "Two witnesses with 10 m each: 10/√2 = 7.1 m, if their errors are independent (lesson 13).",
+      "Kalman 1960, Stanley Schmidt at NASA Ames and Apollo: Labbe, section 2.11, which also says that the filter could just about run on the hardware of the day.",
+      "Sensor off by 30 m, filter off by 5 or 6 m: the live picture in lesson 21, with a steady boat whose speed the filter knows.",
+      "Speed from places: unobserved variables, Labbe section 7.3, lesson 24.",
+      "After a thousand readings with no process noise the gain is one thousandth (lesson 19). \"Smug filter\" is Labbe’s term (section 6.8 in this edition). \"To within a hand’s width\" is an illustration.",
+      "The hotel corridor, the uncle and the flooded road are illustrations, not real events."
+    ],
+    "audioUrl": "audio/math-ep-one-word.mp3",
+    "seconds": 534.8
   }
 ]

@@ -19,7 +19,7 @@
 | 8 The bell curve and its neighbours | 20 | 94 | 15 (p83 to p97) | M-95 to M-114 | The long gap | live |
 | 9 Several at once | 25 | 100 | 22 (p98 to p119) | M-115 to M-139 | One alarm clock | live |
 | 10 In the long run | 25 | 98 | 25 (p120 to p144) | M-140 to M-164 | Five naira | live |
-| 11 A belief that learns | 26 | 98 | 26 (p145 to p170) | M-165 to M-190 | to record | live |
+| 11 A belief that learns | 26 | 98 | 26 (p145 to p170) | M-165 to M-190 | One word in the dark | live |
 
 ## Numbers in use
 Next problem `math-p171`, next notebook page `M-191`.
