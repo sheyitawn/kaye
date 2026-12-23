@@ -5674,5 +5674,558 @@
     ],
     "audioUrl": "audio/m1-ep-the-light-that-doesnt-move.mp3",
     "seconds": 593.4
+  },
+  {
+    "id": "m1-ep-past-questions",
+    "moduleId": "m1",
+    "unitId": "m1-u14",
+    "type": "primer",
+    "title": "Past questions",
+    "minutes": 9,
+    "preQuestion": "A program makes no mistake on the ten thousand pictures it learned from. What do you know about it, and what would you ask next?",
+    "chapters": [
+      {
+        "title": "Ten thousand and no mistake",
+        "startLine": 0
+      },
+      {
+        "title": "The curve that touched every dot",
+        "startLine": 14
+      },
+      {
+        "title": "The drawer",
+        "startLine": 28
+      },
+      {
+        "title": "Two million letters",
+        "startLine": 48
+      },
+      {
+        "title": "Ninety-nine percent",
+        "startLine": 66
+      },
+      {
+        "title": "After the good mark",
+        "startLine": 80
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "You left me with a program that never makes a mistake. Ten thousand pictures, all of them right. And you said that should worry me. I’ve been telling people about it all week, and nobody’s worried.",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Did you use past questions, before your exams?",
+        "time": 12.18
+      },
+      {
+        "speaker": "HOST",
+        "text": "Everybody did. A thick little book with the papers of the last ten years.",
+        "time": 15.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now somebody learns that book by heart. Every question, every answer. And you test her with a question from the book. What does she get?",
+        "time": 20.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "Full marks.",
+        "time": 28.95
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And what do you know about her then?",
+        "time": 30.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "That she’s got a good memory.",
+        "time": 33.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Does she understand physics?",
+        "time": 36.01
+      },
+      {
+        "speaker": "HOST",
+        "text": "Maybe. I’d have to ask her something that isn’t in the book.",
+        "time": 38.05
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And there’s your program. It has seen ten thousand pictures, each one with the answer beside it. And then somebody tests it, from the book.",
+        "time": 42.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh. And it gets full marks.",
+        "time": 52.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It may have understood what a bottle is. Or it has learned ten thousand pictures by heart. From the marks, you can’t tell.",
+        "time": 54.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it isn’t that it’s bad. It’s that we don’t know anything yet.",
+        "time": 62.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s our question for today. When can you believe a machine that has learned from examples? It matters, because this one will send your boat after something in the water, and you’d like it to be a bottle.",
+        "time": 68.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "But come on. If it’s right ten thousand times, it can’t be hopeless on the next one.",
+        "time": 81.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Oh, it can. Take something small. After rain, rubbish comes down the canals and piles up at the boom. You’d like to know how much there’ll be in the morning. So on twelve days you write down the rain, and you weigh the rubbish.",
+        "time": 88.74
+      },
+      {
+        "speaker": "HOST",
+        "text": "Twelve dots on a page.",
+        "time": 103.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And you draw a line through them. A straight one misses. By seven or eight kilos, on most days.",
+        "time": 105.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "So let it bend.",
+        "time": 111.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Let it bend as much as it likes, and it goes through all twelve. It misses by next to nothing.",
+        "time": 113.57
+      },
+      {
+        "speaker": "HOST",
+        "text": "Perfect.",
+        "time": 121.26
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then come new days. The same canal, the same kind of rain. And your perfect curve misses by nineteen kilos.",
+        "time": 122.46
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nineteen? That’s worse than the ruler!",
+        "time": 130.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because between two dots it shoots up into the sky and dives down again. It had to, to touch the next one. You see, every morning has its little accidents. A sack got stuck. The scale stood crooked. And the curve has learned the accidents as well.",
+        "time": 132.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "So which one’s the best?",
+        "time": 149.85
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One gentle bend. It misses nearly every dot by a little, and it’s the best on new days.",
+        "time": 152.24
+      },
+      {
+        "speaker": "HOST",
+        "text": "It’s good because it’s a bit wrong.",
+        "time": 158.79
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s good because it doesn’t take every single morning so seriously. So when somebody shows you a machine, ask for two numbers. How wrong is it on what it learned from? And how wrong is it on what it has never seen? One of them alone tells you nothing.",
+        "time": 161.74
+      },
+      {
+        "speaker": "HOST",
+        "text": "Fine. Then I hold something back. Two thousand pictures go into a drawer, and I lock it. That’s the exam.",
+        "time": 178.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Good. Which two thousand?",
+        "time": 185.46
+      },
+      {
+        "speaker": "HOST",
+        "text": "Any. I shuffle them and take some from the top.",
+        "time": 187.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A bottle drifts past the boat. The camera takes thirty pictures of it in two seconds. And now you shuffle.",
+        "time": 191.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ah. Some of them go into the book, and some into the drawer.",
+        "time": 198.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The same bottle, a finger further to the left. That’s not a new question. That’s the old one, with a new number on it.",
+        "time": 203.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the one with the good memory gets full marks again.",
+        "time": 211.8
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There’s a little experiment in the unit. Six trips, all shuffled together. The exam says, a hundred percent. And on new trips it’s right about six times in ten.",
+        "time": 216.46
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ouch. And if I do it properly?",
+        "time": 227.79
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Whole trips. This one’s for learning, that one’s for the exam. Never half and half. Then the exam says about two thirds, and the new trips say about the same.",
+        "time": 230.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it got worse.",
+        "time": 241.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. The exam got honest.",
+        "time": 243.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. Whole trips, in the drawer. And then I try things, and I look how they do in the exam.",
+        "time": 245.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How many times?",
+        "time": 253.54
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well, until it’s good.",
+        "time": 254.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So a pupil sits the same exam a hundred times, and takes the best mark home.",
+        "time": 256.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s not what I meant.",
+        "time": 261.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "But it’s what happens. You don’t pick the best machine that way. You pick the luckiest one. So you make three piles. One to learn from. One to choose with. And the drawer.",
+        "time": 264.18
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the drawer I open at the end.",
+        "time": 275.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Once. And after that, you don’t go back and fiddle.",
+        "time": 278.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "I think I know the way out. More pictures. If I had a million, all of this would go away.",
+        "time": 282.81
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "America, nineteen thirty-six. There’s an election, and a magazine wants to know who’ll win. So it writes to ten million people.",
+        "time": 290.71
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ten million letters!",
+        "time": 299.57
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And more than two million come back. They count them all. And they announce that Landon will win, with fifty-seven percent.",
+        "time": 301.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "Who’s Landon?",
+        "time": 308.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Exactly. Roosevelt won, with sixty-two.",
+        "time": 310.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "With two million answers? How do you get that wrong?",
+        "time": 313.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They took the addresses from telephone books. From clubs. From people who had magazines sent to their house. In nineteen thirty-six.",
+        "time": 317.7
+      },
+      {
+        "speaker": "HOST",
+        "text": "So, people with money.",
+        "time": 326.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And fewer than one in four wrote back. Perhaps the ones who cared the most.",
+        "time": 328.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "And another million wouldn’t have helped.",
+        "time": 333.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It would only have made them more certain. Now, your ten thousand pictures. When did you take them?",
+        "time": 335.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "On two afternoons. The light was so good.",
+        "time": 342
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And where’s the rain?",
+        "time": 344.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh no.",
+        "time": 346.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Where’s the harmattan? Where’s the early morning, and the other jetty, and the brown water after a storm?",
+        "time": 347.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "So my pictures are a telephone book.",
+        "time": 354.14
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I’d give you a thousand of your sunny ones for fifty in the rain.",
+        "time": 356.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "Now I’ve done everything. There’s rain in it, I split by trips, I opened the drawer once. And it says, ninety-nine percent right. May I be happy now?",
+        "time": 362.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You cut your pictures into little patches. How many of them have plastic in them?",
+        "time": 372.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "Not many. One in a hundred, maybe.",
+        "time": 377.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then I’ll sell you a program that’s right ninety-nine times in a hundred as well. It’s one line long. It says, that’s just water.",
+        "time": 380.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "Every time?",
+        "time": 389.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Every time. It’ll never find a bottle in its life, and it’s right ninety-nine times in a hundred.",
+        "time": 391.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s a very lazy program.",
+        "time": 397.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Keep it. Put it beside every number that anybody shows you. And then ask two better questions. Of all the bottles out there, how many did you find? And when you shouted, bottle, how often was it one?",
+        "time": 399.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "And I want a hundred for both.",
+        "time": 413.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You won’t get both. Somewhere in there is a bar. Above the bar, it shouts. If you put the bar low, you’ll find nearly every bottle, and you’ll chase every leaf, too. If you put it high, you’ll only go when you’re sure, and a lot of bottles drift past.",
+        "time": 416.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "So where does it go?",
+        "time": 432.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What does a mistake cost you? If you go out for a leaf, a minute. If you miss a bottle, it’s a pity. And if it’s a swimmer, and your machine says, just water?",
+        "time": 434.54
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I’d rather stop for a hundred leaves.",
+        "time": 447.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You see? That’s not a question for the machine. That’s a question for you.",
+        "time": 450.73
+      },
+      {
+        "speaker": "HOST",
+        "text": "So now it’s on the boat, and I’m done.",
+        "time": 456.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then somebody scratches the lens. The rains come. And next year the water is sold in a different bottle.",
+        "time": 459.48
+      },
+      {
+        "speaker": "HOST",
+        "text": "And it goes on saying what it learned.",
+        "time": 466.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In the same firm voice. And there’s something else. It knows three words. Weed, plastic, canoe. And now there’s a pelican sitting there.",
+        "time": 469.74
+      },
+      {
+        "speaker": "HOST",
+        "text": "It has to say something.",
+        "time": 478.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So it says, canoe. And it may be very sure.",
+        "time": 481.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it needs somebody to look after it.",
+        "time": 485.57
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Every week, somebody takes a few of its answers and looks at the pictures. For as long as it runs.",
+        "time": 489.03
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right, my three. First, full marks from the book don’t count. I ask it something it has never seen. Whole trips, in a drawer, and I open that drawer once.",
+        "time": 495.48
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Second?",
+        "time": 505.46
+      },
+      {
+        "speaker": "HOST",
+        "text": "Where do the examples come from? Two million letters are no use, if they all went to the same kind of house.",
+        "time": 506.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the third?",
+        "time": 515.05
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ninety-nine percent. Of what? I put the lazy one beside it, and then I ask what each mistake costs.",
+        "time": 516.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In unit fourteen you’ll do all of that by hand. You’ll cut the patches apart yourself, sort your trips into three piles, push that bar up and down and pay for it, and grow a small forest.",
+        "time": 523.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "One thing still bothers me, though. All these machines get numbers. How much does it shine, how many edges does it have. But my camera doesn’t say, shiny. It gives me dots. Millions of coloured dots.",
+        "time": 535.6
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And any small child looks at them and says, bottle.",
+        "time": 549.1
+      },
+      {
+        "speaker": "HOST",
+        "text": "So how does a heap of dots turn into a bottle?",
+        "time": 552.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the next one.",
+        "time": 556.83
+      }
+    ],
+    "takeaways": [
+      "Full marks on the examples it learned from say nothing. Test it on whole trips it has never seen, and open that exam only once.",
+      "Many examples don’t help if they all come from the same kind of day. Ask where they come from before you ask how many there are.",
+      "“99% right” needs two neighbours: what the laziest program would get, and what each kind of mistake costs."
+    ],
+    "showNotes": "Goes with unit 14, Machine learning that holds up. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Géron, Hands-On Machine Learning, chapters 1 to 4 and 8"
+      },
+      {
+        "title": "Kàyé, unit 14, lessons 5 to 8, 18 to 22, 38, 60 and 62: own experiments with made-up data"
+      }
+    ],
+    "reviewNotes": [
+      "Overfitting, two numbers, three piles, opening the test set once: Géron, chapter 1; lessons 6, 7 and 18. The book of past questions is an illustration.",
+      "The curve through twelve days: lesson 6 and 31, simulated in the app. Straight line about 7.7 kg on its own days and 8.2 on fresh ones, power 9 about 0.2 and 19, the best at power 2 or 3 near 6. The stuck sack and the crooked scale are illustrations.",
+      "Six shuffled trips: lesson 7, simulated. 100% in the exam and 63% on new trips when shuffled, about two thirds on both when split by trip.",
+      "The election of 1936: Géron, chapter 1 (Literary Digest). About 10 million letters, 2.4 million answers, 57% forecast for Landon, 62% for Roosevelt; addresses from telephone directories, magazine subscribers and clubs; under 25% answered. That those who answered cared more about politics is the book’s “potentially”, so the script says perhaps.",
+      "The lazy program: lessons 20 and 21, Géron, chapter 3. One patch in a hundred is an example.",
+      "The bar and what mistakes cost: lesson 22. Drift, new bottles, checking answers each week: lesson 19. A model that shares 100% among the words it knows: lessons 38 and 60.",
+      "“A thousand sunny ones for fifty in the rain” is a way of speaking, not a measured exchange rate.",
+      "The hook for unit 15: from pixels to features that nobody measured by hand."
+    ],
+    "audioUrl": "audio/m1-ep-past-questions.mp3",
+    "seconds": 559.2
   }
 ]

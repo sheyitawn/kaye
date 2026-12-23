@@ -722,3 +722,5 @@ The corrections listed for units 5 to 10 were looked up on the pages as well. Th
 **Limits.** The unit teaches the methods on two or a few measurements per patch, so that every border can be drawn. Pictures as such come in unit 15. The bandit lesson is an overview, as planned.
 
 **Worth judging.** Sixty-two lessons is a lot. The route through them is the order of a project, not the order of the book. If you want to get to the pictures sooner, lessons 1 to 38 are what unit 15 builds on; 39 to 61 can wait.
+
+**Episode.** "Past questions", 9 minutes, 6 chapters: ten thousand pictures and no mistake, the curve that touched every dot, the exam paper in the drawer, two million letters in 1936, ninety-nine percent right and no bottle found, and what happens after the good mark. Speech recognition caught 77% of the words. The exam with past questions and the program that always says "water" are illustrations, marked as such in `reviewNotes`; the poll of 1936 follows the book.
