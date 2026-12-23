@@ -3570,5 +3570,531 @@
     ],
     "audioUrl": "audio/math-ep-long-gap.mp3",
     "seconds": 560.3
+  },
+  {
+    "id": "math-ep-one-alarm-clock",
+    "moduleId": "math",
+    "unitId": "math-u9",
+    "type": "primer",
+    "title": "One alarm clock",
+    "minutes": 9,
+    "preQuestion": "Ten sensors on one mast say the same thing. Are you ten times as sure as with one? And if not, when does it help that they all make the same mistake?",
+    "chapters": [
+      {
+        "title": "Not a square",
+        "startLine": 0
+      },
+      {
+        "title": "One alarm clock",
+        "startLine": 22
+      },
+      {
+        "title": "Ten witnesses",
+        "startLine": 36
+      },
+      {
+        "title": "The speed nobody measured",
+        "startLine": 54
+      },
+      {
+        "title": "The best day of the month",
+        "startLine": 66
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 82
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "Last time you left me out on the water. My boat may be five metres out, north or south. And five metres out, east or west. I said the patch where it might be is a square. And you said no.",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Do you still want your square?",
+        "time": 13.32
+      },
+      {
+        "speaker": "HOST",
+        "text": "I drew it! Five up, five down, five left, five right. What else could it be?",
+        "time": 16.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then row out to the corner with me. What has to go wrong for the boat to be there?",
+        "time": 22.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "It has to be five metres too far north.",
+        "time": 29.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And?",
+        "time": 33.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "And five metres too far east. Both at once.",
+        "time": 34.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How often does it happen that you’ve got bad luck twice at the same moment?",
+        "time": 37.64
+      },
+      {
+        "speaker": "HOST",
+        "text": "Less often than once. So the corners are nearly empty.",
+        "time": 43.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They’re nearly empty. And if you rub them away, what’s left?",
+        "time": 47.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "Something round.",
+        "time": 51.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Something round. And that has a price. You remember the bell? One width to each side, and you’ve caught about two thirds.",
+        "time": 52.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "Two thirds, yes. That’s the promise.",
+        "time": 60.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the promise for one direction. Now draw a circle on the map, one width all round. How often is the boat inside?",
+        "time": 62.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "Two thirds of the time. You just said so.",
+        "time": 70.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Thirty nine times out of a hundred.",
+        "time": 74.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "What? Not even half?",
+        "time": 77.19
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because now both have to behave. North has to be good, and east has to be good. So if somebody tells you, we’re within three metres, ask them. In one direction, or on the map? And how often?",
+        "time": 78.82
+      },
+      {
+        "speaker": "HOST",
+        "text": "And how large does the circle have to be, if I want to be nearly sure?",
+        "time": 91.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For ninety five in a hundred, about two and a half widths. Remember that when you anchor next to a rock.",
+        "time": 98.18
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right, it’s a circle. Then I’ve solved your riddle.",
+        "time": 106.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Only if nothing hangs together. And on a boat, everything hangs together. That’s what today’s about. Things that are wrong together.",
+        "time": 110.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "Good, because there was that phone call. Somebody rings me up and says, I don’t know how far north your boat is, but it’s definitely too far east. And you claimed that then I know more about north.",
+        "time": 119.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Do you have cousins?",
+        "time": 131.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "In Lagos? Everybody has cousins.",
+        "time": 133.33
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Take two who live together. They share a room, and they share one alarm clock. Both work in different places. One day you hear that the first one came an hour late. Nobody’s said a word about the second one.",
+        "time": 135.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "But he was late too. Of course! The clock didn’t ring.",
+        "time": 149.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’re guessing. But it’s a good guess.",
+        "time": 154.52
+      },
+      {
+        "speaker": "HOST",
+        "text": "So nobody has told me about him, and I still know something.",
+        "time": 157.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because you know that they share something. And your boat’s got an alarm clock like that as well. Many of them. A satellite that’s a bit off pushes your dot to the northeast. Always northeast, never just north. So if you hear, too far east...",
+        "time": 162.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then it’s probably too far north as well. It wasn’t magic at all. You just didn’t tell me about the clock.",
+        "time": 178.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You didn’t ask. And now look at your patch of water again. Is it still round?",
+        "time": 185.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "No. If it’s mostly northeast or southwest, then it’s long. Long and thin, and slanted. Like a canoe.",
+        "time": 191.57
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Like a canoe lying across the map. And that shape says everything. A small one, you’re sure. A round one, north and east have nothing to do with each other. A slanted one, tell me about one, and I’ll tell you about the other.",
+        "time": 198.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if somebody only gives me one number? Accurate to three metres?",
+        "time": 213.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then they’ve thrown the canoe away, and kept only its length.",
+        "time": 217.59
+      },
+      {
+        "speaker": "HOST",
+        "text": "But then I’ll simply buy more sensors. Ten of them. They can’t all be wrong.",
+        "time": 222.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Where do you put them?",
+        "time": 227.87
+      },
+      {
+        "speaker": "HOST",
+        "text": "On the mast. It’s high up there.",
+        "time": 230.12
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "All ten on the same mast?",
+        "time": 233.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "You’re asking so nicely, there must be something wrong with it.",
+        "time": 235.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There’s a robbery in the market. Ten witnesses say the thief wore a red shirt. How sure are you?",
+        "time": 239.48
+      },
+      {
+        "speaker": "HOST",
+        "text": "Very sure. Ten people!",
+        "time": 245.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And then you find out that nine of them were in the bar, and heard it from the tenth.",
+        "time": 247.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh. Then I’ve got one witness.",
+        "time": 254.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One witness, and nine echoes. If all your sensors sit on the same mast, under the same sky, they share the alarm clock. You take the average, and the small errors that each one has for itself really do melt away. But what they share stays. With ten sensors, with a hundred, with a thousand.",
+        "time": 257.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the computer thinks it’s got a thousand opinions.",
+        "time": 277.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the dangerous part. It isn’t only wrong. It’s wrong, and quite sure of itself.",
+        "time": 281.16
+      },
+      {
+        "speaker": "HOST",
+        "text": "So shared errors are always bad.",
+        "time": 286.69
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Are they? I’ve got two boats, with the same receiver on each. Both dots are off by eight metres, in the same direction. How far apart are the boats?",
+        "time": 288.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well, if both are off in the same way... then the distance between them is right!",
+        "time": 299.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "To the centimetre, if the errors really are the same. You subtract one from the other, and the shared error’s gone. So put one receiver on the jetty, where you know exactly where you are. It tells the boat how wrong the sky is today.",
+        "time": 305.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the same mistake that ruins my average, saves my difference.",
+        "time": 321.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s why you should always ask two questions. What do they share? And am I going to add them, or subtract them?",
+        "time": 325.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "You’ve turned a mistake into a tool. Can it do more than that?",
+        "time": 333.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Much more. Your boat has a sensor for the place. It has none for the speed. The first dot comes in. The next one. And the boat’s two metres further on than you expected. What do you do?",
+        "time": 339.05
+      },
+      {
+        "speaker": "HOST",
+        "text": "I move it two metres further.",
+        "time": 351.61
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the speed?",
+        "time": 354.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ve got no news about the speed. Nobody’s measured it.",
+        "time": 355.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Think of the cousins.",
+        "time": 359.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "Hang on. Why’s it further on than I thought? Maybe because it’s faster than I thought! Place and speed share a clock!",
+        "time": 360.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And who set it?",
+        "time": 369.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "The boat did. By driving. If I’m wrong about the speed, then a second later I’m wrong about the place as well.",
+        "time": 371.14
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So you move the place a little. And you make the speed a little faster. After ten dots you know the speed quite well, and there’s never been a sensor for it.",
+        "time": 379.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s nearly cheating.",
+        "time": 391.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s half of what people call a Kalman filter. It’s what flew in the computers that took people to the moon, and it’s in your phone. It keeps a small table. How unsure am I about the place, how unsure about the speed, and how much do the two hang together? And from the third number, it gets things that nobody’s ever measured.",
+        "time": 393.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "So whenever two things hang together, I can learn from one about the other.",
+        "time": 415.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes. But there’s a trap, and clever people fall into it. Your crew has its best day of the month. Twice as much plastic as usual. What do you do?",
+        "time": 421.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "I praise them. I buy lunch!",
+        "time": 431.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the next day?",
+        "time": 434.06
+      },
+      {
+        "speaker": "HOST",
+        "text": "Bound to be less. They’ve got lazy from the lunch.",
+        "time": 436.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And after the worst day, you shout. And the next day?",
+        "time": 440.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "Better! So shouting works.",
+        "time": 444.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Does it? What makes a day the best of the month?",
+        "time": 446.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "The crew’s good. And... they were lucky. Calm water, a full creek.",
+        "time": 450.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The crew comes back tomorrow. Does the luck?",
+        "time": 455.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "No. The luck’s new every day. So after the very best day it can hardly go anywhere but down. Even if I’d said nothing at all.",
+        "time": 458.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And after the worst day, up. Even if you’d said nothing. The truth pulls everything back towards the middle, and whoever happens to be shouting takes the credit.",
+        "time": 467.32
+      },
+      {
+        "speaker": "HOST",
+        "text": "So for years I could be learning the wrong thing, and every day would prove me right.",
+        "time": 477.88
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How would you find out?",
+        "time": 484.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’d have to toss a coin. After a bad day, sometimes shout, sometimes keep quiet. And then compare.",
+        "time": 486.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you’d know. And your crew would be grateful for the coin.",
+        "time": 493.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me take that home. First. Two directions aren’t one. On the map, one width all round catches the boat thirty nine times in a hundred, not two thirds.",
+        "time": 499
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two. Ask what your sensors share. Ten that share an alarm clock are one witness and nine echoes. For a difference, though, that’s just what you want.",
+        "time": 509.33
+      },
+      {
+        "speaker": "HOST",
+        "text": "And three. If two things hang together, news about one is news about the other. That’s how you get a speed that nobody’s measured. But after the best day, expect an ordinary one, and don’t blame lunch.",
+        "time": 519.8
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And something for the way home. Toss a coin, a million times. The share of heads gets closer and closer to one half. You’d bet on that?",
+        "time": 532.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "Of course. It evens out.",
+        "time": 541.65
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And yet, the number by which one side’s ahead gets bigger and bigger.",
+        "time": 543.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "Wait. It evens out, and the lead gets bigger? That can’t both be true.",
+        "time": 548.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It is, though. The coin never pays anything back. That’s for next time.",
+        "time": 554.12
+      }
+    ],
+    "takeaways": [
+      "Two directions aren’t one: a circle of one sigma holds the boat 39 times in 100, not 68.",
+      "Ask what your sensors share. Averages keep a shared error, differences lose it.",
+      "If two things hang together, news about one is news about the other. That’s how a filter finds a speed nobody measured."
+    ],
+    "showNotes": "Goes with unit 9, Several at once. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Blitzstein and Hwang, Introduction to Probability, 2nd edition, sections 7.3, 7.5, 8.1 and 9.5"
+      },
+      {
+        "title": "Strang, Introduction to Linear Algebra, 4th edition, section 8.6"
+      },
+      {
+        "title": "Labbe, Kalman and Bayesian Filters in Python, sections 7.1 to 7.3"
+      },
+      {
+        "title": "Wikipedia, Kalman filter, section History (use in the Apollo navigation computer)",
+        "url": "https://en.wikipedia.org/wiki/Kalman_filter"
+      },
+      {
+        "title": "McGee and Schmidt, Discovery of the Kalman filter as a practical tool for aerospace and industry, NASA TM-86847, 1985 (background)",
+        "url": "https://ntrs.nasa.gov/citations/19860003843"
+      }
+    ],
+    "reviewNotes": [
+      "Circle with one sigma: 1 − e^(−1/2) = 0.393. For 95 in 100: 2.45 sigma, \"about two and a half widths\" (section 8.1, lesson 14).",
+      "The canoe is the error ellipse, the alarm clock the shared part of two errors, so the covariance (lessons 6, 10 and 14).",
+      "A satellite that always pushes to the northeast: a simplified illustration. The direction depends on where the satellites stand.",
+      "Ten witnesses: the variance of an average of linked readings never falls below the shared part (lesson 7).",
+      "The receiver on the jetty is differential GPS in its simplest form. \"To the centimetre, if the errors really are the same\": only the shared error drops out, each receiver’s own noise stays.",
+      "Place and speed: the link comes from the motion, lessons 10 and 13. \"Half of a Kalman filter\": the correction step; the other half is the prediction.",
+      "Moon flights: Wikipedia says the filter went into the Apollo navigation computer. The summary of the NASA memorandum describes the early work at Ames but doesn’t mention Apollo; its full text wasn’t read. In phones: fusing position and motion sensors is a common use, no particular make is meant.",
+      "Best and worst day: regression to the mean (section 9.5, lesson 13). Praise and shouting are a well-known example, told here with a crew of our own.",
+      "The coin at the end: the share of heads tends to one half, while the typical lead grows like the root of the number of tosses. Leads to unit 10.",
+      "Cousins, market, crew: illustrations."
+    ],
+    "audioUrl": "audio/math-ep-one-alarm-clock.mp3",
+    "seconds": 559.5
   }
 ]
