@@ -2090,5 +2090,469 @@
     ],
     "audioUrl": "audio/math-ep-fog.mp3",
     "seconds": 547.1
+  },
+  {
+    "id": "math-ep-red-light",
+    "moduleId": "math",
+    "unitId": "math-u6",
+    "type": "primer",
+    "title": "The red light",
+    "minutes": 9,
+    "preQuestion": "A machine that’s right nineteen times out of twenty says your life jacket is damaged. One jacket in fifty really is. How worried should you be?",
+    "chapters": [
+      {
+        "title": "The red light",
+        "startLine": 0
+      },
+      {
+        "title": "A thousand jackets",
+        "startLine": 10
+      },
+      {
+        "title": "Which way round",
+        "startLine": 29
+      },
+      {
+        "title": "Ask again",
+        "startLine": 43
+      },
+      {
+        "title": "Three crates",
+        "startLine": 57
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 71
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "You’re standing at the jetty, with your life jacket in your hand. There’s a new machine. You put the jacket in, it hums a bit, and it tells you if the jacket’s still good. It’s right nineteen times out of twenty. You put yours in, and the red light comes on. How worried should you be?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You told me last time. Very.",
+        "time": 21.3
+      },
+      {
+        "speaker": "HOST",
+        "text": "Of course. Nineteen out of twenty! I’d throw the thing away.",
+        "time": 23.77
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You may still want to. But let me ask you something first. How many jackets here are really damaged?",
+        "time": 28.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "How should I know? Not many. They’re looked after. One in fifty, maybe.",
+        "time": 34.95
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One in fifty. Hold on to that. Because without it, nobody in the world can tell you what the red light means.",
+        "time": 39.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "But the machine’s right nineteen times out of twenty. That’s what it means.",
+        "time": 47.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s how good the machine is. You’re not asking about the machine. You’re asking about your jacket.",
+        "time": 51.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "Isn’t that the same thing?",
+        "time": 58.21
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s the difference between a scare and a sinking. And it’s been got wrong in court, with terrible results. So let’s do it slowly, with no formula at all.",
+        "time": 60.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Picture a thousand jackets, in one long line along the jetty. One in fifty is damaged. How many is that?",
+        "time": 71.64
+      },
+      {
+        "speaker": "HOST",
+        "text": "Twenty.",
+        "time": 79.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Put those twenty through the machine. It’s right nineteen times out of twenty.",
+        "time": 80.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "So nineteen red lights, and one slips through.",
+        "time": 85.56
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Good. And the others?",
+        "time": 88.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nine hundred and eighty good ones. The machine’s right for most of them. Green, green, green.",
+        "time": 90.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "But one in twenty, it gets wrong.",
+        "time": 96.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "One in twenty of nine hundred and eighty... that’s forty nine. Forty nine good jackets with a red light! That’s more than the bad ones.",
+        "time": 99.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Much more. So now you’re standing there with a red light. You’re one of how many?",
+        "time": 107.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nineteen and forty nine. Sixty eight.",
+        "time": 113.95
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And how many of those are really damaged?",
+        "time": 116.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nineteen. Out of sixty eight. That’s not even a third. So my jacket’s probably fine!",
+        "time": 120.26
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Probably. Before the test it was one in fifty, now it’s a bit more than one in four. The red light’s told you a lot. It just hasn’t told you what you thought.",
+        "time": 125.71
+      },
+      {
+        "speaker": "HOST",
+        "text": "But where did my nineteen out of twenty go?",
+        "time": 136.29
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Think of it like this. There are two ways to get a red light. Either the jacket’s really damaged, and that’s rare. Or the jacket’s fine and the machine’s made a mistake, and that’s rare too. What counts is which of the two is less rare.",
+        "time": 140.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "And a mistake happens to one in twenty, and damage to one in fifty. So the mistakes win.",
+        "time": 155.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s true for everything that looks for rare things. A smoke alarm. A test for a rare disease. The camera on your boat that looks for people in the water.",
+        "time": 162.3
+      },
+      {
+        "speaker": "HOST",
+        "text": "So those alarms are no good?",
+        "time": 173.19
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Oh, they are. If it’s about a person in the water, you turn round for every single one. What you believe is one thing. What you do also depends on what a mistake would cost.",
+        "time": 175.78
+      },
+      {
+        "speaker": "HOST",
+        "text": "I still feel as if somebody’s cheated me. Nineteen out of twenty was a true sentence.",
+        "time": 188.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It was. But listen to these two. If it’s raining, the deck’s wet. And if the deck’s wet, it’s raining.",
+        "time": 194.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "The first one’s true. The second one... well, no. Maybe somebody’s washed it.",
+        "time": 200.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the whole trick. If it’s damaged, it goes red, nineteen times out of twenty. You turned it round. If it’s red, it’s damaged. And nobody notices, because in ordinary talk they sound the same.",
+        "time": 205.84
+      },
+      {
+        "speaker": "HOST",
+        "text": "Does that ever really hurt anyone?",
+        "time": 220.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It put a woman in prison. Her name was Sally Clark. She’d lost two babies. In court, an expert said that two such deaths in one family happen by pure chance only once in seventy three million.",
+        "time": 222.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "So she must have done it.",
+        "time": 236.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what they heard. But turn it round. A mother who kills two of her children, how common is that?",
+        "time": 239.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "Also terribly rare.",
+        "time": 245.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So you have two very rare stories, and you have to weigh one against the other. Nobody did. And the number itself was wrong. He’d simply multiplied, as if the two deaths had nothing to do with each other. In one family!",
+        "time": 247.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "What happened to her?",
+        "time": 261.95
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "She was in prison for more than three years before it was overturned.",
+        "time": 263.78
+      },
+      {
+        "speaker": "HOST",
+        "text": "And all because of a sentence that was the wrong way round.",
+        "time": 268.1
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So whenever somebody gives you a big, frightening number, ask, given what? And which way round?",
+        "time": 272.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I’m standing there with my red light, and I’m one in four. What do I do now?",
+        "time": 280.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What would you do with a person you don’t quite trust?",
+        "time": 287.27
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’d ask somebody else.",
+        "time": 291.48
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There’s a second machine, further down the jetty. Red again. Now what?",
+        "time": 293.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "I don’t start at one in fifty any more. I start at one in four.",
+        "time": 297.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the idea. What you believe now is where you start the next time. And from there, a second red light takes you to almost nine in ten. A third one, and you’re above ninety nine in a hundred.",
+        "time": 304.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "So each one alone isn’t worth much, but together they’re strong.",
+        "time": 316.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the order doesn’t matter. Red then green, green then red, you end up in the same place. You don’t even have to remember the old lights. It’s all in what you believe now.",
+        "time": 320.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s good for a robot. It wouldn’t have to store anything.",
+        "time": 331.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s how a robot finds out where it is. It believes something. It looks. It believes something a little better. Many times a second, all its life.",
+        "time": 336.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "But couldn’t I just put the jacket back into the first machine? Then I’d save the walk.",
+        "time": 346.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What if it doesn’t like the colour of your jacket?",
+        "time": 353.22
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then it won’t like it the second time either.",
+        "time": 357.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And you’d have learned nothing. Ten lights from ten machines are ten voices. Ten lights from one machine are one voice, and it’s shouting.",
+        "time": 361.19
+      },
+      {
+        "speaker": "HOST",
+        "text": "You said that what counts is what I know. But isn’t it also how I found out?",
+        "time": 370.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Ah. Let’s play. Three closed crates. One has a new battery in it, two are empty. You pick one. I know where the battery is. I open one of the other two, and it’s empty. Now there are two left. Do you stay, or do you switch?",
+        "time": 377.7
+      },
+      {
+        "speaker": "HOST",
+        "text": "Two crates, one battery. That’s half and half. I’ll stay.",
+        "time": 393.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How sure were you of your crate at the beginning?",
+        "time": 396.98
+      },
+      {
+        "speaker": "HOST",
+        "text": "One in three.",
+        "time": 400.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And could I always find an empty one to show you, wherever the battery is?",
+        "time": 402.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "Yes. There’s always at least one among the other two.",
+        "time": 408.07
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So what did you learn about your own crate, when I opened an empty one?",
+        "time": 412.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nothing. You’d have done that anyway. So mine’s still one in three. And then... the other one’s two in three!",
+        "time": 418.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Switch. When a woman explained that in a magazine, in nineteen ninety, thousands of people wrote in to tell her she was wrong. Mathematicians, too.",
+        "time": 425.27
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if you hadn’t known? If you’d just opened any crate, and it happened to be empty?",
+        "time": 435.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then it really is half and half. You see exactly the same thing in front of you. But it means something else, because it came about in another way.",
+        "time": 442.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I have to ask what I was told, and also how it came to me.",
+        "time": 453.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Ask that of every number you read this week.",
+        "time": 459.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me bring the jackets in. First. Before you believe an alarm, ask how common the thing is. If it’s rarer than the mistakes, most of the alarms are false.",
+        "time": 464.39
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two. Watch which way round it is. How often you get a red light if it’s damaged, that’s one question. How often it’s damaged if you get a red light, that’s another.",
+        "time": 474.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "And three. What you believe now is where you start the next time. So ask again. But ask somebody else.",
+        "time": 485.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And don’t count voices. Count voices that don’t copy from each other.",
+        "time": 491.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "So can I go out in my jacket now?",
+        "time": 496.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Did you go to the second machine?",
+        "time": 500.3
+      },
+      {
+        "speaker": "HOST",
+        "text": "No.",
+        "time": 503.25
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then go. It’s a short walk. And next time, I’ll offer you a game. We toss a coin until it comes up heads. Heads straight away, and you get two naira. But every time it’s tails, the money doubles. How much would you pay me to play that once?",
+        "time": 504.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh, twenty naira? Maybe thirty?",
+        "time": 520.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There’s a way of working it out that says, sell your house.",
+        "time": 522.52
+      }
+    ],
+    "takeaways": [
+      "Before you believe an alarm, ask how common the thing is. If it’s rarer than the mistakes, most alarms are false.",
+      "Watch which way round it is: \"red if damaged\" and \"damaged if red\" are two different questions.",
+      "What you believe now is where you start the next time. So ask again, but ask a voice that doesn’t copy the first."
+    ],
+    "showNotes": "Goes with unit 6, Counting and belief. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Blitzstein and Hwang, Introduction to Probability, 2nd edition, sections 2.3, 2.6, 2.7 and 2.8"
+      }
+    ],
+    "reviewNotes": [
+      "The jacket machine is made up. 1,000 jackets, 20 damaged, 19 red. 980 good, 49 red. 19 of 68 = 27.9%. The same argument as the rare disease in Blitzstein & Hwang, Example 2.3.9, with other numbers.",
+      "Second red light: odds 361 : 49, 88%. Third: 6,859 : 49, 99.3%. Section 2.6, coherency.",
+      "Sally Clark: section 2.8.1. Tried in 1998, 1 in 8,500 squared, about 1 in 73 million, more than three years in prison before the conviction was overturned. Both mistakes are named there.",
+      "The three crates are the Monty Hall problem, Example 2.7.1. The column in Parade magazine in 1990 by Marilyn vos Savant and the thousands of letters, some from mathematicians, are described on p. 70 to 71.",
+      "A host who opens at random: worked out in lesson 14, 1/2 each. The assumptions about the host matter, p. 71.",
+      "Wet deck, the walk along the jetty, the machine that dislikes a colour: illustrations.",
+      "The game at the end is the St. Petersburg paradox, Example 4.3.14, and leads into unit 7."
+    ],
+    "audioUrl": "audio/math-ep-red-light.mp3",
+    "seconds": 527.9
   }
 ]

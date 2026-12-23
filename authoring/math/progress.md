@@ -15,7 +15,7 @@
 | 3 The nearest answer | 10 | 43 | 10 (p21 to p30) | M-26 to M-35 | Ten receipts, no answer | live |
 | 4 Directions that stay | 14 | 63 | 12 (p31 to p42) | M-36 to M-49 | A hundred life jackets | live |
 | 5 Slopes, sums and areas | 12 | 49 | 12 (p43 to p54) | M-50 to M-61 | Fog, a clock and a dial | live |
-| 6 Counting and belief | 16 | 70 | 14 (p55 to p68) | M-62 to M-77 | to record | live |
+| 6 Counting and belief | 16 | 70 | 14 (p55 to p68) | M-62 to M-77 | The red light | live |
 
 ## Numbers in use
 Next problem `math-p69`, next notebook page `M-78`.
