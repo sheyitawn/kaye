@@ -2,7 +2,7 @@
  * Loops, seen through frequency: transfer functions built from parts, Bode and Nyquist curves, margins,
  * poles, and the answer in time. The widgets of the unit on frequency and PID draw what is worked out here.
  */
-import { judge, settings, starts, within } from './longrun'
+import { anySetting, judge, settings, starts, within } from './longrun'
 import type { Pt } from './plotModels'
 
 /** A complex number: real part, imaginary part. */
@@ -312,7 +312,7 @@ export function loopReads(s: LoopSetup, vals: Vals, w: [number, number] = [-2, 2
   }
 }
 export const loopSolved = (s: LoopSetup, vals: Vals) => { if (!s.goal) return false; const read = loopReads(s, vals); return Object.entries(s.goal.out).every(([k, r]) => within(read(k), r)) }
-export const loopGoal = (s: LoopSetup) => judge(loopSolved(s, starts(s.sliders)), () => settings(s.sliders).some((v) => loopSolved(s, v)))
+export const loopGoal = (s: LoopSetup) => judge(loopSolved(s, starts(s.sliders)), () => anySetting(s.sliders, (v) => loopSolved(s, v)))
 
 /** Where the closed loop's poles are for each gain: one list of poles per gain, for a loop without delay. */
 export interface LocusSetup { plant: Recipe; ctrl?: Recipe; gain: Knob; T?: number; goal?: { text: string; out: Record<string, [number, number]> } }
@@ -351,7 +351,7 @@ export const routeSolved = (s: RouteSetup, on: Box[]) => !!s.goal && [...on].sor
 /** Shake an unknown system at chosen rhythms, note gain and phase, then lay a model over the notes. */
 export interface SweepSetup { truth: Recipe; model?: Recipe; sliders?: Knob[]; w: [number, number]; goal?: { text: string; dots: number; off?: number } }
 export const sweepOff = (s: SweepSetup, vals: Vals) => { const o = apart(build(s.truth), build(s.model, vals), 10 ** s.w[0], 10 ** s.w[1]); return Math.max(o.gain * 100, o.phase) }
-export const sweepGoal = (s: SweepSetup) => (s.goal?.off === undefined ? 'open' : judge(sweepOff(s, starts(s.sliders)) <= s.goal.off, () => settings(s.sliders).some((v) => sweepOff(s, v) <= s.goal!.off!)))
+export const sweepGoal = (s: SweepSetup) => (s.goal?.off === undefined ? 'open' : judge(sweepOff(s, starts(s.sliders)) <= s.goal.off, () => anySetting(s.sliders, (v) => sweepOff(s, v) <= s.goal!.off!)))
 
 /** A push test: the answer to a push of `push`, and the straight line laid along its steepest place. */
 export interface BumpSetup { plant: Recipe; push: number; T: number; line: [number, number]; goal?: { text: string; off: number } }
@@ -371,6 +371,12 @@ export const bumpSolved = (s: BumpSetup, line: [number, number], top: number) =>
   const f = bumpFacts(s)
   const steep = top / (line[1] - line[0])
   return Math.abs(line[0] - f.wait) <= s.goal.off * f.wait && Math.abs(steep / f.steep - 1) <= s.goal.off
+}
+export function bumpGoal(s: BumpSetup) {
+  const top = bumpModel(s).K, snap = s.T / 200
+  // The best line lies next to the true one, so only the handles' stops around it need a look.
+  const f = bumpFacts(s), a = Math.round(f.wait / snap), b = Math.round((f.wait + top / f.steep) / snap)
+  return judge(bumpSolved(s, s.line, top), () => [0, 1, -1].some((i) => [0, 1, -1].some((j) => bumpSolved(s, [(a + i) * snap, (b + j) * snap], top))))
 }
 /** Where the answer has done 63% of its way, and the first-order-plus-wait model it gives: gain, time constant. */
 export function bumpModel(s: BumpSetup) {

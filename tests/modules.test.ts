@@ -9,7 +9,7 @@ import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
 import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
 import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
-import { expoGoal, locusGoal, loopGoal, sweepGoal, type ExpoSetup, type LocusSetup, type LoopSetup, type SweepSetup } from '../src/engine/loops'
+import { bumpGoal, expoGoal, locusGoal, loopGoal, sweepGoal, type BumpSetup, type ExpoSetup, type LocusSetup, type LoopSetup, type SweepSetup } from '../src/engine/loops'
 import { trackGoal, blendGoal, hallGoal, bellsGoal, cycleGoal, stateGoal, cloudsGoal, refitGoal, hallSound, type TrackSetup, type BlendSetup, type HallSetup, type BellsSetup, type CycleSetup, type StateSetup, type CloudsSetup, type RefitSetup } from '../src/engine/filters'
 import { bendGoal, stacksGoal, settleGoal, rainGoal, sumsGoal, stakeGoal, coverGoal, type BendSetup, type StacksSetup, type SettleSetup, type RainSetup, type SumsSetup, type StakeSetup, type CoverSetup } from '../src/engine/longrun'
 import { wanderGoal, pagesGoal, metroGoal, traceGoal, cargoGoal, gibbsGoal, streamsGoal, fieldGoal, wanderSound, type WanderSetup, type PagesSetup, type MetroSetup, type TraceSetup, type CargoSetup, type GibbsSetup, type StreamsSetup, type FieldSetup } from '../src/engine/wander'
@@ -254,6 +254,7 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'nyquist' && p.goal) expect(loopGoal(p as unknown as LoopSetup), id).toBe('open')
       if (d.widget === 'locus' && p.goal) expect(locusGoal(p as unknown as LocusSetup), id).toBe('open')
       if (d.widget === 'expo' && p.goal) expect(expoGoal(p as unknown as ExpoSetup), id).toBe('open')
+      if (d.widget === 'bump' && p.goal) expect(bumpGoal(p as unknown as BumpSetup), id).toBe('open')
       if (d.widget === 'sweep' && p.goal) expect(sweepGoal(p as unknown as SweepSetup), id).toBe('open')
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
@@ -263,7 +264,7 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'overlap') expect((p.parts as Part[]).every((q) => q.k <= p.most && (!q.cos || p.both) && Math.abs(q.a) > 0.05), id).toBe(true)
       if (d.widget === 'four') expect(fourGoal(p as unknown as FourSetup), id).toBe('open')
     }
-  })
+  }, 30_000)
 
   it('option lists have no repeats', () => {
     const options = (s: Step) => ('options' in s ? s.options : s.type === 'match' ? s.pairs.map((p) => p[1]) : s.type === 'order' ? s.items : [])

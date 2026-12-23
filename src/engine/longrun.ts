@@ -12,6 +12,15 @@ export const starts = (sliders: Range[] = []): Set => Object.fromEntries(sliders
 export function settings(sliders: Range[] = []): Set[] {
   return sliders.reduce<Set[]>((all, s) => all.flatMap((set) => Array.from({ length: Math.round((s.max - s.min) / s.step) + 1 }, (_, i) => ({ ...set, [s.param]: s.min + i * s.step }))), [{}])
 }
+/** Is there a setting that passes? Tries them all, but spread out, so that a hit comes early. */
+export function anySetting(sliders: Range[] | undefined, ok: (set: Set) => boolean) {
+  const all = settings(sliders), n = all.length
+  let jump = Math.max(1, Math.round(n * 0.618))
+  const shared = (a: number, b: number): number => (b ? shared(b, a % b) : a)
+  while (shared(n, jump) > 1) jump++
+  for (let i = 0, at = 0; i < n; i++, at = (at + jump) % n) if (ok(all[at])) return true
+  return false
+}
 export const within = (v: number, w?: Window) => !w || (v >= w[0] - 1e-9 && v <= w[1] + 1e-9)
 const add = (l: number[]) => l.reduce((a, b) => a + b, 0)
 /** One draw from the bell with average 0 and spread 1. */
