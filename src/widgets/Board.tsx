@@ -20,7 +20,7 @@ export interface Handle {
 }
 
 /** A square piece of the plane with axes, and tips you can drag (or move with the arrow keys). */
-export function Board({ r, snap, handles, children, label, half }: { r: number; snap: number; handles: Handle[]; children: ReactNode; label: string; half?: boolean }) {
+export function Board({ r, snap, handles, children, label, half, bare }: { r: number; snap: number; handles: Handle[]; children: ReactNode; label: string; half?: boolean; /** No numbers on the axes. */ bare?: boolean }) {
   const m = mapper(r)
   const svg = useRef<SVGSVGElement>(null)
   const clip = (v: number) => Math.max(-r, Math.min(r, Math.round(v / snap) * snap)) + 0
@@ -52,7 +52,7 @@ export function Board({ r, snap, handles, children, label, half }: { r: number; 
       </g>
       <path d={`M${m.x(0)},${m.y(-r)}V${m.y(r)}M${m.x(-r)},${m.y(0)}H${m.x(r)}`} stroke="var(--ink-3)" strokeWidth={1.4} />
       {lines
-        .filter((v) => v !== 0 && Math.abs(v) < r - 0.2 && v % label2 === 0)
+        .filter((v) => !bare && v !== 0 && Math.abs(v) < r - 0.2 && v % label2 === 0)
         .map((v) => (
           <g key={v} className="svg-text" fontSize={half ? 20 : 10}>
             <text x={m.x(v)} y={m.y(0) + (half ? 22 : 12)} textAnchor="middle">

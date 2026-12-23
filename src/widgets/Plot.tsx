@@ -66,7 +66,7 @@ export function Plot({ params }: { params: PlotParams }) {
       {params.second && <Panel {...panel} axis={params.second} xAxis={params.x} runs={runs} pick={(r) => r.second ?? []} last />}
       {(params.read ?? []).length > 0 && (
         <div className="plot-read" aria-live="polite">
-          {params.goal && <Goal goal={params.goal} solved={reached(params.goal, runs[0].out)} />}
+          {params.goal && <Goal goal={params.goal} solved={reached(params.goal, runs[0].out, { ...params.set, ...vals })} />}
           {(params.readOnce ? runs.slice(0, 1) : runs).map((r, i) => (
             <div key={i}>
               {runs.length > 1 && !params.readOnce && <i style={{ background: COLORS[i] }} />}

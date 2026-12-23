@@ -320,3 +320,65 @@ Problem m1-p113 designs the filter of a ferry from start to finish and uses less
 **Worth judging.** Lessons 13 to 15 prove the same thing three times. Is that one time too many, or does each proof add something?
 
 **Episode.** "Bet before you look", 9 minutes, 6 chapters: a generator's fuel tank whose needle and sums disagree, the gap over Falomo Bridge, the leak nobody measured, how the filter reached the Moon lander, and what surprises tell you. Speech recognition caught 82% of the words. The tank and the bridge are illustrations, marked as such in `reviewNotes`.
+
+## Unit 9, Nonlinear fusion on the boat
+
+39 lessons, 554 minutes, 498 steps, 153 cards, 40 problems with full solutions, 41 reading chunks.
+
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Show what a bent rule does to a bell, and by how much a straight-line filter is off | l1 | sort, predict (bent), typed (number), mcq, cloze, typed | 4 | m1-p114 |
+| Tell the most likely value from the average, and say which one a filter reports | l2 | typed (number), predict (plot), match, mcq, multi, typed, cloze | 4 | m1-p115 |
+| Run an extended Kalman filter for one number | l3 | sort, typed (number), predict (bent), order, typed, mcq | 4 | m1-p116 |
+| Write H for a distance, a bearing and a speed | l4 | typed (number), match, multi, predict (fix), mcq | 5 | m1-p117 |
+| Run a whole update on a distance and a bearing | l5 | typed (number), mcq, predict (fix), order | 4 | m1-p118 |
+| Predict a curved motion, with the noise where it really enters | l6 | typed (number), predict (fan), sort, cloze, mcq, typed | 4 | m1-p119 |
+| Write the extended filter, and test its slopes against the bent rule | l7 | mcq, typed (number), order, multi, sort, typed | 3 | m1-p120 |
+| Say beforehand when the straight line fails, and what helps | l8 | typed (number), predict (fix), mcq, match, multi | 4 | m1-p121 |
+| Repeat the update until it stands on the top | l9 | cloze, typed (number), predict (plot), mcq, predict (fix), multi, typed | 4 | m1-p122 |
+| Subtract and average angles without falling off the edge | l10 | typed (number), mcq, predict (helm), predict (dial), multi, cloze, typed | 4 | m1-p123 |
+| Choose heading sensors by how each one fails | l11 | typed (number), predict (plot), sort, mcq, predict (helm), typed | 4 | m1-p124 |
+| Calibrate a compass from one full turn | l12 | typed (number), predict (swing), multi, order, typed | 4 | m1-p125 |
+| Put the gyro’s bias into the state | l13 | typed (number), predict (helm), mcq, sort, typed | 4 | m1-p126 |
+| Check whether an extra unknown leaves a trace of its own | l14 | mcq, predict (plot), typed (number), sort, match, typed | 3 | m1-p127 |
+| Choose state, inputs and readings for a real boat | l15 | sort, mcq, typed (number), match, multi, order, typed | 4 | m1-p128 |
+| Run GNSS, compass and gyro together, through gaps and a turn past north | l16 | typed (number), predict (voyage), match, mcq, typed | 4 | m1-p129 |
+| Correct for the antenna’s place and for late readings | l17 | typed (number), predict (voyage), mcq, sort, multi | 4 | m1-p130 |
+| Send chosen points through a bend, for one number | l18 | typed (number), predict (bent), mcq, multi | 4 | m1-p131 |
+| Place and weigh points for a whole covariance | l19 | typed (number), mcq, predict (ask), multi, cloze, typed | 4 | m1-p132 |
+| Run a full round without a single slope | l20 | typed (number), order, multi, mcq, match | 4 | m1-p133 |
+| Compare two filters fairly | l21 | predict (fix), sort, typed (number), mcq, typed | 4 | m1-p134 |
+| Run predict and weigh with particles | l22 | match, typed (number), predict (swarm), mcq, multi, typed | 4 | m1-p135 |
+| Resample, and count how many guesses still matter | l23 | typed (number), predict (comb), mcq, order | 4 | m1-p136 |
+| Explain importance sampling, and get a weight from two curves | l24 | typed (number), mcq, predict (plot), sort | 4 | m1-p137 |
+| Spot starvation and false certainty, and cure them | l25 | predict (swarm), typed (number), match, multi, typed | 4 | m1-p138 |
+| Defend a choice of filter for a sensor set and a computer | l26 | sort, predict (plot), typed (number), match, mcq, multi, order, typed | 3 | m1-p139 |
+| Match readings to landmarks, all together | l27 | sort, typed (number), predict (tags), multi | 4 | m1-p140 |
+| Throw out wrong readings with RANSAC | l28 | order, predict (vote), typed (number), predict (plot), mcq, multi, typed | 4 | m1-p141 |
+| Weigh a reading down by how far off it is | l29 | predict (plot), typed (number), predict (vote), match, mcq, typed | 4 | m1-p142 |
+| Estimate R from a log, or while driving | l30 | typed (number), predict (plot), mcq, sort, multi, typed | 4 | m1-p143 |
+| Explain why a filter needs special care with rotations | l31 | match, typed (number), predict (spin), mcq, typed | 4 | m1-p144 |
+| Use the exponential map to shake and average rotations | l32 | typed (number), predict (dial), predict (spin), order, typed, match | 5 | m1-p145 |
+| Push doubt through a rotation, and join two uncertain ones | l33 | typed (number), predict (spin), order, multi, typed | 3 | m1-p146 |
+| Describe the doubt of a pose where it is a plain bell | l34 | typed (number), predict (fan), mcq, match, sort, typed | 3 | m1-p147 |
+| Predict how fast an inertial sensor alone goes astray | l35 | order, typed (number), predict (plot), match, mcq, sort, typed | 4 | m1-p148 |
+| Explain and lay out an error-state filter | l36 | sort, mcq, typed (number), predict (plot), multi, order, typed | 4 | m1-p149 |
+| Lay two sets of points on top of each other | l37 | typed (number), predict (overlay), multi, mcq, typed | 4 | m1-p150 |
+| Spread the error of a closed loop over the whole trip | l38 | typed (number), predict (relax), mcq, multi, typed | 4 | m1-p151 |
+| Say which large problem is which, and why it can be solved at all | l39 | match, typed (number), predict (pattern), mcq, typed | 4 | m1-p152 |
+
+Problem m1-p153 designs the whole filter of the trash robot, and uses the unit from end to end.
+
+**Changed from the plan.** The unit grew to thirty-nine lessons, the largest so far. The boat’s own filter is built up one sensor at a time (heading, compass, gyro bias, GNSS, antenna arm, delay). Points and particles got three and five lessons. Everything that makes a filter honest got its own lesson: which buoy is it, let them vote, don’t believe the loud ones, learn the noise. The last nine lessons cover attitudes, inertial sensors, matching clouds and closing loops, since units 11 and 15 build on them.
+
+**New in the app.** `bent` (a bell through a bent rule), `fix` (a place from distances and bearings), `ask` (chosen points against the ruler), `fan` (where many trips end), `dial` (averaging directions), `swing` (one full turn with a compass), `helm` (a heading filter), `voyage` (the boat’s whole filter on a trip), `swarm`, `comb`, `tags` (which buoy was that?), `vote`, `spin` (attitudes on a ball), `overlay` (one cloud onto another), `relax` (pull the loop shut), `pattern` (the almost empty table), and eleven plot models.
+
+**Numbers.** All 107 number answers and 163 further figures from the lessons and problems were worked out a second time by a separate script that shares no code with the app. Every puzzle was solved in the running app. That turned up six chart puzzles whose side conditions (“keep the shake at 5 mm or more”) were shown but never checked. They are now, and a test fails if any puzzle has a condition that nothing reads. No unit that was already live had this fault. The Python in lessons 7, 10, 20, 23, 28 and 36 and in problem m1-p120 was read through but not run: there is no Python on this computer.
+
+**Corrections to the books.**
+- Labbe, the current edition, chapter 12: the formula for the average divides by N although the weights already sum to one. `residual_resample` uses a name that doesn’t exist in it, and forgets to multiply by N. The text takes an effective count of N for a collapsed swarm. It only says that all weights are equal.
+- Labbe, the PDF: section 12.3 is a heading with one sentence. The lessons use the current edition there.
+
+**Limits.** Sensor figures and trips are simulated, with invented but plausible noise. The test for “can it be found at all?” is shown by footprints here. The proper test comes in unit 10. Landmarks that are mapped along the way come in unit 11.
+
+**Worth judging.** Lessons 31 to 34 are the most abstract ones of the module so far. Do the ball and the banana carry them, or do they need one more example from the boat?

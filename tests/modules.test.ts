@@ -9,6 +9,10 @@ import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
 import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
 import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
+import { askGoal, type AskSetup, bentGoal, fixGoal, fanGoal, type BentSetup, type FixSetup, type FanSetup } from '../src/engine/bends'
+import { dialGoal, swingGoal, helmGoal, voyageGoal, type DialSetup, type SwingSetup, type HelmSetup, type VoyageSetup } from '../src/engine/heading'
+import { combGoal, swarmGoal, voteGoal, tagsGoal, type CombSetup, type SwarmSetup, type VoteSetup, type TagsSetup } from '../src/engine/swarm'
+import { spinGoal, overlayGoal, relaxGoal, patternGoal, type SpinSetup, type OverlaySetup, type RelaxSetup, type PatternSetup } from '../src/engine/turns'
 import { pilotGoal, scheduleGoal, blocksGoal, springsGoal, tossGoal, suspectsGoal, fleetGoal, type PilotSetup, type ScheduleSetup, type BlocksSetup, type SpringsSetup, type TossSetup, type SuspectsSetup, type FleetSetup } from '../src/engine/kalman'
 import { cluesGoal, roundsGoal, bedGoal, pingGoal, bitsGoal, lostGoal, gateGoal, bananaGoal, beaconsGoal, ribbonGoal, mouldGoal, type CluesSetup, type RoundsSetup, type SeabedSetup, type PingSetup, type BitsSetup, type LostSetup, type GateSetup, type BananaSetup, type BeaconsSetup, type RibbonSetup, type MouldSetup } from '../src/engine/evidence'
 import { bumpGoal, expoGoal, locusGoal, loopGoal, sweepGoal, type BumpSetup, type ExpoSetup, type LocusSetup, type LoopSetup, type SweepSetup } from '../src/engine/loops'
@@ -159,8 +163,10 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
   })
 
   it('puzzles on the boards start unsolved and can be solved', () => {
+    const ignored: string[] = []
     for (const { id, d } of steps.flatMap((s) => ('diagram' in s && s.diagram ? [{ id: s.id, d: s.diagram }] : []))) {
-      const p = d.params as Record<string, any>
+      const read = new Set<string | symbol>(), given = d.params as Record<string, any>
+      const p = given?.goal && typeof given.goal === 'object' ? { ...given, goal: new Proxy(given.goal, { get: (t, k) => (read.add(k), t[k]) }) } : given
       if (d.widget === 'eliminate') {
         const e = p as unknown as EliminateSetup
         expect(finished(e, e.a), `${id} is done before it starts`).toBe(false)
@@ -277,6 +283,22 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'toss' && p.goal) expect(tossGoal(p as unknown as TossSetup), id).toBe('open')
       if (d.widget === 'suspects' && p.goal) expect(suspectsGoal(p as unknown as SuspectsSetup), id).toBe('open')
       if (d.widget === 'fleet' && p.goal) expect(fleetGoal(p as unknown as FleetSetup), id).toBe('open')
+      if (d.widget === 'ask' && p.goal) expect(askGoal(p as unknown as AskSetup), id).toBe('open')
+      if (d.widget === 'bent' && p.goal) expect(bentGoal(p as unknown as BentSetup), id).toBe('open')
+      if (d.widget === 'fix' && p.goal) expect(fixGoal(p as unknown as FixSetup & { r: number }), id).toBe('open')
+      if (d.widget === 'fan' && p.goal) expect(fanGoal(p as unknown as FanSetup), id).toBe('open')
+      if (d.widget === 'dial' && p.goal) expect(dialGoal(p as unknown as DialSetup), id).toBe('open')
+      if (d.widget === 'swing' && p.goal) expect(swingGoal(p as unknown as SwingSetup), id).toBe('open')
+      if (d.widget === 'helm' && p.goal) expect(helmGoal(p as unknown as HelmSetup), id).toBe('open')
+      if (d.widget === 'voyage' && p.goal) expect(voyageGoal(p as unknown as VoyageSetup), id).toBe('open')
+      if (d.widget === 'comb' && p.goal) expect(combGoal(p as unknown as CombSetup), id).toBe('open')
+      if (d.widget === 'swarm' && p.goal) expect(swarmGoal(p as unknown as SwarmSetup), id).toBe('open')
+      if (d.widget === 'vote' && p.goal) expect(voteGoal(p as unknown as VoteSetup), id).toBe('open')
+      if (d.widget === 'tags' && p.goal) expect(tagsGoal(p as unknown as TagsSetup), id).toBe('open')
+      if (d.widget === 'spin' && p.goal) expect(spinGoal(p as unknown as SpinSetup), id).toBe('open')
+      if (d.widget === 'overlay' && p.goal) expect(overlayGoal(p as unknown as OverlaySetup), id).toBe('open')
+      if (d.widget === 'relax' && p.goal) expect(relaxGoal(p as unknown as RelaxSetup), id).toBe('open')
+      if (d.widget === 'pattern' && p.goal) expect(patternGoal(p as unknown as PatternSetup), id).toBe('open')
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
       if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')
@@ -284,7 +306,10 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'corners') expect(cornersGoal(p as unknown as CornersSetup), id).toBe('open')
       if (d.widget === 'overlap') expect((p.parts as Part[]).every((q) => q.k <= p.most && (!q.cos || p.both) && Math.abs(q.a) > 0.05), id).toBe(true)
       if (d.widget === 'four') expect(fourGoal(p as unknown as FourSetup), id).toBe('open')
+      if (read.size) for (const k of Object.keys(given.goal)) if (k !== 'text' && !read.has(k) && !['sweep dots', 'inout done', 'arrivals random'].includes(`${d.widget} ${k}`)) ignored.push(`${id} ${d.widget} ${k}`)
     }
+    // A condition that no check reads is ignored in the app, too, and without a word. (The three named above are read by the pictures themselves.)
+    expect(ignored).toEqual([])
   }, 30_000)
 
   it('option lists have no repeats', () => {

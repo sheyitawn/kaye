@@ -224,17 +224,45 @@ The information form | 15 | U | Say when to carry the inverse of P instead | TH 
     title: 'Nonlinear fusion on the boat',
     why: 'Real sensors are nonlinear, biased and sometimes wrong. This unit builds the GPS, compass and gyro filter for your boat.',
     lessons: `
-What a bend does to a Gaussian | 12 | U | Show why linear filters fail on range and bearing | LA 10.1 10.2 12.1 12.2; BF 4.1; G2
-The extended Kalman filter | 14 | A | Linearise a measurement and run one update | LA 10.3; TH 3.3; BF 4.2
-A heading and position filter for the boat | 15 | C | Fuse GNSS, compass and gyro, including the wrap at 360° | LA 12.3; G2 G3 G12
-The unscented filter | 12 | A | Pick sigma points and say what they buy you | LA 11.1 11.2 11.3~ 11.4; BF 4.2; G2
-The particle filter | 14 | A | Run predict, weight and resample, and spot particle starvation | TH 4.2 4.3~; BF 4.2; G2
-Choosing a nonlinear estimator | 12 | C | Defend a choice of filter for a sensor set and a computer | BF 4.3~ 4.4^
-Biases | 12 | C | Add a gyro bias to the state and check it can be observed | BF 5.1
-Wrong matches and outliers | 12 | A | Gate a measurement and compare robust methods | BF 5.2 5.3
-Rotations inside a filter | 14 | U | Explain why angles need special care and what an error-state filter does | BF 7.1~ 7.2~ 7.3~; G13
-Lie groups in practice | 15 | A | Use the exponential map to perturb and average rotations | BF 7.1 7.2 7.3; G13
-Point clouds, bundle adjustment and trajectories | 12 | R | Know which problem each large estimation method solves | BF 8^ 9^ 10^ A^`,
+A bend moves the average | 14 | U | Show what a bent rule does to a bell, and by how much a straight-line filter is off | LA 10.1 10.2 12.1; BF 4.1; G2
+The top isn’t the middle | 14 | C | Tell the most likely value from the average, and say which one a filter reports | BF 4.1
+A ruler at every tick | 14 | A | Run an extended Kalman filter for one number | LA 10.3 12.3; TH 3.3; BF 4.2
+The slope of a sensor | 15 | A | Write H for a distance, a bearing and a speed | LA 10.3 12.2; TH 3.3; G2
+One fix off a landmark | 14 | A | Run a whole update on a distance and a bearing | LA 12.2; TH 3.3; G2
+A boat that turns | 15 | A | Predict a curved motion, with the noise where it really enters | TH 3.3; BF 4.2; G2
+The bent filter in NumPy | 15 | C | Write the extended filter, and test its slopes against the bent rule | LA 10.3; G2
+When the ruler lies | 14 | C | Say beforehand when the straight line fails, and what helps | TH 3.3; BF 4.2; LA 12.2
+Lay the ruler again | 14 | A | Repeat the update until it stands on the top | BF 4.2
+Halfway between 359° and 1° | 14 | A | Subtract and average angles without falling off the edge | G2
+Three ways to know your heading | 14 | C | Choose heading sensors by how each one fails | G3 G12
+Drive a circle, fix the compass | 14 | A | Calibrate a compass from one full turn | G3 G12
+A gyro that drifts | 14 | A | Put the gyro’s bias into the state | BF 5.1; G3
+Can it be found at all? | 14 | C | Check whether an extra unknown leaves a trace of its own | BF 5.1
+What goes into the boat’s filter? | 14 | C | Choose state, inputs and readings for a real boat | LA 12.3; G2 G3 G12
+The boat’s filter, running | 15 | C | Run GNSS, compass and gyro together, through gaps and a turn past north | LA 12.3; G2 G3
+The antenna isn’t the boat | 14 | A | Correct for the antenna’s place and for late readings | G3; BF 4.2
+Ask a few points | 14 | A | Send chosen points through a bend, for one number | LA 11.1 11.2; BF 4.2; G2
+Points in every direction | 14 | A | Place and weigh points for a whole covariance | LA 11.1 11.3~; G2
+The unscented filter | 15 | A | Run a full round without a single slope | LA 11.3~ 11.4; BF 4.2; G2
+Ruler or points? | 14 | C | Compare two filters fairly | BF 4.2; G2; LA 12.2
+A swarm of guesses | 14 | A | Run predict and weigh with particles | TH 4.2; BF 4.2; G2
+Who gets copied? | 14 | A | Resample, and count how many guesses still matter | TH 4.2; BF 4.2; G2
+Why weights are allowed | 14 | U | Explain importance sampling, and get a weight from two curves | TH 4.2; G2
+When the swarm goes blind | 14 | C | Spot starvation and false certainty, and cure them | TH 4.2 4.3~; BF 4.2; G2
+Which filter for this job? | 14 | C | Defend a choice of filter for a sensor set and a computer | BF 4.2 4.3~; TH 3.3 4.3~
+Which buoy was that? | 14 | A | Match readings to landmarks, all together | BF 5.2
+Let two decide, the rest vote | 14 | A | Throw out wrong readings with RANSAC | BF 5.3
+Don’t believe the loud ones | 14 | A | Weigh a reading down by how far off it is | BF 5.3
+Learn the noise on the way | 14 | A | Estimate R from a log, or while driving | BF 5.3~; G2
+You can’t add two attitudes | 14 | U | Explain why a filter needs special care with rotations | BF 7.1~ 7.2~; G13
+Small turns lie flat | 15 | A | Use the exponential map to shake and average rotations | BF 7.1 7.2; G13
+Uncertain turns | 14 | A | Push doubt through a rotation, and join two uncertain ones | BF 7.3
+The banana, straightened | 14 | A | Describe the doubt of a pose where it is a plain bell | BF 7.1 7.3
+A box that only feels | 14 | U | Predict how fast an inertial sensor alone goes astray | G3 G13
+Estimate the error, not the thing | 15 | C | Explain and lay out an error-state filter | BF 7.2 7.3; G3 G13
+One cloud onto another | 14 | A | Lay two sets of points on top of each other | BF 8.1^ 8.2^
+Pull the loop shut | 14 | U | Spread the error of a closed loop over the whole trip | BF 4.3~ 8.3^
+Everything at once, and fast | 14 | U | Say which large problem is which, and why it can be solved at all | BF 4.3~ 4.4^ 9^ 10^ A^`,
   },
   {
     title: 'State feedback and observers',

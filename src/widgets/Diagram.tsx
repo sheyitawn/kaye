@@ -27,6 +27,22 @@ import { Four } from './Four'
 import type { FourSetup } from '../engine/solve'
 import { InOut, type InOutParams } from './InOut'
 import { Network, type NetworkParams } from './Network'
+import { Bent, type BentParams } from './Bent'
+import { Ask, type AskParams } from './Ask'
+import { Fix, type FixParams } from './Fix'
+import { Fan, type FanParams } from './Fan'
+import { Dial, type DialParams } from './Dial'
+import { Swing, type SwingParams } from './Swing'
+import { Helm, type HelmParams } from './Helm'
+import { Voyage, type VoyageParams } from './Voyage'
+import { Comb, type CombParams } from './Comb'
+import { Swarm, type SwarmParams } from './Swarm'
+import { Vote, type VoteParams } from './Vote'
+import { Tags, type TagsParams } from './Tags'
+import { Spin, type SpinParams } from './Spin'
+import { Overlay, type OverlayParams } from './Overlay'
+import { Relax, type RelaxParams } from './Relax'
+import { Pattern, type PatternParams } from './Pattern'
 import { Pilot, type PilotParams } from './Pilot'
 import { Schedule, type ScheduleParams } from './Schedule'
 import { Blocks, type BlocksParams } from './Blocks'
@@ -541,6 +557,54 @@ export function Diagram({
       break
     case 'fleet':
       body = <Fleet params={p as unknown as FleetParams} />
+      break
+    case 'ask':
+      body = <Ask params={p as unknown as AskParams} />
+      break
+    case 'bent':
+      body = <Bent params={p as unknown as BentParams} />
+      break
+    case 'fix':
+      body = <Fix params={p as unknown as FixParams} />
+      break
+    case 'fan':
+      body = <Fan params={p as unknown as FanParams} />
+      break
+    case 'dial':
+      body = <Dial params={p as unknown as DialParams} />
+      break
+    case 'swing':
+      body = <Swing params={p as unknown as SwingParams} />
+      break
+    case 'helm':
+      body = <Helm params={p as unknown as HelmParams} />
+      break
+    case 'voyage':
+      body = <Voyage params={p as unknown as VoyageParams} />
+      break
+    case 'comb':
+      body = <Comb params={p as unknown as CombParams} />
+      break
+    case 'swarm':
+      body = <Swarm params={p as unknown as SwarmParams} />
+      break
+    case 'vote':
+      body = <Vote params={p as unknown as VoteParams} />
+      break
+    case 'tags':
+      body = <Tags params={p as unknown as TagsParams} />
+      break
+    case 'spin':
+      body = <Spin params={p as unknown as SpinParams} />
+      break
+    case 'overlay':
+      body = <Overlay params={p as unknown as OverlayParams} />
+      break
+    case 'relax':
+      body = <Relax params={p as unknown as RelaxParams} />
+      break
+    case 'pattern':
+      body = <Pattern params={p as unknown as PatternParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />
