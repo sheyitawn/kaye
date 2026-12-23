@@ -28,3 +28,16 @@
 **Not verified:** the full papers behind some numbers. Lesser 2007, Lundh 2017, Schmucker 2014, Stadelmaier 2024, Schoenfeld 2013, Klein 2011 and Young and Karr 2011 were read as open copies, abstracts or extracts, the American beta-carotene trial through its centre’s news page, and the Spanish trial’s story through two commentaries. The drawer, the towns, the dish and several exercises use made-up numbers, and say so.
 
 **Episode.** “Twenty people in a hospital”, 11 minutes. A speech recogniser heard 80% of the words again, which is the usual range for these voices; nobody has listened to it from start to end.
+
+## Unit 3, From the plate to the blood
+13 lessons, 187 minutes, 61 cards, 20 problems, 14 reading chunks, 23 diagrams.
+
+- New diagrams: `gut` (send a bite down the tube, mark the helpers, run the clock), `wall` (doors, pumps and fuel in a cell wall), `orders` (switch nerves and hormones off and see what stops), `culprit` (find one food in a diary, or plan the days that find it), `unfold` (the gut slit open, next to a door and a tennis court), and eight plots on emptying, mucus, acid, droplets, carriers, fat in the blood, kidneys and water. The engine behind them has its own tests.
+- Every puzzle was solved by hand in the running app, and all 23 pictures were looked at in dark mode, half of them in light mode too.
+- Four independent readers went through lessons, exercises and reading guide and worked every number out again. No marked answer was wrong. Their roughly two hundred remarks were weighed one by one and nearly all taken over. The serious ones concern health: anaphylaxis was described as if only a collapse counted; a positive allergy test could have tempted a parent to try the food at home; inflammatory bowel disease was described as if it always bled; the test of eight suspects gave no warning about allergies; heartburn needed a clearer word about the heart.
+- **Slips in the sources that the unit names or avoids:** Human Nutrition gives the lining of the gut as a tennis court and OpenStax gives about 200 m² (a review of 2014 measured about 32); Intermediate Nutrition says ten bacteria for every human cell, Human Nutrition writes the same in powers of ten (a 2016 estimate comes to about 1.3); Human Nutrition gives the brain 1,300 kilograms, and says fibre increases transit time. The much-quoted 68% for lactose malabsorption comes from a review that was retracted in January 2025; lesson 12 says so.
+- 1,053 texts drawn at phone width: no broken equation, nothing cut off.
+
+**Not verified:** most of the papers were read as abstracts, not in full (open copies: the muffin study, the bacteria count, the Fulani study, the allergy guide of 2025). That a flour mill can carry traces of gluten, that small children can choke on whole nuts, and a few everyday remarks are common advice without a citation of their own. The curves between measured points, the hormone puzzle, the diaries and several exercises use made-up numbers, and say so. This unit teaches how the gut works; it doesn’t replace a doctor, and says where one is needed.
+
+**Episode.** “One spoonful of rice and beans”, 12 minutes. A speech recogniser heard 82% of the words again, which is the usual range for these voices; nobody has listened to it from start to end.

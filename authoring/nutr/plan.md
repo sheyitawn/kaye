@@ -131,22 +131,23 @@ Coffee kills, coffee saves. Before the first piece of advice comes the question 
 
 #### Unit 3: From the plate to the blood
 
-A mouthful of jollof is still outside your body. Here’s the seven-metre route, and what decides what gets in. 12 lessons, 149 minutes.
+A mouthful of jollof is still outside your body. Here’s the route it takes, and what decides what gets in. 13 lessons, 187 minutes.
 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
-| 1. A tube with a purpose | 12 | Place the organs of digestion in order and give each one its job | understand | HN 2.1 2.2 2.3; IN 3.1 |
-| 2. Mouth to stomach | 12 | Follow a bite through chewing, swallowing and the stomach | understand | HN 2.3; IN 3.2 3.3 |
-| 3. Acid, and what guards against it | 12 | Explain how the stomach digests without digesting itself, and how an ulcer starts | understand | IN 3.3 5.1; HN 18.4~ |
-| 4. Where the work is done | 13 | Say what bile, bicarbonate and the enzymes of the pancreas each do | understand | HN 2.3; IN 3.4 3.5 |
-| 5. A carpet of folds | 13 | Work out what folds, villi and microvilli do to the area | apply | HN 2.3; IN 4.1 4.2 |
-| 6. Four ways through a wall | 13 | Tell diffusion, helped diffusion and pumped transport apart | apply | IN 4.2 4.3 |
-| 7. Two roads out | 12 | Say which nutrients go through the liver first and which take the lymph | understand | IN 4.4 4.6 4.7; HN 2.4~ |
-| 8. Tenants in the last metre | 13 | Explain what bacteria make of what you can’t digest | understand | IN 3.6; HN 2.3; GF sonnenburg-2021 |
-| 9. Blood, kidneys, and the way out | 12 | Follow a nutrient round the blood and a waste product out | understand | HN 2.4 2.8 2.6~ |
-| 10. Who gives the orders? | 12 | Say how nerves and hormones steer digestion | understand | HN 2.5~ 2.7; IN 3.5 |
-| 11. When the gut complains | 13 | Tell reflux, irritable bowel, inflammation and coeliac disease apart by their causes | apply | HN 18.4; IN 5.2~ 5.3 5.4~ 5.5 5.6~ 5.7^ |
-| 12. Lactose, gluten, allergy | 12 | Tell an intolerance from an allergy, and a test from a fashion | create or judge | HN 18.4 18.2~; IN 5.5; CC 6.6~ |
+| 1. A tube with a purpose | 13 | Place the organs of digestion in order and give each one its job | understand | HN 2.1 2.2 2.3; IN 3.1; GF asnicar-2021 ap-23 |
+| 2. Mouth to stomach | 13 | Follow a bite through chewing, swallowing and the stomach | understand | HN 2.3; IN 3.2 3.3; GF cassady-2009 parker-2017 ap-23 |
+| 3. Acid, and what guards against it | 14 | Explain how the stomach digests without digesting itself, and how an ulcer starts | understand | IN 3.3 5.1; HN 18.4~; GF marshall-1984 marshall-1985 hooi-2017 niddk-gut |
+| 4. Where the work is done | 15 | Say what bile, bicarbonate and the enzymes of the pancreas each do | understand | HN 2.3; IN 3.4 3.5 5.2~; GF ap-23 |
+| 5. A carpet of folds | 14 | Work out what folds, villi and microvilli do to the area | apply | HN 2.3; IN 3.4 4.1; GF helander-2014 |
+| 6. Four ways through a wall | 15 | Tell diffusion, helped diffusion, pumped transport and swallowing apart | apply | IN 4.1 4.2 4.3 4.4; GF ap-23 |
+| 7. Two roads out | 14 | Say which nutrients go through the liver first and which take the lymph | understand | IN 4.4 4.6 4.7; HN 2.4~ |
+| 8. Tenants in the last stretch | 15 | Explain what bacteria make of what you can’t digest, and when a microbe in a bottle has earned its name | understand | IN 3.6; HN 2.3; GF sender-2016 sonnenburg-2021 fermented-foods-2021 obafemi-2022 probiotics-cdiff-2025 |
+| 9. Blood, kidneys, and the way out | 15 | Follow a nutrient round the blood and a waste product out | understand | HN 2.4 2.8 2.6~; GF ap-25 ap-19-4 niddk-gut |
+| 10. Who gives the orders? | 14 | Say how nerves and hormones steer digestion | understand | HN 2.5~ 2.7; IN 3.4; GF ap-23 |
+| 11. When the gut complains | 15 | Tell reflux, irritable bowel, inflammation and coeliac disease apart by their causes | apply | HN 18.4; IN 5.3 5.4~ 5.5 5.6~ 5.7^; GF valentini-2023 monash-fodmap niddk-gut |
+| 12. Lactose and gluten: how much, not whether | 15 | Work out how much milk sugar goes down well, and say what a blind test found about wheat | apply | HN 18.4; IN 5.5; CC 6.6~; GF shaukat-2010 efsa-lactose-2010 storhaug-retraction anguita-ruiz-2020 mattar-2012 vicente-2019 singh-2018 skodje-2018 |
+| 13. Allergy, and tests worth having | 15 | Tell an allergy from an intolerance, and a test from a fashion | create or judge | HN 18.4 18.2~; GF venter-2025 stapel-2008 leap-2015 fda-allergens |
 
 #### Unit 4: Sugar, starch and fibre
 

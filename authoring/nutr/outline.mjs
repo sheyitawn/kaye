@@ -43,20 +43,21 @@ Read one paper, start to end | 15 | C | Read a trial and write its verdict in fi
   },
   {
     title: 'From the plate to the blood',
-    why: 'A mouthful of jollof is still outside your body. Here’s the seven-metre route, and what decides what gets in.',
+    why: 'A mouthful of jollof is still outside your body. Here’s the route it takes, and what decides what gets in.',
     lessons: `
-A tube with a purpose | 12 | U | Place the organs of digestion in order and give each one its job | HN 2.1 2.2 2.3; IN 3.1
-Mouth to stomach | 12 | U | Follow a bite through chewing, swallowing and the stomach | HN 2.3; IN 3.2 3.3
-Acid, and what guards against it | 12 | U | Explain how the stomach digests without digesting itself, and how an ulcer starts | IN 3.3 5.1; HN 18.4~
-Where the work is done | 13 | U | Say what bile, bicarbonate and the enzymes of the pancreas each do | HN 2.3; IN 3.4 3.5
-A carpet of folds | 13 | A | Work out what folds, villi and microvilli do to the area | HN 2.3; IN 4.1 4.2
-Four ways through a wall | 13 | A | Tell diffusion, helped diffusion and pumped transport apart | IN 4.2 4.3
-Two roads out | 12 | U | Say which nutrients go through the liver first and which take the lymph | IN 4.4 4.6 4.7; HN 2.4~
-Tenants in the last metre | 13 | U | Explain what bacteria make of what you can’t digest | IN 3.6; HN 2.3; GF sonnenburg-2021
-Blood, kidneys, and the way out | 12 | U | Follow a nutrient round the blood and a waste product out | HN 2.4 2.8 2.6~
-Who gives the orders? | 12 | U | Say how nerves and hormones steer digestion | HN 2.5~ 2.7; IN 3.5
-When the gut complains | 13 | A | Tell reflux, irritable bowel, inflammation and coeliac disease apart by their causes | HN 18.4; IN 5.2~ 5.3 5.4~ 5.5 5.6~ 5.7^
-Lactose, gluten, allergy | 12 | C | Tell an intolerance from an allergy, and a test from a fashion | HN 18.4 18.2~; IN 5.5; CC 6.6~`,
+A tube with a purpose | 13 | U | Place the organs of digestion in order and give each one its job | HN 2.1 2.2 2.3; IN 3.1; GF asnicar-2021 ap-23
+Mouth to stomach | 13 | U | Follow a bite through chewing, swallowing and the stomach | HN 2.3; IN 3.2 3.3; GF cassady-2009 parker-2017 ap-23
+Acid, and what guards against it | 14 | U | Explain how the stomach digests without digesting itself, and how an ulcer starts | IN 3.3 5.1; HN 18.4~; GF marshall-1984 marshall-1985 hooi-2017 niddk-gut
+Where the work is done | 15 | U | Say what bile, bicarbonate and the enzymes of the pancreas each do | HN 2.3; IN 3.4 3.5 5.2~; GF ap-23
+A carpet of folds | 14 | A | Work out what folds, villi and microvilli do to the area | HN 2.3; IN 3.4 4.1; GF helander-2014
+Four ways through a wall | 15 | A | Tell diffusion, helped diffusion, pumped transport and swallowing apart | IN 4.1 4.2 4.3 4.4; GF ap-23
+Two roads out | 14 | U | Say which nutrients go through the liver first and which take the lymph | IN 4.4 4.6 4.7; HN 2.4~
+Tenants in the last stretch | 15 | U | Explain what bacteria make of what you can’t digest, and when a microbe in a bottle has earned its name | IN 3.6; HN 2.3; GF sender-2016 sonnenburg-2021 fermented-foods-2021 obafemi-2022 probiotics-cdiff-2025
+Blood, kidneys, and the way out | 15 | U | Follow a nutrient round the blood and a waste product out | HN 2.4 2.8 2.6~; GF ap-25 ap-19-4 niddk-gut
+Who gives the orders? | 14 | U | Say how nerves and hormones steer digestion | HN 2.5~ 2.7; IN 3.4; GF ap-23
+When the gut complains | 15 | A | Tell reflux, irritable bowel, inflammation and coeliac disease apart by their causes | HN 18.4; IN 5.3 5.4~ 5.5 5.6~ 5.7^; GF valentini-2023 monash-fodmap niddk-gut
+Lactose and gluten: how much, not whether | 15 | A | Work out how much milk sugar goes down well, and say what a blind test found about wheat | HN 18.4; IN 5.5; CC 6.6~; GF shaukat-2010 efsa-lactose-2010 storhaug-retraction anguita-ruiz-2020 mattar-2012 vicente-2019 singh-2018 skodje-2018
+Allergy, and tests worth having | 15 | C | Tell an allergy from an intolerance, and a test from a fashion | HN 18.4 18.2~; GF venter-2025 stapel-2008 leap-2015 fda-allergens`,
   },
   {
     title: 'Sugar, starch and fibre',

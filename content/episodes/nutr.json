@@ -1072,5 +1072,552 @@
     ],
     "audioUrl": "audio/nutr-ep-twenty-in-a-hospital.mp3",
     "seconds": 635.5
+  },
+  {
+    "id": "nutr-ep-spoonful-of-rice-and-beans",
+    "moduleId": "nutr",
+    "unitId": "nutr-u3",
+    "type": "primer",
+    "title": "One spoonful of rice and beans",
+    "minutes": 12,
+    "preQuestion": "You’ve swallowed a mouthful of rice and beans. Is it in your body now?",
+    "chapters": [
+      {
+        "title": "A road right through you",
+        "startLine": 0
+      },
+      {
+        "title": "A tap at the bottom",
+        "startLine": 13
+      },
+      {
+        "title": "Soap",
+        "startLine": 32
+      },
+      {
+        "title": "The carpet",
+        "startLine": 42
+      },
+      {
+        "title": "The tenants",
+        "startLine": 56
+      },
+      {
+        "title": "One drop, ninety foods",
+        "startLine": 70
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "What are you eating?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Rice and beans. With a bit of stew. Here, watch. I take a spoonful, I chew, I swallow. Gone. Now tell me, where is it?",
+        "time": 2.43
+      },
+      {
+        "speaker": "HOST",
+        "text": "In you.",
+        "time": 10.7
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Are you sure?",
+        "time": 11.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "Where else would it be?",
+        "time": 12.88
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Think of the road from Lagos to Cotonou. You’re driving a lorry full of rice, and you come to the border. There’s a stretch there where you’ve left one country and you’re not in the next one yet. There are fences on both sides. You can drive along it as far as you like. The rice is only in the country when somebody’s opened a gate and let it through.",
+        "time": 15.11
+      },
+      {
+        "speaker": "HOST",
+        "text": "And my belly’s the road.",
+        "time": 37.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Your belly’s got a road running right through it. In at the top, out at the bottom, about five metres long. And what’s on that road is still outside. If a bead goes in at one end, it comes out at the other, and it’s never been in you at all. It’s only been past.",
+        "time": 39.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "So when I say I’ve eaten something.",
+        "time": 57.1
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ve put it on the road. What gets through the fence is another matter.",
+        "time": 60.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "And why should I care? It’s worked so far. I’ve never had to think about it.",
+        "time": 65.77
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because this is where people get sold things. Drinks for your belly. Diets for your belly. Blood tests with a long list of food you’re suddenly not allowed any more. If you know the road, and you know the gates, you can see which of that is nonsense. And you’ll know when a bellyache is just beans, and when it’s time for a doctor.",
+        "time": 72.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "Good. Then let’s go. We’re in the mouth.",
+        "time": 92.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In the mouth you do two things. You make it small, and you make it wet. Small matters more than you’d think. There was a study with almonds. The same almonds for everybody, but some had to chew each mouthful ten times, and some had to chew it forty times. And they looked at what came out at the other end.",
+        "time": 96.73
+      },
+      {
+        "speaker": "HOST",
+        "text": "Somebody’s job, that.",
+        "time": 116.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Somebody’s job. After ten chews, more of the fat came out again. It had gone the whole way, still locked up in little bits of nut. Nobody’d opened the box.",
+        "time": 118.06
+      },
+      {
+        "speaker": "HOST",
+        "text": "So my mother was right. Chew.",
+        "time": 129.21
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "With nuts, she was right. Then you swallow, and that’s the last thing you decide. From there on it runs by itself. A few seconds, and it’s in the stomach. And what do you think the stomach’s for?",
+        "time": 131.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "Digesting.",
+        "time": 144.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A bit. Mostly, it’s a car park. You eat in twenty minutes, and the next bit of the road needs hours. So somebody has to hold it all back, and let it out slowly. There’s a tap at the bottom, and it opens for about a teaspoon at a time. Less than that, even.",
+        "time": 145.85
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the acid?",
+        "time": 162.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The acid’s for two things. It kills most of the germs you’ve swallowed along with it. And it takes meat and beans apart, so that they can be cut up. And that’s odd, isn’t it? You’re made of meat, too.",
+        "time": 164.19
+      },
+      {
+        "speaker": "HOST",
+        "text": "I never thought about that. Why doesn’t it eat itself?",
+        "time": 177.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because of a coat of slime with something in it that takes the acid away. And because the lining’s new every few days. And the thing that cuts protein is sent out switched off. It’s only switched on when it’s well away from the wall.",
+        "time": 181.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if the slime gets thin?",
+        "time": 196.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you can get a sore in there. An ulcer. And for a very long time people were told, that’s your nerves. That’s the pepper. Then two doctors in Australia kept seeing the same little bacteria under the microscope, in one patient after another. More than half of them, out of a hundred.",
+        "time": 199.59
+      },
+      {
+        "speaker": "HOST",
+        "text": "That doesn’t prove the bacteria did it. We had that last time.",
+        "time": 218.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Exactly. Seeing them there isn’t enough. So one healthy person drank the stuff.",
+        "time": 223.37
+      },
+      {
+        "speaker": "HOST",
+        "text": "Drank it? The bacteria?",
+        "time": 228.61
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On purpose. Ten days later the stomach was inflamed.",
+        "time": 230.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it’s not the pepper.",
+        "time": 234.14
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s not the pepper. It’s those bacteria, or it’s certain painkillers. And both of those can be dealt with. That’s what I mean. If you know how the wall’s protected, you ask a better question than, what did I eat?",
+        "time": 236.55
+      },
+      {
+        "speaker": "HOST",
+        "text": "So now it goes through the tap.",
+        "time": 250.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now it’s in the small intestine, and it’s sour, and that’s no good, because everything that works down there would be ruined by acid. So the wall tastes it, and sends a message, and the pancreas answers. It pours in something like baking soda.",
+        "time": 253.73
+      },
+      {
+        "speaker": "HOST",
+        "text": "It tastes it?",
+        "time": 270.33
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "More or less. And it tastes the fat, too, and sends a second message. And then the gallbladder squeezes. You know what comes out of that?",
+        "time": 271.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "Bile. The bitter stuff, when you’re cleaning a chicken.",
+        "time": 280.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the one. And what’s it for? You’ve got red oil on your plate after the stew. You put it under the tap. What happens?",
+        "time": 284.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nothing. It just runs off. You need soap.",
+        "time": 293.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You need soap. And bile is soap. It takes the oil and breaks it into tiny drops, and now there’s something to get hold of. It doesn’t digest anything itself. It just makes a lot of small out of a little big.",
+        "time": 296.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then come the ones that cut.",
+        "time": 311.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then come the ones that cut. Starch into sugar, protein into short bits, fat into pieces. And only now, after all that, is anything small enough for the gates.",
+        "time": 314.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "So, the gates. How do they fit all that into one belly?",
+        "time": 326.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "By folding. If the inside were smooth, like a hose, you’d have about as much wall as a small table. But it’s folded, and on the folds there are little fingers, like the pile on a carpet, and on the fingers there are more little fingers. And if you count all that, how big is it, do you think?",
+        "time": 331.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "I know this one. A tennis court. I learned that at school.",
+        "time": 350.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Plenty of people did. It’s in the textbooks. It’s in one of the books this course is built on. And then in Sweden, two people sat down and measured it again. And it’s about half a badminton court.",
+        "time": 355.34
+      },
+      {
+        "speaker": "HOST",
+        "text": "No!",
+        "time": 368.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Thirty square metres or so. A good-sized room.",
+        "time": 369.1
+      },
+      {
+        "speaker": "HOST",
+        "text": "So who came up with the tennis court?",
+        "time": 372.76
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The numbers behind it were patchy, and then it seems one book just took it from another. It happens. It’s still an enormous carpet, for something that fits under your shirt.",
+        "time": 376.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. And now my rice wants to get in.",
+        "time": 387.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now it’s sugar, and it wants to get in. And there’s a wall made of fat in the way, and sugar and fat don’t mix. So it needs a gate. And not just a gate. If the gate only swung open, then half of it would stay outside, because it’d just even out. So there are pumps. They grab the sugar and carry it in, right down to the last bit. That costs energy. Your body pays to get paid.",
+        "time": 391.71
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then it’s in my blood.",
+        "time": 417.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then it’s in your blood, and it goes to the liver first. Nearly everything does. The liver has a look, takes its share, and sends the rest on. Only the fat goes round the back. It’s packed into parcels that are too big for the small blood vessels, so they take the drains, and come up under your collarbone.",
+        "time": 420.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "So after my stew, there’s fat going round in me.",
+        "time": 439.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For hours. If a nurse says, come without breakfast, that may well be the reason. They don’t want to measure the stew.",
+        "time": 444.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the beans?",
+        "time": 452.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The beans are the best bit. There’s something in beans that you can’t cut. You haven’t got the scissors. So it goes right on, past all the gates, into the last stretch. And somebody’s waiting there.",
+        "time": 453.71
+      },
+      {
+        "speaker": "HOST",
+        "text": "The bacteria.",
+        "time": 466.76
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Thirty-eight trillion of them. In people who’ve never been told. You’ll have heard there are ten of them for every one of you.",
+        "time": 468.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ten times more bacteria than me. Yes. I’m sure I’ve read that somewhere.",
+        "time": 475.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Somebody in the seventies did that on the back of an envelope. One sentence. And then it was copied for forty years. When somebody worked it out again, it was about the same number. Roughly one of them for one of you.",
+        "time": 480.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "You’re ruining everything I know today.",
+        "time": 494.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "But look at what they do. They eat what you couldn’t, and they pay rent. They make small acids that feed the wall they’re living on. And they make gas. So when you eat beans, and then in the afternoon, you know.",
+        "time": 497.18
+      },
+      {
+        "speaker": "HOST",
+        "text": "I know.",
+        "time": 510.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s nothing to worry about. That’s the tenants having lunch.",
+        "time": 511.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ll tell that to the people in the danfo.",
+        "time": 515.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if somebody sells you new tenants, in a bottle, then ask, for what? Which bacteria, for which trouble, and who tried it? There’s one use with a lot of trials behind it. People who have to take antibiotics can get a nasty kind of diarrhoea. With the right ones, fewer of them do. About one person spared for every sixty or so who take it. And even there, the people who added it all up say they aren’t very sure.",
+        "time": 519.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "One in sixty. That’s not what it says on the bottle.",
+        "time": 546.74
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. That’s not what it says on the bottle.",
+        "time": 551.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "You said something about a blood test.",
+        "time": 556.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You send in one drop of blood, and some money, and you get a list. Ninety foods. Twenty of them in red. Milk, egg, rice. Don’t eat those. And people do it. They come home with that list, and there’s hardly anything left to cook.",
+        "time": 558.98
+      },
+      {
+        "speaker": "HOST",
+        "text": "And it’s wrong?",
+        "time": 574.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What it measures is real. It measures whether your blood knows the food. And your blood knows rice because you’ve been eating rice. That’s all it says. The allergy doctors in Europe looked into it years ago, and said, please don’t use that.",
+        "time": 575.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "So if I really think something’s not good for me?",
+        "time": 591.19
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then there are two very different things. If your lips swell up, or you get a rash within minutes, that sounds like an allergy. That’s for a doctor, and you don’t try it again at home. And if somebody can’t breathe properly, or goes faint, that’s an emergency. You don’t wait and see. But if your belly blows up a few hours after a big glass of milk, that’s something else. You’ve not got enough of one kind of scissors. And then it’s not, never again. It’s, how much? A lot of people who can’t take a litre can take a cup just fine.",
+        "time": 595.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "And how do I find out? If it’s only wind, I mean.",
+        "time": 629.2
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "If it’s only wind, you leave it out for a bit. And then you try again. Everybody forgets the second half. And if you can, get somebody else to pour, so that you don’t know which day it is.",
+        "time": 633.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "Like last time. Blind.",
+        "time": 646.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Just like last time. There was a study with people who were sure they couldn’t take gluten. They didn’t have the illness, they just felt bad after bread. They got the same bar three times, once with gluten, once with something else that’s also in wheat and in onions, once with neither. And the gluten did no worse than the one with nothing in it.",
+        "time": 647.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it wasn’t the gluten.",
+        "time": 669.88
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On average, no. A few did feel worst after it. But listen. If somebody might have the real illness, coeliac disease, then don’t cut out bread first. Get the blood test first. Otherwise it can’t find anything.",
+        "time": 672.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "And when do I stop trying things out, and go?",
+        "time": 687.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "If there’s blood. If you’re losing weight and you don’t know why. If you can’t swallow properly. Then you don’t keep a diary first. You go. And if it just drags on for weeks, you go as well.",
+        "time": 692.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. Three things to take home.",
+        "time": 704.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One. What you’ve swallowed is still outside. What counts is what gets through the wall, and for that it has to be small. So chew your nuts. Two. A number doesn’t get truer by being copied. The tennis court wasn’t one, and it was never ten to one. And three. Leave it out, then try it again. And don’t buy a list.",
+        "time": 708.03
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 728.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time we’ll follow just one thing through the gate. Sugar. Why your blood’s in such a hurry to get rid of it, and what’s so different about a glass of juice and an orange.",
+        "time": 730.36
+      }
+    ],
+    "takeaways": [
+      "What you’ve swallowed is still outside. It counts once it’s small enough to get through the wall.",
+      "A number doesn’t get truer by being copied: the gut isn’t a tennis court, and there aren’t ten bacteria for every cell of yours.",
+      "With an ordinary bellyache: leave it out, then try it again. Blood, weight loss, trouble swallowing, or lips that swell belong in a doctor’s hands."
+    ],
+    "showNotes": "Goes with unit 3, From the plate to the blood. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Human Nutrition: 2020 Edition, University of Hawai‘i, chapters 2 and 18",
+        "url": "https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/2-the-digestive-system/"
+      },
+      {
+        "title": "Lindshield, Intermediate Nutrition, chapters 3 to 5 (LibreTexts)",
+        "url": "https://med.libretexts.org/Bookshelves/Nutrition/Intermediate_Nutrition_(Lindshield)"
+      },
+      {
+        "title": "OpenStax, Anatomy and Physiology 2e, chapter 23",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach"
+      },
+      {
+        "title": "Helander and Fändriks 2014, Surface area of the digestive tract: revisited, Scandinavian Journal of Gastroenterology 49",
+        "url": "https://doi.org/10.3109/00365521.2014.898326"
+      },
+      {
+        "title": "Sender, Fuchs and Milo 2016, Revised Estimates for the Number of Human and Bacteria Cells in the Body, PLoS Biology 14",
+        "url": "https://doi.org/10.1371/journal.pbio.1002533"
+      },
+      {
+        "title": "Cassady and others 2009, Mastication of almonds, American Journal of Clinical Nutrition 89",
+        "url": "https://doi.org/10.3945/ajcn.2008.26669"
+      },
+      {
+        "title": "Marshall and Warren 1984, Unidentified curved bacilli in the stomach, The Lancet 1",
+        "url": "https://doi.org/10.1016/s0140-6736(84)91816-6"
+      },
+      {
+        "title": "Marshall and others 1985, Attempt to fulfil Koch’s postulates, Medical Journal of Australia 142",
+        "url": "https://doi.org/10.5694/j.1326-5377.1985.tb113443.x"
+      },
+      {
+        "title": "Esmaeilinezhad and others 2025, Probiotics for the prevention of C. difficile-associated diarrhoea, Cochrane review CD006095",
+        "url": "https://doi.org/10.1002/14651858.cd006095.pub5"
+      },
+      {
+        "title": "Skodje and others 2018, Fructan, Rather Than Gluten, Induces Symptoms, Gastroenterology 154",
+        "url": "https://doi.org/10.1053/j.gastro.2017.10.040"
+      },
+      {
+        "title": "Stapel and others 2008, Testing for IgG4 against foods is not recommended, Allergy 63",
+        "url": "https://doi.org/10.1111/j.1398-9995.2008.01705.x"
+      },
+      {
+        "title": "Shaukat and others 2010, Effective management strategies for lactose intolerance, Annals of Internal Medicine 152",
+        "url": "https://doi.org/10.7326/0003-4819-152-12-201006150-00241"
+      }
+    ],
+    "reviewNotes": [
+      "Illustrations, not reports: the lorry at the border, the oil on the plate, the test with ninety foods and twenty in red.",
+      "About five metres in the living, and about 30 square metres (32 for the whole tract, half a badminton court): Helander and Fändriks 2014. The smooth tube would be about a quarter of a square metre (worked out in lesson 5), hence “a small table”.",
+      "Almonds: Cassady and others 2009, 13 adults, 55 g, chewed 10, 25 or 40 times. More fat in the stool after 10 chews than after 25 or 40.",
+      "“About a teaspoon at a time, less even”: the textbook gives about 3 ml per wave; a teaspoon is 5 ml.",
+      "The bacteria in the stomach: 1984 paper with 100 patients; in 58 of them the bacteria were seen; the 1985 paper describes one volunteer, inflamed on day ten.",
+      "38 trillion bacteria and about as many cells: Sender and others 2016, 38 against 30 trillion, uncertain by a quarter. The older figure goes back to one sentence of 1972, as the authors show.",
+      "One spared for every sixty or so: Cochrane review 2025, 65 (48 to 97), certainty rated low.",
+      "Gluten: Skodje and others 2018, 59 people who avoided gluten and didn’t have coeliac disease. Average complaints: gluten 33, fructan 39, placebo 34. 13 of 59 were worst after gluten.",
+      "IgG: European task force 2008; the authors write that IgG4 shows exposure, not allergy or intolerance.",
+      "The signs for a doctor: US National Institute of Diabetes and Digestive and Kidney Diseases, pages on reflux and irritable bowel; Human Nutrition, chapter 18. For breathing trouble and fainting after a food: US Food and Drug Administration, page on food allergies; Venter and others 2025."
+    ],
+    "audioUrl": "audio/nutr-ep-spoonful-of-rice-and-beans.mp3",
+    "seconds": 742.3
   }
 ]

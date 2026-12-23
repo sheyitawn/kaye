@@ -23,6 +23,7 @@ import { STAY_MODELS } from './stayPlots'
 import { TRUST_MODELS } from './trustPlots'
 import { FOOD_MODELS } from './foodPlots'
 import { STUDY_MODELS } from './studyPlots'
+import { GUT_MODELS } from './gutPlots'
 import { alias, convolve, correlate, decibels, gainAt, invert, normals, notch, recurse, sd, spectrum, windowedSinc } from './signals'
 
 export type Pt = [number, number]
@@ -33,7 +34,7 @@ export interface PlotResult {
   second?: Pt[]
   /** Dashed helper lines: a target, a slope. */
   /** near: the x where the name stands, if the end of the curve is a poor place; below: under the curve there. */
-  refs?: { label: string; points: Pt[]; near?: number; below?: boolean }[]
+  refs?: { label: string; points: Pt[]; near?: number; below?: boolean; after?: boolean }[]
   /** Separate readings, drawn as dots over the curve. */
   dots?: Pt[]
   /** Draws the curve as a row of stems: values that exist only at whole steps. */
@@ -518,7 +519,7 @@ export const blend: PlotModel = (input) => {
   }
 }
 
-export const MODELS = { loop, attenuation, spread, 'pid-error': pidError, odometry, 'flat-earth': flatEarth, stretch, gust: gustPlot, rolling, 'box-km': boxKm, alias: aliasPlot, average: averagePlot, steps: stepsPlot, filter: filterPlot, response: responsePlot, spectrum: spectrumPlot, match: matchPlot, echo: echoPlot, lagged, blend, ...MOTION_MODELS, ...STAY_MODELS, ...CALC_MODELS, ...CHANCE_MODELS, ...FILTER_MODELS, ...KALMAN_MODELS, ...BEND_MODELS, ...STEER_MODELS, ...MAP_MODELS, ...SEA_MODELS, ...ROAD_MODELS, ...MACHINE_MODELS, ...NET_MODELS, ...TRUST_MODELS, ...FOOD_MODELS, ...STUDY_MODELS, ...EVIDENCE_MODELS, ...LOOP_MODELS } as const
+export const MODELS = { loop, attenuation, spread, 'pid-error': pidError, odometry, 'flat-earth': flatEarth, stretch, gust: gustPlot, rolling, 'box-km': boxKm, alias: aliasPlot, average: averagePlot, steps: stepsPlot, filter: filterPlot, response: responsePlot, spectrum: spectrumPlot, match: matchPlot, echo: echoPlot, lagged, blend, ...MOTION_MODELS, ...STAY_MODELS, ...CALC_MODELS, ...CHANCE_MODELS, ...FILTER_MODELS, ...KALMAN_MODELS, ...BEND_MODELS, ...STEER_MODELS, ...MAP_MODELS, ...SEA_MODELS, ...ROAD_MODELS, ...MACHINE_MODELS, ...NET_MODELS, ...TRUST_MODELS, ...FOOD_MODELS, ...STUDY_MODELS, ...GUT_MODELS, ...EVIDENCE_MODELS, ...LOOP_MODELS } as const
 export type PlotModelName = keyof typeof MODELS
 
 /** Round numbers for axis ticks, about n of them. */

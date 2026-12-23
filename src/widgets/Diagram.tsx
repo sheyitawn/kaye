@@ -142,6 +142,12 @@ import { Shuffle, type ShuffleParams } from './Shuffle'
 import { Shelf, type ShelfParams } from './Shelf'
 import { Forest } from './Forest'
 import type { ClaimSetup, ForestSetup } from '../engine/studies'
+import { Gut, type GutParams } from './Gut'
+import { Wall } from './Wall'
+import { Orders } from './Orders'
+import { Culprit } from './Culprit'
+import { Unfold, type UnfoldParams } from './Unfold'
+import type { CulpritSetup, OrdersSetup, WallSetup } from '../engine/gut'
 import type { HuntSetup, MealSetup, PacketSetup } from '../engine/food'
 import { Faulttree } from './Faulttree'
 import { Risk, type RiskParams } from './Risk'
@@ -1009,6 +1015,21 @@ export function Diagram({
       break
     case 'forest':
       body = <Forest params={p as unknown as ForestSetup} />
+      break
+    case 'gut':
+      body = <Gut params={p as unknown as GutParams} />
+      break
+    case 'wall':
+      body = <Wall params={p as unknown as WallSetup} />
+      break
+    case 'orders':
+      body = <Orders params={p as unknown as OrdersSetup} />
+      break
+    case 'culprit':
+      body = <Culprit params={p as unknown as CulpritSetup} />
+      break
+    case 'unfold':
+      body = <Unfold params={p as unknown as UnfoldParams} />
       break
     case 'faulttree':
       body = <Faulttree params={p as unknown as FaultTreeSetup} />

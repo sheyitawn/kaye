@@ -197,7 +197,7 @@ function Panel({
         {refs.map((r) => {
           const p = r.points[r.points.length - 1]
           const by = r.near === undefined ? undefined : r.points.find((q) => q[0] >= r.near!)
-          if (by) return by[1] > yMax || by[1] < yMin ? null : <text key={r.label} x={x(by[0])} y={y(by[1]) + (r.below ? 15 : -6)} textAnchor={r.below ? 'start' : 'end'} className="svg-text halo" fontSize={10}>{r.label}</text>
+          if (by) return by[1] > yMax || by[1] < yMin ? null : <text key={r.label} x={x(by[0])} y={y(by[1]) + (r.below ? 15 : -6)} textAnchor={r.below || r.after ? 'start' : 'end'} className="svg-text halo" fontSize={10}>{r.label}</text>
           const flat = r.points[0][1] === p[1]
           // A curve that ends just above the line would run through its name: then the name goes below.
           const under = flat && runs.some((run) => { const q = run.line.at(-1); const gap = q ? y(p[1]) - y(q[1]) : 0; return gap > 3 && gap < 22 })
