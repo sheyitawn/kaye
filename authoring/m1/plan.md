@@ -506,22 +506,49 @@ GPS drops out under bridges and beside tall quays. This unit covers finding the 
 
 #### Unit 12: Guidance, navigation and control at sea
 
-Where control and estimation meet your hull. None of the books here covers this, so it rests on Fossen’s handbook slides and other gap fills. 12 lessons, 155 minutes.
+Where control and estimation meet your hull. None of the books here covers this, so it rests on Fossen’s handbook slides and other gap fills. 39 lessons, 542 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
-| 1. Forces on a hull | 12 | Reduce six degrees of freedom to surge, sway and yaw, and name added mass and damping | understand | G3 |
-| 2. The Nomoto model | 12 | Predict a turn from K and T | apply | G3 |
-| 3. Finding K and T from a test | 14 | Fit K and T to a zigzag or turning test from your logs | analyse or create | G3 G4 G5 |
-| 4. A heading autopilot | 14 | Place the poles of a PID heading loop on the Nomoto model | analyse or create | G4 · AM 11.2~ |
-| 5. Smooth turns: reference models | 12 | Shape a heading command the boat can follow | apply | G4 · AM 12.4~ |
-| 6. Line-of-sight guidance | 14 | Compute the desired course from cross-track error and lookahead | apply | G4 |
-| 7. Waypoints: when to turn for the next one | 12 | Choose a switching distance from speed and turning radius | apply | G4 |
-| 8. Current, crab angle and integral action | 14 | Explain the steady offset a current causes and remove it | analyse or create | G4 G15 |
-| 9. Thrusters and control allocation | 12 | Turn a surge force and a yaw moment into two thruster commands | apply | G3 G4 G5 |
-| 10. Wind, waves and what not to chase | 12 | Say which motion to correct and which to filter out | understand | G3 G4 |
-| 11. Heading, position and what happens when they fail | 12 | Choose sensors for a budget and plan for dropouts | analyse or create | G4 G12 |
-| 12. The whole loop in simulation | 15 | Run guidance, control and a filter on a simulated Otter | analyse or create | G5 |
+| 1. Where to, where am I, what to push? | 13 | Split a boat’s job into guidance, navigation and control, and pick the freedoms that matter | understand | G3 G4 |
+| 2. The water she takes along | 13 | Explain added mass and predict the slower start it causes | understand | G3 G4 |
+| 3. What holds her back | 13 | Work out a top speed from linear and quadratic drag | apply | G3 G4 |
+| 4. A boat in the bathtub | 14 | Scale a model test to full size with the Froude number | apply | G3 |
+| 5. Broadside, all by herself | 13 | Explain the Munk moment and read a three-freedom model | understand | G3 G4 |
+| 6. Does she hold her line? | 14 | Judge straight-line stability from four coefficients | apply | G3 G4 |
+| 7. Two numbers for a turn | 13 | Predict a turn from K and T | apply | G3 G4 |
+| 8. When two numbers aren’t enough | 13 | Say when the second-order model is needed, and scale K and T with speed | understand | G4 |
+| 9. First the wrong way | 14 | Describe the phases of a turn, the drift angle and the pivot point | understand | G3 G4 |
+| 10. How much room does a turn take? | 14 | Read a turning circle and plan the room for a turn | apply | G3 G4 |
+| 11. One push, two numbers | 14 | Fit K and T to a turning test from your logs | analyse or create | G4 G5 |
+| 12. Left, right, left | 14 | Run a zigzag test and read overshoot, K and T from it | apply | G3 G4 |
+| 13. Let go and see | 13 | Diagnose an unsteady boat with a pull-out and a spiral test | analyse or create | G3 G4 |
+| 14. How quick may the helm be? | 14 | Choose heading gains from K, T and the largest rudder order | apply | G4 · AM 11.2~ |
+| 15. A rudder can’t jump | 13 | Predict what angle and rate limits do to a heading loop | apply | G4 |
+| 16. Ask only for what she can do | 14 | Shape a heading command the boat can follow | apply | G4 · AM 12.4~ |
+| 17. Tell her in advance | 15 | Add feedforward for the turn and for the wind | apply | G4 · AM 12.4~ |
+| 18. How far off the line? | 13 | Compute along-track and cross-track error by a rotation | apply | G4 |
+| 19. Aim at a point ahead | 14 | Compute the desired course from cross-track error and lookahead | apply | G4 |
+| 20. How far ahead should she look? | 14 | Choose a lookahead distance that fits the autopilot | analyse or create | G4 |
+| 21. When to turn for the next one | 13 | Choose a switching distance from speed and turning radius | apply | G4 |
+| 22. Round the corner | 14 | Find the shortest path with a limited turning radius, and say what it asks of the boat | apply | G4 |
+| 23. Pointing isn’t going | 14 | Find the heading that holds a course in a current | apply | G4 G15 |
+| 24. The gap that stays | 15 | Explain the steady offset a current causes and remove it with an integral | analyse or create | G4 G15 |
+| 25. Let her learn the drift | 14 | Estimate the crab angle on the way, and compare it with the integral | analyse or create | G4 |
+| 26. Catch a drifting bottle | 13 | Choose a law for meeting a moving target | apply | G4 |
+| 27. A propeller in three curves | 15 | Compute thrust, torque and efficiency from a propeller’s curves | apply | G3 G4 |
+| 28. Behind the hull | 14 | Correct for wake and suction, and turn a wished thrust into a motor order | apply | G3 G4 |
+| 29. Two motors, two wishes | 14 | Turn a surge force and a yaw moment into two thruster commands | apply | G3 G4 G5 |
+| 30. More motors than wishes | 14 | Share a load among many thrusters with weights | apply | G4 |
+| 31. What the wind does | 14 | Compute wind forces and moment on a hull | apply | G4 |
+| 32. A sea is a sum | 15 | Read a wave spectrum and make a sea from it | understand | G4 |
+| 33. How often does she meet a wave? | 14 | Compute the encounter frequency from speed and direction | apply | G4 |
+| 34. Let the waves pass | 15 | Say which motion to correct and choose a filter for the rest | analyse or create | G3 G4 |
+| 35. Which compass, on which mast? | 14 | Choose heading sensors for a budget | analyse or create | G4 G12 |
+| 36. When the signal goes | 14 | Plan for sensor dropouts and false signals | analyse or create | G4 G12 |
+| 37. Through the water, over the ground | 14 | Simulate a boat with speeds relative to the water | apply | G4 G5 |
+| 38. The whole loop in code | 15 | Run guidance, control and allocation on a simulated Otter | analyse or create | G5 |
+| 39. One trip, a hundred times | 15 | Test a guidance system in simulation before it goes on the water | analyse or create | G5 |
 
 #### Unit 13: Rules of the road
 

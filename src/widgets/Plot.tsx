@@ -136,7 +136,7 @@ function Panel({
   // Names of curves that end close together: the upper one moves up until both can be read.
   const lift = new Map<string, number>()
   let above = Infinity
-  for (const r of refs.filter((q) => q.points[0][1] !== q.points[q.points.length - 1][1]).sort((a, b) => a.points[a.points.length - 1][1] - b.points[b.points.length - 1][1])) lift.set(r.label, (above = Math.min(y(r.points[r.points.length - 1][1]) - 5, above - 12)))
+  for (const r of refs.filter((q) => q.near === undefined && q.points[0][1] !== q.points[q.points.length - 1][1]).sort((a, b) => a.points[a.points.length - 1][1] - b.points[b.points.length - 1][1])) lift.set(r.label, (above = Math.min(y(r.points[r.points.length - 1][1]) - 5, above - 12)))
   const values = cursor === null ? null : runs.map((r) => at(pick(r), cursor))
   return (
     <div>
@@ -196,6 +196,8 @@ function Panel({
         {values?.map((v, i) => v[1] >= yMin && v[1] <= yMax && <circle key={i} cx={x(v[0])} cy={y(v[1])} r={4.5} fill={COLORS[i]} stroke="var(--surface)" strokeWidth={2} />)}
         {refs.map((r) => {
           const p = r.points[r.points.length - 1]
+          const by = r.near === undefined ? undefined : r.points.find((q) => q[0] >= r.near!)
+          if (by) return by[1] > yMax || by[1] < yMin ? null : <text key={r.label} x={x(by[0])} y={y(by[1]) + (r.below ? 15 : -6)} textAnchor={r.below ? 'start' : 'end'} className="svg-text halo" fontSize={10}>{r.label}</text>
           const flat = r.points[0][1] === p[1]
           // A curve that ends just above the line would run through its name: then the name goes below.
           const under = flat && runs.some((run) => { const q = run.line.at(-1); const gap = q ? y(p[1]) - y(q[1]) : 0; return gap > 3 && gap < 22 })

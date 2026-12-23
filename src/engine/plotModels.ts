@@ -12,6 +12,7 @@ import { FILTER_MODELS } from './filterPlots'
 import { KALMAN_MODELS } from './kalmanPlots'
 import { BEND_MODELS } from './bendPlots'
 import { MAP_MODELS } from './mapPlots'
+import { SEA_MODELS } from './seaPlots'
 import { STEER_MODELS } from './steerPlots'
 import { LOOP_MODELS } from './loopPlots'
 import { MOTION_MODELS } from './motionPlots'
@@ -25,7 +26,8 @@ export interface PlotResult {
   /** A second signal in its own panel, e.g. what the controller sends. */
   second?: Pt[]
   /** Dashed helper lines: a target, a slope. */
-  refs?: { label: string; points: Pt[] }[]
+  /** near: the x where the name stands, if the end of the curve is a poor place; below: under the curve there. */
+  refs?: { label: string; points: Pt[]; near?: number; below?: boolean }[]
   /** Separate readings, drawn as dots over the curve. */
   dots?: Pt[]
   /** Draws the curve as a row of stems: values that exist only at whole steps. */
@@ -510,7 +512,7 @@ export const blend: PlotModel = (input) => {
   }
 }
 
-export const MODELS = { loop, attenuation, spread, 'pid-error': pidError, odometry, 'flat-earth': flatEarth, stretch, gust: gustPlot, rolling, 'box-km': boxKm, alias: aliasPlot, average: averagePlot, steps: stepsPlot, filter: filterPlot, response: responsePlot, spectrum: spectrumPlot, match: matchPlot, echo: echoPlot, lagged, blend, ...MOTION_MODELS, ...STAY_MODELS, ...CALC_MODELS, ...CHANCE_MODELS, ...FILTER_MODELS, ...KALMAN_MODELS, ...BEND_MODELS, ...STEER_MODELS, ...MAP_MODELS, ...EVIDENCE_MODELS, ...LOOP_MODELS } as const
+export const MODELS = { loop, attenuation, spread, 'pid-error': pidError, odometry, 'flat-earth': flatEarth, stretch, gust: gustPlot, rolling, 'box-km': boxKm, alias: aliasPlot, average: averagePlot, steps: stepsPlot, filter: filterPlot, response: responsePlot, spectrum: spectrumPlot, match: matchPlot, echo: echoPlot, lagged, blend, ...MOTION_MODELS, ...STAY_MODELS, ...CALC_MODELS, ...CHANCE_MODELS, ...FILTER_MODELS, ...KALMAN_MODELS, ...BEND_MODELS, ...STEER_MODELS, ...MAP_MODELS, ...SEA_MODELS, ...EVIDENCE_MODELS, ...LOOP_MODELS } as const
 export type PlotModelName = keyof typeof MODELS
 
 /** Round numbers for axis ticks, about n of them. */

@@ -519,3 +519,63 @@ The corrections listed for units 5 to 10 were looked up on the pages as well. Th
 **Worth judging.** Lessons 31 to 36 build up SLAM from one line to a net of springs. Is the step from the table (lesson 32) to the springs (lesson 35) small enough?
 
 **Episode.** "Lost, and drawing a map", 9 minutes, 6 chapters: a boat that wakes up in the wrong harbour, a swarm that needs strangers, drawing a map of a market you’ve never seen, the red shop that repairs everything, two red shops that ruin everything, and the way along the wall. Speech recognition caught 80% of the words. The market, its shops and the bus stop are illustrations, marked as such in `reviewNotes`.
+
+## Unit 12, Guidance, navigation and control at sea
+
+39 lessons, 542 minutes, 485 steps, 130 cards, 39 problems with full solutions, 17 reading chunks.
+
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Split a boat’s job into guidance, navigation and control, and pick the freedoms that matter | l1 | sort, predict (follow), match, multi, typed (number), mcq, typed | 3 | m1-p229 |
+| Explain added mass and predict the slower start it causes | l2 | typed (number), predict (plot), match, multi, mcq | 3 | m1-p230 |
+| Work out a top speed from linear and quadratic drag | l3 | typed (number), predict (plot), cloze, match, mcq | 4 | m1-p231 |
+| Scale a model test to full size with the Froude number | l4 | typed (number), predict (plot), match, mcq | 4 | m1-p232 |
+| Explain the Munk moment and read a three-freedom model | l5 | typed (number), predict (slant), match, mcq, sort, typed | 3 | m1-p233 |
+| Judge straight-line stability from four coefficients | l6 | predict (slant), typed (number), mcq, multi | 4 | m1-p234 |
+| Predict a turn from K and T | l7 | typed (number), predict (plot), match, mcq | 3 | m1-p235 |
+| Say when the second-order model is needed, and scale K and T with speed | l8 | typed (number), predict (plot), mcq, multi, typed | 4 | m1-p236 |
+| Describe the phases of a turn, the drift angle and the pivot point | l9 | typed (number), predict (circle), mcq, order | 3 | m1-p237 |
+| Read a turning circle and plan the room for a turn | l10 | match, predict (circle), typed (number), mcq | 4 | m1-p238 |
+| Fit K and T to a turning test from your logs | l11 | typed (number), predict (plot), mcq, multi | 3 | m1-p239 |
+| Run a zigzag test and read overshoot, K and T from it | l12 | predict (plot), match, typed (number), mcq, typed | 3 | m1-p240 |
+| Diagnose an unsteady boat with a pull-out and a spiral test | l13 | predict (plot), typed (number), mcq, match, typed | 3 | m1-p241 |
+| Choose heading gains from K, T and the largest rudder order | l14 | typed (number), predict (plot), sort, mcq, typed | 3 | m1-p242 |
+| Predict what angle and rate limits do to a heading loop | l15 | typed (number), predict (plot), mcq, multi | 4 | m1-p243 |
+| Shape a heading command the boat can follow | l16 | typed (number), predict (plot), mcq, multi | 3 | m1-p244 |
+| Add feedforward for the turn and for the wind | l17 | typed (number), predict (plot), mcq, match, typed | 4 | m1-p245 |
+| Compute along-track and cross-track error by a rotation | l18 | typed (number), predict (aim), match, mcq, multi, typed | 3 | m1-p246 |
+| Compute the desired course from cross-track error and lookahead | l19 | typed (number), cloze, predict (aim), predict (follow), mcq | 3 | m1-p247 |
+| Choose a lookahead distance that fits the autopilot | l20 | typed (number), predict (plot), predict (follow), sort, mcq, typed | 3 | m1-p248 |
+| Choose a switching distance from speed and turning radius | l21 | typed (number), predict (plot), predict (follow), mcq, typed, order | 3 | m1-p249 |
+| Find the shortest path with a limited turning radius, and say what it asks of the boat | l22 | match, predict (curves), typed (number), mcq, multi, typed | 3 | m1-p250 |
+| Find the heading that holds a course in a current | l23 | typed (number), predict (drift), mcq, sort, typed | 3 | m1-p251 |
+| Explain the steady offset a current causes and remove it with an integral | l24 | typed (number), predict (follow), cloze, mcq, multi, typed | 4 | m1-p252 |
+| Estimate the crab angle on the way, and compare it with the integral | l25 | typed (number), predict (follow), mcq, match, typed | 4 | m1-p253 |
+| Choose a law for meeting a moving target | l26 | typed (number), predict (chase), mcq, multi, typed | 3 | m1-p254 |
+| Compute thrust, torque and efficiency from a propeller’s curves | l27 | mcq, typed (number), predict (plot), multi | 4 | m1-p255 |
+| Correct for wake and suction, and turn a wished thrust into a motor order | l28 | typed (number), match, mcq, predict (plot), typed | 3 | m1-p256 |
+| Turn a surge force and a yaw moment into two thruster commands | l29 | typed (number), predict (share), order, mcq, typed | 3 | m1-p257 |
+| Share a load among many thrusters with weights | l30 | sort, predict (share), typed (number), mcq, typed | 3 | m1-p258 |
+| Compute wind forces and moment on a hull | l31 | typed (number), predict (plot), mcq, sort, typed | 3 | m1-p259 |
+| Read a wave spectrum and make a sea from it | l32 | typed (number), predict (plot), match, mcq, typed | 4 | m1-p260 |
+| Compute the encounter frequency from speed and direction | l33 | typed (number), predict (crests), sort, predict (plot), multi, typed | 3 | m1-p261 |
+| Say which motion to correct and choose a filter for the rest | l34 | sort, predict (plot), typed (number), mcq, match, typed | 4 | m1-p262 |
+| Choose heading sensors for a budget | l35 | sort, typed (number), predict (plot), mcq, match, typed | 3 | m1-p263 |
+| Plan for sensor dropouts and false signals | l36 | sort, typed (number), predict (plot), mcq, order, multi, typed | 3 | m1-p264 |
+| Simulate a boat with speeds relative to the water | l37 | typed (number), predict (plot), cloze, mcq, predict (follow), multi, typed | 3 | m1-p265 |
+| Run guidance, control and allocation on a simulated Otter | l38 | order, mcq, typed (number), predict (follow), match | 3 | m1-p266 |
+| Test a guidance system in simulation before it goes on the water | l39 | sort, predict (follow), typed (number), order, mcq | 4 | m1-p267 |
+
+**Changed from the plan.** The unit grew from twelve lessons to thirty-nine. It has no book of its own, so it rests on Fossen’s slides and on the free course notes of Triantafyllou and Hover (MIT OpenCourseWare), which weren’t in the plan and are now in the library. One small boat runs through all the lessons: 50 kg, two motors, 1.5 m/s. New against the plan: model tests, straight-line stability, the wrong way at the start of a turn, the pull-out and spiral tests, limits of a rudder, the shortest way with a tightest circle, adaptive guidance, meeting a drifting target, propellers, more motors than wishes, wave spectra, sensor gaps and false signals, and a hundred trips with surprises.
+
+**New in the app.** Nine diagrams: `follow` (she drives a route by a guidance law, once or a hundred times), `circle` (a turn seen from above, with the sweep of her stern), `slant` (a hull at an angle to the water), `aim` (drag the boat beside a leg), `drift` (heading, current, course), `curves` (the shortest ways with a tightest circle), `chase` (three laws for a drifting target), `share` (what two motors can do together), `crests` (how often she meets a wave), and twenty-two plot models.
+
+**Numbers.** All 97 number answers and 107 further figures were worked out a second time by a separate script that shares no code with the app, the guidance laws with its own small simulation. They agree; two answers got one more decimal. Every problem was gone through by hand. Every puzzle was solved in the running app. That showed two faults, now repaired: the picture with a hundred trips only drove forty, and the propeller puzzle had a single solution. The Python in the eight lessons that show some was read through but not run: there is no Python on this computer.
+
+**Slips in the sources**, each looked up on the page itself. The reading guide points to both.
+- Triantafyllou and Hover, equation (59), p. 18: a minus stands before (N_r − m x_G U) r. Equation (60) has it right, with a plus.
+- Fossen’s slides, chapter 12, slide 15: the text speaks of a step r = 1, the graph and its caption show r = 10.
+
+**Limits.** The boat’s numbers are invented but plausible. No measured current for the Lagos lagoon was found, so the lessons say “assume”. Fossen’s slides state no licence: they are paraphrased and credited, nothing of them is in the app. Three-dimensional guidance, towing, sliding mode and backstepping are only named.
+
+**Worth judging.** Lessons 19 to 25 go from “aim at a point ahead” to a law that learns the drift. Lesson 25 is the steepest step. Is the picture enough, or does it need one more worked example?

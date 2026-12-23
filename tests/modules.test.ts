@@ -15,6 +15,8 @@ import { combGoal, swarmGoal, voteGoal, tagsGoal, type CombSetup, type SwarmSetu
 import { dockGoal, kicksGoal, loadsGoal, crossesGoal, standGoal, ghostGoal, partsGoal, laneGoal, type DockSetup, type KicksSetup, type LoadsSetup, type CrossesSetup, type StandSetup, type GhostSetup, type PartsSetup, type LaneSetup } from '../src/engine/steerPics'
 import { wobbleGoal, causesGoal, scanGoal, stampGoal, ringGoal, gatesGoal, storiesGoal, harbourGoal, type WobbleSetup, type CausesSetup, type ScanSetup, type StampSetup, type RingSetup, type GatesSetup, type StoriesSetup, type HarbourSetup } from '../src/engine/where'
 import { gridmapGoal, hatchGoal, postsGoal, slamGoal, webGoal, policyGoal, coastGoal, placesGoal, type PlacesSetup, type GridmapSetup, type HatchSetup, type PostsSetup, type SlamSetup, type WebSetup, type PolicySetup, type CoastSetup } from '../src/engine/drawmap'
+import { aimGoal, chaseGoal, crestsGoal, curvesGoal, driftGoal, followGoal, tripsGoal, type FollowSetup } from '../src/engine/sea'
+import { circleGoal, shareGoal, slantGoal } from '../src/engine/hullforces'
 import { spinGoal, overlayGoal, relaxGoal, patternGoal, type SpinSetup, type OverlaySetup, type RelaxSetup, type PatternSetup } from '../src/engine/turns'
 import { pilotGoal, scheduleGoal, blocksGoal, springsGoal, tossGoal, suspectsGoal, fleetGoal, type PilotSetup, type ScheduleSetup, type BlocksSetup, type SpringsSetup, type TossSetup, type SuspectsSetup, type FleetSetup } from '../src/engine/kalman'
 import { cluesGoal, roundsGoal, bedGoal, pingGoal, bitsGoal, lostGoal, gateGoal, bananaGoal, beaconsGoal, ribbonGoal, mouldGoal, type CluesSetup, type RoundsSetup, type SeabedSetup, type PingSetup, type BitsSetup, type LostSetup, type GateSetup, type BananaSetup, type BeaconsSetup, type RibbonSetup, type MouldSetup } from '../src/engine/evidence'
@@ -33,6 +35,7 @@ import { plotGoal, type PlotPuzzle } from '../src/engine/plotGoal'
 import { finished, fourGoal, inOutGoal, networkGoal, playOut, systemGoal, type EliminateSetup, type FourSetup, type InOutSetup, type NetworkSetup, type SystemSetup } from '../src/engine/solve'
 
 /** Every module that is written from books, unit by unit: the ones with an outline in authoring/. */
+const SEA: Record<string, (p: never) => string> = { follow: (p: FollowSetup & { many?: boolean }) => (p.many ? tripsGoal(p) : followGoal(p)), circle: circleGoal, slant: slantGoal, aim: aimGoal, drift: driftGoal, curves: curvesGoal, chase: chaseGoal, share: shareGoal, crests: crestsGoal }
 const outlines = import.meta.glob('../authoring/*/outline.mjs', { eager: true, import: 'units' }) as Record<string, { title: string }[]>
 const files = import.meta.glob('../content/modules/*/*.json', { eager: true, import: 'default' }) as Record<string, unknown>
 const ids = Object.keys(outlines).map((path) => path.split('/')[2])
@@ -328,6 +331,7 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'policy' && p.goal) expect(policyGoal(p as unknown as PolicySetup), id).toBe('open')
       if (d.widget === 'coast' && p.goal) expect(coastGoal(p as unknown as CoastSetup), id).toBe('open')
       if (d.widget === 'places' && p.goal) expect(placesGoal(p as unknown as PlacesSetup), id).toBe('open')
+      if (d.widget in SEA && p.goal) expect(SEA[d.widget](p as never), id).toBe('open')
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
       if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')

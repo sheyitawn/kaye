@@ -353,18 +353,46 @@ The long way is safer | 14 | C | Plan a way that keeps the doubt small | TH 16^;
     title: 'Guidance, navigation and control at sea',
     why: 'Where control and estimation meet your hull. None of the books here covers this, so it rests on Fossen’s handbook slides and other gap fills.',
     lessons: `
-Forces on a hull | 12 | U | Reduce six degrees of freedom to surge, sway and yaw, and name added mass and damping | G3
-The Nomoto model | 12 | A | Predict a turn from K and T | G3
-Finding K and T from a test | 14 | C | Fit K and T to a zigzag or turning test from your logs | G3 G4 G5
-A heading autopilot | 14 | C | Place the poles of a PID heading loop on the Nomoto model | G4; AM 11.2~
-Smooth turns: reference models | 12 | A | Shape a heading command the boat can follow | G4; AM 12.4~
-Line-of-sight guidance | 14 | A | Compute the desired course from cross-track error and lookahead | G4
-Waypoints: when to turn for the next one | 12 | A | Choose a switching distance from speed and turning radius | G4
-Current, crab angle and integral action | 14 | C | Explain the steady offset a current causes and remove it | G4 G15
-Thrusters and control allocation | 12 | A | Turn a surge force and a yaw moment into two thruster commands | G3 G4 G5
-Wind, waves and what not to chase | 12 | U | Say which motion to correct and which to filter out | G3 G4
-Heading, position and what happens when they fail | 12 | C | Choose sensors for a budget and plan for dropouts | G4 G12
-The whole loop in simulation | 15 | C | Run guidance, control and a filter on a simulated Otter | G5`,
+Where to, where am I, what to push? | 13 | U | Split a boat’s job into guidance, navigation and control, and pick the freedoms that matter | G3 G4
+The water she takes along | 13 | U | Explain added mass and predict the slower start it causes | G3 G4
+What holds her back | 13 | A | Work out a top speed from linear and quadratic drag | G3 G4
+A boat in the bathtub | 14 | A | Scale a model test to full size with the Froude number | G3
+Broadside, all by herself | 13 | U | Explain the Munk moment and read a three-freedom model | G3 G4
+Does she hold her line? | 14 | A | Judge straight-line stability from four coefficients | G3 G4
+Two numbers for a turn | 13 | A | Predict a turn from K and T | G3 G4
+When two numbers aren’t enough | 13 | U | Say when the second-order model is needed, and scale K and T with speed | G4
+First the wrong way | 14 | U | Describe the phases of a turn, the drift angle and the pivot point | G3 G4
+How much room does a turn take? | 14 | A | Read a turning circle and plan the room for a turn | G3 G4
+One push, two numbers | 14 | C | Fit K and T to a turning test from your logs | G4 G5
+Left, right, left | 14 | A | Run a zigzag test and read overshoot, K and T from it | G3 G4
+Let go and see | 13 | C | Diagnose an unsteady boat with a pull-out and a spiral test | G3 G4
+How quick may the helm be? | 14 | A | Choose heading gains from K, T and the largest rudder order | G4; AM 11.2~
+A rudder can’t jump | 13 | A | Predict what angle and rate limits do to a heading loop | G4
+Ask only for what she can do | 14 | A | Shape a heading command the boat can follow | G4; AM 12.4~
+Tell her in advance | 15 | A | Add feedforward for the turn and for the wind | G4; AM 12.4~
+How far off the line? | 13 | A | Compute along-track and cross-track error by a rotation | G4
+Aim at a point ahead | 14 | A | Compute the desired course from cross-track error and lookahead | G4
+How far ahead should she look? | 14 | C | Choose a lookahead distance that fits the autopilot | G4
+When to turn for the next one | 13 | A | Choose a switching distance from speed and turning radius | G4
+Round the corner | 14 | A | Find the shortest path with a limited turning radius, and say what it asks of the boat | G4
+Pointing isn’t going | 14 | A | Find the heading that holds a course in a current | G4 G15
+The gap that stays | 15 | C | Explain the steady offset a current causes and remove it with an integral | G4 G15
+Let her learn the drift | 14 | C | Estimate the crab angle on the way, and compare it with the integral | G4
+Catch a drifting bottle | 13 | A | Choose a law for meeting a moving target | G4
+A propeller in three curves | 15 | A | Compute thrust, torque and efficiency from a propeller’s curves | G3 G4
+Behind the hull | 14 | A | Correct for wake and suction, and turn a wished thrust into a motor order | G3 G4
+Two motors, two wishes | 14 | A | Turn a surge force and a yaw moment into two thruster commands | G3 G4 G5
+More motors than wishes | 14 | A | Share a load among many thrusters with weights | G4
+What the wind does | 14 | A | Compute wind forces and moment on a hull | G4
+A sea is a sum | 15 | U | Read a wave spectrum and make a sea from it | G4
+How often does she meet a wave? | 14 | A | Compute the encounter frequency from speed and direction | G4
+Let the waves pass | 15 | C | Say which motion to correct and choose a filter for the rest | G3 G4
+Which compass, on which mast? | 14 | C | Choose heading sensors for a budget | G4 G12
+When the signal goes | 14 | C | Plan for sensor dropouts and false signals | G4 G12
+Through the water, over the ground | 14 | A | Simulate a boat with speeds relative to the water | G4 G5
+The whole loop in code | 15 | C | Run guidance, control and allocation on a simulated Otter | G5
+One trip, a hundred times | 15 | C | Test a guidance system in simulation before it goes on the water | G5
+`,
   },
   {
     title: 'Rules of the road',

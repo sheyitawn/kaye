@@ -99,6 +99,24 @@
       "role": "support",
       "read": "S",
       "notes": "Free to read at dspguide.com."
+    },
+    {
+      "id": "marine-vehicles",
+      "title": "Maneuvering and Control of Marine Vehicles",
+      "authors": "Triantafyllou & Hover",
+      "year": 2003,
+      "role": "support",
+      "read": "S",
+      "notes": "Free course notes from MIT OpenCourseWare. Page numbers are the printed ones."
+    },
+    {
+      "id": "fossen-slides",
+      "title": "Handbook of Marine Craft Hydrodynamics and Motion Control, lecture slides",
+      "authors": "Fossen",
+      "year": 2026,
+      "role": "support",
+      "read": "S",
+      "notes": "Free slides from the author’s page. Slide numbers stand in the corner."
     }
   ],
   "moduleMap": {
@@ -117,7 +135,6 @@
   },
   "capstone": [],
   "coming": [
-    "Guidance, navigation and control at sea",
     "Rules of the road",
     "Machine learning that holds up",
     "Vision for floating debris",

@@ -67,6 +67,15 @@ import { Web, type WebParams } from './Web'
 import { Policy, type PolicyParams } from './Policy'
 import { Coast, type CoastParams } from './Coast'
 import { Places, type PlacesParams } from './Places'
+import { Follow, type FollowParams } from './Follow'
+import { Circle, type CircleParams } from './Circle'
+import { Slant, type SlantParams } from './Slant'
+import { Aim, type AimParams } from './Aim'
+import { Drift, type DriftParams } from './Drift'
+import { Curves, type CurvesParams } from './Curves'
+import { Chase, type ChaseParams } from './Chase'
+import { Share, type ShareParams } from './Share'
+import { Crests, type CrestsParams } from './Crests'
 import { Pilot, type PilotParams } from './Pilot'
 import { Schedule, type ScheduleParams } from './Schedule'
 import { Blocks, type BlocksParams } from './Blocks'
@@ -701,6 +710,33 @@ export function Diagram({
       break
     case 'places':
       body = <Places params={p as unknown as PlacesParams} />
+      break
+    case 'follow':
+      body = <Follow params={p as unknown as FollowParams} />
+      break
+    case 'circle':
+      body = <Circle params={p as unknown as CircleParams} />
+      break
+    case 'slant':
+      body = <Slant params={p as unknown as SlantParams} />
+      break
+    case 'aim':
+      body = <Aim params={p as unknown as AimParams} />
+      break
+    case 'drift':
+      body = <Drift params={p as unknown as DriftParams} />
+      break
+    case 'curves':
+      body = <Curves params={p as unknown as CurvesParams} />
+      break
+    case 'chase':
+      body = <Chase params={p as unknown as ChaseParams} />
+      break
+    case 'share':
+      body = <Share params={p as unknown as ShareParams} />
+      break
+    case 'crests':
+      body = <Crests params={p as unknown as CrestsParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />
