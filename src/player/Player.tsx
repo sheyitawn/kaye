@@ -58,19 +58,24 @@ export function Player({
   title,
   onExit,
   onDone,
+  resume,
+  onProgress,
 }: {
   items: PlayerItem[]
   mode: PlayerMode
   title: string
   onExit: () => void
   onDone: (outcomes: Outcome[]) => void
+  /** Answers given before a break: carry on after them. Only for lists where every item is answered. */
+  resume?: Outcome[]
+  onProgress?: (outcomes: Outcome[]) => void
 }) {
-  const [idx, setIdx] = useState(0)
+  const [idx, setIdx] = useState(resume?.length ?? 0)
   const [response, setResponse] = useState<Response | null>(null)
   const [result, setResult] = useState<CheckResult | null>(null)
   const [revealed, setRevealed] = useState(false)
   const [confidence, setConfidence] = useState<number | null>(null)
-  const [outcomes, setOutcomes] = useState<Outcome[]>([])
+  const [outcomes, setOutcomes] = useState<Outcome[]>(resume ?? [])
   const [ticked, setTicked] = useState<boolean[]>([])
   const [errorType, setErrType] = useState<ErrorType>('concept')
   const [busy, setBusy] = useState(false)
@@ -103,6 +108,7 @@ export function Player({
         return
       }
       setOutcomes(all)
+      onProgress?.(all)
       setIdx(idx + 1)
       setResponse(null)
       setResult(null)
@@ -114,7 +120,7 @@ export function Player({
       mainRef.current?.focus()
       window.scrollTo({ top: 0 })
     },
-    [currentOutcome, outcomes, item, idx, items.length, onDone],
+    [currentOutcome, outcomes, item, idx, items.length, onDone, onProgress],
   )
 
   const record = async (r: CheckResult, isScoredStep: boolean, selfMarked = false): Promise<Outcome> => {
@@ -228,7 +234,7 @@ export function Player({
           aria-label="Leave"
           onClick={() => {
             if (idx === 0 && !revealed) return onExit()
-            if (window.confirm('Leave now? Answers so far are saved, but this session will not count as finished.')) onExit()
+            if (window.confirm(onProgress ? 'Leave now? You can carry on from here within a day.' : 'Leave now? Answers so far are saved, but this session will not count as finished.')) onExit()
           }}
         >
           <Icon name="close" />

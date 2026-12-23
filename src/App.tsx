@@ -33,7 +33,7 @@ import { LibraryScreen } from './screens/Library'
 import { SettingsScreen } from './screens/Settings'
 import { WelcomeScreen } from './screens/Welcome'
 import { needsOnboarding } from './db/onboarding'
-import { ModuleMapScreen, TeachBackScreen } from './screens/Capstone'
+import { CapstoneScreen, ModuleMapScreen } from './screens/Capstone'
 
 /** Screens that take over the page: no tab bar while you work. */
 function isFocus(r: Route): boolean {
@@ -80,7 +80,7 @@ function screen(r: Route): ReactNode {
       return <ModuleMapScreen key={`${a}-${rb}`} moduleId={a} rebuild={rb === null ? undefined : Number(rb)} />
     }
     case 'teach':
-      return <TeachBackScreen capId={a} />
+      return <CapstoneScreen key={a} capId={a} />
     case 'read':
       return <ReadScreen moduleId={a} />
     case 'chunk':

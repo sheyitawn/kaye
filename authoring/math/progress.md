@@ -1,10 +1,9 @@
 # Maths On-Ramp progress
 
-**Now:** all 11 units are live, so the exam, the Module Map and completion are open. Their own questions, key points and capstone come next.
+**Done:** all 11 units are live with their episodes, and so are the exam, the Module Map, the project and the teach-back.
 
 ## Next
-1. The exam pool, the Module Map and the capstone.
-2. Then back to Autonomy & Robotics, unit 6.
+Nothing open here. Work goes on in Autonomy & Robotics, unit 6.
 
 ## Unit status
 | Unit | Lessons | Cards | Problems | Pages | Episode | Status |
@@ -22,7 +21,10 @@
 | 11 A belief that learns | 26 | 98 | 26 (p145 to p170) | M-165 to M-190 | One word in the dark | live |
 
 ## Numbers in use
-Next problem `math-p171`, next notebook page `M-191`.
+Next problem `math-p171`, next notebook page `M-194` (M-191 is the Module Map, M-192 the project, M-193 the teach-back).
+
+## Exam
+380 questions, two from every lesson, listed in `module.json`. An exam draws 33: three from each unit, never two from the same lesson. Only questions that can be answered on their own are in: none that says "same numbers" or needs the picture above it.
 
 ## Page offsets (PDF page minus printed page)
 Strang 11 · Blitzstein & Hwang 17 · Labbe 1. Strang's text is read by machine from a scan, so matrices in it are garbled: work every number out again.

@@ -121,3 +121,12 @@
 - Outline: 26 lessons. The Kalman filter in one dimension got four lessons of its own, tuning and testing one each.
 - Labbe: chapters 2, 3 and 6 are covered in full, 7.1 to 7.3 as well, 7.4, 7.5 and 8.1 as an overview. The rest of the book belongs to the robotics module. Chapter 4 is only a heading in this edition, so its topic (recursive least squares) is taught from Strang 4.3. Not proved: that the Kalman filter is the best possible filter for bell-shaped errors.
 - Boats, corridors, sensors and their numbers are made up for practice, not measured. The trial in lesson 26 was really run, on simulated boats.
+
+## Exam, Module Map and project
+190 lessons, 2,593 minutes, 805 cards, 170 problems and 186 reading chunks in all, with 11 episodes.
+
+- Exam: 380 questions, two from every lesson, read through one by one. Taken out: questions that lean on the picture or the numbers of the step before, and the ones that name another lesson. Every exam draws 33, three from each unit, and never two from the same lesson.
+- A long exam can be left and picked up again within a day on the same device. Tried in the running app: stopped at question 3, reloaded, finished all 33.
+- Module Map: 22 key points, two for each unit.
+- Project, from the learning plan: the product of two bells by hand, an ellipse from its eigenvectors, two clouds joined into one, and all of it checked in NumPy. Every number was worked out twice, on a grid and in the information form, and the share of points inside the ellipse with 100,000 points (95.1%). The NumPy code itself was not run, since Python isn't installed on this machine: the same steps were run in JavaScript.
+- Teach-back: the robot in the dark corridor, without formulas.

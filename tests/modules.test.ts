@@ -66,6 +66,7 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
   it('leaves no stray dollar signs or empty text', () => {
     for (const [path, text] of texts(module)) {
       expect(text.trim(), path).not.toBe('')
+      expect(text, `${path}: code is fenced with backticks`).not.toContain('~~~')
       const left = equationsIn(text).reduce((t, e) => t.replace(e.tex, ''), text).replace(/\$\$\s*\$\$|\$\$/g, '')
       expect((left.match(/\$/g) ?? []).length % 2, `${path}: ${text}`).toBe(0)
     }

@@ -2,6 +2,7 @@ import { db } from './db'
 import { finishedModules } from './actions'
 import { content, examPool, liveModules, moduleLessons, scoredSteps, type Module, type Step } from '../content'
 import { buildQuickSession, quickCount, type QuickCandidate } from '../engine/quickMix'
+import { drawExam } from '../engine/exam'
 import { isLessonDue } from '../engine/lessons'
 import { addDays } from '../engine/dates'
 import type { PlayerItem } from '../player/Player'
@@ -57,8 +58,11 @@ export async function quickSession(minutes: number, moduleFilter?: string): Prom
 }
 
 export function moduleExamItems(m: Module): PlayerItem[] {
-  return shuffle(examPool(m))
-    .slice(0, m.exam.draw)
+  const pool = examPool(m).flatMap((id) => {
+    const ref = content.steps.get(id)
+    return ref ? [{ id, unitId: ref.unit.id, lessonId: ref.lesson.id }] : []
+  })
+  return drawExam(pool, m.exam.draw)
     .map(toItem)
     .filter((x): x is PlayerItem => !!x)
 }

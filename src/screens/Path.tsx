@@ -154,7 +154,14 @@ function ModulePath({ module, status }: { module: Module; status: ModuleStatus }
         {module.capstone
           .filter((c) => !c.id.endsWith('-exam') && !c.id.endsWith('-map'))
           .map((c) => (
-            <FinishLink key={c.id} to={href('teach', c.id)} icon="talk" title={c.title} sub={c.page ? `Page ${c.page}` : 'Capstone'} />
+            <FinishLink
+              key={c.id}
+              to={href('teach', c.id)}
+              icon={c.keyPoints ? 'notebook' : 'talk'}
+              title={c.title}
+              sub={status.capstones.has(c.id) ? `Done${c.keyPoints ? ` · ${Math.round(status.capstones.get(c.id)! * 100)}%` : ''}` : c.page ? `Page ${c.page}` : 'Capstone'}
+              done={status.capstones.has(c.id)}
+            />
           ))}
       </div>
     </div>

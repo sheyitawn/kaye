@@ -362,10 +362,13 @@ export const Module = z.object({
   exam: z.object({
     passMark: z.number().min(0).max(1),
     draw: z.number().int().min(1),
+    /** What to have ready, shown before the exam starts. */
+    note: z.string().optional(),
     /** Step IDs to draw from; if empty, every scored step in the module. */
     pool: z.array(Id).default([]),
   }),
-  capstone: z.array(z.object({ id: Id, title: z.string(), prompt: z.string(), page: z.string().optional() })).default([]),
+  /** With key points it's a project: do it on paper and in code, then check it against them and the worked answer. */
+  capstone: z.array(z.object({ id: Id, title: z.string(), prompt: z.string(), page: z.string().optional(), solution: z.string().optional(), keyPoints: z.array(z.string()).optional() })).default([]),
 })
 export type Module = z.infer<typeof Module>
 

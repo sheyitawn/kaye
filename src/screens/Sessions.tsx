@@ -4,6 +4,7 @@ import { Speakable } from '../ui/Speak'
 import { Cheer } from '../ui/celebrate'
 import { content, type Step } from '../content'
 import { recordExam } from '../db/actions'
+import { clearExamDraft, readExamDraft, writeExamDraft } from '../db/examDraft'
 import { monthlyExamItems, moduleExamItems, quickSession, teachBackLesson, weeklyExamItems } from '../db/sessions'
 import { correctAnswerText } from '../engine/answer'
 import { quickCount } from '../engine/quickMix'
@@ -117,10 +118,15 @@ export function ExamScreen({ kind, moduleId }: { kind: ExamKind; moduleId?: stri
   const [items, setItems] = useState<PlayerItem[] | null>(null)
   const [phase, setPhase] = useState<'intro' | 'play' | 'teach' | 'plan' | 'end'>('intro')
   const [outcomes, setOutcomes] = useState<Outcome[]>([])
+  /** Weekly exams are short and mix in paper problems, so only the long ones can be picked up again. */
+  const keeps = kind !== 'weekly'
+  const [draft, setDraft] = useState(() => (keeps ? readExamDraft(kind, moduleId) : null))
   const [teach, setTeach] = useState<{ title: string; keyPoints: string[]; moduleId: string } | null>(null)
   const [teachScore, setTeachScore] = useState(0)
   const [plan, setPlan] = useState('')
   const info = EXAM_INFO[kind]
+  /** A module exam takes as long as its questions: 45 minutes for 20. */
+  const minutes = kind === 'module' && module ? Math.round((module.exam.draw * 2.25) / 5) * 5 : info.minutes
 
   useEffect(() => {
     if (kind === 'module') setItems(module ? moduleExamItems(module) : [])
@@ -159,19 +165,45 @@ export function ExamScreen({ kind, moduleId }: { kind: ExamKind; moduleId?: stri
         <PageHeader title={module ? `${info.title}: ${module.title}` : info.title} back="today" />
         <div className="card stack">
           <p>{info.text}</p>
+          {kind === 'module' && module?.exam.note && <p>{module.exam.note}</p>}
           <div className="small muted">
-            {items.length} items{module ? ` · pass mark ${Math.round(module.exam.passMark * 100)}%` : ''} · plan for about {info.minutes} minutes
+            {items.length} items{module ? ` · pass mark ${Math.round(module.exam.passMark * 100)}%` : ''} · plan for about {minutes} minutes
           </div>
           {items.length === 0 && <div className="notice warn">Nothing to examine yet. Pass some lessons first.</div>}
+          {draft && (
+            <div className="notice">
+              You stopped at question {draft.outcomes.length + 1} of {draft.items.length}. Your answers are still here.
+            </div>
+          )}
         </div>
         {items.length > 0 && (
           <div className="player-actions">
-            <button
-              className="btn primary block"
-              onClick={() => setPhase('play')}
-            >
-              Start exam
-            </button>
+            {draft ? (
+              <div className="stack">
+                <button
+                  className="btn primary block"
+                  onClick={() => {
+                    setItems(draft.items)
+                    setPhase('play')
+                  }}
+                >
+                  Carry on
+                </button>
+                <button
+                  className="btn ghost block"
+                  onClick={() => {
+                    clearExamDraft(kind, moduleId)
+                    setDraft(null)
+                  }}
+                >
+                  Start a new exam
+                </button>
+              </div>
+            ) : (
+              <button className="btn primary block" onClick={() => setPhase('play')}>
+                Start exam
+              </button>
+            )}
           </div>
         )}
       </div>
@@ -184,9 +216,12 @@ export function ExamScreen({ kind, moduleId }: { kind: ExamKind; moduleId?: stri
         items={items}
         mode="exam"
         title={info.title}
+        resume={draft?.outcomes}
+        onProgress={keeps ? (all) => writeExamDraft(kind, moduleId, items, all) : undefined}
         onExit={() => back('today')}
         onDone={async (all) => {
           setOutcomes(all)
+          clearExamDraft(kind, moduleId)
           if (kind === 'weekly' && teach) setPhase('teach')
           else if (kind === 'weekly') setPhase('plan')
           else {

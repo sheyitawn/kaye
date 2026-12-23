@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { content } from '../content'
+import { content, type Module } from '../content'
 import { db } from '../db/db'
 import { addCustomCard, logMinutes, rebuildModuleMap, recordExam, writeModuleMap } from '../db/actions'
 import { Checklist, Empty, PageHeader, Rich, formatDate } from '../ui/common'
@@ -93,8 +93,84 @@ export function ModuleMapScreen({ moduleId, rebuild }: { moduleId: string; rebui
   )
 }
 
+/** A capstone: a project to work through and check, or a topic to teach back. */
+export function CapstoneScreen({ capId }: { capId: string }) {
+  const module = [...content.modules.values()].find((m) => m.capstone.some((c) => c.id === capId))
+  return module?.capstone.find((c) => c.id === capId)?.keyPoints ? <ProjectScreen capId={capId} module={module} /> : <TeachBackScreen capId={capId} />
+}
+
+/** Project capstone: do it on paper and in code, then hold it against the worked answer. */
+function ProjectScreen({ capId, module }: { capId: string; module: Module }) {
+  const cap = module.capstone.find((c) => c.id === capId)!
+  const points = cap.keyPoints ?? []
+  const [stage, setStage] = useState<'work' | 'check' | 'done'>('work')
+  const [ticked, setTicked] = useState<boolean[]>([])
+  const [started] = useState(Date.now())
+  const best = useLiveQuery(async () => (await db.exams.where('moduleId').equals(module.id).filter((e) => e.note === capId).toArray()).reduce<number | null>((b, e) => Math.max(b ?? 0, e.score), null), [capId])
+  const right = ticked.filter(Boolean).length
+  const score = points.length ? right / points.length : 0
+
+  const finish = async () => {
+    await recordExam({ kind: 'project', moduleId: module.id, correct: right, total: points.length, score, passed: score >= 0.8, note: capId })
+    await logMinutes('practice', module.id, Math.min(180, (Date.now() - started) / 60_000))
+    setStage('done')
+    window.scrollTo({ top: 0 })
+  }
+
+  return (
+    <div>
+      <PageHeader title={cap.title} sub={`${module.title}${cap.page ? ` · page ${cap.page}` : ''}`} back="path" />
+      {stage === 'work' && (
+        <div className="stack">
+          {best !== null && best !== undefined && <div className="notice small">Done before: {Math.round(best * 100)}%.</div>}
+          <div className="card">
+            <Rich text={cap.prompt} />
+            <p className="small muted">Take your time. You can close this page and come back when you’re done.</p>
+          </div>
+          <div className="player-actions">
+            <button className="btn primary block" onClick={() => { setStage('check'); window.scrollTo({ top: 0 }) }}>
+              I’ve done it: check it
+            </button>
+          </div>
+        </div>
+      )}
+      {stage === 'check' && (
+        <div className="stack">
+          {cap.solution && (
+            <div className="card">
+              <Rich text={cap.solution} />
+            </div>
+          )}
+          <p>
+            <strong>Tick what your work has.</strong>
+          </p>
+          <Checklist points={points} onChange={setTicked} />
+          <div className="player-actions">
+            <button className="btn primary block" onClick={() => void finish()}>
+              Save ({Math.round(score * 100)}%)
+            </button>
+          </div>
+        </div>
+      )}
+      {stage === 'done' && (
+        <div className="stack">
+          <div className="end-hero">
+            <div className="big">{Math.round(score * 100)}%</div>
+            <div className="muted">Project saved</div>
+          </div>
+          <div className="player-actions">
+            <button className="btn primary block" onClick={() => go('path')}>
+              Done
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  )
+}
+
 /** Teach-back capstone: explain one topic simply, mark the gaps, turn each gap into a card. */
-export function TeachBackScreen({ capId }: { capId: string }) {
+function TeachBackScreen({ capId }: { capId: string }) {
   const module = [...content.modules.values()].find((m) => m.capstone.some((c) => c.id === capId))
   const cap = module?.capstone.find((c) => c.id === capId)
   const [started] = useState(Date.now())

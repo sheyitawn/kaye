@@ -163,7 +163,7 @@ export interface ChestRow {
 
 export interface ExamRow {
   id?: string
-  kind: 'module' | 'weekly' | 'monthly' | 'teachback'
+  kind: 'module' | 'weekly' | 'monthly' | 'teachback' | 'project'
   moduleId: string | null
   time: number
   date: string
