@@ -187,16 +187,38 @@ A belief about a whole line | 14 | U | Read and steer a Gaussian process | BF 2.
     title: 'The Kalman filter',
     why: 'The centre of the module. You should be able to derive it on a blank page and code it from nothing.',
     lessons: `
-The one-dimensional Kalman filter | 14 | A | Run predict and update by hand with Gaussians | LA 6.1 6.2 6.4 6.5
-The gain, and tuning by thinking | 12 | C | Predict what changing Q or R does to the estimate | LA 6.6~ 6.7 6.8 6.9 6.10 6.11~
-Velocity for free | 12 | U | Explain how a filter estimates something nobody measured | LA 7.3 7.4
-The matrix equations | 14 | R | Write the five equations and say what each term is for | LA 7.5 8.1~ 8.2 8.3 B~; TH 3.1~ 3.2
-Deriving the Kalman gain | 15 | C | Derive the gain two ways | TH 3.2; BF 3.3; AM 8.4
-Designing F, H, Q and R | 14 | A | Build the four matrices for a constant-velocity boat | LA 8.4 9.1 9.2; G2
-A Kalman filter from scratch | 15 | C | Code the filter in NumPy and check it against FilterPy | LA 7.6 7.7~ 7.8 7.9~ 7.14~ 9.3 A~
-Is my filter lying? | 14 | C | Test a filter's confidence against its actual errors | LA 7.10 7.11 7.12 7.13~; G2
-Tracking a ball, bad readings and all | 12 | A | Extend the model with control input and reject outliers | LA 9.4 9.5
-Batch, smoothing and the information form | 14 | U | Say when to look back over all the data instead of filtering forward | LA 4^; BF 3.1 3.2 3.4~; TH 3.4 3.5~; G2`,
+The weight of the catch | 14 | A | Run predict and update by hand, for one number | LA 6.1 6.2
+The gain weighs two doubts | 14 | A | Work out the gain, and say what it means | LA 6.2 6.7
+Where it settles | 14 | C | Predict the gain a filter ends up with, from Q and R | LA 6.6~ 6.10
+Think before you tune | 14 | C | Name the wrong setting from what the filter does | LA 6.10 6.4
+Two sensors, and gaps | 14 | A | Fuse sensors with different rates, and plan readings | LA 6.9; G2
+Design one from scratch | 15 | C | Choose state, Q and R for a new job, and code it | LA 6.5 6.6~ 6.8 6.11~
+Velocity for free | 14 | U | Explain how a filter estimates what nobody measured | LA 7.3 7.4
+A state and its matrix | 14 | A | Write F for a constant speed, a constant pull, and two axes | LA 7.7~ 8.1~ 8.2
+Push the doubt forward | 14 | A | Predict a covariance with FPFᵀ + Q | LA 8.3; TH 3.1~ 3.2
+What the sensor sees | 14 | A | Build H and R, and read S | LA 7.7~ 8.3 9.1
+The gain with matrices | 14 | A | Run one full round with matrices by hand | LA 7.5 8.3; TH 3.2
+Five lines, many dialects | 13 | R | Write the five equations, in anybody's letters | LA 7.5 7.9~ 8.2 B~; TH 3.2; BF 3.3
+Derive it from Bayes | 15 | C | Get the filter from two bells and a product | TH 3.2; BF 3.3
+Derive it from the error | 15 | C | Get the gain by making the error smallest | BF 3.3; AM 8.4; G2
+Nobody does better? | 14 | C | Say under which conditions the filter is best, and among what | BF 3.3; AM 8.4
+The filter is an observer | 14 | A | Work with the settled gain, and find its poles | AM 8.4; BF 3.3; LA 6.7; G2
+Where Q comes from | 14 | A | Turn an unknown push into Q | LA 8.4; G2
+Noise between the ticks | 14 | A | Choose a Q that survives a new tick length | LA 8.4; G2
+What R hides | 14 | A | Get R from a log or a data sheet, and repair coloured noise | G2; LA 9.1
+The first minute | 13 | A | Start a filter without a jump | LA 6.10 9.2; G2
+How many derivatives? | 14 | C | Match the order of the filter to the motion | G2; LA 9.2
+The current nobody measures | 14 | C | Feed in commands, and estimate what is left | G2; LA 8.2; AM 8.4
+The filter in NumPy | 15 | C | Code the filter and test it | LA 7.6 7.8 7.9~ 7.14~ 9.3 A~
+When the numbers break | 14 | A | Keep P healthy, and update without an inverse | G2; LA 7.14~
+Read the ellipse | 14 | A | Read a filter's state of mind from P | LA 7.12 7.13~ 7.11
+Is my filter lying? | 15 | C | Judge a filter by its surprises alone | LA 7.10 7.11; G2; AM 8.4
+A thousand trips | 14 | C | Judge a filter against a known truth | BF 3.3; G2
+Follow the throw | 14 | A | Track a thrown ring, and test the prediction first | LA 9.4 9.5
+Bad readings, lost tracks | 14 | C | Gate, count misses, start and end a track | LA 9.5; G2
+Look back | 14 | A | Smooth a finished trip, or one a few ticks old | BF 3.2; G2
+All at once | 14 | U | See a whole trip as one least-squares problem | LA 4^; BF 3.1 3.2 3.4~
+The information form | 15 | U | Say when to carry the inverse of P instead | TH 3.4 3.5~; BF 3.3`,
   },
   {
     title: 'Nonlinear fusion on the boat',

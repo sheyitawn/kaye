@@ -9,6 +9,7 @@ import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
 import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
 import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
+import { pilotGoal, scheduleGoal, blocksGoal, springsGoal, tossGoal, suspectsGoal, fleetGoal, type PilotSetup, type ScheduleSetup, type BlocksSetup, type SpringsSetup, type TossSetup, type SuspectsSetup, type FleetSetup } from '../src/engine/kalman'
 import { cluesGoal, roundsGoal, bedGoal, pingGoal, bitsGoal, lostGoal, gateGoal, bananaGoal, beaconsGoal, ribbonGoal, mouldGoal, type CluesSetup, type RoundsSetup, type SeabedSetup, type PingSetup, type BitsSetup, type LostSetup, type GateSetup, type BananaSetup, type BeaconsSetup, type RibbonSetup, type MouldSetup } from '../src/engine/evidence'
 import { bumpGoal, expoGoal, locusGoal, loopGoal, sweepGoal, type BumpSetup, type ExpoSetup, type LocusSetup, type LoopSetup, type SweepSetup } from '../src/engine/loops'
 import { trackGoal, blendGoal, hallGoal, bellsGoal, cycleGoal, stateGoal, cloudsGoal, refitGoal, hallSound, type TrackSetup, type BlendSetup, type HallSetup, type BellsSetup, type CycleSetup, type StateSetup, type CloudsSetup, type RefitSetup } from '../src/engine/filters'
@@ -86,7 +87,8 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       l.steps.forEach((s, i) => {
         if (s.type !== 'concept') return
         expect(l.steps[i + 1]?.type, `${s.id} is followed by another concept`).not.toBe('concept')
-        const words = s.body.replace(/\$\$[\s\S]*?\$\$/g, ' ').match(/\S+/g) ?? []
+        // Displayed equations and programs aren't prose.
+        const words = s.body.replace(/\$\$[\s\S]*?\$\$|```[\s\S]*?```/g, ' ').match(/\S+/g) ?? []
         expect(words.length, `${s.id} words`).toBeLessThanOrEqual(120)
       })
     }
@@ -268,6 +270,13 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'beacons' && p.goal) expect(beaconsGoal(p as unknown as BeaconsSetup), id).toBe('open')
       if (d.widget === 'ribbon' && p.goal) expect(ribbonGoal(p as unknown as RibbonSetup), id).toBe('open')
       if (d.widget === 'mould' && p.goal) expect(mouldGoal(p as unknown as MouldSetup), id).toBe('open')
+      if (d.widget === 'pilot' && p.goal) expect(pilotGoal(p as unknown as PilotSetup), id).toBe('open')
+      if (d.widget === 'schedule' && p.goal) expect(scheduleGoal(p as unknown as ScheduleSetup), id).toBe('open')
+      if (d.widget === 'blocks' && p.goal) expect(blocksGoal(p as unknown as BlocksSetup), id).toBe('open')
+      if (d.widget === 'springs' && p.goal) expect(springsGoal(p as unknown as SpringsSetup), id).toBe('open')
+      if (d.widget === 'toss' && p.goal) expect(tossGoal(p as unknown as TossSetup), id).toBe('open')
+      if (d.widget === 'suspects' && p.goal) expect(suspectsGoal(p as unknown as SuspectsSetup), id).toBe('open')
+      if (d.widget === 'fleet' && p.goal) expect(fleetGoal(p as unknown as FleetSetup), id).toBe('open')
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
       if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')

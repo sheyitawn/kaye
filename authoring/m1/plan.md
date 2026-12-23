@@ -332,20 +332,42 @@ A sensor never tells you the truth, only evidence. This unit turns evidence into
 
 #### Unit 8: The Kalman filter
 
-The centre of the module. You should be able to derive it on a blank page and code it from nothing. 10 lessons, 136 minutes.
+The centre of the module. You should be able to derive it on a blank page and code it from nothing. 32 lessons, 452 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
-| 1. The one-dimensional Kalman filter | 14 | Run predict and update by hand with Gaussians | apply | LA 6.1 6.2 6.4 6.5 |
-| 2. The gain, and tuning by thinking | 12 | Predict what changing Q or R does to the estimate | analyse or create | LA 6.6~ 6.7 6.8 6.9 6.10 6.11~ |
-| 3. Velocity for free | 12 | Explain how a filter estimates something nobody measured | understand | LA 7.3 7.4 |
-| 4. The matrix equations | 14 | Write the five equations and say what each term is for | remember | LA 7.5 8.1~ 8.2 8.3 B~ · TH 3.1~ 3.2 |
-| 5. Deriving the Kalman gain | 15 | Derive the gain two ways | analyse or create | TH 3.2 · BF 3.3 · AM 8.4 |
-| 6. Designing F, H, Q and R | 14 | Build the four matrices for a constant-velocity boat | apply | LA 8.4 9.1 9.2 · G2 |
-| 7. A Kalman filter from scratch | 15 | Code the filter in NumPy and check it against FilterPy | analyse or create | LA 7.6 7.7~ 7.8 7.9~ 7.14~ 9.3 A~ |
-| 8. Is my filter lying? | 14 | Test a filter's confidence against its actual errors | analyse or create | LA 7.10 7.11 7.12 7.13~ · G2 |
-| 9. Tracking a ball, bad readings and all | 12 | Extend the model with control input and reject outliers | apply | LA 9.4 9.5 |
-| 10. Batch, smoothing and the information form | 14 | Say when to look back over all the data instead of filtering forward | understand | LA 4^ · BF 3.1 3.2 3.4~ · TH 3.4 3.5~ · G2 |
+| 1. The weight of the catch | 14 | Run predict and update by hand, for one number | apply | LA 6.1 6.2 |
+| 2. The gain weighs two doubts | 14 | Work out the gain, and say what it means | apply | LA 6.2 6.7 |
+| 3. Where it settles | 14 | Predict the gain a filter ends up with, from Q and R | analyse or create | LA 6.6~ 6.10 |
+| 4. Think before you tune | 14 | Name the wrong setting from what the filter does | analyse or create | LA 6.10 6.4 |
+| 5. Two sensors, and gaps | 14 | Fuse sensors with different rates, and plan readings | apply | LA 6.9 · G2 |
+| 6. Design one from scratch | 15 | Choose state, Q and R for a new job, and code it | analyse or create | LA 6.5 6.6~ 6.8 6.11~ |
+| 7. Velocity for free | 14 | Explain how a filter estimates what nobody measured | understand | LA 7.3 7.4 |
+| 8. A state and its matrix | 14 | Write F for a constant speed, a constant pull, and two axes | apply | LA 7.7~ 8.1~ 8.2 |
+| 9. Push the doubt forward | 14 | Predict a covariance with FPFᵀ + Q | apply | LA 8.3 · TH 3.1~ 3.2 |
+| 10. What the sensor sees | 14 | Build H and R, and read S | apply | LA 7.7~ 8.3 9.1 |
+| 11. The gain with matrices | 14 | Run one full round with matrices by hand | apply | LA 7.5 8.3 · TH 3.2 |
+| 12. Five lines, many dialects | 13 | Write the five equations, in anybody's letters | remember | LA 7.5 7.9~ 8.2 B~ · TH 3.2 · BF 3.3 |
+| 13. Derive it from Bayes | 15 | Get the filter from two bells and a product | analyse or create | TH 3.2 · BF 3.3 |
+| 14. Derive it from the error | 15 | Get the gain by making the error smallest | analyse or create | BF 3.3 · AM 8.4 · G2 |
+| 15. Nobody does better? | 14 | Say under which conditions the filter is best, and among what | analyse or create | BF 3.3 · AM 8.4 |
+| 16. The filter is an observer | 14 | Work with the settled gain, and find its poles | apply | AM 8.4 · BF 3.3 · LA 6.7 · G2 |
+| 17. Where Q comes from | 14 | Turn an unknown push into Q | apply | LA 8.4 · G2 |
+| 18. Noise between the ticks | 14 | Choose a Q that survives a new tick length | apply | LA 8.4 · G2 |
+| 19. What R hides | 14 | Get R from a log or a data sheet, and repair coloured noise | apply | G2 · LA 9.1 |
+| 20. The first minute | 13 | Start a filter without a jump | apply | LA 6.10 9.2 · G2 |
+| 21. How many derivatives? | 14 | Match the order of the filter to the motion | analyse or create | G2 · LA 9.2 |
+| 22. The current nobody measures | 14 | Feed in commands, and estimate what is left | analyse or create | G2 · LA 8.2 · AM 8.4 |
+| 23. The filter in NumPy | 15 | Code the filter and test it | analyse or create | LA 7.6 7.8 7.9~ 7.14~ 9.3 A~ |
+| 24. When the numbers break | 14 | Keep P healthy, and update without an inverse | apply | G2 · LA 7.14~ |
+| 25. Read the ellipse | 14 | Read a filter's state of mind from P | apply | LA 7.12 7.13~ 7.11 |
+| 26. Is my filter lying? | 15 | Judge a filter by its surprises alone | analyse or create | LA 7.10 7.11 · G2 · AM 8.4 |
+| 27. A thousand trips | 14 | Judge a filter against a known truth | analyse or create | BF 3.3 · G2 |
+| 28. Follow the throw | 14 | Track a thrown ring, and test the prediction first | apply | LA 9.4 9.5 |
+| 29. Bad readings, lost tracks | 14 | Gate, count misses, start and end a track | analyse or create | LA 9.5 · G2 |
+| 30. Look back | 14 | Smooth a finished trip, or one a few ticks old | apply | BF 3.2 · G2 |
+| 31. All at once | 14 | See a whole trip as one least-squares problem | understand | LA 4^ · BF 3.1 3.2 3.4~ |
+| 32. The information form | 15 | Say when to carry the inverse of P instead | understand | TH 3.4 3.5~ · BF 3.3 |
 
 #### Unit 9: Nonlinear fusion on the boat
 

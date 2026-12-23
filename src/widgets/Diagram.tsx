@@ -27,6 +27,13 @@ import { Four } from './Four'
 import type { FourSetup } from '../engine/solve'
 import { InOut, type InOutParams } from './InOut'
 import { Network, type NetworkParams } from './Network'
+import { Pilot, type PilotParams } from './Pilot'
+import { Schedule, type ScheduleParams } from './Schedule'
+import { Blocks, type BlocksParams } from './Blocks'
+import { Springs, type SpringsParams } from './Springs'
+import { Toss, type TossParams } from './Toss'
+import { Suspects, type SuspectsParams } from './Suspects'
+import { Fleet, type FleetParams } from './Fleet'
 import { Clues, type CluesParams } from './Clues'
 import { Rounds, type RoundsParams } from './Rounds'
 import { Seabed, type SeabedParams } from './Seabed'
@@ -513,6 +520,27 @@ export function Diagram({
       break
     case 'mould':
       body = <Mould params={p as unknown as MouldParams} />
+      break
+    case 'pilot':
+      body = <Pilot params={p as unknown as PilotParams} />
+      break
+    case 'schedule':
+      body = <Schedule params={p as unknown as ScheduleParams} />
+      break
+    case 'blocks':
+      body = <Blocks params={p as unknown as BlocksParams} />
+      break
+    case 'springs':
+      body = <Springs params={p as unknown as SpringsParams} />
+      break
+    case 'toss':
+      body = <Toss params={p as unknown as TossParams} />
+      break
+    case 'suspects':
+      body = <Suspects params={p as unknown as SuspectsParams} />
+      break
+    case 'fleet':
+      body = <Fleet params={p as unknown as FleetParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

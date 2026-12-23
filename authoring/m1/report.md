@@ -261,3 +261,60 @@ Problem m1-p82 is one full round by hand and uses lessons 22 to 26 together.
 **Worth judging.** Lessons 11 (why the filter is right) and 30 (Gaussian processes) go furthest from the boat. Is the way back clear enough?
 
 **Episode.** "Two wrong answers", 9 minutes, 6 chapters: two friends who disagree, evidence counted twice, a dark canal with five places of the same depth, silence as evidence, and why two sure friends put you in the lagoon. Speech recognition caught 77% of the words, with the misses mostly in very short lines. The friends, the canal and the two districts are illustrations, marked as such in `reviewNotes`.
+
+## Unit 8, The Kalman filter
+
+32 lessons, 452 minutes, 476 steps, 114 cards, 31 problems with full solutions, 28 reading chunks.
+
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Run predict and update by hand, for one number | l1 | typed (number), cloze, predict (cycle), mcq, multi, match | 4 | m1-p83 |
+| Work out the gain, and say what it means | l2 | typed (number), sort, predict (plot), mcq, predict (pilot), multi, typed | 4 | m1-p84 |
+| Predict the gain a filter ends up with, from Q and R | l3 | typed (number), predict (plot), mcq, predict (pilot), multi | 4 | m1-p85 |
+| Name the wrong setting from what the filter does | l4 | predict (pilot), typed (number), match, mcq | 4 | m1-p86 |
+| Fuse sensors with different rates, and plan readings | l5 | typed (number), multi, predict (pilot), mcq, predict (schedule), order | 4 | m1-p87 |
+| Choose state, Q and R for a new job, and code it | l6 | match, typed (number), predict (pilot), mcq, typed | 4 | m1-p88 |
+| Explain how a filter estimates what nobody measured | l7 | mcq, predict (state), typed (number), predict (pilot), sort, multi, typed | 4 |  |
+| Write F for a constant speed, a constant pull, and two axes | l8 | cloze, predict (multiply), typed (number), mcq, predict (blocks), sort, typed | 3 | m1-p89 |
+| Predict a covariance with FPFᵀ + Q | l9 | typed (number), mcq, predict (multiply), predict (plot), multi, typed | 3 | m1-p90 |
+| Build H and R, and read S | l10 | cloze, typed (number), mcq, predict (blocks), predict (gate), sort | 4 | m1-p91 |
+| Run one full round with matrices by hand | l11 | match, cloze, typed (number), predict (state), mcq, multi, typed, order | 3 | m1-p92 |
+| Write the five equations, in anybody's letters | l12 | match, order, sort, predict (pilot), mcq, typed, typed (number), predict (blocks) | 4 |  |
+| Get the filter from two bells and a product | l13 | multi, typed (number), predict (springs), order, mcq, typed | 4 | m1-p93 |
+| Get the gain by making the error smallest | l14 | typed (number), mcq, predict (plot), order, multi, typed | 4 | m1-p94 |
+| Say under which conditions the filter is best, and among what | l15 | mcq, predict (plot), typed (number), sort, predict (pilot), match | 3 | m1-p95 |
+| Work with the settled gain, and find its poles | l16 | typed (number), predict (plot), sort, mcq, typed | 4 | m1-p96 |
+| Turn an unknown push into Q | l17 | cloze, typed (number), predict (state), predict (pilot), mcq, sort, typed | 3 | m1-p97 |
+| Choose a Q that survives a new tick length | l18 | typed (number), predict (plot), cloze, mcq, match, typed | 3 | m1-p98 |
+| Get R from a log or a data sheet, and repair coloured noise | l19 | typed (number), mcq, predict (pilot), sort, multi, typed | 4 | m1-p99 |
+| Start a filter without a jump | l20 | typed (number), predict (pilot), cloze, mcq, sort | 3 | m1-p100 |
+| Match the order of the filter to the motion | l21 | cloze, predict (pilot), typed (number), mcq, sort, match, typed | 3 | m1-p101 |
+| Feed in commands, and estimate what is left | l22 | typed (number), match, cloze, predict (pilot), sort, typed | 4 | m1-p102 |
+| Code the filter and test it | l23 | mcq, order, match, typed (number), sort, predict (pilot), typed | 3 | m1-p103 |
+| Keep P healthy, and update without an inverse | l24 | typed (number), predict (plot), mcq, sort | 4 | m1-p104 |
+| Read a filter's state of mind from P | l25 | typed (number), mcq, predict (cloud), predict (state), match | 3 | m1-p105 |
+| Judge a filter by its surprises alone | l26 | typed (number), predict (plot), match, predict (pilot), order, mcq | 4 | m1-p106 |
+| Judge a filter against a known truth | l27 | typed (number), predict (fleet), order, mcq, sort, predict (plot), typed | 3 | m1-p107 |
+| Track a thrown ring, and test the prediction first | l28 | cloze, typed (number), predict (toss), sort, mcq | 3 | m1-p108 |
+| Gate, count misses, start and end a track | l29 | typed (number), mcq, predict (suspects), predict (pilot), order | 4 | m1-p109 |
+| Smooth a finished trip, or one a few ticks old | l30 | typed (number), cloze, predict (pilot), match, order, mcq, sort | 3 | m1-p110 |
+| See a whole trip as one least-squares problem | l31 | typed (number), predict (springs), match, order, sort, typed | 3 | m1-p111 |
+| Say when to carry the inverse of P instead | l32 | cloze, typed (number), predict (springs), mcq, sort, predict (meld), match | 4 | m1-p112 |
+
+Problem m1-p113 designs the filter of a ferry from start to finish and uses lessons 6, 16, 17 and 26 together. Lessons 7 and 12 stay at “understand” and “remember”, so they have no problem of their own.
+
+**Changed from the plan.** Ten lessons became thirty-two. The one-number filter got six, because everything after it is the same with matrices. The proof is given three ways (bells, springs, smallest error), and Q, R, the start and the order of the filter each got a lesson. Checking the filter from its own surprises, checking it on a thousand simulated trips, gates and tracks, and smoothing are lessons too, not footnotes.
+
+**New in the app.** `pilot` (a filter follows a course, with every setting on a slider), `schedule` (choose when to read), `blocks` (the shapes of the matrices), `springs` (a whole trip as carts and springs), `toss` (where will the ring land?), `suspects` (which spot is the ferry?), `fleet` (fifty trips at once), and nine plot models.
+
+**Numbers.** All 93 number answers and 276 further figures from the lessons and problems were worked out a second time by a separate script that shares no code with the app, several of them by simulation. Every puzzle was solved in the running app. The Python in lessons 6, 23, 24, 25, 27, 29 and in problem m1-p103 was read through but not run: there is no Python on this computer. The four rounds that lesson 23 prints were worked out by the script.
+
+**Corrections to the books.** The reading guide asks about most of these.
+- Labbe, the PDF: writes a spread where a variance belongs, and the other way round, in several places (p. 94, p. 168, p. 207). Example 7.12 multiplies variances to get a link. The Joseph form on p. 179 is misprinted. The two signs for “before” and “after” are swapped on p. 186.
+- Labbe, the current edition: an honest average of the squared error is about the number of states, not below it. A box gate lets in twice as much as the ellipse in three dimensions, not in five. The gate must be drawn with S, not with P.
+- Barfoot, p. 79: “no other unbiased estimator can do better” needs the word linear.
+- Thrun puts the filter in the 1950s. The paper is from 1960.
+
+**Limits.** Sensor figures for cameras, radars and scales are invented but plausible. Drag, bends and several boats close together wait for unit 9.
+
+**Worth judging.** Lessons 13 to 15 prove the same thing three times. Is that one time too many, or does each proof add something?
