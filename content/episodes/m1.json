@@ -3028,5 +3028,384 @@
     ],
     "audioUrl": "audio/m1-ep-two-wrong-answers.mp3",
     "seconds": 540
+  },
+  {
+    "id": "m1-ep-bet-before-you-look",
+    "moduleId": "m1",
+    "unitId": "m1-u8",
+    "type": "primer",
+    "title": "Bet before you look",
+    "minutes": 9,
+    "preQuestion": "A few lines of arithmetic told a Moon lander where it was, from measurements that were all a bit wrong. Under the right conditions, nobody can do it better. How can anybody be sure of that?",
+    "chapters": [
+      {
+        "title": "Bet before you look",
+        "startLine": 0
+      },
+      {
+        "title": "What the needle is worth",
+        "startLine": 14
+      },
+      {
+        "title": "The leak nobody saw",
+        "startLine": 24
+      },
+      {
+        "title": "Sixty nine",
+        "startLine": 36
+      },
+      {
+        "title": "Nobody does better?",
+        "startLine": 44
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 54
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "A few lines of arithmetic flew to the Moon. Their whole job was to say, where are we now? They had bad measurements, a tiny computer, and no time. And here’s the claim. Under the right conditions, nobody can do it better. Not even today. How can anybody be sure of that?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Do you have a generator at home?",
+        "time": 17.74
+      },
+      {
+        "speaker": "HOST",
+        "text": "This is Lagos. Of course I’ve got a generator.",
+        "time": 20.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you already know most of it. How much fuel’s in the tank, right now?",
+        "time": 24.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me think. I filled it last night. It ran for a few hours. So there should be about ten litres left.",
+        "time": 30.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You haven’t looked. You’ve only thought. How sure are you?",
+        "time": 38.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "Give or take one. It depends on how much was plugged in.",
+        "time": 41.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Good. Now go and look at the gauge.",
+        "time": 46.87
+      },
+      {
+        "speaker": "HOST",
+        "text": "It says fourteen. But that needle’s always shaking. I wouldn’t trust it to better than two litres.",
+        "time": 50.39
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So. Ten, or fourteen?",
+        "time": 56.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "Somewhere in between, I suppose. Closer to ten, because I trust my sums more than the needle.",
+        "time": 58.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How much closer?",
+        "time": 64.64
+      },
+      {
+        "speaker": "HOST",
+        "text": "Now you’ve got me.",
+        "time": 66.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the whole secret, right there. Not that it’s in between. Anybody would say that. The secret is, exactly how far. And it isn’t a matter of taste. If you’re twice as sure of your sums, the needle doesn’t count half. It counts a quarter as much. So it gets one part in five. You move from ten to a little under eleven. And you stop there.",
+        "time": 68.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "Why a quarter? If it’s twice as shaky, I’d have said half.",
+        "time": 92.01
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because it’s the squares that add up, when things go wrong independently. You met that with noise. So trust goes with one over the square. And the share you give the needle has a name. It’s called the gain.",
+        "time": 96.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the gain says how much I listen.",
+        "time": 110.37
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It does. If the gain’s nearly one, you believe every twitch of the needle. If it’s nearly nothing, you sit there with your sums and don’t look any more. And now comes the odd part. After a while, that share stops changing.",
+        "time": 113.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "Why should it stop?",
+        "time": 128.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Each hour the generator runs, your sums get a bit worse. That’s doubt coming in. Each time you look, some doubt goes out. If there’s a lot of it, a look takes out a lot. If there’s little, it takes out little. So where does it end?",
+        "time": 130.3
+      },
+      {
+        "speaker": "HOST",
+        "text": "Where as much goes out as comes in.",
+        "time": 145.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Like a bucket with a tap above it and a hole in the bottom. The level settles by itself. It doesn’t matter if you started full or empty. And you can work out that level beforehand, at your desk, before you’ve seen a single reading.",
+        "time": 148.87
+      },
+      {
+        "speaker": "HOST",
+        "text": "Wait. It doesn’t need the readings, to know how sure it’ll be?",
+        "time": 164.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. And that’s its best side and its worst. We’ll come back to the worst.",
+        "time": 169.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "So far you’ve got me a better fuel gauge. That won’t get anybody to the Moon.",
+        "time": 176.29
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then watch this. Every evening you do your sums, and every evening the needle says a little less than you expected. Not much. One evening half a litre, then a bit more, then half a litre again. What do you think?",
+        "time": 182.54
+      },
+      {
+        "speaker": "HOST",
+        "text": "That I’ve got a leak. Or that somebody’s helping themselves to it at night.",
+        "time": 196.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Did anybody measure a leak?",
+        "time": 202.34
+      },
+      {
+        "speaker": "HOST",
+        "text": "No. I’ve only ever looked at the level.",
+        "time": 204.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And still you know that there is one, and even how fast. Because the surprises all lean the same way. The filter does the same. Tell it that the level and the leak belong together. Then each surprise corrects both. A bit for the level, and a bit for the leak.",
+        "time": 207.99
+      },
+      {
+        "speaker": "HOST",
+        "text": "So from places alone, it learns the speed.",
+        "time": 225.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On your boat, exactly that. The receiver only says where you are. After a few seconds the filter knows how fast you’re going, and it’s steadier than if you’d taken two places and divided. Put in one more number, and it finds the current that’s pushing you. Nobody measured the current. There’s no sensor for it on board.",
+        "time": 228.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "That sounds like getting something for nothing.",
+        "time": 249.37
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not for nothing. You’ve told it how the numbers hang together. If you leave the leak out of your sums, it’ll never find a leak. It’ll only be puzzled, night after night.",
+        "time": 252
+      },
+      {
+        "speaker": "HOST",
+        "text": "And when the receiver goes quiet? Say, under Falomo Bridge?",
+        "time": 262.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then there’s nothing to look at. So it only bets. It carries on with the last speed, and each second it gets a little less sure. It doesn’t panic, and it doesn’t pretend. When the signal’s back, it’s unsure, so it listens hard. One good reading, and it’s nearly where it was.",
+        "time": 266.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. Now take me to the Moon.",
+        "time": 285.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In nineteen sixty a man called Rudolf Kalman publishes a paper. It’s about random processes, and it isn’t easy to read. An engineer at NASA, Stanley Schmidt, sees what it could do. He invites Kalman over. And his group turns it into something that a machine on board can work with.",
+        "time": 288.78
+      },
+      {
+        "speaker": "HOST",
+        "text": "What had they done before?",
+        "time": 308.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On the ground, they’d collect measurements for many minutes, put them all in one big heap, and then slowly work out one answer. That’s fine if you’ve got a big room full of machines and plenty of time.",
+        "time": 310.64
+      },
+      {
+        "speaker": "HOST",
+        "text": "And in a lander you’ve got neither.",
+        "time": 323.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So think about what your generator sums need. Do you keep a list of every time you’ve ever looked at the needle?",
+        "time": 326.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "No. I only remember the last answer. And how sure I was.",
+        "time": 335.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s all. The whole past fits into those two. A new reading comes in, you update both, and you throw the reading away. It never gets any longer. It ran on what they had. In sixty nine, it was in the lander’s computer when the first people walked on the Moon.",
+        "time": 340.3
+      },
+      {
+        "speaker": "HOST",
+        "text": "Now the big claim. Nobody can do it better. I’ve got a fast computer, I’ve got learning machines, I’ve got every reading ever taken. And I still can’t?",
+        "time": 358.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not if four things are true. The world moves the way you’ve told it. The doubts you’ve put in are honest. Each error is fresh, it doesn’t repeat the last one. And the errors are shaped like a bell. Then there’s nothing left in the data that it hasn’t used.",
+        "time": 368.06
+      },
+      {
+        "speaker": "HOST",
+        "text": "And how can you prove a thing like that?",
+        "time": 384.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Here’s the feeling for it. Suppose you could guess the next surprise. Even roughly. Then you could have corrected for it already. So you weren’t done. A perfect filter is one whose surprises have become pure luck. If there’s nothing left to guess, there’s nothing left to gain.",
+        "time": 388.3
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh, I like that. So I don’t look at the answer. I look at what’s left over.",
+        "time": 406.2
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s how you catch it lying. Remember, it works out how sure it is without looking at the readings. That was the worst side. You tell it, my sums are perfect. So it believes you, and shuts its ears. The tank runs dry, and it says, twelve litres, and I’m very sure.",
+        "time": 413.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "How would I notice, if I can’t see into the tank?",
+        "time": 430.8
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Three questions. Are the surprises about as big as it said they’d be? Do they lean to one side? And can you guess the next one from the last one? Big surprises, it’s too proud. Leaning, there’s a leak that it doesn’t know about. Creeping along, it’s listening too little.",
+        "time": 435.19
+      },
+      {
+        "speaker": "HOST",
+        "text": "And all that without ever knowing the truth.",
+        "time": 452.59
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Without ever knowing the truth. If you remember one thing from today, take that.",
+        "time": 456.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then let me try. First. Bet before you look. Work out what you expect, and how sure you are. Then look, and go part of the way. How far depends only on who’s surer.",
+        "time": 461.99
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Second. Say how things hang together, and you’ll learn things that nobody measured. The leak from the level. The speed from the place.",
+        "time": 474.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "And third. Don’t ask a filter how sure it is. Ask its surprises. If you can still guess the next one, it isn’t finished.",
+        "time": 483.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In unit eight you’ll do it on paper first, with one number. Then with a boat. You’ll prove it in three ways, write it in a few lines of code, and send out a thousand boats to see if it lies. And you’ll throw a life ring and say where it lands, while it’s still in the air.",
+        "time": 491.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 512.76
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time, the world bends. Here’s something to think about on the way home. Your compass says three hundred and fifty nine degrees. Then it says one degree. What’s halfway in between?",
+        "time": 514.18
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s easy. A hundred and eighty.",
+        "time": 526.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And there goes your boat, the wrong way round.",
+        "time": 528.69
+      }
+    ],
+    "takeaways": [
+      "Bet before you look: work out what you expect and how sure you are, then go part of the way towards the reading. How far depends only on who is surer.",
+      "Say how things hang together, and you learn numbers nobody measured: the leak from the level, the speed from the place.",
+      "Judge a filter by its surprises. If you can still guess the next one, it isn’t finished."
+    ],
+    "showNotes": "Goes with unit 8, The Kalman filter. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Barfoot, State Estimation for Robotics, second edition, sections 1.1, 3.3 and 4.2.3"
+      },
+      {
+        "title": "Labbe, Kalman and Bayesian Filters in Python (current edition), chapter 8 and the appendix on least squares filters",
+        "url": "https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python"
+      },
+      {
+        "title": "Thrun, Burgard & Fox, Probabilistic Robotics, section 3.2"
+      }
+    ],
+    "reviewNotes": [
+      "The generator is an illustration: 10 ± 1 litres from the sums and 14 ± 2 from the needle give a gain of 1/(1 + 4) = 0.2 and the answer 10.8. \"Twice as sure, a quarter the weight\" is the ratio of the variances.",
+      "The gain settles without the readings: lesson 3 (one number) and lesson 16 (matrices). The bucket with a tap and a hole is a picture, not the exact equation.",
+      "The leak found from the surprises: lessons 7 and 22, speed and current as hidden numbers.",
+      "Falomo Bridge: the gap without readings is lessons 5 and 7.",
+      "Kalman’s paper of 1960, Schmidt at NASA Ames, the invitation, the ground network that collected measurements for minutes and worked them out in one batch: Labbe, appendix on least squares filters; Barfoot, section 4.2.3.",
+      "The on-board computer of the Apollo 11 lunar module in 1969: Barfoot, section 1.1.",
+      "\"His group turns it into something that a machine on board can work with\": Barfoot credits Schmidt with the split into a prediction and a correction step, the linearising about the best estimate and a numerically safer form.",
+      "Nobody does better: lesson 15. Without bell-shaped errors the claim only holds among filters that mix their readings in straight lines. The episode names the bell as one of the four conditions.",
+      "The three questions about the surprises: lesson 26.",
+      "Unit 9 starts with angles and bends; 359 and 1 degree is the hook for it."
+    ],
+    "audioUrl": "audio/m1-ep-bet-before-you-look.mp3",
+    "seconds": 532.9
   }
 ]

@@ -318,3 +318,5 @@ Problem m1-p113 designs the filter of a ferry from start to finish and uses less
 **Limits.** Sensor figures for cameras, radars and scales are invented but plausible. Drag, bends and several boats close together wait for unit 9.
 
 **Worth judging.** Lessons 13 to 15 prove the same thing three times. Is that one time too many, or does each proof add something?
+
+**Episode.** "Bet before you look", 9 minutes, 6 chapters: a generator's fuel tank whose needle and sums disagree, the gap over Falomo Bridge, the leak nobody measured, how the filter reached the Moon lander, and what surprises tell you. Speech recognition caught 82% of the words. The tank and the bridge are illustrations, marked as such in `reviewNotes`.
