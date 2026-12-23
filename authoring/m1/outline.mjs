@@ -440,20 +440,68 @@ Take the watch | 15 | C | Decide the action in mixed encounters | G6`,
     title: 'Machine learning that holds up',
     why: 'The habits that separate a model that works on your laptop from one that works on the lagoon.',
     lessons: `
-What learning from data means | 12 | U | Match a problem to supervised, unsupervised or reinforcement learning | GE 1.1 1.2 1.3 1.4
-How models fail | 12 | C | Name the failure from its symptoms and split data to catch it | GE 1.5 1.6
-Framing a project | 12 | C | Turn a wish into a metric, a baseline and a test set | GE 2.1 2.2 2.3 2.4
-Preparing data | 12 | A | Build a pipeline that cannot leak the test set | GE 2.5
-Train, tune, ship, watch | 12 | A | Compare models by cross-validation and plan for drift | GE 2.6 2.7 2.8 2.9~
-Precision, recall and thresholds | 14 | C | Choose a threshold from the cost of each mistake | GE 3.1~ 3.2 3.3
-More than two classes | 10 | A | Read a confusion matrix and act on it | GE 3.4 3.5 3.6~ 3.7~
-Linear regression and gradient descent | 14 | A | Take gradient steps by hand and fix a bad learning rate | GE 4.1 4.2
-Overfitting, learning curves and regularisation | 14 | C | Diagnose bias or variance and choose the remedy | GE 4.3 4.4 4.5
-Logistic and softmax regression | 12 | A | Turn scores into probabilities and a loss | GE 4.6
-Decision trees | 12 | A | Compute an impurity split and limit a tree | GE 5.1 5.2 5.3 5.4 5.5~ 5.6 5.7 5.8 5.9~ 5.10
-Forests and boosting | 12 | U | Explain why many weak models beat one | GE 6.1 6.2 6.3 6.4 6.5~
-Fewer dimensions | 12 | A | Use PCA and say what it throws away | GE 7.1 7.2 7.3 7.4~ 7.5~ 7.6~
-Clusters and mixtures | 14 | A | Cluster data, choose k and flag anomalies | GE 8.1 8.2; FD 6.1~ 6.2~ 6.3 6.4 6.5 6.6^ 6.7^ 6.8~`,
+Write the rule, or let it be found? | 12 | U | Say when a rule is better learned than written, and name task, measure and experience | GE 1.1 1.2 1.3
+With answers, or without? | 13 | U | Match a problem to supervised, unsupervised, self-supervised or reinforcement learning | GE 1.4
+A little every day | 13 | A | Choose between learning once and learning on, and set a learning rate | GE 1.4
+Ask the neighbours | 13 | A | Forecast with nearest neighbours by hand, and compare them with a fitted model | GE 1.4
+What bad pictures do | 13 | C | Name what’s wrong with a set of examples and how to repair it | GE 1.5
+Learned by heart | 13 | C | Tell overfitting from underfitting by two numbers and choose the remedy | GE 1.5
+Three piles | 13 | A | Split data into three piles without twins | GE 1.6
+Good at home, bad on the water | 12 | C | Tell learning by heart from another world with a fourth pile | GE 1.6
+What will the number be used for? | 12 | C | Turn a wish into a task, a baseline and a measure | GE 2.1 2.2
+How wrong is wrong? | 12 | A | Compute MAE and RMSE and choose between them | GE 2.2
+Look, then lock the test set away | 13 | A | Take a first look, then draw a stratified test set | GE 2.3
+Does one follow the other? | 12 | A | Read correlations and plots, and combine features | GE 2.4
+Holes in the table | 12 | A | Fill holes and turn words into numbers | GE 2.5
+Metres against grams | 13 | A | Scale features and bend long tails | GE 2.5
+The leak nobody sees | 13 | C | Find leaks and build a pipeline that can’t leak | GE 2.5
+Ten exams instead of one | 12 | A | Compare models by cross-validation, with average and spread | GE 2.6
+Which knob, how far? | 12 | A | Plan a search over settings: grid, random, halving | GE 2.7
+Open the envelope once | 12 | C | Test once and report the result with its interval | GE 2.7
+Models grow old | 12 | C | Plan how a model is launched, watched and trained anew | GE 2.8 2.9~
+99% right, and useless | 12 | A | Fill in a confusion matrix and unmask accuracy | GE 3.1~ 3.2 3.3
+Found, missed, false alarm | 13 | A | Compute precision, recall and F1, and say which one matters | GE 3.3
+Where do you put the bar? | 12 | C | Choose a threshold from the cost of each mistake | GE 3.3
+The whole curve | 11 | A | Read a ROC curve and say when it flatters | GE 3.3
+Does 80% mean 80%? | 11 | A | Check whether a stated chance is honest, and correct it | GE 3.3
+Plastic, weed or canoe? | 12 | A | Read a table with many kinds and act on it | GE 3.4 3.5
+Two answers at once | 10 | U | Tell multiclass, multilabel and multioutput apart, and choose the average | GE 3.6~ 3.7~
+The line that misses least | 12 | A | Fit a line in one step and say what it costs | GE 4.1
+Downhill in the fog | 12 | A | Take gradient steps by hand and fix a bad learning rate | GE 4.2
+A long, narrow valley | 11 | A | Explain the zigzag and cure it by scaling | GE 4.2
+One picture at a time | 12 | A | Choose between all, one and a handful of examples per step | GE 4.2
+Curves from straight tools | 11 | A | Fit curves with a straight model and count its columns | GE 4.3
+Two curves that tell you | 12 | C | Diagnose bias or variance from learning curves | GE 4.4
+A price on big numbers | 12 | A | Use ridge regression and choose its price | GE 4.5
+Corners make zeros | 12 | A | Explain why lasso drops features, and when to use it | GE 4.5
+Stop in time | 11 | A | Stop training in time, and explain double descent | GE 4.5
+A line that says “probably” | 11 | A | Turn a weighted sum into a probability and draw the border | GE 4.6
+The price of being sure and wrong | 11 | A | Compute the log loss and its gradient | GE 4.6
+Shares that add up to one | 11 | A | Turn scores into shares with softmax, and into a loss | GE 4.6
+Twenty questions | 11 | U | Follow a decision tree and say how sure a leaf is | GE 5.1 5.2 5.3
+Where to cut? | 12 | A | Compute an impurity and choose a cut as CART does | GE 5.4 5.5~ 5.6
+A tree that learns by heart | 12 | C | Limit a tree, and name its weak spots | GE 5.7 5.9~ 5.10
+Steps instead of slopes | 10 | A | Forecast numbers with a tree and compute its price | GE 5.8
+Many guesses, one vote | 11 | A | Explain why a vote beats its voters, and when it doesn’t | GE 6.1
+The same data, shaken | 12 | A | Explain bagging and use the out-of-bag error | GE 6.2
+A forest | 11 | A | Build a random forest and read its importances with care | GE 6.3
+Listen to those who were wrong | 11 | A | Do one round of AdaBoost by hand | GE 6.4
+Fit what’s left over | 12 | A | Add up small trees by gradient boosting, and stop in time | GE 6.4
+Which team for which job? | 10 | C | Choose an ensemble, or none, for a given job | GE 6.5~
+Lonely in many dimensions | 11 | A | Compute what happens to edges and distances in many dimensions | GE 7.1 7.2
+The best shadow | 11 | A | Find the main directions and compute a point’s new numbers | GE 7.2 7.3
+How many numbers are enough? | 11 | A | Choose the number of dimensions, rebuild, and spot strange examples | GE 7.3
+Unroll it, don’t squash it | 11 | U | Say when to unroll instead of project, and what a random projection does | GE 7.2 7.4~ 7.5~ 7.6~
+Groups without names | 12 | A | Do k-means by hand and start it well | GE 8.1
+How many groups? | 10 | A | Choose the number of groups by elbow and silhouette | GE 8.1
+A few labels go a long way | 12 | C | Spend a few labels where they bring most | GE 8.1
+Islands of any shape | 11 | A | Find islands of any shape with DBSCAN | GE 8.1
+Never seen isn’t impossible | 12 | A | Learn chances by counting, and avoid the deadly zero | FD 6.1~ 6.2~ 6.3 6.4 6.8~
+A little of each | 12 | A | Fit a mixture of bells with EM | GE 8.2; FD 6.5
+How many bells? | 11 | A | Choose the number of bells by BIC and AIC | GE 8.2
+That’s not one of mine | 11 | C | Flag what doesn’t belong, and set the bar for it | GE 8.2
+Learning by trying | 11 | U | Weigh exploring against harvesting | FD 6.6^ 6.7^
+From the first picture to the lagoon | 14 | C | Carry one detector through all eight steps of a project | GE 2.1~ 2.2~ 2.3~ 2.4~ 2.5~ 2.6~ 2.7~ 2.8~`,
   },
   {
     title: 'Vision for floating debris',

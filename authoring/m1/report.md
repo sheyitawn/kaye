@@ -639,3 +639,86 @@ The corrections listed for units 5 to 10 were looked up on the pages as well. Th
 **Worth judging.** Lessons 25 to 31 build the avoider step by step in the plane of velocities. Is the step from the map to that plane (lesson 25) gentle enough? And is lesson 13 what you meet on the lagoon in practice?
 
 **Episode.** "The light that doesn’t move", 10 minutes, 6 chapters: a bearing that stays the same, two people dancing in a corridor, eight minutes off Japan, the ship that was in the right, a map of the speeds you could choose, and four hundred meetings. Speech recognition caught 80% of the words. The corridor and the car behind the windscreen post are illustrations, marked as such in `reviewNotes`; the account of the collision follows the accident report.
+
+## Unit 14, Machine learning that holds up
+
+62 lessons, 728 minutes, 702 steps, 198 cards, 45 problems with full solutions, 18 reading chunks.
+
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Say when a rule is better learned than written, and name task, measure and experience | l1 | predict (cuts), match, cloze, sort, typed, multi | 3 | m1-p305 |
+| Match a problem to supervised, unsupervised, self-supervised or reinforcement learning | l2 | sort, predict (huddle), mcq, match, typed, multi | 4 | m1-p305 |
+| Choose between learning once and learning on, and set a learning rate | l3 | mcq, predict (plot), typed (number), sort, typed | 3 | m1-p306 |
+| Forecast with nearest neighbours by hand, and compare them with a fitted model | l4 | predict (verdict), typed (number), sort, mcq, order | 3 | m1-p307 |
+| Name what’s wrong with a set of examples and how to repair it | l5 | predict (verdict), mcq, sort, cloze, typed | 4 | m1-p308 |
+| Tell overfitting from underfitting by two numbers and choose the remedy | l6 | predict (plot), typed, sort, cloze, mcq | 4 | m1-p309 |
+| Split data into three piles without twins | l7 | typed (number), order, predict (piles), mcq, multi, typed | 3 | m1-p312 |
+| Tell learning by heart from another world with a fourth pile | l8 | predict (verdict), match, mcq, typed, sort | 3 | m1-p309 |
+| Turn a wish into a task, a baseline and a measure | l9 | mcq, predict (bars), typed (number), order, match, typed, multi | 3 | m1-p310 |
+| Compute MAE and RMSE and choose between them | l10 | typed (number), predict (plot), sort, mcq, typed, multi | 3 | m1-p311 |
+| Take a first look, then draw a stratified test set | l11 | mcq, typed, predict (plot), typed (number), match, cloze | 4 | m1-p308 |
+| Read correlations and plots, and combine features | l12 | predict (plot), cloze, sort, typed (number), mcq, multi | 3 | m1-p313 |
+| Fill holes and turn words into numbers | l13 | typed (number), mcq, typed, sort, cloze, match, multi | 4 | m1-p348 |
+| Scale features and bend long tails | l14 | predict (verdict), typed (number), mcq, sort, predict (plot) | 4 | m1-p314 |
+| Find leaks and build a pipeline that can’t leak | l15 | sort, predict (plot), mcq, order, match, typed, multi | 4 | m1-p312 |
+| Compare models by cross-validation, with average and spread | l16 | typed (number), predict (folds), mcq, multi, cloze | 3 | m1-p315 |
+| Plan a search over settings: grid, random, halving | l17 | typed (number), predict (plot), mcq, match, typed, multi | 3 | m1-p316 |
+| Test once and report the result with its interval | l18 | mcq, predict (plot), typed (number), sort, typed | 3 | m1-p317 |
+| Plan how a model is launched, watched and trained anew | l19 | predict (plot), sort, typed, order, multi | 3 | m1-p317 |
+| Fill in a confusion matrix and unmask accuracy | l20 | typed (number), predict (cutoff), match, sort, mcq, typed | 3 | m1-p318 |
+| Compute precision, recall and F1, and say which one matters | l21 | typed (number), predict (cutoff), sort, mcq, multi | 4 | m1-p318 |
+| Choose a threshold from the cost of each mistake | l22 | predict (cutoff), typed (number), sort, predict (plot), typed, mcq | 3 | m1-p319 |
+| Read a ROC curve and say when it flatters | l23 | typed (number), predict (plot), sort, mcq | 3 | m1-p320 |
+| Check whether a stated chance is honest, and correct it | l24 | typed (number), predict (plot), mcq, sort, cloze, typed | 3 | m1-p321 |
+| Read a table with many kinds and act on it | l25 | typed (number), predict (mixups), match, sort, typed | 3 | m1-p322 |
+| Tell multiclass, multilabel and multioutput apart, and choose the average | l26 | sort, typed (number), mcq, typed | 3 | m1-p322 |
+| Fit a line in one step and say what it costs | l27 | typed (number), predict (plot), mcq, typed, sort, multi | 3 | m1-p323 |
+| Take gradient steps by hand and fix a bad learning rate | l28 | typed (number), predict (plot), cloze, predict (descent), mcq, sort, typed | 4 | m1-p324 |
+| Explain the zigzag and cure it by scaling | l29 | predict (descent), typed (number), mcq, match, typed | 3 | m1-p325 |
+| Choose between all, one and a handful of examples per step | l30 | typed (number), predict (plot), mcq, predict (descent), sort, typed | 3 | m1-p325 |
+| Fit curves with a straight model and count its columns | l31 | predict (plot), cloze, typed (number), mcq, match, typed | 3 | m1-p326 |
+| Diagnose bias or variance from learning curves | l32 | predict (plot), sort, match, typed (number), typed | 4 | m1-p326 |
+| Use ridge regression and choose its price | l33 | predict (plot), typed (number), predict (price), mcq, typed, sort | 3 | m1-p327 |
+| Explain why lasso drops features, and when to use it | l34 | predict (price), typed (number), predict (plot), match, mcq, typed | 3 | m1-p327 |
+| Stop training in time, and explain double descent | l35 | predict (plot), order, mcq, sort, typed | 3 | m1-p328 |
+| Turn a weighted sum into a probability and draw the border | l36 | typed (number), predict (plot), mcq, match, sort | 3 | m1-p329 |
+| Compute the log loss and its gradient | l37 | predict (plot), typed (number), mcq, typed, sort | 3 | m1-p329 |
+| Turn scores into shares with softmax, and into a loss | l38 | typed (number), predict (softmax), mcq, sort, typed | 4 | m1-p330 |
+| Follow a decision tree and say how sure a leaf is | l39 | typed, predict (cuts), typed (number), sort, match | 3 | m1-p331 |
+| Compute an impurity and choose a cut as CART does | l40 | typed (number), predict (plot), predict (cuts), order, mcq, cloze | 3 | m1-p331 |
+| Limit a tree, and name its weak spots | l41 | predict (verdict), sort, typed (number), cloze, typed | 3 | m1-p332 |
+| Forecast numbers with a tree and compute its price | l42 | typed (number), predict (plot), mcq, match, sort, typed | 3 | m1-p332 |
+| Explain why a vote beats its voters, and when it doesn’t | l43 | typed (number), predict (plot), sort, mcq, multi | 3 | m1-p333 |
+| Explain bagging and use the out-of-bag error | l44 | typed (number), predict (plot), sort, mcq, typed | 3 | m1-p333 |
+| Build a random forest and read its importances with care | l45 | typed (number), predict (verdict), predict (bars), match, mcq, typed | 3 | m1-p334 |
+| Do one round of AdaBoost by hand | l46 | predict (verdict), typed (number), order, sort, typed | 3 | m1-p335 |
+| Add up small trees by gradient boosting, and stop in time | l47 | typed (number), predict (plot), mcq, match, typed | 3 | m1-p336 |
+| Choose an ensemble, or none, for a given job | l48 | mcq, order, typed (number), sort, match, typed | 3 | m1-p349 |
+| Compute what happens to edges and distances in many dimensions | l49 | predict (plot), typed (number), sort, mcq, typed | 3 | m1-p337 |
+| Find the main directions and compute a point’s new numbers | l50 | predict (svd), typed (number), mcq, sort, typed | 3 | m1-p338 |
+| Choose the number of dimensions, rebuild, and spot strange examples | l51 | predict (plot), typed (number), match, cloze, typed | 3 | m1-p338 |
+| Say when to unroll instead of project, and what a random projection does | l52 | predict (unroll), typed (number), sort, mcq, typed | 3 | m1-p337 |
+| Do k-means by hand and start it well | l53 | order, typed (number), predict (huddle), sort, mcq, typed | 3 | m1-p339 |
+| Choose the number of groups by elbow and silhouette | l54 | typed (number), predict (plot), sort, match, typed | 3 | m1-p339 |
+| Spend a few labels where they bring most | l55 | predict (tint), typed (number), order, typed, mcq, multi | 3 | m1-p340 |
+| Find islands of any shape with DBSCAN | l56 | predict (islands), cloze, typed (number), sort, mcq, typed, match | 3 | m1-p341 |
+| Learn chances by counting, and avoid the deadly zero | l57 | typed (number), predict (plot), cloze, sort, typed | 4 | m1-p342 |
+| Fit a mixture of bells with EM | l58 | predict (plot), typed (number), match, order, typed | 3 | m1-p343 |
+| Choose the number of bells by BIC and AIC | l59 | sort, typed (number), predict (plot), cloze, typed | 3 | m1-p344 |
+| Flag what doesn’t belong, and set the bar for it | l60 | predict (plot), typed (number), match, sort, mcq, typed, multi | 3 | m1-p345 |
+| Weigh exploring against harvesting | l61 | predict (bandit), typed (number), match, sort, mcq, typed | 3 | m1-p346 |
+| Carry one detector through all eight steps of a project | l62 | order, multi, predict (verdict), typed, predict (cutoff), typed (number), match | 3 | m1-p347 |
+
+**Changed from the plan.** The unit grew from fourteen lessons to sixty-two, about twelve hours. It covers chapters 1 to 8 of Géron’s book and chapter 6 of Ferreira & Dias; the ledger shows which sections are short or an overview. New against the plan: online learning with a guard, the fourth pile that tells learning by heart from another world, calibration, double descent, an ensemble’s limit when its models copy each other, spreading a few labels, chances by counting, exploring against harvesting, and a last lesson that carries one detector through all eight stops of a project. All examples are the boat’s: patches from the water, kilos at the boom, currents, finds on a scale. The numbers in them are made up and marked as such.
+
+**New in the app.** Fourteen diagrams: `verdict` (what a model would say at each spot, with its mistakes on fresh patches), `cuts` (separate the patches yourself), `cutoff` (move the bar and pay for the mistakes), `mixups` (a confusion table read in four ways), `softmax`, `folds` (cross-validation row by row), `piles` (sort whole trips into learning, choosing and exam), `descent` (downhill on a map, start where you like), `price` (ridge and lasso on the map of weights), `huddle` (k-means step by step), `islands` (DBSCAN), `unroll` (a spiral pressed flat or rolled out), `tint` (a picture in few colours) and `bandit` (24 trips, four places). They run on real learning methods written for the app: trees, forests, AdaBoost, gradient boosting, nearest neighbours, logistic regression, k-means, mixtures of bells. With them come 38 plot models.
+
+**Also changed.** Words between single stars now show in italics. Before, the stars themselves were visible in about 50 places in units 2 to 13 and in the maths.
+
+**Numbers.** All 94 number answers and 322 further figures were worked out a second time by a separate script with its own versions of the methods; only the made-up data points were shared. That check made one sentence more careful, and five answers now accept a rounder number. All 84 puzzles were solved in the running app, one after the other. The Python in the lessons was read through but not run: there is no Python on this computer.
+
+**Slips found in the books, checked on the printed pages.** Ferreira & Dias, p. 155: 0.7458 is printed as the chance of a banana given yellow; it is the chance given yellow *and* moon-shaped, and from the 16 cases of the table the chance given yellow is 4/7. The smoothed 0.2873 on pp. 161 and 162 comes about in the same way. Algorithm 6.1 has the condition for stopping the wrong way round. The lessons use the corrected versions, and the reading guide has you work out the first one yourself.
+
+**Limits.** The unit teaches the methods on two or a few measurements per patch, so that every border can be drawn. Pictures as such come in unit 15. The bandit lesson is an overview, as planned.
+
+**Worth judging.** Sixty-two lessons is a lot. The route through them is the order of a project, not the order of the book. If you want to get to the pictures sooner, lessons 1 to 38 are what unit 15 builds on; 39 to 61 can wait.

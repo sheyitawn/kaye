@@ -598,24 +598,72 @@ The boat shares the water with ferries, fishing boats and tankers. These rules d
 
 #### Unit 14: Machine learning that holds up
 
-The habits that separate a model that works on your laptop from one that works on the lagoon. 14 lessons, 174 minutes.
+The habits that separate a model that works on your laptop from one that works on the lagoon. 62 lessons, 728 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
-| 1. What learning from data means | 12 | Match a problem to supervised, unsupervised or reinforcement learning | understand | GE 1.1 1.2 1.3 1.4 |
-| 2. How models fail | 12 | Name the failure from its symptoms and split data to catch it | analyse or create | GE 1.5 1.6 |
-| 3. Framing a project | 12 | Turn a wish into a metric, a baseline and a test set | analyse or create | GE 2.1 2.2 2.3 2.4 |
-| 4. Preparing data | 12 | Build a pipeline that cannot leak the test set | apply | GE 2.5 |
-| 5. Train, tune, ship, watch | 12 | Compare models by cross-validation and plan for drift | apply | GE 2.6 2.7 2.8 2.9~ |
-| 6. Precision, recall and thresholds | 14 | Choose a threshold from the cost of each mistake | analyse or create | GE 3.1~ 3.2 3.3 |
-| 7. More than two classes | 10 | Read a confusion matrix and act on it | apply | GE 3.4 3.5 3.6~ 3.7~ |
-| 8. Linear regression and gradient descent | 14 | Take gradient steps by hand and fix a bad learning rate | apply | GE 4.1 4.2 |
-| 9. Overfitting, learning curves and regularisation | 14 | Diagnose bias or variance and choose the remedy | analyse or create | GE 4.3 4.4 4.5 |
-| 10. Logistic and softmax regression | 12 | Turn scores into probabilities and a loss | apply | GE 4.6 |
-| 11. Decision trees | 12 | Compute an impurity split and limit a tree | apply | GE 5.1 5.2 5.3 5.4 5.5~ 5.6 5.7 5.8 5.9~ 5.10 |
-| 12. Forests and boosting | 12 | Explain why many weak models beat one | understand | GE 6.1 6.2 6.3 6.4 6.5~ |
-| 13. Fewer dimensions | 12 | Use PCA and say what it throws away | apply | GE 7.1 7.2 7.3 7.4~ 7.5~ 7.6~ |
-| 14. Clusters and mixtures | 14 | Cluster data, choose k and flag anomalies | apply | GE 8.1 8.2 · FD 6.1~ 6.2~ 6.3 6.4 6.5 6.6^ 6.7^ 6.8~ |
+| 1. Write the rule, or let it be found? | 12 | Say when a rule is better learned than written, and name task, measure and experience | understand | GE 1.1 1.2 1.3 |
+| 2. With answers, or without? | 13 | Match a problem to supervised, unsupervised, self-supervised or reinforcement learning | understand | GE 1.4 |
+| 3. A little every day | 13 | Choose between learning once and learning on, and set a learning rate | apply | GE 1.4 |
+| 4. Ask the neighbours | 13 | Forecast with nearest neighbours by hand, and compare them with a fitted model | apply | GE 1.4 |
+| 5. What bad pictures do | 13 | Name what’s wrong with a set of examples and how to repair it | analyse or create | GE 1.5 |
+| 6. Learned by heart | 13 | Tell overfitting from underfitting by two numbers and choose the remedy | analyse or create | GE 1.5 |
+| 7. Three piles | 13 | Split data into three piles without twins | apply | GE 1.6 |
+| 8. Good at home, bad on the water | 12 | Tell learning by heart from another world with a fourth pile | analyse or create | GE 1.6 |
+| 9. What will the number be used for? | 12 | Turn a wish into a task, a baseline and a measure | analyse or create | GE 2.1 2.2 |
+| 10. How wrong is wrong? | 12 | Compute MAE and RMSE and choose between them | apply | GE 2.2 |
+| 11. Look, then lock the test set away | 13 | Take a first look, then draw a stratified test set | apply | GE 2.3 |
+| 12. Does one follow the other? | 12 | Read correlations and plots, and combine features | apply | GE 2.4 |
+| 13. Holes in the table | 12 | Fill holes and turn words into numbers | apply | GE 2.5 |
+| 14. Metres against grams | 13 | Scale features and bend long tails | apply | GE 2.5 |
+| 15. The leak nobody sees | 13 | Find leaks and build a pipeline that can’t leak | analyse or create | GE 2.5 |
+| 16. Ten exams instead of one | 12 | Compare models by cross-validation, with average and spread | apply | GE 2.6 |
+| 17. Which knob, how far? | 12 | Plan a search over settings: grid, random, halving | apply | GE 2.7 |
+| 18. Open the envelope once | 12 | Test once and report the result with its interval | analyse or create | GE 2.7 |
+| 19. Models grow old | 12 | Plan how a model is launched, watched and trained anew | analyse or create | GE 2.8 2.9~ |
+| 20. 99% right, and useless | 12 | Fill in a confusion matrix and unmask accuracy | apply | GE 3.1~ 3.2 3.3 |
+| 21. Found, missed, false alarm | 13 | Compute precision, recall and F1, and say which one matters | apply | GE 3.3 |
+| 22. Where do you put the bar? | 12 | Choose a threshold from the cost of each mistake | analyse or create | GE 3.3 |
+| 23. The whole curve | 11 | Read a ROC curve and say when it flatters | apply | GE 3.3 |
+| 24. Does 80% mean 80%? | 11 | Check whether a stated chance is honest, and correct it | apply | GE 3.3 |
+| 25. Plastic, weed or canoe? | 12 | Read a table with many kinds and act on it | apply | GE 3.4 3.5 |
+| 26. Two answers at once | 10 | Tell multiclass, multilabel and multioutput apart, and choose the average | understand | GE 3.6~ 3.7~ |
+| 27. The line that misses least | 12 | Fit a line in one step and say what it costs | apply | GE 4.1 |
+| 28. Downhill in the fog | 12 | Take gradient steps by hand and fix a bad learning rate | apply | GE 4.2 |
+| 29. A long, narrow valley | 11 | Explain the zigzag and cure it by scaling | apply | GE 4.2 |
+| 30. One picture at a time | 12 | Choose between all, one and a handful of examples per step | apply | GE 4.2 |
+| 31. Curves from straight tools | 11 | Fit curves with a straight model and count its columns | apply | GE 4.3 |
+| 32. Two curves that tell you | 12 | Diagnose bias or variance from learning curves | analyse or create | GE 4.4 |
+| 33. A price on big numbers | 12 | Use ridge regression and choose its price | apply | GE 4.5 |
+| 34. Corners make zeros | 12 | Explain why lasso drops features, and when to use it | apply | GE 4.5 |
+| 35. Stop in time | 11 | Stop training in time, and explain double descent | apply | GE 4.5 |
+| 36. A line that says “probably” | 11 | Turn a weighted sum into a probability and draw the border | apply | GE 4.6 |
+| 37. The price of being sure and wrong | 11 | Compute the log loss and its gradient | apply | GE 4.6 |
+| 38. Shares that add up to one | 11 | Turn scores into shares with softmax, and into a loss | apply | GE 4.6 |
+| 39. Twenty questions | 11 | Follow a decision tree and say how sure a leaf is | understand | GE 5.1 5.2 5.3 |
+| 40. Where to cut? | 12 | Compute an impurity and choose a cut as CART does | apply | GE 5.4 5.5~ 5.6 |
+| 41. A tree that learns by heart | 12 | Limit a tree, and name its weak spots | analyse or create | GE 5.7 5.9~ 5.10 |
+| 42. Steps instead of slopes | 10 | Forecast numbers with a tree and compute its price | apply | GE 5.8 |
+| 43. Many guesses, one vote | 11 | Explain why a vote beats its voters, and when it doesn’t | apply | GE 6.1 |
+| 44. The same data, shaken | 12 | Explain bagging and use the out-of-bag error | apply | GE 6.2 |
+| 45. A forest | 11 | Build a random forest and read its importances with care | apply | GE 6.3 |
+| 46. Listen to those who were wrong | 11 | Do one round of AdaBoost by hand | apply | GE 6.4 |
+| 47. Fit what’s left over | 12 | Add up small trees by gradient boosting, and stop in time | apply | GE 6.4 |
+| 48. Which team for which job? | 10 | Choose an ensemble, or none, for a given job | analyse or create | GE 6.5~ |
+| 49. Lonely in many dimensions | 11 | Compute what happens to edges and distances in many dimensions | apply | GE 7.1 7.2 |
+| 50. The best shadow | 11 | Find the main directions and compute a point’s new numbers | apply | GE 7.2 7.3 |
+| 51. How many numbers are enough? | 11 | Choose the number of dimensions, rebuild, and spot strange examples | apply | GE 7.3 |
+| 52. Unroll it, don’t squash it | 11 | Say when to unroll instead of project, and what a random projection does | understand | GE 7.2 7.4~ 7.5~ 7.6~ |
+| 53. Groups without names | 12 | Do k-means by hand and start it well | apply | GE 8.1 |
+| 54. How many groups? | 10 | Choose the number of groups by elbow and silhouette | apply | GE 8.1 |
+| 55. A few labels go a long way | 12 | Spend a few labels where they bring most | analyse or create | GE 8.1 |
+| 56. Islands of any shape | 11 | Find islands of any shape with DBSCAN | apply | GE 8.1 |
+| 57. Never seen isn’t impossible | 12 | Learn chances by counting, and avoid the deadly zero | apply | FD 6.1~ 6.2~ 6.3 6.4 6.8~ |
+| 58. A little of each | 12 | Fit a mixture of bells with EM | apply | GE 8.2 · FD 6.5 |
+| 59. How many bells? | 11 | Choose the number of bells by BIC and AIC | apply | GE 8.2 |
+| 60. That’s not one of mine | 11 | Flag what doesn’t belong, and set the bar for it | analyse or create | GE 8.2 |
+| 61. Learning by trying | 11 | Weigh exploring against harvesting | understand | FD 6.6^ 6.7^ |
+| 62. From the first picture to the lagoon | 14 | Carry one detector through all eight steps of a project | analyse or create | GE 2.1~ 2.2~ 2.3~ 2.4~ 2.5~ 2.6~ 2.7~ 2.8~ |
 
 #### Unit 15: Vision for floating debris
 
