@@ -27,6 +27,13 @@ import { Four } from './Four'
 import type { FourSetup } from '../engine/solve'
 import { InOut, type InOutParams } from './InOut'
 import { Network, type NetworkParams } from './Network'
+import { Cloud, type CloudParams } from './Cloud'
+import { Quads, type QuadsParams } from './Quads'
+import { Carpet, type CarpetParams } from './Carpet'
+import { Learn, type LearnParams } from './Learn'
+import { Smear, type SmearParams } from './Smear'
+import { Stretch, type StretchParams } from './Stretch'
+import { Columns, type ColumnsParams } from './Columns'
 import { Density, type DensityParams } from './Density'
 import { Histogram, type HistogramParams } from './Histogram'
 import { Through, type ThroughParams } from './Through'
@@ -320,6 +327,27 @@ export function Diagram({
       break
     case 'addup':
       body = <Addup params={p as unknown as AddupSetup} />
+      break
+    case 'cloud':
+      body = <Cloud params={p as unknown as CloudParams} />
+      break
+    case 'quads':
+      body = <Quads params={p as unknown as QuadsParams} />
+      break
+    case 'carpet':
+      body = <Carpet params={p as unknown as CarpetParams} />
+      break
+    case 'learn':
+      body = <Learn params={p as unknown as LearnParams} />
+      break
+    case 'smear':
+      body = <Smear params={p as unknown as SmearParams} />
+      break
+    case 'stretch':
+      body = <Stretch params={p as unknown as StretchParams} />
+      break
+    case 'columns':
+      body = <Columns params={p as unknown as ColumnsParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

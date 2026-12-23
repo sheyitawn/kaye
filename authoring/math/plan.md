@@ -206,27 +206,35 @@ Position, time and voltage can take any value. Then chance is an area, and one s
 
 #### Unit 9: Several at once
 
-Position and speed are never wrong independently. Knowing how two errors hang together is what lets one sensor correct another. 17 lessons, 224 minutes.
+Position and speed are never wrong independently. Knowing how two errors hang together is what lets one sensor correct another. 25 lessons, 341 minutes.
 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
-| 1. Two numbers at a time | 14 | Move between joint, marginal and conditional distributions | apply | BH 7.1 |
-| 2. Bayes for things you measure | 14 | Update a density with a measurement | apply | BH 7.1 |
-| 3. How far apart, on average | 12 | Work out expectations of two variables | apply | BH 7.2 |
-| 4. Moving together | 14 | Work out covariance and correlation | apply | BH 7.3 |
-| 5. What correlation doesn’t see | 12 | Say what a correlation does and does not tell you | create or judge | BH 7.3 |
-| 6. Several kinds of outcome | 12 | Use the multinomial distribution | apply | BH 7.4 |
-| 7. The covariance matrix | 14 | Push a covariance through a matrix | apply | ST 8.6; LA 7.2 |
-| 8. The bell in two dimensions | 14 | Use the multivariate normal, its margins and its slices | apply | BH 7.5; LA 7.1^ 7.2 |
-| 9. The error ellipse | 14 | Draw the ellipse of a covariance matrix, and count how often the truth lies inside | apply | LA 7.2; ST 6.5~ |
-| 10. Stretching a density | 13 | Change variables with a Jacobian | apply | BH 8.1 |
-| 11. Adding is smearing | 13 | Find the density of a sum by convolution | apply | BH 8.2 |
-| 12. A belief about a chance | 14 | Learn a success rate with the Beta distribution | apply | BH 8.3 |
-| 13. Waiting for the nth | 13 | Use the Gamma distribution and its link with the Beta | apply | BH 8.4 8.5 |
-| 14. First, middle, last | 11 | Find the distribution of a minimum and a maximum | apply | BH 8.6 8.7~ |
-| 15. The average, given what you know | 14 | Work out conditional expectations | apply | BH 9.1 9.2 |
-| 16. Two laws to take apart | 14 | Split a mean and a variance by cases | apply | BH 9.3 9.5 9.6 9.7~ |
-| 17. The best guess is a shadow | 12 | See the conditional expectation as a projection | understand | BH 9.4 9.3~; ST 4.2~ |
+| 1. Two numbers at a time | 14 | Move between joint, marginal and conditional tables | apply | BH 7.1 |
+| 2. Chance over a plane | 14 | Find chances and margins from a density over a plane | apply | BH 7.1 |
+| 3. Cut, and make the area 1 | 14 | Condition a density on a measured value | apply | BH 7.1 |
+| 4. Bayes for things you measure | 15 | Update a belief with a measurement | apply | BH 7.1 |
+| 5. How far apart, on average | 13 | Work out expectations of two variables | apply | BH 7.2 |
+| 6. Moving together | 14 | Work out covariance | apply | BH 7.3 |
+| 7. A number without units | 14 | Work out correlation and the spread of linked sums | apply | BH 7.3 |
+| 8. What correlation doesn’t see | 13 | Say what a correlation does and does not tell you | create or judge | BH 7.3 |
+| 9. Several kinds of outcome | 13 | Use the multinomial distribution | apply | BH 7.4 |
+| 10. The covariance matrix | 14 | Push a covariance through a matrix | apply | ST 8.6; LA 7.2 |
+| 11. Weights for linked errors | 13 | Combine readings whose errors are linked | apply | ST 8.6 |
+| 12. The bell in two dimensions | 14 | Use the multivariate normal and its margins | apply | BH 7.5 7.6~ 7.7~; LA 7.1^ 7.2 |
+| 13. One number corrects the other | 14 | Condition a normal cloud on a reading | apply | BH 7.5 9.5; LA 7.2 |
+| 14. The error ellipse | 14 | Draw the ellipse of a covariance matrix, and count how often the truth lies inside | apply | LA 7.2; ST 6.5~ |
+| 15. Stretching a density | 13 | Change one variable | apply | BH 8.1 |
+| 16. Stretching a patch | 14 | Change several variables with a Jacobian | apply | BH 8.1 |
+| 17. Adding is smearing | 13 | Find the density of a sum by convolution | apply | BH 8.2 |
+| 18. A belief about a chance | 14 | Learn a success rate with the Beta distribution | apply | BH 8.3 |
+| 19. Waiting for the nth | 14 | Use the Gamma distribution and its link with the Beta | apply | BH 8.4 8.5 |
+| 20. A belief about a rate | 13 | Learn a rate, and forecast a count | apply | BH 8.4 9.6 |
+| 21. First, middle, last | 13 | Find the distribution of the smallest, the middle and the largest | apply | BH 8.6 8.7~ 8.8~ |
+| 22. The average, given what you know | 14 | Work out averages given an event | apply | BH 9.1 |
+| 23. An average that’s still random | 13 | Use conditional expectation as a random variable | apply | BH 9.2 9.3 |
+| 24. Two kinds of spread | 13 | Split a variance by cases | apply | BH 9.5 9.6 9.7~ 9.8~ |
+| 25. The best guess is a shadow | 14 | See the conditional expectation as a projection | understand | BH 9.4 9.3~; ST 4.2~ |
 
 #### Unit 10: In the long run
 

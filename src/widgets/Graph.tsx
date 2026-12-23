@@ -4,7 +4,10 @@ import type { Vec } from '../engine/plane'
 import { num } from './Sliders'
 
 const W = 340
-const PAD = { l: 34, r: 10, t: 20, b: 22 }
+const FLAT = { l: 34, r: 10, t: 20, b: 22 }
+/** Same scale on both axes, for maps: a circle stays a circle. */
+const SQUARE = { l: 58, r: 46, t: 20, b: 36 }
+export const SQUARE_H = W - SQUARE.l - SQUARE.r + SQUARE.t + SQUARE.b
 
 export interface Frame {
   x: (v: number) => number
@@ -13,10 +16,11 @@ export interface Frame {
   path: (pts: Pt[]) => string
 }
 
-/** A piece of the plane with its own scale on each axis, and at most one point that slides along x. `whole`: only whole numbers along the bottom. */
-export function Graph({ x, y, h = 230, whole, xLabel, yLabel, label, handle, children }: { x: [number, number]; y: [number, number]; h?: number; whole?: boolean; xLabel?: string; yLabel?: string; label: string; handle?: { name: string; at: Vec; color: string; snap: number; move: (x: number) => void }; children: (f: Frame) => ReactNode }) {
+/** A piece of the plane with its own scale on each axis, and at most one point that slides along x. `whole`: only whole numbers along the bottom. `square`: as wide as high. */
+export function Graph({ x, y, square, h = square ? SQUARE_H : 230, whole, xLabel, yLabel, label, handle, children }: { x: [number, number]; y: [number, number]; square?: boolean; h?: number; whole?: boolean; xLabel?: string; yLabel?: string; label: string; handle?: { name: string; at: Vec; color: string; snap: number; move: (x: number) => void }; children: (f: Frame) => ReactNode }) {
   const svg = useRef<SVGSVGElement>(null)
   const clip = useId()
+  const PAD = square ? SQUARE : FLAT
   const X = (v: number) => PAD.l + ((v - x[0]) / (x[1] - x[0])) * (W - PAD.l - PAD.r)
   const Y = (v: number) => PAD.t + ((y[1] - v) / (y[1] - y[0])) * (h - PAD.t - PAD.b)
   const far = 4 * h
@@ -50,17 +54,17 @@ export function Graph({ x, y, h = 230, whole, xLabel, yLabel, label, handle, chi
       ))}
       <path d={`M${PAD.l},${Y(base)}H${W - PAD.r}${x[0] < 0 && x[1] > 0 ? `M${X(0)},${PAD.t}V${h - PAD.b}` : ''}`} stroke="var(--ink-3)" strokeWidth={1.2} />
       {ticks(x[0], x[1], 6).filter((v) => !whole || Number.isInteger(v)).map((v) => (
-        <text key={v} x={X(v)} y={h - 8} textAnchor={v === x[1] ? 'end' : 'middle'} className="svg-text" fontSize={10}>
+        <text key={v} x={X(v)} y={h - PAD.b + 14} textAnchor={v === x[1] && !square ? 'end' : 'middle'} className="svg-text" fontSize={10}>
           {String(v).replace('-', '−')}
         </text>
       ))}
       {yLabel && (
-        <text x={2} y={11} className="svg-text" fontSize={11}>
+        <text x={PAD.l - 32} y={11} className="svg-text" fontSize={11}>
           {yLabel}
         </text>
       )}
       {xLabel && (
-        <text x={W - PAD.r} y={h - PAD.b - 5} textAnchor="end" className="svg-text halo" fontSize={11}>
+        <text x={W - PAD.r} y={square ? h - 4 : h - PAD.b - 5} textAnchor="end" className="svg-text halo" fontSize={11}>
           {xLabel}
         </text>
       )}

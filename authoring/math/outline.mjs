@@ -162,23 +162,31 @@ Adding independent numbers | 14 | A | Show why normals add up to a normal, and P
     title: 'Several at once',
     why: 'Position and speed are never wrong independently. Knowing how two errors hang together is what lets one sensor correct another.',
     lessons: `
-Two numbers at a time | 14 | A | Move between joint, marginal and conditional distributions | BH 7.1
-Bayes for things you measure | 14 | A | Update a density with a measurement | BH 7.1
-How far apart, on average | 12 | A | Work out expectations of two variables | BH 7.2
-Moving together | 14 | A | Work out covariance and correlation | BH 7.3
-What correlation doesn’t see | 12 | C | Say what a correlation does and does not tell you | BH 7.3
-Several kinds of outcome | 12 | A | Use the multinomial distribution | BH 7.4
+Two numbers at a time | 14 | A | Move between joint, marginal and conditional tables | BH 7.1
+Chance over a plane | 14 | A | Find chances and margins from a density over a plane | BH 7.1
+Cut, and make the area 1 | 14 | A | Condition a density on a measured value | BH 7.1
+Bayes for things you measure | 15 | A | Update a belief with a measurement | BH 7.1
+How far apart, on average | 13 | A | Work out expectations of two variables | BH 7.2
+Moving together | 14 | A | Work out covariance | BH 7.3
+A number without units | 14 | A | Work out correlation and the spread of linked sums | BH 7.3
+What correlation doesn’t see | 13 | C | Say what a correlation does and does not tell you | BH 7.3
+Several kinds of outcome | 13 | A | Use the multinomial distribution | BH 7.4
 The covariance matrix | 14 | A | Push a covariance through a matrix | ST 8.6; LA 7.2
-The bell in two dimensions | 14 | A | Use the multivariate normal, its margins and its slices | BH 7.5; LA 7.1^ 7.2
+Weights for linked errors | 13 | A | Combine readings whose errors are linked | ST 8.6
+The bell in two dimensions | 14 | A | Use the multivariate normal and its margins | BH 7.5 7.6~ 7.7~; LA 7.1^ 7.2
+One number corrects the other | 14 | A | Condition a normal cloud on a reading | BH 7.5 9.5; LA 7.2
 The error ellipse | 14 | A | Draw the ellipse of a covariance matrix, and count how often the truth lies inside | LA 7.2; ST 6.5~
-Stretching a density | 13 | A | Change variables with a Jacobian | BH 8.1
+Stretching a density | 13 | A | Change one variable | BH 8.1
+Stretching a patch | 14 | A | Change several variables with a Jacobian | BH 8.1
 Adding is smearing | 13 | A | Find the density of a sum by convolution | BH 8.2
 A belief about a chance | 14 | A | Learn a success rate with the Beta distribution | BH 8.3
-Waiting for the nth | 13 | A | Use the Gamma distribution and its link with the Beta | BH 8.4 8.5
-First, middle, last | 11 | A | Find the distribution of a minimum and a maximum | BH 8.6 8.7~
-The average, given what you know | 14 | A | Work out conditional expectations | BH 9.1 9.2
-Two laws to take apart | 14 | A | Split a mean and a variance by cases | BH 9.3 9.5 9.6 9.7~
-The best guess is a shadow | 12 | U | See the conditional expectation as a projection | BH 9.4 9.3~; ST 4.2~`,
+Waiting for the nth | 14 | A | Use the Gamma distribution and its link with the Beta | BH 8.4 8.5
+A belief about a rate | 13 | A | Learn a rate, and forecast a count | BH 8.4 9.6
+First, middle, last | 13 | A | Find the distribution of the smallest, the middle and the largest | BH 8.6 8.7~ 8.8~
+The average, given what you know | 14 | A | Work out averages given an event | BH 9.1
+An average that’s still random | 13 | A | Use conditional expectation as a random variable | BH 9.2 9.3
+Two kinds of spread | 13 | A | Split a variance by cases | BH 9.5 9.6 9.7~ 9.8~
+The best guess is a shadow | 14 | U | See the conditional expectation as a projection | BH 9.4 9.3~; ST 4.2~`,
   },
   {
     title: 'In the long run',

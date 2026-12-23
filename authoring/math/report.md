@@ -84,3 +84,16 @@
 - The outline had 13 lessons, now 20: running total and density, averages from a density, the standard deviation rules with Python, the waiting paradox, first and last failure, skewness and kurtosis, and the most likely bell each got a lesson of their own.
 - The book's chapters 5 and 6 are covered in full, with section 13.1. Not proved, and said so: that two distributions with the same generating function are the same. The code in R is replaced by Python.
 - The two bus towns are told with our own numbers. All other examples (danfos, bottles, batteries, thrusters, ropes) are ours and made up for practice, not measured.
+
+## Unit 9, Several at once
+25 lessons, 341 minutes, 100 cards, 22 problems, 24 reading chunks, 34 diagrams.
+
+- New diagrams: `cloud` (linked errors as a cloud of points, with the ellipse, its axes, or what's left after one number is known), `quads` (drag points and watch the signed rectangles that make up a covariance), `carpet` (a density over the plane: slide a cut across it and stretch it to area 1, or mark a region and read its chance), `learn` (a belief about a chance or a rate that each piece of news reshapes), `smear` (one curve slides over another and draws the sum), `stretch` (a strip goes through a curved function and gets wide and low, or narrow and tall), `columns` (one guess per group, or whole groups lifted, with the spread split in two), and live plots for the best weight of two linked sensors and for a pump that keeps running.
+- Every puzzle in a diagram is tested: it starts unsolved, and it can be solved with what the diagram allows. The areas, volumes and regions are tested against numerical integration.
+- 108 number answers and 216 numbers in explanations, notebook tasks and solutions worked out a second time, apart from the app: volumes by strips, picks listed one by one, matrices multiplied out, beliefs on a fine grid, long simulations. No number was wrong.
+- Found and fixed while checking: the maps used different scales on the two axes, so a round patch looked like an egg and a square like a rectangle. They're now as wide as they're high. One picture for waiting times was too flat to read and got another scale.
+- 1,639 texts drawn at phone width: eight equations were too wide and now take two lines or a shorter form. All 34 diagrams looked at, and every puzzle solved in the running app.
+- The outline had 17 lessons, now 25: density over a plane, cuts, correlation, weights for linked errors, conditioning a normal cloud, stretching a patch, a belief about a rate, and the two kinds of spread each got a lesson of their own.
+- The book's chapters 7, 8 and 9 are covered in full, with section 8.6 of Strang and sections 7.1 and 7.2 of Labbe. Not proved: the general rule for changing several variables, which is explained with tiles that grow. The code in R is replaced by Python.
+- Labbe gives 68 percent for the one-sigma ellipse. That's the number for one dimension; the lesson and the reading guide use 39 percent, worked out here.
+- All examples (sounders, grippers, crews, used boats) are ours and made up for practice, not measured.

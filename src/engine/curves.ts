@@ -72,6 +72,13 @@ export const CURVES = {
     about: ({ a, b, c }) => { const v = (a * a + b * b + c * c - a * b - a * c - b * c) / 18; return { mean: (a + b + c) / 3, sd: Math.sqrt(v), skew: ((a + b - 2 * c) * (2 * a - b - c) * (a - 2 * b + c)) / (270 * v ** 1.5), kurt: -0.6 } },
     mode: (s) => s.c,
   },
+  /** The j-th smallest of n numbers that fall anywhere between 0 and 1. */
+  place: {
+    pdf: (x, s) => (x < 0 || x > 1 ? 0 : (s.n * gamma(s.n) * x ** (s.j - 1) * (1 - x) ** (s.n - s.j)) / (gamma(s.j) * gamma(s.n - s.j + 1))),
+    cdf: (x, s) => { if (x <= 0) return 0; if (x >= 1) return 1; let sum = 0; for (let k = s.j; k <= s.n; k++) sum += (gamma(s.n + 1) / (gamma(k + 1) * gamma(s.n - k + 1))) * x ** k * (1 - x) ** (s.n - k); return sum },
+    about: (s) => { const m = (k: number) => Array.from({ length: k }, (_, i) => (s.j + i) / (s.n + 1 + i)).reduce((a, b) => a * b, 1); return fromRaw(m(1), m(2), m(3), m(4)) },
+    mode: (s) => (s.n > 1 ? (s.j - 1) / (s.n - 1) : 0.5),
+  },
   /** e to the power of a normal number. */
   lognormal: { pdf: (x, s) => after(x, () => phi((Math.log(x) - s.mu) / s.sd) / (x * s.sd)), cdf: (x, s) => after(x, () => Phi((Math.log(x) - s.mu) / s.sd)), about: (s) => { const raw = (n: number) => Math.exp(n * s.mu + (n * n * s.sd ** 2) / 2); return fromRaw(raw(1), raw(2), raw(3), raw(4)) }, mode: (s) => Math.exp(s.mu - s.sd ** 2) },
   /** A life that wears out (k above 1) or gets tougher (k below 1). */

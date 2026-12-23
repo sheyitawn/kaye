@@ -53,4 +53,20 @@ const fingerprint: PlotModel = (input) => {
   return { line: span(p.from, p.to, whole), refs: [{ label: 'from the moments', points: span(p.from, p.to, part) }], dot: [p.t, whole(p.t)], out: { whole: whole(p.t), part: part(p.t), terms: p.terms } }
 }
 
-export const CHANCE_MODELS = { posterior, atleast, jury, fading, hazard, fingerprint }
+/** Two readings of the same thing, mixed with the shares w and 1 − w. s1, s2: their spreads; rho: how linked their errors are. */
+const linkmix: PlotModel = (input) => {
+  const p = { w: 0.5, s1: 1, s2: 2, rho: 0, ...input }
+  const at = (w: number) => Math.sqrt(Math.max(0, (w * p.s1) ** 2 + ((1 - w) * p.s2) ** 2 + 2 * w * (1 - w) * p.rho * p.s1 * p.s2))
+  const cov = p.rho * p.s1 * p.s2
+  const best = (p.s2 ** 2 - cov) / (p.s1 ** 2 + p.s2 ** 2 - 2 * cov)
+  return { line: span(-0.5, 1.5, at), dot: [p.w, at(p.w)], out: { off: at(p.w), w: p.w, best, least: at(best) } }
+}
+
+/** The chance (in percent) that a part is from the good batch, once it has lasted t hours. good, bad: average lifetimes; p: share of good ones. */
+const older: PlotModel = (input) => {
+  const p = { good: 2000, bad: 400, p: 0.5, t: 0, to: 2000, ...input }
+  const at = (t: number) => { const [g, b] = [p.p * Math.exp(-t / p.good), (1 - p.p) * Math.exp(-t / p.bad)]; return (100 * g) / (g + b) }
+  return { line: span(0, p.to, at), dot: [p.t, at(p.t)], out: { belief: at(p.t), t: p.t } }
+}
+
+export const CHANCE_MODELS = { posterior, atleast, jury, fading, hazard, fingerprint, linkmix, older }

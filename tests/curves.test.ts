@@ -7,7 +7,7 @@ import { CHANCE_MODELS } from '../src/engine/chancePlots'
 function seeded(seed: number) { let a = seed; return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296 } }
 const SETS: [CurveName, Record<string, number>, number, number][] = [
   ['uniform', { a: -2, b: 3 }, -2, 3], ['normal', { mu: 1, sd: 2 }, -17, 19], ['expo', { rate: 0.5 }, 0, 90], ['nth', { rate: 2, n: 4 }, 0, 40], ['last', { rate: 1, n: 3 }, 0, 50], ['logistic', { mu: 1, s: 0.5 }, -24, 26],
-  ['rayleigh', { s: 2 }, 0, 26], ['triangle', { a: 0, b: 5, c: 1 }, 0, 5], ['lognormal', { mu: 0, sd: 0.4 }, 0, 40], ['weibull', { k: 2.5, scale: 3 }, 0, 20], ['weibull', { k: 1, scale: 3 }, 0, 130], ['humps', { mu: 0, sd: 1, gap: 3 }, -14, 14],
+  ['rayleigh', { s: 2 }, 0, 26], ['triangle', { a: 0, b: 5, c: 1 }, 0, 5], ['lognormal', { mu: 0, sd: 0.4 }, 0, 40], ['weibull', { k: 2.5, scale: 3 }, 0, 20], ['weibull', { k: 1, scale: 3 }, 0, 130], ['humps', { mu: 0, sd: 1, gap: 3 }, -14, 14], ['place', { j: 2, n: 5 }, 0, 1], ['place', { j: 9, n: 9 }, 0, 1],
 ]
 /** Simpson with many strips. */
 const area = (f: (x: number) => number, a: number, b: number, n = 40000) => { const h = (b - a) / n; let t = f(a) + f(b); for (let i = 1; i < n; i++) t += f(a + i * h) * (i % 2 ? 4 : 2); return (t * h) / 3 }

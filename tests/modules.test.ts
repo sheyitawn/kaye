@@ -9,6 +9,7 @@ import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
 import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
 import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
+import { columnsSound, cloudGoal, quadsGoal, carpetGoal, learnGoal, smearGoal, stretchGoal, columnsGoal, type CloudSetup, type QuadsSetup, type CarpetSetup, type LearnSetup, type SmearSetup, type StretchSetup, type ColumnsSetup } from '../src/engine/pairs'
 import { addupSound, densitySound, densityGoal, histogramGoal, throughGoal, arrivalsGoal, centresGoal, likelyGoal, estimateGoal, addupGoal, type DensitySetup, type HistogramSetup, type ThroughSetup, type ArrivalsSetup, type CentresSetup, type LikelySetup, type EstimateSetup, type AddupSetup } from '../src/engine/curves'
 import { carryFits, jointSound, stackGoal, distGoal, sampleGoal, balanceGoal, carryGoal, squaresGoal, jointGoal, type StackSetup, type DistSetup, type SampleSetup, type BalanceSetup, type CarrySetup, type SquaresSetup, type JointSetup } from '../src/engine/numbers'
 import { treeSound, pebblesGoal, crowdGoal, treeGoal, mosaicGoal, beliefGoal, chooseGoal, pascalGoal, roomsGoal, doorsGoal, triesGoal, tallyGoal, type PebbleSetup, type CrowdSetup, type TreeSetup, type MosaicSetup, type BeliefSetup, type ChooseSetup, type PascalSetup, type RoomsSetup, type DoorsSetup, type TriesSetup, type TallySetup } from '../src/engine/chance'
@@ -209,6 +210,14 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'addup' && p.goal) expect(addupGoal(p as unknown as AddupSetup), id).toBe('open')
       if (d.widget === 'addup') expect(addupSound(p as unknown as AddupSetup), `${id}: both rows must add up to 1`).toBe(true)
       if (d.widget === 'density') expect(densitySound(p as unknown as DensitySetup), `${id}: the picture must hold nearly all of the curve`).toBe(true)
+      if (d.widget === 'cloud' && p.goal) expect(cloudGoal(p as unknown as CloudSetup), id).toBe('open')
+      if (d.widget === 'quads' && p.goal) expect(quadsGoal(p as unknown as QuadsSetup), id).toBe('open')
+      if (d.widget === 'carpet' && p.goal) expect(carpetGoal(p as unknown as CarpetSetup), id).toBe('open')
+      if (d.widget === 'learn' && p.goal) expect(learnGoal(p as unknown as LearnSetup), id).toBe('open')
+      if (d.widget === 'smear' && p.goal) expect(smearGoal(p as unknown as SmearSetup), id).toBe('open')
+      if (d.widget === 'stretch' && p.goal) expect(stretchGoal(p as unknown as StretchSetup), id).toBe('open')
+      if (d.widget === 'columns' && p.goal) expect(columnsGoal(p as unknown as ColumnsSetup), id).toBe('open')
+      if (d.widget === 'columns') expect(columnsSound(p as unknown as ColumnsSetup), `${id}: every dot must be inside the picture`).toBe(true)
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
       if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')

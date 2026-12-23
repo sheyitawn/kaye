@@ -127,6 +127,8 @@ export const SAMPLERS = {
   rank: { run: (r, s) => mixed(r, s.n)[s.n - 1] + 1, exact: (s) => pmf('uniform', { a: 1, b: s.n }, s.n), mean: (s) => (s.n + 1) / 2 },
   /** Who arrives first, 1, 2 or 3, if each waits without memory at its own rate? */
   race: { run: (r, s) => { const t = [s.a, s.b, s.c].map((x) => -Math.log(1 - r()) / x); return t.indexOf(Math.min(...t)) + 1 }, exact: (s) => ({ at: [1, 2, 3], p: [s.a, s.b, s.c].map((x) => x / (s.a + s.b + s.c)) }), mean: () => NaN },
+  /** Tosses until two heads in a row (same: 1), or heads and then tails (same: 0). */
+  pattern: { run: (r, s) => { let [k, last] = [0, false]; for (;;) { const now = r() < 0.5; k++; if (last && now === !!s.same) return k; last = now } }, exact: (s) => { const at = Array.from({ length: 60 }, (_, i) => i + 1); const fib = [0, 1]; while (fib.length < 60) fib.push(fib[fib.length - 1] + fib[fib.length - 2]); return { at, p: at.map((k) => (s.same ? fib[k - 1] : k - 1) / 2 ** k) } }, mean: (s) => (s.same ? 6 : 4) },
   empty: { run: (r, s) => { const b = Array(s.n).fill(0); for (let i = 0; i < s.k; i++) b[pick(r, s.n)]++; return b.filter((x) => !x).length }, mean: (s) => s.n * (1 - 1 / s.n) ** s.k },
 } satisfies Record<string, Sampler>
 export type SamplerName = keyof typeof SAMPLERS
