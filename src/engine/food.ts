@@ -9,7 +9,7 @@ import type { Verdict } from './nearest'
 type Set = Record<string, number>
 export type Kind = 'starch' | 'plant' | 'protein' | 'fat' | 'sweet' | 'mixed'
 /** Per 100 g: energy in kcal, grams of carbohydrate (with fibre), protein, fat, fibre, sugars and saturated fat, milligrams of sodium. */
-export interface Food { name: string; kind: Kind; kcal: number; c: number; p: number; f: number; fib: number; sug?: number; sat?: number; na?: number }
+export interface Food { name: string; kind: Kind; kcal: number; c: number; p: number; f: number; fib: number; sug?: number; sat?: number; na?: number; /** Grams of linoleic acid, of alpha-linolenic acid, and of EPA and DHA together. */ la?: number; ala?: number; lc?: number }
 /** From USDA FoodData Central, SR Legacy (the number is the food's id there), unless a note says otherwise. */
 export const FOODS: Record<string, Food> = {
   rice: { name: 'Rice, boiled', kind: 'starch', kcal: 130, c: 28.2, p: 2.69, f: 0.28, fib: 0.4, sug: 0.05, sat: 0.077, na: 1 }, // 168878
@@ -48,10 +48,10 @@ export interface MealRow { id: string; unit: string; g: number; n?: number; min?
 export interface MealSetup { rows: MealRow[]; /** Foods that aren't in the table. */ own?: Record<string, Food>; read?: Read[]; goal?: Quest; /** What the picture shares out at the start. */ by?: 'g' | 'kcal'; /** Colour by processing group instead of kind of food. */ nova?: boolean }
 export const foodOf = (p: Pick<MealSetup, 'own'>, id: string) => p.own?.[id] ?? FOODS[id]
 export function mealAt(p: MealSetup, vals: Set) {
-  const rows = p.rows.map((r) => { const food = foodOf(p, r.id), n = vals[r.id] ?? r.n ?? 0, g = n * r.g, of = (v = 0) => (v * g) / 100; return { ...r, food, n, one: r.g, g, kcal: of(food.kcal), c: of(food.c), p: of(food.p), f: of(food.f), fib: of(food.fib), sug: of(food.sug), sat: of(food.sat), na: of(food.na) } })
+  const rows = p.rows.map((r) => { const food = foodOf(p, r.id), n = vals[r.id] ?? r.n ?? 0, g = n * r.g, of = (v = 0) => (v * g) / 100; return { ...r, food, n, one: r.g, g, kcal: of(food.kcal), c: of(food.c), p: of(food.p), f: of(food.f), fib: of(food.fib), sug: of(food.sug), sat: of(food.sat), na: of(food.na), la: of(food.la), ala: of(food.ala), lc: of(food.lc) } })
   const sum = (f: (r: (typeof rows)[number]) => number) => rows.reduce((a, r) => a + f(r), 0), part = (a: number, b: number) => (b > 0 ? (100 * a) / b : 0)
   const g = sum((r) => r.g), kcal = sum((r) => r.kcal), c = sum((r) => r.c), pr = sum((r) => r.p), f = sum((r) => r.f), e = 4 * c + 4 * pr + 9 * f, kind = (k: Kind) => part(sum((r) => (r.food.kind === k ? r.g : 0)), g), nova = (k: number) => part(sum((r) => (r.nova === k ? r.kcal : 0)), kcal)
-  const out: Set = { g, kcal, c, p: pr, f, fib: sum((r) => r.fib), sug: sum((r) => r.sug), sat: sum((r) => r.sat), na: sum((r) => r.na), salt: (sum((r) => r.na) * 2.5) / 1000, cE: part(4 * c, e), pE: part(4 * pr, e), fE: part(9 * f, e), dense: g ? kcal / g : 0, plant: kind('plant'), starch: kind('starch'), protein: kind('protein'), kinds: rows.filter((r) => r.g > 0).length, nova1: nova(1), nova2: nova(2), nova3: nova(3), nova4: nova(4) }
+  const out: Set = { g, kcal, c, p: pr, f, fib: sum((r) => r.fib), sug: sum((r) => r.sug), sat: sum((r) => r.sat), na: sum((r) => r.na), salt: (sum((r) => r.na) * 2.5) / 1000, cE: part(4 * c, e), pE: part(4 * pr, e), fE: part(9 * f, e), sE: part(9 * sum((r) => r.sat), e), la: sum((r) => r.la), ala: sum((r) => r.ala), lc: sum((r) => r.lc), dense: g ? kcal / g : 0, plant: kind('plant'), starch: kind('starch'), protein: kind('protein'), kinds: rows.filter((r) => r.g > 0).length, nova1: nova(1), nova2: nova(2), nova3: nova(3), nova4: nova(4) }
   return { rows, out }
 }
 const steps = (p: MealSetup) => p.rows.map((r) => ({ param: r.id, min: r.min ?? 0, max: r.max, step: 1, value: r.n ?? 0 }))

@@ -152,6 +152,11 @@ import { Starch, type StarchParams } from './Starch'
 import { Snip } from './Snip'
 import { Pancreas } from './Pancreas'
 import { Granule, type GranuleParams } from './Granule'
+import { Acid, type AcidParams } from './Acid'
+import { Ladder } from './Ladder'
+import type { LadderSetup } from '../engine/fat'
+import { Boat, type BoatParams } from './Boat'
+import { Panel, type PanelParams } from './Panel'
 import type { PancreasSetup, SnipSetup } from '../engine/sugar'
 import type { HuntSetup, MealSetup, PacketSetup } from '../engine/food'
 import { Faulttree } from './Faulttree'
@@ -1047,6 +1052,18 @@ export function Diagram({
       break
     case 'granule':
       body = <Granule params={p as unknown as GranuleParams} />
+      break
+    case 'acid':
+      body = <Acid params={p as unknown as AcidParams} />
+      break
+    case 'ladder':
+      body = <Ladder params={p as unknown as LadderSetup} />
+      break
+    case 'boat':
+      body = <Boat params={p as unknown as BoatParams} />
+      break
+    case 'panel':
+      body = <Panel params={p as unknown as PanelParams} />
       break
     case 'faulttree':
       body = <Faulttree params={p as unknown as FaultTreeSetup} />

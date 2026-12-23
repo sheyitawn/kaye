@@ -80,18 +80,18 @@ How much carbohydrate? | 14 | A | Choose an amount and a kind for your day | HN 
     title: 'Fat',
     why: 'It was the villain for forty years. Now some call it innocent. Both leave something out.',
     lessons: `
-What fat does for you | 12 | U | Give five jobs of fat in the body and two in the pan | HN 5.1 5.2 5.3
-Straight and bent | 13 | U | Read a fatty acid’s name and foresee whether it’s solid | HN 5.4; IN 2.3; CC 3.1
-Two you can’t make | 12 | U | Say which fats are essential, and where they are in Lagos | HN 5.5 5.7; IN 2.3
-A bent chain made straight | 12 | U | Explain what trans fats are, where they come from and what they do | HN 5.4 5.8; GF who-transfat nafdac-transfat
-Oil and water | 13 | U | Follow fat from bile to chylomicron | HN 5.6; IN 3.4~ 4.7
-Boats for cholesterol | 14 | U | Say what LDL, HDL and the others carry, and in which direction | HN 5.6; IN 4.7 6.3~
-From LDL to a heart attack | 14 | C | Weigh three kinds of evidence that LDL causes plaque | HN 5.9 18.5~; GF ference-2017
-Swap it for what? | 14 | C | Say why the answer on saturated fat depends on what replaces it | HN 5.9; GF hooper-2020 sacks-2017
-Palm oil, groundnut oil, butter | 13 | A | Choose a cooking fat by its fatty acids and its smoke point | HN 5.3 5.8; CC 3.2^ 3.3 3.4~; GF sun-2015-palm
-Read your blood test | 12 | A | Read a lipid panel, and work out LDL | HN 5.7; GF friedewald-1972
-Fish, capsules, omega-3 | 12 | C | Compare what’s hoped of fish oil with what trials found | HN 5.7 5.10; GF abdelhamid-2020
-How much, and which? | 12 | A | Plan the fats of a week | HN 5.7 5.10`,
+What fat does for you | 12 | U | Give five jobs of fat in the body and two in the pan | HN 5.1 5.2 5.3; IN 2.3; CC 3.1 3.4; GF brown-2004 fernandez-elias-2015 abrante-pascual-2024
+Straight and bent | 13 | U | Read a fatty acid’s name and foresee whether it’s solid | HN 5.4; IN 2.3; CC 3.1 3.3; GF pubchem abrante-pascual-2024
+Two you can’t make | 12 | U | Say which fats are essential, and where they are in Lagos | HN 5.5 5.7; IN 2.3; GF lpi-efa burdge-2005 innes-2018 marklund-2019
+A bent chain made straight | 12 | U | Explain what trans fats are, where they come from and what they do | HN 5.4 5.8; IN 2.3; GF who-transfat nafdac-transfat mensink-1990 desouza-2015 restrepo-2016 brandt-2017 huang-2023 gain-transfat
+Oil and water | 13 | U | Follow fat from bile to chylomicron | HN 5.6; IN 2.3 3.4~ 4.7
+Boats for cholesterol | 14 | U | Say what LDL, HDL and the others carry, and in which direction | HN 5.6; IN 4.7 6.3~; GF berger-2015 drouin-chartier-2020 ference-2017
+From LDL to a heart attack | 14 | C | Weigh three kinds of evidence that LDL causes plaque | HN 5.9 18.5~; IN 4.7; GF ference-2017 cohen-2005 cohen-2006 ctt-2010 voight-2012 adeloye-2020 steyn-2005 lipid-pages
+Swap it for what? | 14 | C | Say why the answer on saturated fat depends on what replaces it | HN 5.9; GF hooper-2020 sacks-2017 li-2015 desouza-2015 dehghan-2017 ramsden-2016 who-fibre-2023
+Palm oil, groundnut oil, butter | 13 | A | Choose a cooking fat by its fatty acids and its smoke point | HN 5.3 5.8; CC 3.2^ 3.3 3.4~; GF sun-2015-palm rosqvist-2014 ismail-2018 neelakantan-2020 zeba-2006 dong-2017 abrante-pascual-2024 choe-2007 harvard-fats aha-oils gain-transfat
+Read your blood test | 12 | A | Read a lipid panel, and work out LDL | HN 5.6 5.7; IN 4.7; GF friedewald-1972 nordestgaard-2016 ference-2017 lipid-pages
+Fish, capsules, omega-3 | 12 | C | Compare what’s hoped of fish oil with what trials found | HN 5.7 5.10; GF abdelhamid-2020 sprague-2026 bhatt-2019 nicholls-2020 manson-2019-n3 gencer-2021 mohan-2021 olshansky-2020 doi-2021 fda-fish harvard-fats
+How much, and which? | 12 | A | Plan the fats of a week | HN 5.7 5.10; GF hooper-2020-fat hellerstein-1999 acheson-1988 mcdevitt-2001 gardner-2018 who-fibre-2023 sprague-2026 lpi-efa`,
   },
   {
     title: 'Protein',

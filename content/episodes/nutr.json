@@ -2231,5 +2231,570 @@
     ],
     "audioUrl": "audio/nutr-ep-one-teaspoon.mp3",
     "seconds": 779.1
+  },
+  {
+    "id": "nutr-ep-instead-of-what",
+    "moduleId": "nutr",
+    "unitId": "nutr-u5",
+    "type": "primer",
+    "title": "Instead of what?",
+    "minutes": 12,
+    "preQuestion": "One headline says saturated fat kills, the next that it’s harmless. How can both rest on honest studies?",
+    "chapters": [
+      {
+        "title": "The red bottle",
+        "startLine": 0
+      },
+      {
+        "title": "Planks and branches",
+        "startLine": 11
+      },
+      {
+        "title": "Boats on the lagoon",
+        "startLine": 28
+      },
+      {
+        "title": "Three witnesses",
+        "startLine": 44
+      },
+      {
+        "title": "Instead of what?",
+        "startLine": 58
+      },
+      {
+        "title": "The capsule and the needle",
+        "startLine": 72
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "EXPERT",
+        "text": "I’ve put a bottle on the table. What is it?",
+        "time": 0.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "Palm oil. The good one, properly red.",
+        "time": 4.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And is it good for you?",
+        "time": 7.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh, don’t do that. My grandmother cooked with it all her life. And then my doctor says, less of it. And then I read, no, no, fat’s fine after all, they were wrong for forty years.",
+        "time": 9.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So who’s right?",
+        "time": 21.55
+      },
+      {
+        "speaker": "HOST",
+        "text": "You tell me. That’s what I come here for.",
+        "time": 23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "All three of them have got hold of something. Your grandmother has, your doctor has, and even the headline has. And the funny thing is, they’re not answering the same question. So today we find out what the question is.",
+        "time": 26.57
+      },
+      {
+        "speaker": "HOST",
+        "text": "And it matters because?",
+        "time": 40.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because heart attacks and strokes are behind more than one death in four, all over the world. And because mostly you feel nothing. For thirty years something’s going on in your arteries, and you don’t feel a thing. And that bottle has something to do with it.",
+        "time": 42.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the bottle’s guilty.",
+        "time": 58.71
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Slowly. First you’ve got to know what’s in it.",
+        "time": 60.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ve seen it in the harmattan, when it’s cool in the morning. What does the oil do?",
+        "time": 64.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "It goes thick. Cloudy. There’s a sort of sand at the bottom.",
+        "time": 71.57
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And groundnut oil, standing right next to it?",
+        "time": 76.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "Stays runny.",
+        "time": 79.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Why?",
+        "time": 80.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "I thought one was just thicker.",
+        "time": 81.81
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Fat’s made of chains. Long, thin chains. And some of them are straight, like planks. If you’ve got a load of planks, you can stack them, tight, no gaps. That gets solid. And others have got a bend in them, like branches. Try stacking branches.",
+        "time": 84.71
+      },
+      {
+        "speaker": "HOST",
+        "text": "Doesn’t work. They roll about.",
+        "time": 101.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So they stay liquid. That’s all it is. The straight ones are what they call saturated. The bent ones, unsaturated. And palm oil’s about half and half.",
+        "time": 103.57
+      },
+      {
+        "speaker": "HOST",
+        "text": "Hence the sand.",
+        "time": 114.22
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the planks, settling out. Groundnut oil’s mostly branches. And butter’s mostly planks.",
+        "time": 115.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "So plant or animal isn’t the point.",
+        "time": 122.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. Coconut oil comes from a plant, and it’s got more planks in it than butter. Now, once upon a time, somebody in a factory had a clever idea. They had cheap oil, all branches, and they wanted planks, because planks make a crisp biscuit, and they keep for months. So they pushed hydrogen into it.",
+        "time": 125.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "And bent it straight.",
+        "time": 145.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "But not cleanly. If you stop halfway, you get something you hardly find in nature. A branch that’s been twisted straight. And nobody can tell by looking. They sold it to people as the healthy choice.",
+        "time": 147.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "And it wasn’t.",
+        "time": 161.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It was worse than butter. When Denmark got rid of it, fewer people died of heart disease in the years after than you’d have expected from similar countries. And Nigeria’s got a rule against it as well, since a couple of years ago, and a strict one. But read the packet anyway. If it says, partially hydrogenated, put it back.",
+        "time": 162.97
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. Planks, branches. But how does it get from my plate to my heart?",
+        "time": 185.37
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "By boat.",
+        "time": 191.24
+      },
+      {
+        "speaker": "HOST",
+        "text": "By boat.",
+        "time": 192.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Your blood’s mostly water. And fat can’t swim. So your body builds boats. They’ve got a skin that likes water, and the cargo’s inside, in the dry. And there’s a second thing on board, and that’s cholesterol. It can’t swim either.",
+        "time": 193.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s the bad stuff.",
+        "time": 208.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the stuff every single cell of yours is built with. You’d be dead without it. You make most of it yourself. The egg’s got very little to do with it, by the way.",
+        "time": 210.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then what’s all the fuss about?",
+        "time": 221.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The boats. Think of a canoe setting off in the morning, full to the top with fish, and a bit of firewood. It goes from house to house, and everybody buys fish. Nobody takes the firewood. So in the evening, what’s left in the canoe?",
+        "time": 224.09
+      },
+      {
+        "speaker": "HOST",
+        "text": "Firewood.",
+        "time": 239.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s how it goes with the big boat from your liver. It sets off full of fat. It stops at the muscles, it stops at your belly, and hands out fat. And at the end it’s small, and most of what’s left on board is cholesterol. And now it’s got a new name. That’s the famous one. L, D, L.",
+        "time": 240.66
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s the bad one!",
+        "time": 259.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It isn’t bad. It’s a boat on its way home. The liver’s got landing places, and it ties up there, and that’s that. The trouble starts when there are too few landing places open. Then it keeps going round. And round. And there are more and more of them.",
+        "time": 261.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "And somewhere, one gets stuck.",
+        "time": 278.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In the wall of an artery. It slips in, and it doesn’t come out again. And somebody comes to clear it up, a white blood cell, and eats, and eats too much, and dies on the spot. And the next one comes. And there’s your little yellow heap. Give it thirty years. And one day it tears, the blood clots on top of it, and nothing gets through any more.",
+        "time": 280.11
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the planks?",
+        "time": 302.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The straight fat makes the liver close landing places. That’s the whole connection. More planks, fewer landing places, more boats going round.",
+        "time": 303.83
+      },
+      {
+        "speaker": "HOST",
+        "text": "Sounds lovely. But you taught me not to believe lovely stories. A lot of boats, and a lot of heart attacks. Maybe there’s something else behind both.",
+        "time": 314.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Good. So we need witnesses. The first one is families. There are people who are born with half their landing places missing. They’ve done nothing wrong. And they get heart attacks at forty, at fifty, if nobody notices.",
+        "time": 323.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. But that’s an illness.",
+        "time": 338.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So here’s the second one, and I like this one best. There are people who are born with more landing places. They’ve got a tiny fault in one gene, and it’s a lucky fault. And it was found by looking at people whose families came from Africa.",
+        "time": 341.09
+      },
+      {
+        "speaker": "HOST",
+        "text": "Really?",
+        "time": 357.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "About one in forty or fifty Black Americans has it. They eat what everybody eats. They’ve got blood pressure, like everybody. But there are fewer boats in their blood, right from birth. And when people were followed for fifteen years, those with the lucky gene had hardly any heart disease at all. Almost nine tenths less.",
+        "time": 358.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nine tenths!",
+        "time": 379.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It was a small group, so don’t hang on to the number. But whether you get a gene or not is pure chance. It doesn’t go by whether you’re rich.",
+        "time": 381.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "So nature’s tossed the coin.",
+        "time": 392.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nature’s tossed the coin. And the third witness is the tablets. Statins. A hundred and seventy thousand people, and that time a computer tossed the coin. Fewer boats, fewer heart attacks. Again and again, about a fifth less for each step down. And that’s only in five years. With the gene it’s a whole life.",
+        "time": 394.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it’s not just how many boats. It’s how long.",
+        "time": 415.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the sentence I’d like you to keep. How many, and how long.",
+        "time": 420.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "And there’s a good one as well, isn’t there? H, D, L. The one that clears up.",
+        "time": 424.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It does bring some back. But when they looked at people born with more of it, they didn’t seem any better off. So it may be more of a sign than a helper. I wouldn’t count on it.",
+        "time": 431.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the doctor’s right. Planks are bad. Then where does the headline come from? Fat’s innocent.",
+        "time": 446.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "From real studies. They took people who ate a lot of straight fat, and people who ate little, and they counted heart attacks. And there was hardly a difference.",
+        "time": 452.38
+      },
+      {
+        "speaker": "HOST",
+        "text": "So?",
+        "time": 462.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So what did the others eat? You can’t just eat less. If you leave out the butter, there’s something else on the bread, or there’s more bread.",
+        "time": 463.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "Jam.",
+        "time": 473.74
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Jam. And somebody looked into exactly that. If you swap the straight fat for white bread and sugar, nothing happens. You’re no better off. If you swap it for whole grain, a bit better. And if you swap it for oil, the bent kind, that’s when it falls. A lot.",
+        "time": 474.84
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the headline was comparing butter with jam.",
+        "time": 492.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And your doctor’s comparing butter with oil. They’re both right. The question’s never, is it bad? The question is, instead of what?",
+        "time": 495.18
+      },
+      {
+        "speaker": "HOST",
+        "text": "And did anybody toss a coin for that?",
+        "time": 503.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In fifteen trials. Over fifty thousand people. The ones who ate less straight fat had about a sixth less trouble with their heart and their vessels. It didn’t show in how many people died, not clearly. And one old trial from America found nothing at all, and it took over forty years until all of it was printed. I’d want you to know that. It’s a real thing, and it isn’t magic.",
+        "time": 507.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "And my grandmother?",
+        "time": 532.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Your grandmother’s got a point nobody gives her credit for. That red is the same stuff as in carrots, and the body makes vitamin A from it. In Burkina Faso they gave schoolchildren a spoon of red oil with lunch, three times a week. Before that, nearly half of them were short of it. A year later it was about one in eight.",
+        "time": 533.85
+      },
+      {
+        "speaker": "HOST",
+        "text": "From a spoon.",
+        "time": 555.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "From a small spoon. And more than that doesn’t do any more. So a little red, for the colour, and the taste, and the vitamin. And for the rest, take something bent. Groundnut, soya. That’s what I’d do with the bottle.",
+        "time": 556.98
+      },
+      {
+        "speaker": "HOST",
+        "text": "And fish oil? My cousin sells the capsules. Good for the heart, he says.",
+        "time": 571.37
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Everybody hoped so. So they tested it. More than a hundred and sixty thousand people. And it made little difference, or none.",
+        "time": 576
+      },
+      {
+        "speaker": "HOST",
+        "text": "None?",
+        "time": 584.21
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One big trial said it helps a lot. And the next one, with the same amount, said it does nothing. And then people looked at what the others had been given. The ones who thought they were getting fish oil.",
+        "time": 585.27
+      },
+      {
+        "speaker": "HOST",
+        "text": "The dummy.",
+        "time": 597.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The dummy was an oil, too. And in the trial that worked, it was an oil that may have made those people a little worse.",
+        "time": 599.16
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the fish oil only looked good because the other one was bad!",
+        "time": 608.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Partly, maybe. Nobody’s sure. But you see why you’ve got to ask. And a lot of it can put your heart out of step. So eat the fish. Mackerel, sardines, once or twice a week. The small, oily ones. And leave the capsules to your cousin.",
+        "time": 614.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "He’ll love that. So, three things.",
+        "time": 630.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One. Fat can’t swim, it goes by boat. And it’s the boats that get stuck. How many, and how long. Two. Whenever somebody tells you a food’s bad, or it’s innocent, ask them, instead of what? And three. You can’t feel it. It takes a needle, and a few drops of blood. So have it done. And if somebody in your family had a heart attack young, have it done soon, and tell the doctor why.",
+        "time": 633.19
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if it ever does hurt? In the chest?",
+        "time": 659.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Pressure in the chest that lasts more than a few minutes, or goes and comes back. Or it goes into the arm, or the jaw, or you can’t get your breath, in a cold sweat. Then you don’t wait, and you don’t drive yourself. You ring one, one, two, straight away. Better once for nothing.",
+        "time": 662.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 680.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time we take you apart. You do that yourself, every day, and you put yourself together again. And you need the right parts for it. Protein.",
+        "time": 682.09
+      }
+    ],
+    "takeaways": [
+      "Fat and cholesterol can’t dissolve in blood, so they travel in boats. LDL is the boat that gets stuck in artery walls: how many and how long both count.",
+      "When somebody calls a food bad or innocent, ask: instead of what? Swapped for oil, saturated fat comes off badly; swapped for white bread and sugar, nothing is gained.",
+      "High cholesterol can’t be felt. Have it measured, and soon if somebody in your family had an early heart attack."
+    ],
+    "showNotes": "Goes with unit 5, Fat. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Human Nutrition: 2020 Edition, University of Hawai‘i, chapter 5",
+        "url": "https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/5-introduction/"
+      },
+      {
+        "title": "Lindshield, Intermediate Nutrition, sections 2.3, 4.7 and 6.3 (LibreTexts)",
+        "url": "https://med.libretexts.org/Bookshelves/Nutrition/Intermediate_Nutrition_(Lindshield)"
+      },
+      {
+        "title": "WHO, Cardiovascular diseases, fact sheet of 31 July 2025",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
+      },
+      {
+        "title": "Ference and others 2017, Low-density lipoproteins cause atherosclerotic cardiovascular disease, European Heart Journal 38",
+        "url": "https://doi.org/10.1093/eurheartj/ehx144"
+      },
+      {
+        "title": "Cohen and others 2006, Sequence variations in PCSK9, New England Journal of Medicine 354",
+        "url": "https://doi.org/10.1056/nejmoa054013"
+      },
+      {
+        "title": "Cholesterol Treatment Trialists 2010, more intensive lowering of LDL cholesterol, The Lancet 376",
+        "url": "https://doi.org/10.1016/s0140-6736(10)61350-5"
+      },
+      {
+        "title": "Voight and others 2012, Plasma HDL cholesterol and risk of myocardial infarction, The Lancet 380",
+        "url": "https://doi.org/10.1016/s0140-6736(12)60312-2"
+      },
+      {
+        "title": "Li and others 2015, Saturated fats compared with unsaturated fats and sources of carbohydrates, Journal of the American College of Cardiology 66",
+        "url": "https://doi.org/10.1016/j.jacc.2015.07.055"
+      },
+      {
+        "title": "de Souza and others 2015, Intake of saturated and trans unsaturated fatty acids, BMJ 351",
+        "url": "https://doi.org/10.1136/bmj.h3978"
+      },
+      {
+        "title": "Hooper and others 2020, Reduction in saturated fat intake for cardiovascular disease, Cochrane review",
+        "url": "https://doi.org/10.1002/14651858.cd011737.pub3"
+      },
+      {
+        "title": "Ramsden and others 2016, data recovered from the Minnesota Coronary Experiment, BMJ 353",
+        "url": "https://doi.org/10.1136/bmj.i1246"
+      },
+      {
+        "title": "Restrepo and Rieger 2016, Denmark’s policy on artificial trans fat, American Journal of Preventive Medicine 50",
+        "url": "https://doi.org/10.1016/j.amepre.2015.06.018"
+      },
+      {
+        "title": "WHO, Trans fat, fact sheet",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/trans-fat"
+      },
+      {
+        "title": "Zeba and others 2006, red palm oil in school meals in Burkina Faso, Nutrition Journal 5",
+        "url": "https://doi.org/10.1186/1475-2891-5-17"
+      },
+      {
+        "title": "Abdelhamid and others 2020, Omega-3 fatty acids and cardiovascular disease, Cochrane review",
+        "url": "https://doi.org/10.1002/14651858.cd003177.pub5"
+      },
+      {
+        "title": "Doi and others 2021, contrasting results of REDUCE-IT and STRENGTH, European Heart Journal 42",
+        "url": "https://doi.org/10.1093/eurheartj/ehab555"
+      },
+      {
+        "title": "Gencer and others 2021, omega-3 and atrial fibrillation, Circulation 144",
+        "url": "https://doi.org/10.1161/circulationaha.121.055654"
+      },
+      {
+        "title": "US National Heart, Lung, and Blood Institute, pages on cholesterol and heart attack",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol"
+      }
+    ],
+    "reviewNotes": [
+      "Illustrations, not reports: the grandmother, the doctor, the cousin, the canoe with fish and firewood.",
+      "“More than one death in four”: 19.8 million deaths from heart and vessel disease in 2022, 32% of all deaths, 85% of them from heart attack and stroke (WHO), so about 27%. “Mostly you feel nothing”: often no symptoms before a heart attack or stroke, the same page.",
+      "Planks and branches: straight and bent fatty acids. Palm oil 49.3% saturated, groundnut oil 16.9% (USDA); coconut oil 80 to 90% (Harvard).",
+      "“Worse than butter”: trans fat raises LDL and lowers HDL (Mensink and Katan 1990); 34% more deaths in cohorts (de Souza and others 2015). “Hardly exists in nature”: small amounts in milk and meat of ruminants.",
+      "Denmark: 14.2 fewer deaths from heart and vessel disease per 100,000 people and year than in a comparison group built from similar countries (Restrepo and Rieger 2016). Nigeria: at most 2 g in 100 g of fat, in force since 2023.",
+      "Boats: VLDL gives off fat and becomes LDL; its cholesterol stays aboard (Lindshield, 4.7). “Landing places” are the LDL receptors. That saturated fat holds them down: Human Nutrition, chapter 5.",
+      "The lucky gene: PCSK9, 2.6% of 3,363 Black participants, hazard ratio 0.11 (0.02 to 0.81), 88% less (Cohen and others 2006); about 2% of African Americans (Cohen and others 2005).",
+      "Tablets: 26 trials, about 170,000 people, 22% fewer events for each 1 mmol/L (CTT 2010). “A computer tossed the coin” stands for random allocation.",
+      "“Hardly a difference”: 1.06 (0.95 to 1.17), de Souza and others 2015. The swap: Li and others 2015, 0.75 for polyunsaturated fat, 0.91 for whole grain, no clear change for refined starch and sugar.",
+      "Trials: 15, 56,675 people, 0.83 (0.70 to 0.98); all deaths 0.96 (0.90 to 1.03), Hooper and others 2020. The old trial: Minnesota Coronary Experiment, 1968 to 1973, 9,423 people, analysed in full in 2016 (Ramsden and others).",
+      "Burkina Faso: 47.2 to 13.1% low vitamin A in one district (Zeba and others 2006). “More doesn’t do any more”: up to 8 g a day was enough (Dong and others 2017).",
+      "Fish oil: 86 trials, 162,796 people. REDUCE-IT against STRENGTH: mineral oil and maize oil as placebo (Doi and others 2021). Whether that explains the gap is disputed.",
+      "Chest pain that lasts more than a few minutes, or goes away and comes back: US Centers for Disease Control and Prevention, page on heart attack, 24 October 2024.",
+      "Emergency number 112 in Nigeria: news reports of 2026; in Lagos 767 works too."
+    ],
+    "audioUrl": "audio/nutr-ep-instead-of-what.mp3",
+    "seconds": 692
   }
 ]
