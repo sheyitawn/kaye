@@ -76,6 +76,14 @@ import { Curves, type CurvesParams } from './Curves'
 import { Chase, type ChaseParams } from './Chase'
 import { Share, type ShareParams } from './Share'
 import { Crests, type CrestsParams } from './Crests'
+import { Meet, type MeetParams } from './Meet'
+import { Sector, type SectorParams } from './Sector'
+import { Navlights, type NavlightsParams } from './Navlights'
+import { Horn, type HornParams } from './Horn'
+import { Cone, type ConeParams } from './Cone'
+import { Fanout, type FanoutParams } from './Fanout'
+import { Trials, type TrialsParams } from './Trials'
+import { Conn, type ConnParams } from './Conn'
 import { Pilot, type PilotParams } from './Pilot'
 import { Schedule, type ScheduleParams } from './Schedule'
 import { Blocks, type BlocksParams } from './Blocks'
@@ -737,6 +745,30 @@ export function Diagram({
       break
     case 'crests':
       body = <Crests params={p as unknown as CrestsParams} />
+      break
+    case 'meet':
+      body = <Meet params={p as unknown as MeetParams} />
+      break
+    case 'sector':
+      body = <Sector params={p as unknown as SectorParams} />
+      break
+    case 'navlights':
+      body = <Navlights params={p as unknown as NavlightsParams} />
+      break
+    case 'horn':
+      body = <Horn params={p as unknown as HornParams} />
+      break
+    case 'cone':
+      body = <Cone params={p as unknown as ConeParams} />
+      break
+    case 'fanout':
+      body = <Fanout params={p as unknown as FanoutParams} />
+      break
+    case 'trials':
+      body = <Trials params={p as unknown as TrialsParams} />
+      break
+    case 'conn':
+      body = <Conn params={p as unknown as ConnParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

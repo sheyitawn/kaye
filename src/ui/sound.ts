@@ -225,6 +225,29 @@ export function hum(waves: { f: number; a: number }[]): () => void {
   }
 }
 
+/** A ship's horn for `secs` seconds: a few low notes with a soft edge. Follows the Sounds setting. */
+export function blast(secs: number) {
+  buzz(secs > 1 ? 'knock' : 'tap')
+  const ac = enabled ? audio() : null
+  if (!ac) return
+  const t = ac.currentTime + 0.01, out = ac.createGain(), soft = ac.createBiquadFilter()
+  soft.type = 'lowpass'
+  soft.frequency.value = 900
+  out.gain.setValueAtTime(0, t)
+  out.gain.linearRampToValueAtTime(0.16, t + 0.05)
+  out.gain.setValueAtTime(0.16, t + secs - 0.08)
+  out.gain.linearRampToValueAtTime(0, t + secs)
+  soft.connect(out).connect(ac.destination)
+  for (const f of [155, 185, 233]) {
+    const o = ac.createOscillator()
+    o.type = 'sawtooth'
+    o.frequency.value = f
+    o.connect(soft)
+    o.start(t)
+    o.stop(t + secs + 0.05)
+  }
+}
+
 /**
  * Plays a cue. `level` lifts the right-answer chime for answers in a row (3, 4, 5…), pitches
  * the XP ticks as they count up, raises each knock on a chest (1, 2, 3), and makes silver (1)
