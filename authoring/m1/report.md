@@ -158,9 +158,38 @@ One entry per unit: what was built, how the objectives are covered, and what to 
 
 **Worth judging.** Lessons 12 to 14 are the most mathematical. Do they stay tied to something you can see?
 
-## Unit 6: Frequency and PID (23 December 2026)
+## Unit 6: Frequency and PID
+27 lessons, 392 minutes, 360 steps, 116 cards, 20 problems with full solutions, 25 reading chunks.
 
-**What's in it.** 27 lessons (392 minutes), 116 cards, 20 worked problems, 25 reading chunks for chapters 9 to 14 of *Feedback Systems*, and one recorded episode. Section 12.4 waits for unit 10.
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Say what a transfer function is, and use it on one signal | l1 | typed (number), match, predict (expo), mcq, multi, typed | 4 | m1-p36 |
+| Go between a differential equation and a transfer function | l2 | cloze, typed (number), match, mcq, predict (expo) | 5 | m1-p36 |
+| Use the Laplace transform to find a response and where it ends | l3 | predict (plot), typed (number), mcq, order, cloze | 4 | m1-p36 |
+| Reduce a loop to one transfer function | l4 | typed (number), cloze, match, predict (route), mcq, order | 4 | m1-p37 |
+| Read a system from its poles and zeros, and spot what cancelling hides | l5 | multi, sort, predict (expo), typed (number), predict (plot), mcq | 4 | m1-p38 |
+| Read gain and lag off a Bode plot | l6 | typed (number), predict (bode), match, cloze, mcq | 5 |  |
+| Sketch a Bode plot from its corners | l7 | order, typed (number), predict (bode), sort, mcq | 4 | m1-p39 |
+| Get a model, delay included, from a frequency test | l8 | typed (number), multi, predict (sweep), mcq, match | 4 | m1-p40 |
+| Explain how gain and delay together make a loop swing | l9 | typed (number), predict (plot), order, mcq, typed | 4 |  |
+| Judge a closed loop with the Nyquist curve | l10 | typed (number), predict (nyquist), match, mcq | 5 | m1-p41 |
+| Find the gain, phase, delay and stability margins | l11 | typed (number), cloze, predict (bode), predict (nyquist), match | 5 | m1-p41 |
+| Say why gain can’t fall steeply, and what a wrong-way start costs | l12 | typed (number), predict (bode), mcq, predict (plot), multi | 4 | m1-p42 |
+| Predict the swing of an on-off loop, and say when gains can’t build up | l13 | typed (number), predict (plot), mcq, sort | 4 |  |
+| Predict how each term changes the response | l14 | sort, typed (number), predict (plot), match, mcq | 5 |  |
+| Work out I and PI gains for a first-order boat | l15 | typed (number), predict (plot), multi, order | 4 | m1-p44 |
+| Work out PD and PID gains for a boat that turns | l16 | typed (number), predict (plot), mcq, match | 4 | m1-p45 |
+| Tune from a push test and check the margins | l17 | predict (bump), typed (number), cloze, mcq, multi | 4 | m1-p46 |
+| Tune from a relay test, and choose between the methods | l18 | cloze, predict (plot), typed (number), predict (bode), match, mcq, typed | 4 | m1-p43 |
+| Explain windup and add anti-windup | l19 | typed (number), order, predict (plot), mcq, sort | 4 | m1-p47 |
+| Filter the D, weigh the target, and switch without a kick | l20 | typed (number), predict (plot), mcq, match | 4 | m1-p48 |
+| Write a PID that runs on a computer | l21 | order, typed (number), match, multi, predict (plot), mcq | 5 | m1-p49 |
+| Read the four sensitivities and say what a controller costs | l22 | match, typed (number), mcq, predict (bode), multi | 5 | m1-p50 |
+| Shape a loop with lead and lag | l23 | sort, typed (number), cloze, predict (bode), match, mcq | 4 | m1-p51 |
+| Read a root locus and choose a gain from it | l24 | predict (locus), typed (number), sort, mcq | 4 | m1-p52 |
+| Split a hard problem into a fast and a slow loop | l25 | predict (plot), multi, typed (number), order, match, mcq | 4 | m1-p53 |
+| Say how wrong a model may be | l26 | sort, predict (plot), typed (number), mcq | 4 | m1-p54 |
+| Name the limits set by delay, wrong-way starts, falling over and weak motors | l27 | predict (plot), typed (number), predict (nyquist), mcq, match | 5 | m1-p55 |
 
 **Changed from the plan.** Twelve lessons became twenty-seven. Transfer functions, Nyquist, margins, tuning, windup, writing PID as code, loop shaping, root locus, nested loops, robustness and fundamental limits each got room of their own.
 
@@ -175,3 +204,58 @@ One entry per unit: what was built, how the objectives are covered, and what to 
 **Limits.** The boats' gains, lags and delays are invented but plausible. Replace them with the user's own after a push test.
 
 **Worth judging.** Lessons 9 to 12 (Nyquist, margins, Bode's law) are the steepest. Do they stay tied to the boat?
+
+## Unit 7, Belief
+
+30 lessons, 427 minutes, 392 steps, 117 cards, 27 problems with full solutions, 18 reading chunks.
+
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Blend a prediction with a reading by hand, and say why the blend beats both | l1 | typed (number), predict (fuse), mcq, cloze, predict (track), order | 4 | m1-p56 |
+| Pick g and h by where they put the poles, and predict lag and jitter | l2 | typed (number), predict (plot), cloze, predict (track), match, mcq | 4 | m1-p56 |
+| Tell a certain conclusion from a likely one, and say what noise really is | l3 | sort, predict (clues), typed (number), match, multi, mcq | 4 | m1-p57 |
+| Get from what a sensor does to what you should believe | l4 | mcq, cloze, typed (number), predict (rounds), order, predict (plot) | 4 | m1-p57 |
+| Decide with a belief and the price of each mistake | l5 | typed (number), mcq, predict (belief), predict (plot), sort | 4 | m1-p58 |
+| Say when two readings count as two, and repair it when they don't | l6 | sort, mcq, predict (clues), typed (number), predict (plot), match | 5 | m1-p59 |
+| Read a Bayesian network: its product, what is linked, what explains what away | l7 | typed (number), match, predict (clues), mcq, order | 4 | m1-p60 |
+| Say what a state must hold, and spot what is missing | l8 | sort, predict (clues), mcq, multi, cloze | 4 | m1-p63 |
+| Write a motion law and a sensor law as tables, and name the two beliefs | l9 | typed (number), match, predict (clues), sort, order, mcq | 4 | m1-p61 |
+| Run predict and update on a small state, step by step | l10 | typed (number), cloze, predict (rounds), mcq, match | 4 | m1-p62 |
+| Derive the filter from Bayes, total probability and Markov | l11 | mcq, typed, order, match, multi | 3 | m1-p63 |
+| Spot a broken Markov assumption, and repair it | l12 | predict (seabed), mcq, typed (number), sort, match | 3 | m1-p64 |
+| Turn a smooth belief into cells, and choose their size | l13 | typed (number), predict (plot), match, mcq | 4 | m1-p65 |
+| Localise a boat with nothing but a depth sounder and a map | l14 | typed (number), mcq, predict (seabed), sort | 4 | m1-p66 |
+| Write predict and update, and test them | l15 | mcq, typed (number), order, match, multi | 4 | m1-p67 |
+| Estimate the cost of a grid, and cut it down | l16 | typed (number), predict (plot), match, sort, mcq | 4 | m1-p67 |
+| Add up evidence in log odds with an inverse model | l17 | typed (number), predict (ping), sort, match, mcq | 4 | m1-p68 |
+| Measure doubt as entropy | l18 | typed (number), predict (bits), mcq, match | 4 | m1-p69 |
+| Choose the look that is worth most | l19 | typed (number), predict (lost), mcq, sort | 3 | m1-p70 |
+| Measure the price of a wrong belief | l20 | typed (number), predict (bits), sort, match, predict (plot), mcq | 4 | m1-p71 |
+| Say why robots love the bell, and when it is the wrong shape | l21 | sort, typed (number), predict (plot), match, multi, mcq | 4 | m1-p72 |
+| Derive the product of bells, and fuse with inverse covariances | l22 | typed (number), mcq, predict (bells), predict (meld), match | 4 | m1-p73 |
+| Push a mean and a covariance through a matrix, and add noise | l23 | typed (number), predict (mould), predict (state), mcq, match | 4 | m1-p74 |
+| Draw the ellipse of a covariance, and choose its size | l24 | typed (number), predict (mould), sort, match, mcq | 4 | m1-p75 |
+| Correct a hidden quantity through its link to a measured one | l25 | typed (number), mcq, predict (cloud), match, multi | 4 | m1-p76 |
+| Gate a reading by its Mahalanobis distance | l26 | typed (number), predict (gate), sort, match, mcq | 4 | m1-p77 |
+| Push a bell through a curve, and say when the straight line fails | l27 | typed (number), predict (banana), sort, match, mcq | 4 | m1-p78 |
+| Draw correlated samples, and test a formula by simulation | l28 | typed (number), predict (mould), mcq, order | 3 | m1-p79 |
+| Bound the error of any estimator, and place beacons by it | l29 | predict (plot), typed (number), predict (beacons), sort, mcq | 4 | m1-p80 |
+| Read and steer a Gaussian process | l30 | typed (number), predict (ribbon), match, sort, mcq | 4 | m1-p81 |
+
+Problem m1-p82 is one full round by hand and uses lessons 22 to 26 together.
+
+**Changed from the plan.** Thirteen lessons became thirty. The grid filter got four lessons of its own (by hand, on a map of depths, in code, and what it costs), information got three (bits, where to look next, distance between beliefs), and moving, multiplying and conditioning bells got one each, because the Kalman filter of unit 8 is made of nothing else.
+
+**New in the app.** `clues` (a network you can put evidence into), `rounds` (a belief that hears and moves), `seabed` (find the boat by the depth), `ping` (a beam and a row of cells), `bits` (bars and the doubt in them), `lost` (search a basin), `gate`, `banana` (a bell sent round a bend), `beacons`, `ribbon` (a belief about a whole line), `mould` (a matrix that shapes a cloud), and ten plot models.
+
+**Numbers.** All 65 number answers and 98 further figures from the lessons and problems were worked out a second time by a separate script that shares no code with the app, many of them by simulation. Every puzzle was solved in the running app. The Python in lessons 15, 24 and 28 and in problem m1-p67 was read through but not run: there is no Python on this computer.
+
+**Corrections to the books.** The reading guide asks about each of these.
+- Thrun, equation (4.21): the starting log odds are printed upside down, against the book's own definition (4.13).
+- Ferreira & Dias, 1.3.3: the weighted mean uses spreads as weights, not one over the variance.
+- Labbe, chapter 5: calls a density of 2.7% a probability (the book corrects it further on), and lets the central limit theorem speak about many measurements. It speaks about sums and averages.
+- Labbe, 7.2: a larger covariance is said to mean a stronger link. That depends on the units; only the correlation says it.
+
+**Limits.** Chances for cameras, alarms and sonars are invented but plausible. The user's own logs should replace them.
+
+**Worth judging.** Lessons 11 (why the filter is right) and 30 (Gaussian processes) go furthest from the boat. Is the way back clear enough?

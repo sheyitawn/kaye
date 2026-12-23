@@ -27,6 +27,17 @@ import { Four } from './Four'
 import type { FourSetup } from '../engine/solve'
 import { InOut, type InOutParams } from './InOut'
 import { Network, type NetworkParams } from './Network'
+import { Clues, type CluesParams } from './Clues'
+import { Rounds, type RoundsParams } from './Rounds'
+import { Seabed, type SeabedParams } from './Seabed'
+import { Ping, type PingParams } from './Ping'
+import { Bits, type BitsParams } from './Bits'
+import { Lost, type LostParams } from './Lost'
+import { Gate, type GateParams } from './Gate'
+import { Banana, type BananaParams } from './Banana'
+import { Beacons, type BeaconsParams } from './Beacons'
+import { Ribbon, type RibbonParams } from './Ribbon'
+import { Mould, type MouldParams } from './Mould'
 import { Bode, type BodeParams } from './Bode'
 import { Nyquist, type NyquistParams } from './Nyquist'
 import { Locus, type LocusParams } from './Locus'
@@ -469,6 +480,39 @@ export function Diagram({
       break
     case 'bump':
       body = <Bump params={p as unknown as BumpParams} />
+      break
+    case 'clues':
+      body = <Clues params={p as unknown as CluesParams} />
+      break
+    case 'rounds':
+      body = <Rounds params={p as unknown as RoundsParams} />
+      break
+    case 'seabed':
+      body = <Seabed params={p as unknown as SeabedParams} />
+      break
+    case 'ping':
+      body = <Ping params={p as unknown as PingParams} />
+      break
+    case 'bits':
+      body = <Bits params={p as unknown as BitsParams} />
+      break
+    case 'lost':
+      body = <Lost params={p as unknown as LostParams} />
+      break
+    case 'gate':
+      body = <Gate params={p as unknown as GateParams} />
+      break
+    case 'banana':
+      body = <Banana params={p as unknown as BananaParams} />
+      break
+    case 'beacons':
+      body = <Beacons params={p as unknown as BeaconsParams} />
+      break
+    case 'ribbon':
+      body = <Ribbon params={p as unknown as RibbonParams} />
+      break
+    case 'mould':
+      body = <Mould params={p as unknown as MouldParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

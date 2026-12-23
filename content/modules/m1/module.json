@@ -117,7 +117,6 @@
   },
   "capstone": [],
   "coming": [
-    "Belief",
     "The Kalman filter",
     "Nonlinear fusion on the boat",
     "State feedback and observers",

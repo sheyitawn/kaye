@@ -9,6 +9,7 @@ import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
 import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
 import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
+import { cluesGoal, roundsGoal, bedGoal, pingGoal, bitsGoal, lostGoal, gateGoal, bananaGoal, beaconsGoal, ribbonGoal, mouldGoal, type CluesSetup, type RoundsSetup, type SeabedSetup, type PingSetup, type BitsSetup, type LostSetup, type GateSetup, type BananaSetup, type BeaconsSetup, type RibbonSetup, type MouldSetup } from '../src/engine/evidence'
 import { bumpGoal, expoGoal, locusGoal, loopGoal, sweepGoal, type BumpSetup, type ExpoSetup, type LocusSetup, type LoopSetup, type SweepSetup } from '../src/engine/loops'
 import { trackGoal, blendGoal, hallGoal, bellsGoal, cycleGoal, stateGoal, cloudsGoal, refitGoal, hallSound, type TrackSetup, type BlendSetup, type HallSetup, type BellsSetup, type CycleSetup, type StateSetup, type CloudsSetup, type RefitSetup } from '../src/engine/filters'
 import { bendGoal, stacksGoal, settleGoal, rainGoal, sumsGoal, stakeGoal, coverGoal, type BendSetup, type StacksSetup, type SettleSetup, type RainSetup, type SumsSetup, type StakeSetup, type CoverSetup } from '../src/engine/longrun'
@@ -256,6 +257,17 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'expo' && p.goal) expect(expoGoal(p as unknown as ExpoSetup), id).toBe('open')
       if (d.widget === 'bump' && p.goal) expect(bumpGoal(p as unknown as BumpSetup), id).toBe('open')
       if (d.widget === 'sweep' && p.goal) expect(sweepGoal(p as unknown as SweepSetup), id).toBe('open')
+      if (d.widget === 'clues' && p.goal) expect(cluesGoal(p as unknown as CluesSetup), id).toBe('open')
+      if (d.widget === 'rounds' && p.goal) expect(roundsGoal(p as unknown as RoundsSetup), id).toBe('open')
+      if (d.widget === 'seabed' && p.goal) expect(bedGoal(p as unknown as SeabedSetup), id).toBe('open')
+      if (d.widget === 'ping' && p.goal) expect(pingGoal(p as unknown as PingSetup), id).toBe('open')
+      if (d.widget === 'bits' && p.goal) expect(bitsGoal(p as unknown as BitsSetup), id).toBe('open')
+      if (d.widget === 'lost' && p.goal) expect(lostGoal(p as unknown as LostSetup), id).toBe('open')
+      if (d.widget === 'gate' && p.goal) expect(gateGoal(p as unknown as GateSetup), id).toBe('open')
+      if (d.widget === 'banana' && p.goal) expect(bananaGoal(p as unknown as BananaSetup), id).toBe('open')
+      if (d.widget === 'beacons' && p.goal) expect(beaconsGoal(p as unknown as BeaconsSetup), id).toBe('open')
+      if (d.widget === 'ribbon' && p.goal) expect(ribbonGoal(p as unknown as RibbonSetup), id).toBe('open')
+      if (d.widget === 'mould' && p.goal) expect(mouldGoal(p as unknown as MouldSetup), id).toBe('open')
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
       if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')

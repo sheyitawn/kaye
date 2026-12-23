@@ -31,7 +31,7 @@ Figures are unnumbered plots made by the book's code. Essential: the g-h plots (
 | Chapter | Essential, and the widget | Helpful | Skip |
 |---|---|---|---|
 | 1 | - | - | F1.1 F1.2 |
-| 2 | F2.6 `gaussian-update` | F2.1 F2.2 F2.5 | F2.7 |
+| 2 | F2.6 `gaussian-update` | F2.1 F2.2 F2.5 F2.7 | - |
 | 3 | - | F3.2 F3.4 | F3.6 |
 | 4 | F4.10 `gaussian-update`, F4.11 `gaussian-update` | F4.2 F4.3 F4.4 F4.5 F4.8 F4.13 F4.15 | F4.16 F4.17 |
 | 5 | - | F5.1 F5.3 F5.4 F5.6 F5.7 | - |
@@ -160,7 +160,7 @@ Figure numbers are listed when unit 2 is built. Essential: frames in the plane (
 |---|---|---|---|
 | 1 | F1.4 `gaussian-update`, F1.6 `flow` | F1.1 F1.5 | F1.2 F1.3 T1.1 |
 | 2 | F2.1 `vessel-frame` | F2.2 F2.3 F2.4 F2.5 F2.6 F2.7 F2.8 F2.9 F2.10 F2.11 F2.12 F2.13 T2.1 | F2.14 F2.15 F2.16 F2.17 |
-| 3 | F3.4 `block-diagram` | F3.7 F3.8 F3.9 F3.10 F3.11 F3.12 | F3.1 F3.2 F3.3 F3.5 F3.6 |
+| 3 | F3.4 `block-diagram` | F3.1 F3.2 F3.3 F3.5 F3.6 F3.7 F3.8 F3.9 F3.10 F3.11 F3.12 | - |
 | 4 | - | - | F4.1 F4.2 F4.3 F4.4 F4.5 |
 | 5 | F5.7 `belief` | F5.1 F5.2 F5.3 F5.4 T5.1 F5.5 | F5.6 F5.8 F5.9 F5.10 F5.11 F5.12 |
 | 6 | - | F6.2 T6.1 F6.3 T6.2 | F6.1 F6.4 |

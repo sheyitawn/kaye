@@ -295,18 +295,40 @@ PID runs most of the world, including your heading autopilot. This is how to des
 
 #### Unit 7: Belief
 
-A sensor never tells you the truth, only evidence. This unit turns evidence into a belief you can compute. 8 lessons, 100 minutes.
+A sensor never tells you the truth, only evidence. This unit turns evidence into a belief you can compute, and tells you how far to trust it. 30 lessons, 424 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
-| 1. Blend a guess with a measurement | 12 | Run a g-h filter by hand | apply | LA 1^ 2.1 2.2 2.3 2.4 |
-| 2. Choosing g and h | 10 | Predict lag and noise from the gains | analyse or create | LA 2.5~ 2.6~ 2.7~ 2.8 2.9 2.10 2.11~ 2.12~ |
-| 3. Probability for robots | 12 | Apply total probability and Bayes' rule to a sensor | apply | TH 2.1~ 2.2 · FD 1.1 1.2~ 1.3 · BF 2.1 1^ |
-| 4. The discrete Bayes filter | 14 | Track a position on a grid through noisy moves and readings | apply | LA 3.1 3.2 3.3 3.4 3.5 3.6 · TH 4.1 |
-| 5. Predict, update, repeat | 12 | State the Bayes filter and the assumption it rests on | understand | TH 2.3 2.4 2.5 · LA 3.7 3.8 3.9 · FD 3.1~ 3.2~ 1.5~ |
-| 6. Gaussians | 12 | Read mean and variance, and say when a Gaussian is the wrong shape | apply | LA 5.1 5.2 5.3 5.4~ 5.5 5.6~ 5.7~ · BF 2.2 |
-| 7. Multiplying and adding Gaussians | 14 | Derive the product of two Gaussians | apply | LA 6.3 · BF 2.2 |
-| 8. Covariance and the error ellipse | 14 | Draw the ellipse of a 2×2 covariance from its eigenvectors | apply | LA 7.1~ 7.2 · BF 2.2 2.3~ |
+| 1. Two wrong answers | 14 | Blend a prediction with a reading by hand, and say why the blend beats both | apply | LA 1^ 2.1 2.2 2.3 2.4 · BF 1^ |
+| 2. A filter is a loop | 15 | Pick g and h by where they put the poles, and predict lag and jitter | apply | LA 2.5~ 2.6~ 2.7~ 2.8 2.9 2.10 2.11~ 2.12~ |
+| 3. Only evidence | 14 | Tell a certain conclusion from a likely one, and say what noise really is | understand | TH 2.1~ 2.2 · FD 1.1 1.3 · BF 1^ |
+| 4. Turn the sensor round | 14 | Get from what a sensor does to what you should believe | apply | TH 2.2 · FD 1.3 · BF 2.1 |
+| 5. Rare faults, costly mistakes | 14 | Decide with a belief and the price of each mistake | apply | FD 1.3 1.2~ · TH 2.4 |
+| 6. When may you multiply? | 15 | Say when two readings count as two, and repair it when they don't | analyse or create | TH 2.2 · FD 1.2~ 1.3 · BF 2.1 |
+| 7. Arrows for "depends on" | 15 | Read a Bayesian network: its product, what is linked, what explains what away | understand | FD 1.5 3.1~ 3.2 |
+| 8. What belongs in the state | 13 | Say what a state must hold, and spot what is missing | understand | TH 2.3 |
+| 9. Two laws and a belief | 14 | Write a motion law and a sensor law as tables, and name the two beliefs | understand | TH 2.3 · FD 3.2 |
+| 10. The Bayes filter by hand | 15 | Run predict and update on a small state, step by step | apply | TH 2.4 · LA 3.1 3.2 3.3 3.4 3.5 3.6 |
+| 11. Why the filter is right | 14 | Derive the filter from Bayes, total probability and Markov | analyse or create | TH 2.4 2.7^ |
+| 12. When the past leaks in | 14 | Spot a broken Markov assumption, and repair it | analyse or create | TH 2.4 · LA 3.7 |
+| 13. A world in boxes | 14 | Turn a smooth belief into cells, and choose their size | apply | TH 4.1 2.5 · LA 3.8 |
+| 14. Found by the depth | 14 | Localise a boat with nothing but a depth sounder and a map | apply | TH 4.1 · LA 3.6 |
+| 15. The grid filter in code | 15 | Write predict and update, and test them | analyse or create | LA 3.4 3.5 3.6 · TH 4.1 |
+| 16. Small boxes, big bill | 13 | Estimate the cost of a grid, and cut it down | understand | TH 4.1 · LA 3.9 |
+| 17. Is anything there? | 14 | Add up evidence in log odds with an inverse model | apply | TH 4.1 |
+| 18. How sure, in bits | 14 | Measure doubt as entropy | apply | FD 1.4 · BF 2.1 · TH 2.2 |
+| 19. Where to look next | 14 | Choose the look that is worth most | analyse or create | FD 1.4 · BF 2.1 |
+| 20. How far apart are two beliefs? | 14 | Measure the price of a wrong belief | apply | FD 1.4 · BF 2.1 |
+| 21. One bell for everything? | 14 | Say why robots love the bell, and when it is the wrong shape | understand | LA 5.1 5.2 5.3 5.4~ 5.5 5.6~ 5.7~ · BF 2.2 · TH 2.5 |
+| 22. Multiply bells, add information | 14 | Derive the product of bells, and fuse with inverse covariances | apply | LA 6.3 · BF 2.2 |
+| 23. Move a bell | 14 | Push a mean and a covariance through a matrix, and add noise | apply | LA 6.3 · BF 2.2 |
+| 24. The error ellipse | 14 | Draw the ellipse of a covariance, and choose its size | apply | LA 7.1~ 7.2 · BF 2.2 |
+| 25. Measure one, learn the other | 15 | Correct a hidden quantity through its link to a measured one | analyse or create | BF 2.2 · LA 7.2 |
+| 26. Is this reading believable? | 14 | Gate a reading by its Mahalanobis distance | apply | BF 2.2 |
+| 27. Round the bend | 14 | Push a bell through a curve, and say when the straight line fails | apply | BF 2.2 |
+| 28. Make your own noise | 14 | Draw correlated samples, and test a formula by simulation | analyse or create | BF 2.1 2.2 |
+| 29. The best anyone could do | 14 | Bound the error of any estimator, and place beacons by it | analyse or create | BF 2.1 2.2 |
+| 30. A belief about a whole line | 14 | Read and steer a Gaussian process | understand | BF 2.3 2.4~ |
 
 #### Unit 8: The Kalman filter
 
