@@ -6799,5 +6799,576 @@
     ],
     "audioUrl": "audio/m1-ep-wolf-in-the-snow.mp3",
     "seconds": 674.9
+  },
+  {
+    "id": "m1-ep-bang-on-the-iron",
+    "moduleId": "m1",
+    "unitId": "m1-u16",
+    "type": "primer",
+    "title": "A bang on the iron",
+    "minutes": 11,
+    "preQuestion": "Every part of a boat works, and still she’s run over in daylight. Where was the mistake?",
+    "chapters": [
+      {
+        "title": "A flag nobody saw",
+        "startLine": 0
+      },
+      {
+        "title": "The man at the gate",
+        "startLine": 18
+      },
+      {
+        "title": "A place to be safe",
+        "startLine": 41
+      },
+      {
+        "title": "The learner and the teacher",
+        "startLine": 56
+      },
+      {
+        "title": "Three hundred quiet trips",
+        "startLine": 70
+      },
+      {
+        "title": "Before she goes out",
+        "startLine": 90
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "Last time, you left me with a problem. Every part on my boat will be wrong some day. The eyes, the compass, the signal from the satellites. So how do I build a boat I can trust, out of parts that I can’t?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Let me start with a boat where every part worked.",
+        "time": 16.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "Good. A nice story, for once.",
+        "time": 21.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A summer evening on Lake Erie, in America, in twenty twenty-four. There’s a small yellow boat out there, with nobody on board. She belongs to a research lab, and she’s holding her place. She drifts a little, and when she’s gone too far, she drives back.",
+        "time": 23.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s what I’d want mine to do.",
+        "time": 40.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And now a motorboat comes along, a big one, with people on it. About forty kilometres an hour. The driver’s looking ahead, and there’s nothing there. Just waves.",
+        "time": 43.83
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the yellow boat?",
+        "time": 54.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There’s about a foot of yellow hull above the water. And a small yellow flag. And the waves are three feet high.",
+        "time": 56.7
+      },
+      {
+        "speaker": "HOST",
+        "text": "So most of her is lower than the waves.",
+        "time": 64.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The driver never saw her. There was a bang, and then she was stuck in one of the propellers. One person was slightly hurt. And the yellow boat was finished. She’d cost more than a hundred and eighty thousand dollars.",
+        "time": 67.87
+      },
+      {
+        "speaker": "HOST",
+        "text": "But somebody must have been watching her. On a screen, somewhere.",
+        "time": 82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There was a pilot on duty, at home, with a screen. And the pilot looked in every twenty or thirty minutes. In between, the system was supposed to call, if a ship came close.",
+        "time": 85.83
+      },
+      {
+        "speaker": "HOST",
+        "text": "And why didn’t it call?",
+        "time": 97.76
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because it listened for ships that say on the radio, here I am. The motorboat didn’t have that kind of radio. It doesn’t have to.",
+        "time": 100.11
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the pilot sat there, and everything looked fine.",
+        "time": 109
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And then the phone rang. More than half an hour later.",
+        "time": 112.1
+      },
+      {
+        "speaker": "HOST",
+        "text": "You said every part worked.",
+        "time": 116.8
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Every part did. The steering held her place. The listening listened. The screen showed a boat, on her spot. Nothing was broken. And that’s my first answer to your question. Trust isn’t something that’s in the parts.",
+        "time": 118.71
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then where is it?",
+        "time": 134.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Think of an estate at night. There’s a big gate, and there’s a man who guards it. And you’re in your bed. How do you know he’s awake?",
+        "time": 135.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "I don’t. I’d have to go and look.",
+        "time": 147.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if you tell him, call me if something’s wrong?",
+        "time": 150.06
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then he’ll call me. If he’s awake.",
+        "time": 154.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if he’s asleep, he won’t call. And what do you hear?",
+        "time": 157.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nothing. The same as on a quiet night.",
+        "time": 162.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the yellow boat. No message can mean, all’s well. And it can mean, I didn’t notice a thing. From your bed, you can’t tell the two apart.",
+        "time": 166.01
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what do I do? I can’t stand next to him all night.",
+        "time": 175.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You give him a piece of iron, and a stone. And you say, hit it, every hour. One bang for, I’m here.",
+        "time": 180.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ah. I know that sound.",
+        "time": 188.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And now it’s turned round. You can sleep through the bang. But if there’s no bang, you get up.",
+        "time": 191.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the silence is the alarm.",
+        "time": 198.48
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And look what you get for one piece of iron. If he’s asleep, silence. If he’s gone home, silence. If he’s ill, or somebody’s tied him up, silence. You didn’t have to think of any of that beforehand.",
+        "time": 201.07
+      },
+      {
+        "speaker": "HOST",
+        "text": "And on the boat?",
+        "time": 214.81
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The program that steers her bangs on the iron too. Say, five times a second. And there’s a tiny chip on the motor board that does nothing but listen. If it doesn’t hear anything for a whole second, it cuts the motors. They call it a watchdog.",
+        "time": 216.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if my big clever computer freezes?",
+        "time": 233.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then it’s stopped banging. And the little one doesn’t need to know why.",
+        "time": 236.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the stop button? I’ve got a red button on shore. I press it, and it sends a message, stop.",
+        "time": 241.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if the radio’s gone?",
+        "time": 248.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then the message doesn’t arrive. Oh. That’s the man who calls if something’s wrong.",
+        "time": 250.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So turn it round. Your button on shore says, all the time, go on, go on, go on. And a switch on the boat stays closed only as long as it hears that. Press the button, and it goes quiet. Run out of battery, and it goes quiet. Drop it in the water, and it goes quiet.",
+        "time": 255.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "And every time, she stops.",
+        "time": 274.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And now I’ll take that away from you again. She stops. Where?",
+        "time": 277.01
+      },
+      {
+        "speaker": "HOST",
+        "text": "Where she is. Motors off. That’s safe.",
+        "time": 281.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Is it? She’s in front of the jetty, five metres off. Motors off. Nothing’s turning.",
+        "time": 284.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "Fine.",
+        "time": 289.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And now she’s in the middle of the lane where the ferry comes through. The wind’s pushing her along. Motors off.",
+        "time": 291.06
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well. No. There I’d want her out of the way.",
+        "time": 298.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And in front of the rocks? With the current going towards them?",
+        "time": 301.78
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I’d want an anchor. All right. So stop isn’t one thing.",
+        "time": 306.6
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Stop is just what happens when you haven’t thought about it. There’s a new set of rules for big ships without crews, from twenty twenty-six. And it wants a plan for that, made beforehand. Where does she go, or what does she do, when she can’t carry on? And it wants more than one, if the danger’s big enough. Because the first plan might need exactly the thing that’s just broken.",
+        "time": 311.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "Give me an example.",
+        "time": 335.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "She’s lost her position. And your plan is, hold your position.",
+        "time": 337.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s a joke.",
+        "time": 341.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It gets written down, though. It sounds so sensible. So don’t only ask, what do I do if this or that breaks? Go along the whole route with your finger. And at every place you ask, if the worst happened right here, what would I still have?",
+        "time": 342.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if there’s nothing?",
+        "time": 357.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then she doesn’t go there. Or she goes when the tide’s running the other way.",
+        "time": 359.82
+      },
+      {
+        "speaker": "HOST",
+        "text": "Here’s what still bothers me. The clever part. The one that finds the bottles, and plans the way. I built it, I trained it, and I don’t really know what it’ll do on a bad day.",
+        "time": 366.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You learnt to drive once. Who sat next to you?",
+        "time": 379.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "The teacher.",
+        "time": 383.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Did the teacher drive?",
+        "time": 385.06
+      },
+      {
+        "speaker": "HOST",
+        "text": "No, I did. The teacher had a second brake pedal, though. And used it. Twice.",
+        "time": 386.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You could be as bad as you liked. Up to a point. And the teacher didn’t have to drive better than you. The teacher only had to know one thing. When do I have to step on it, so that it’s still enough?",
+        "time": 391.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "And that’s easier than driving.",
+        "time": 408.21
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Much easier. You can write it on one page. How far is it to the nearest thing in front? How long do I need to stop? If that’s getting tight, brake. It doesn’t ask what the thing is. A swimmer, a canoe, a post.",
+        "time": 410.46
+      },
+      {
+        "speaker": "HOST",
+        "text": "But the teacher needs eyes too.",
+        "time": 424.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Their own eyes. If the teacher asked the learner, is there anybody in front, then there’d be only one pair of eyes in the car. So the simple one gets its own sensor, its own wire, its own battery. And the last word.",
+        "time": 427.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then my clever detector can be as wrong as it likes?",
+        "time": 442.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It can never talk her into going faster. It can only ask for more care. That’s the whole trick. The clever one makes the trip nice. The simple one makes sure everybody comes home.",
+        "time": 447.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "And how often should the teacher have to brake?",
+        "time": 459.26
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Rarely. If it happens ten times a day, don’t praise the brake. Have a word with the learner.",
+        "time": 463.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "Good. I’ve got the iron, the plans, the teacher. I take her out ten times, and nothing happens. Now I can trust her.",
+        "time": 469.91
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Ten trips, and nothing went wrong. What do you know?",
+        "time": 477.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "That she’s fine.",
+        "time": 481.81
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There’s an old rule of thumb. If nothing’s gone wrong in ten trips, then it might still go wrong on three out of ten.",
+        "time": 483.27
+      },
+      {
+        "speaker": "HOST",
+        "text": "Three out of ten? After ten good ones?",
+        "time": 491.07
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You could just have been lucky. Divide three by the number of quiet trips. That’s how bad it may still be. If you want to say, less than one in a hundred, you need three hundred trips. Without a single one going wrong.",
+        "time": 494.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ll be old.",
+        "time": 507.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if they’re all on calm mornings, you only know something about calm mornings.",
+        "time": 509.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it can’t be done.",
+        "time": 514.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not by waiting. So don’t wait. Break it yourself. Pull out the plug of the compass, on a quiet day, with a line on her. Put your hand over the camera. Switch the radio off. And look what she does.",
+        "time": 516.48
+      },
+      {
+        "speaker": "HOST",
+        "text": "On purpose?",
+        "time": 529.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the point. You pick the day, and you’re standing next to it. Otherwise the plug picks the day.",
+        "time": 530.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "And what breaks first, out there?",
+        "time": 536.79
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Have you heard of the Mayflower? Not the old one. A ship without a crew, fifteen metres long, that was going to cross the Atlantic by herself. She had cameras, and a clever captain made of software.",
+        "time": 539.54
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the captain got confused.",
+        "time": 552.81
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "After three days, a metal joint broke, on the exhaust of the generator. They had to turn her round.",
+        "time": 554.89
+      },
+      {
+        "speaker": "HOST",
+        "text": "The exhaust.",
+        "time": 561.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The second time, she did reach the other side. After forty days, and with a stop on the way. A switch, and then something with the batteries. The people who built her said it was never the steering.",
+        "time": 562.84
+      },
+      {
+        "speaker": "HOST",
+        "text": "So after all this, I should go and look at my plugs.",
+        "time": 575.91
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Before you make the eyes any better. Yes.",
+        "time": 580.78
+      },
+      {
+        "speaker": "HOST",
+        "text": "So let me try. Everything can work, and it still goes wrong, if nobody can see her and nobody’s looking.",
+        "time": 584.59
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the first one. Don’t ask, is every part good? Ask, is it good enough for this place, in this weather, with these people around?",
+        "time": 591.42
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then the man at the gate. Silence has to be the alarm. For the program, and for the button in my hand.",
+        "time": 599.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the third?",
+        "time": 608.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "A clever one that drives, and a simple one with a brake. And I break things on purpose, before they do it by themselves.",
+        "time": 609.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In unit sixteen, you’ll do all of that with your own fingers. You’ll set how long the watchdog waits. You’ll press a stop button with the wire cut. You’ll read a log and find what really went first. And at the end you’ll write one page. What she can do, what she can’t, and who has to know about it before she goes out.",
+        "time": 617.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "Who does have to know?",
+        "time": 637.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The people who look after the waterways. And the woman who fishes in that bay every morning. She’ll tell you things that aren’t in any rule.",
+        "time": 640.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then that’s it? That was the last one?",
+        "time": 648.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That was the last one for the boat. So here’s what you do next. Go back to the very first one. Put a loop around it. Listen to it again, on some evening on the bridge. You’ll hear a different episode.",
+        "time": 652.3
+      }
+    ],
+    "takeaways": [
+      "Every part can work and it still goes wrong, if nobody can see her and nobody’s really looking. Ask whether she’s good enough for this place, this weather and these people.",
+      "Silence has to be the alarm. The program gives a sign of life all the time, and so does the stop button. If the sign stays away, she stops, and what “stop” means depends on the place.",
+      "Let the clever part drive and a simple one hold the brake, with eyes of its own. And break things on purpose before they do it by themselves."
+    ],
+    "showNotes": "Goes with unit 16, A boat you can trust. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "NTSB, report MIR-26-32, 2026: the collision on Lake Erie on 10 August 2024"
+      },
+      {
+        "title": "IMO, MASS Code, MSC.595(111), 2026: fallback states (8.4) and overriding the system (16.5)"
+      },
+      {
+        "title": "Åström & Murray, Feedback Systems, section 15.3, on the Simplex idea of Lui Sha (2001): a simple controller guards a clever one"
+      },
+      {
+        "title": "Insaurralde, Intelligent Autonomy for Unmanned Marine Vehicles, chapters 3 and 5: watchdogs, and faults put in on purpose"
+      },
+      {
+        "title": "Reports by ProMare, IBM and the trade press on the Mayflower Autonomous Ship, 2021 and 2022"
+      }
+    ],
+    "reviewNotes": [
+      "Illustrations, not reports: the man at the gate with the iron and the stone, the driving lesson, the three places in which she stops, the woman who fishes in the bay.",
+      "Lake Erie: 10 August 2024, about 19:12. A 45-foot motorboat at about 25 miles an hour (40 km/h, 11 m/s); about 30 cm of hull above the water, a small yellow flag, waves of 3 feet; one slight injury; the uncrewed boat, worth 186,000 dollars, a total loss. The pilot checked every 20 to 30 minutes and learned of it by phone more than half an hour later. The report names two causes together: she couldn’t be noticed well enough, and she wasn’t actively monitored.",
+      "“Every part did”: the report rules out a failure of the machinery or the electrics as a cause (its list of excluded factors).",
+      "Three out of ten after ten quiet trips: the rule of three (3/n, 95% sure) from unit 16, lesson 46. The exact figure for ten is 26%, so “three out of ten” is the rule of thumb. For 300 trips it gives 1 in 100.",
+      "Five signs of life a second and a wait of one second are example numbers.",
+      "Mayflower: turned back after about three days in June 2021 (coupling between generator and exhaust). Second attempt in April 2022, by way of the Azores to Halifax on 5 June 2022, about 40 days. That it was never the steering program is what the operators said.",
+      "The code for ships without crews: adopted on 21 May 2026."
+    ],
+    "audioUrl": "audio/m1-ep-bang-on-the-iron.mp3",
+    "seconds": 666
   }
 ]
