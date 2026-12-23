@@ -43,6 +43,14 @@ import { Spin, type SpinParams } from './Spin'
 import { Overlay, type OverlayParams } from './Overlay'
 import { Relax, type RelaxParams } from './Relax'
 import { Pattern, type PatternParams } from './Pattern'
+import { Dock, type DockParams } from './Dock'
+import { Kicks, type KicksParams } from './Kicks'
+import { Loads, type LoadsParams } from './Loads'
+import { Crosses, type CrossesParams } from './Crosses'
+import { Stand, type StandParams } from './Stand'
+import { Ghost, type GhostParams } from './Ghost'
+import { Parts, type PartsParams } from './Parts'
+import { Lane, type LaneParams } from './Lane'
 import { Pilot, type PilotParams } from './Pilot'
 import { Schedule, type ScheduleParams } from './Schedule'
 import { Blocks, type BlocksParams } from './Blocks'
@@ -605,6 +613,30 @@ export function Diagram({
       break
     case 'pattern':
       body = <Pattern params={p as unknown as PatternParams} />
+      break
+    case 'dock':
+      body = <Dock params={p as unknown as DockParams} />
+      break
+    case 'kicks':
+      body = <Kicks params={p as unknown as KicksParams} />
+      break
+    case 'loads':
+      body = <Loads params={p as unknown as LoadsParams} />
+      break
+    case 'crosses':
+      body = <Crosses params={p as unknown as CrossesParams} />
+      break
+    case 'stand':
+      body = <Stand params={p as unknown as StandParams} />
+      break
+    case 'ghost':
+      body = <Ghost params={p as unknown as GhostParams} />
+      break
+    case 'parts':
+      body = <Parts params={p as unknown as PartsParams} />
+      break
+    case 'lane':
+      body = <Lane params={p as unknown as LaneParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

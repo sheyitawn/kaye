@@ -384,3 +384,62 @@ Problem m1-p153 designs the whole filter of the trash robot, and uses the unit f
 **Worth judging.** Lessons 31 to 34 are the most abstract ones of the module so far. Do the ball and the banana carry them, or do they need one more example from the boat?
 
 **Episode.** "The wrong way round", 9 minutes, 6 chapters: halfway between 359° and 1°, a ruler on a football, asking a few places instead of one, four hundred boats that each think they’re the real one, and a canoe in front of a quay wall. Speech recognition caught 78% of the words, which is normal for these voices.
+
+## Unit 10, State feedback and observers
+
+34 lessons, 474 minutes, 460 steps, 118 cards, 34 problems with full solutions, 12 reading chunks.
+
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Say which states a push can reach, and which it can hold | l1 | predict (dock), typed (number), sort, mcq, typed | 4 | m1-p154 |
+| Test with B, AB, A²B whether a model can be steered | l2 | predict (kicks), typed (number), cloze, mcq, multi, typed | 4 | m1-p155 |
+| Explain why a state is out of reach, and what helps | l3 | predict (loads), typed (number), mcq, match, multi, typed | 4 | m1-p156 |
+| Rewrite a model so its own polynomial stands in the first row | l4 | typed (number), order, predict (kicks), mcq, multi, typed | 3 | m1-p157 |
+| Compute the gains of a state feedback for poles you choose | l5 | typed (number), predict (plot), cloze, predict (crosses), mcq, multi, typed | 3 | m1-p158 |
+| Work out the gain for the wish, also around a working point | l6 | typed (number), mcq, predict (plot), match, order, multi, typed | 3 | m1-p159 |
+| Place poles for any reachable model, and say when it fails | l7 | typed (number), predict (crosses), mcq, sort, typed | 4 | m1-p160 |
+| Turn a rise time and an overshoot into poles, and check the thrust | l8 | typed (number), predict (crosses), mcq, predict (plot), sort, order, multi, typed | 4 | m1-p161 |
+| Place four poles: a quick pair and a slow pair | l9 | typed (number), predict (stand), mcq, sort, multi, typed | 3 | m1-p162 |
+| Add an integral to a state feedback and choose its gains | l10 | typed (number), predict (plot), mcq, match, predict (crosses), typed | 4 | m1-p163 |
+| Say which steady pushes an integral removes, and when it can’t be placed | l11 | sort, typed (number), mcq, multi, match, typed | 3 | m1-p164 |
+| Find the cheapest gain for one number | l12 | mcq, typed (number), predict (plot), sort, multi, typed | 3 | m1-p165 |
+| Derive the best gain, and say what it costs | l13 | mcq, cloze, typed (number), order, predict (plot), typed | 4 | m1-p166 |
+| Choose the prices from the largest values you would accept | l14 | typed (number), predict (plot), match, mcq, typed | 3 | m1-p167 |
+| Compute the best gain in code, for several motors at once | l15 | typed (number), mcq, predict (plot), typed, predict (bars), multi, order | 3 | m1-p168 |
+| Test whether a set of sensors reveals the whole state | l16 | predict (plot), typed (number), sort, mcq, multi, typed | 4 | m1-p169 |
+| Find what a sensor set cannot see, and the manoeuvre that shows it | l17 | predict (plot), match, sort, typed (number), mcq, multi, typed | 3 | m1-p170 |
+| Turn a steering problem into a seeing problem, and back | l18 | match, typed (number), predict (kicks), mcq, cloze, order, typed | 3 | m1-p171 |
+| Design an observer for poles you choose | l19 | predict (ghost), cloze, typed (number), order, mcq, multi, typed | 4 | m1-p172 |
+| Weigh a quick observer against a noisy one | l20 | typed (number), predict (ghost), predict (plot), sort, mcq, multi, typed | 3 | m1-p173 |
+| Combine an observer with a state feedback, and say why both can be designed alone | l21 | mcq, cloze, typed (number), predict (ghost), match, multi | 3 | m1-p174 |
+| Sort the states of a system by what reaches them and what sees them | l22 | sort, predict (parts), typed (number), mcq, match, multi, typed | 3 | m1-p175 |
+| Say what can go wrong with feedback from an estimate, and test for it | l23 | predict (plot), typed (number), cloze, mcq, sort, typed | 3 | m1-p176 |
+| Compute an observer gain from the noise | l24 | match, typed (number), predict (plot), mcq, order, multi, typed | 4 | m1-p177 |
+| State exactly when the gain settles, and when the error stays bounded | l25 | predict (plot), typed (number), mcq, sort, multi, typed | 3 | m1-p178 |
+| Join the best gain and the best observer, and judge a second sensor | l26 | sort, typed (number), predict (plot), mcq, multi, match, typed | 3 | m1-p179 |
+| Split a controller into a plan and a correction | l27 | predict (plot), cloze, typed (number), sort, match, mcq, multi, typed | 4 | m1-p180 |
+| Compute states and orders from a planned path | l28 | typed (number), predict (lane), sort, mcq, typed | 4 | m1-p181 |
+| Estimate a steady push or a swell, and cancel it | l29 | typed (number), predict (ghost), predict (plot), match, multi, typed | 4 | m1-p182 |
+| Schedule gains with speed, and say where that ends | l30 | typed (number), predict (plot), mcq, order, sort, multi, typed | 4 | m1-p183 |
+| Write observer and feedback as a loop that runs on time | l31 | order, mcq, predict (plot), typed (number), match, multi, typed | 4 | m1-p184 |
+| Cancel a push that you can measure | l32 | typed (number), predict (plot), sort, mcq, multi, typed | 3 | m1-p185 |
+| Say when a model can’t be inverted, and what to do instead | l33 | typed (number), match, predict (plot), mcq, typed | 4 | m1-p186 |
+| Design, test and defend a whole controller | l34 | typed (number), predict (plot), order, match, multi, typed | 3 | m1-p187 |
+
+Problem m1-p187 designs a whole heading autopilot, and uses the unit from end to end.
+
+**Changed from the plan.** The unit grew to thirty-four lessons. Reachable and observable got pictures you can move (kicks, two loads on a trolley, dots without a boat) before the matrices. The best gain is derived twice, once by completing the square and once tick by tick. What the separation principle doesn’t promise got its own lesson, since a boat with delays meets it at once. Flat outputs, scheduled gains, feedforward and the exact inverse are here instead of in unit 12, because the controller in code needs them.
+
+**New in the app.** `dock` (stop a gliding boat with a few pushes), `kicks` (which arrows a machine gives you), `loads` (two loads on one trolley), `crosses` (drag the poles, see answer and order), `stand` (a robot on two wheels that must not fall), `ghost` (a copy that listens, next to the real boat), `parts` (wires to and from hidden states), `lane` (read the order off the path), and twenty-one plot models.
+
+**Numbers.** All 82 number answers and 182 further figures from the lessons and problems were worked out a second time by a separate script that shares no code with the app. That check showed that the chart for a late rudder took steps that were too long (18.7% overshoot where 17.7% is right). It takes shorter ones now. Every puzzle was solved in the running app. That showed two more faults, both corrected: a very slow boat that was just passing the wish counted as one that had stopped there, and one puzzle had a single slider position as its answer. The Python in lessons 7, 15, 18, 23 and 31 and in problem m1-p184 was read through but not run: there is no Python on this computer.
+
+**Corrections to the book** (*Feedback Systems*, second edition)
+- Page 8-31, the control program: the last line updates the estimate with `A*x`. It has to be `A*xhat`.
+- Page 8-22, LQG control: the gain is printed as K = SBQ_u⁻¹. The dimensions only fit Q_u⁻¹BᵀS, which is what page 7-29 has.
+- Figures 12.15 and 12.16: the text and the curves need ω = 5 in the third column, the captions say 0.5.
+- Page 7-24, the balancing robot: the slow poles are printed as −0.18 ± 0.18j, which gives ω₀ = 0.25. The text next to it speaks of a frequency of 1. The reading guide asks the learner to work this out.
+
+**Limits.** All boats, currents and gusts are simulated with plausible, invented numbers. The robot on two wheels has invented figures too. Loops that stay safe with a wrong model (robust design) are only touched.
+
+**Worth judging.** Lessons 13 and 14 carry the Riccati equation. Is one worked line per step enough there, or would a second worked example help?

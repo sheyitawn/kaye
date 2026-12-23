@@ -1,6 +1,6 @@
 # M1 progress
 
-**Now:** Units 1 to 9 are live, and so is the whole Maths On-Ramp (see `authoring/math/`). Units 10 to 16 show as coming soon; the exam, Module Map and completion stay closed until all 16 are in. Next: unit 10.
+**Now:** Units 1 to 10 are live, and so is the whole Maths On-Ramp (see `authoring/math/`). Units 11 to 16 show as coming soon; the exam, Module Map and completion stay closed until all 16 are in. Next: unit 11.
 
 ## Done
 - Text and contents of the books in `authoring/raw/m1/` (local only).
@@ -15,11 +15,12 @@
 - Unit 7, Belief: 30 lessons, 117 cards, 27 problems, 18 reading chunks; diagrams `clues`, `rounds`, `seabed`, `ping`, `bits`, `lost`, `gate`, `banana`, `beacons`, `ribbon`, `mould` and ten plot models.
 - Unit 8, The Kalman filter: 32 lessons, 114 cards, 31 problems, 28 reading chunks; diagrams `pilot`, `schedule`, `blocks`, `springs`, `toss`, `suspects`, `fleet` and nine plot models.
 - Unit 9, Nonlinear fusion on the boat: 39 lessons, 153 cards, 40 problems, 41 reading chunks; sixteen new diagrams (`bent`, `fix`, `ask`, `fan`, `dial`, `swing`, `helm`, `voyage`, `swarm`, `comb`, `tags`, `vote`, `spin`, `overlay`, `relax`, `pattern`) and eleven plot models.
+- Unit 10, State feedback and observers: 34 lessons, 118 cards, 34 problems, 12 reading chunks; eight new diagrams (`dock`, `kicks`, `loads`, `crosses`, `stand`, `ghost`, `parts`, `lane`) and twenty-one plot models.
 - Listen: episode list, player, transcript, sleep timer, offline downloads, listening log. Episodes play as recordings; one without a recording is read by the device's own voices.
 - Episode 1, Put a loop around it (12 min, recorded with computer-made voices).
 
 ## Next
-1. Units 10 to 16, one batch each, each with an episode (`authoring/episode.sh` records it in about 2 minutes). Each goes live as soon as it is made: add `uN.json`, run `node authoring/coming.mjs m1`, look at it with `authoring/look.js`, check, commit, push.
+1. Units 11 to 16, one batch each, each with an episode (`authoring/episode.sh` records it in about 2 minutes). Each goes live as soon as it is made: add `uN.json`, run `node authoring/coming.mjs m1`, look at it with `authoring/look.js`, check, commit, push.
 
 ## Unit status
 | Unit | Lessons | Cards | Problems | Episode | Status |
@@ -33,6 +34,7 @@
 | 7 Belief | 30 | 117 | 27 | recorded | live |
 | 8 The Kalman filter | 32 | 114 | 31 | recorded | live |
 | 9 Nonlinear fusion on the boat | 39 | 153 | 40 | recorded | live |
+| 10 State feedback and observers | 34 | 118 | 34 | being recorded | live |
 
 ## Page offsets (PDF page minus printed page)
 Thrun 12 · Bishop 20 falling to 7 (blank pages are left out; see `BI_GAPS` in build-plan.mjs) · Lynch & Park 17 · Barfoot, first edition 16 · Labbe 1 · Feedback Systems numbers its pages by chapter (1-1 is PDF 14, 2-1 is PDF 42, 7-4 is PDF 235).

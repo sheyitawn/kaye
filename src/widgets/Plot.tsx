@@ -73,7 +73,7 @@ export function Plot({ params }: { params: PlotParams }) {
               {params.read!.map((x) => (
                 <span key={x.out}>
                   <b>
-                    {withUnit(num(r.out[x.out], x.digits), x.unit)}
+                    {Number.isFinite(r.out[x.out]) ? withUnit(num(r.out[x.out], x.digits), x.unit) : '–'}
                   </b>{' '}
                   {x.label}
                 </span>

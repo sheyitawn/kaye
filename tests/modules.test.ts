@@ -12,6 +12,7 @@ import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
 import { askGoal, type AskSetup, bentGoal, fixGoal, fanGoal, type BentSetup, type FixSetup, type FanSetup } from '../src/engine/bends'
 import { dialGoal, swingGoal, helmGoal, voyageGoal, type DialSetup, type SwingSetup, type HelmSetup, type VoyageSetup } from '../src/engine/heading'
 import { combGoal, swarmGoal, voteGoal, tagsGoal, type CombSetup, type SwarmSetup, type VoteSetup, type TagsSetup } from '../src/engine/swarm'
+import { dockGoal, kicksGoal, loadsGoal, crossesGoal, standGoal, ghostGoal, partsGoal, laneGoal, type DockSetup, type KicksSetup, type LoadsSetup, type CrossesSetup, type StandSetup, type GhostSetup, type PartsSetup, type LaneSetup } from '../src/engine/steerPics'
 import { spinGoal, overlayGoal, relaxGoal, patternGoal, type SpinSetup, type OverlaySetup, type RelaxSetup, type PatternSetup } from '../src/engine/turns'
 import { pilotGoal, scheduleGoal, blocksGoal, springsGoal, tossGoal, suspectsGoal, fleetGoal, type PilotSetup, type ScheduleSetup, type BlocksSetup, type SpringsSetup, type TossSetup, type SuspectsSetup, type FleetSetup } from '../src/engine/kalman'
 import { cluesGoal, roundsGoal, bedGoal, pingGoal, bitsGoal, lostGoal, gateGoal, bananaGoal, beaconsGoal, ribbonGoal, mouldGoal, type CluesSetup, type RoundsSetup, type SeabedSetup, type PingSetup, type BitsSetup, type LostSetup, type GateSetup, type BananaSetup, type BeaconsSetup, type RibbonSetup, type MouldSetup } from '../src/engine/evidence'
@@ -133,8 +134,10 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       for (const s of p.sliders ?? []) {
         expect(s.value, `${id} ${s.param}`).toBeGreaterThanOrEqual(s.min)
         expect(s.value, `${id} ${s.param}`).toBeLessThanOrEqual(s.max)
-        const at = (v: number) => JSON.stringify((p.curves ?? [{}]).map((c: { set?: object }) => model({ ...p.set, ...start, [s.param]: v, ...c.set })))
-        expect(at(s.min), `${id}: ${s.param} changes nothing`).not.toBe(at(s.max))
+        const at = (v: number, others: object) => JSON.stringify((p.curves ?? [{}]).map((c: { set?: object }) => model({ ...p.set, ...start, ...others, [s.param]: v, ...c.set })))
+        // A slider may sleep until a named switch (a sensor on board: no or yes) wakes it up.
+        const switches = [{}, ...(p.sliders ?? []).filter((q: { names?: string[]; param: string }) => q.names && q.param !== s.param).map((q: { param: string; max: number }) => ({ [q.param]: q.max }))]
+        expect(switches.some((o) => at(s.min, o) !== at(s.max, o)), `${id}: ${s.param} changes nothing`).toBe(true)
       }
       for (const r of p.read ?? []) expect(model({ ...p.set }).out, `${id} reads ${r.out}`).toHaveProperty(r.out)
     }
@@ -299,6 +302,14 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'overlay' && p.goal) expect(overlayGoal(p as unknown as OverlaySetup), id).toBe('open')
       if (d.widget === 'relax' && p.goal) expect(relaxGoal(p as unknown as RelaxSetup), id).toBe('open')
       if (d.widget === 'pattern' && p.goal) expect(patternGoal(p as unknown as PatternSetup), id).toBe('open')
+      if (d.widget === 'dock' && p.goal) expect(dockGoal(p as unknown as DockSetup), id).toBe('open')
+      if (d.widget === 'kicks' && p.goal) expect(kicksGoal(p as unknown as KicksSetup), id).toBe('open')
+      if (d.widget === 'loads' && p.goal) expect(loadsGoal(p as unknown as LoadsSetup), id).toBe('open')
+      if (d.widget === 'crosses' && p.goal) expect(crossesGoal(p as unknown as CrossesSetup), id).toBe('open')
+      if (d.widget === 'stand' && p.goal) expect(standGoal(p as unknown as StandSetup), id).toBe('open')
+      if (d.widget === 'ghost' && p.goal) expect(ghostGoal(p as unknown as GhostSetup), id).toBe('open')
+      if (d.widget === 'parts' && p.goal) expect(partsGoal(p as unknown as PartsSetup), id).toBe('open')
+      if (d.widget === 'lane' && p.goal) expect(laneGoal(p as unknown as LaneSetup), id).toBe('open')
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
       if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')

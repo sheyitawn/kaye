@@ -73,7 +73,7 @@ export function Bars({ params }: { params: BarsParams }) {
                 width={Math.max(0, w)}
                 height={24}
                 rx={6}
-                fill={colors[(i % (colors.length - 1)) + 1]}
+                fill={(labels.length > 3 ? 'var(--primary)' : colors[(i % (colors.length - 1)) + 1])}
                 style={{ transition: 'width 0.5s ease' }}
               />
               <text x={labelW + barW + 8} y={y + 21} className="svg-text" fontSize={14} fontWeight={700}>

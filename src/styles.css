@@ -3666,6 +3666,17 @@ a.card.module-tile,
   min-height: 22px;
   margin-bottom: 4px;
 }
+.film {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+.film .btn {
+  min-width: 84px;
+}
+.film .plot-slider {
+  flex: 1;
+}
 .plot-read {
   padding: 8px 0;
   border-top: 2px solid var(--line);

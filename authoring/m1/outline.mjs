@@ -268,13 +268,40 @@ Everything at once, and fast | 14 | U | Say which large problem is which, and wh
     title: 'State feedback and observers',
     why: 'When one PID per output is not enough: use the whole state, estimate what you cannot measure, and make the trade-off explicit.',
     lessons: `
-What can you steer? | 12 | A | Test reachability of a model | AM 7.1
-Placing the poles | 14 | A | Compute a state-feedback gain and judge the response | AM 7.2 7.3
-Integral action in state feedback | 10 | A | Remove a steady error caused by a current | AM 7.4
-Linear quadratic regulators | 14 | C | Choose Q and R from what you care about | AM 7.5
-Observers | 14 | A | Test observability and design an observer | AM 8.1 8.2
-Estimate, then control | 12 | U | Combine an observer or Kalman filter with feedback and say what can go wrong | AM 8.3 8.4~
-Feedforward, two degrees of freedom and scheduling | 12 | C | Split tracking from disturbance rejection, and schedule gains with speed | AM 8.5 12.4`,
+What can you steer? | 14 | A | Say which states a push can reach, and which it can hold | AM 7.1
+The kick and its echo | 14 | A | Test with B, AB, A²B whether a model can be steered | AM 7.1
+Two loads on one trolley | 14 | C | Explain why a state is out of reach, and what helps | AM 7.1
+A chain of integrators | 14 | A | Rewrite a model so its own polynomial stands in the first row | AM 7.1
+Feed back everything | 14 | A | Compute the gains of a state feedback for poles you choose | AM 7.2
+Arrive exactly | 14 | A | Work out the gain for the wish, also around a working point | AM 7.2
+Any poles you like | 14 | A | Place poles for any reachable model, and say when it fails | AM 7.2
+What you ask for, you pay for | 14 | A | Turn a rise time and an overshoot into poles, and check the thrust | AM 7.3
+The slow pair sets the pace | 14 | C | Place four poles: a quick pair and a slow pair | AM 7.3
+An error that adds up | 14 | A | Add an integral to a state feedback and choose its gains | AM 7.4
+When may you add an integral? | 13 | U | Say which steady pushes an integral removes, and when it can’t be placed | AM 7.4
+Put a price on it | 14 | U | Find the cheapest gain for one number | AM 7.5
+Where the best gain comes from | 14 | U | Derive the best gain, and say what it costs | AM 7.5
+Fair prices | 14 | C | Choose the prices from the largest values you would accept | AM 7.5
+The best gain, tick by tick | 14 | C | Compute the best gain in code, for several motors at once | AM 7.5
+What can you know? | 14 | A | Test whether a set of sensors reveals the whole state | AM 8.1
+Blind spots | 14 | C | Find what a sensor set cannot see, and the manoeuvre that shows it | AM 8.1
+Steering and seeing are mirror images | 13 | U | Turn a steering problem into a seeing problem, and back | AM 8.1 8.2
+A copy that listens | 14 | A | Design an observer for poles you choose | AM 8.2
+How hard should it listen? | 14 | C | Weigh a quick observer against a noisy one | AM 8.2
+Steer by the estimate | 14 | U | Combine an observer with a state feedback, and say why both can be designed alone | AM 8.3
+Four kinds of state | 14 | U | Sort the states of a system by what reaches them and what sees them | AM 8.3
+What separation doesn’t promise | 14 | C | Say what can go wrong with feedback from an estimate, and test for it | AM 8.3
+Kalman picks the gain | 14 | A | Compute an observer gain from the noise | AM 8.4
+When does a filter settle? | 14 | U | State exactly when the gain settles, and when the error stays bounded | AM 8.4
+The best of both | 14 | C | Join the best gain and the best observer, and judge a second sensor | AM 8.4
+Plan first, correct later | 14 | U | Split a controller into a plan and a correction | AM 8.5
+Read the thrust off the path | 14 | A | Compute states and orders from a planned path | AM 8.5
+Give the push a name | 14 | A | Estimate a steady push or a swell, and cancel it | AM 8.4 8.5
+Gains that follow the speed | 14 | A | Schedule gains with speed, and say where that ends | AM 8.5
+The controller in code | 14 | C | Write observer and feedback as a loop that runs on time | AM 8.5
+See the gust coming | 13 | A | Cancel a push that you can measure | AM 12.4
+What you can’t undo | 14 | U | Say when a model can’t be inverted, and what to do instead | AM 12.4
+One boat, from start to finish | 15 | C | Design, test and defend a whole controller | AM 7.3 8.3 8.5`,
   },
   {
     title: 'Where am I? Localisation and maps',
