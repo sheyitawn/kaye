@@ -192,16 +192,31 @@ The best guess is a shadow | 14 | U | See the conditional expectation as a proje
     title: 'In the long run',
     why: 'One toss says nothing. A million say a great deal. Here is how much, and what happens when each step depends on the last.',
     lessons: `
-Limits without details | 13 | A | Bound a chance from a mean and a variance | BH 10.1
-Averages settle down | 13 | A | State the law of large numbers and what it does not say | BH 10.2
-Why the bell is everywhere | 14 | A | Use the central limit theorem | BH 10.3
-Judging by a few readings | 14 | A | Use the chi-square and Student-t distributions | BH 10.4 10.5~
-One step remembers one step | 14 | A | Model a system as a Markov chain | BH 11.1 11.2
+A bent rule and an average | 14 | A | Say on which side of the truth the rule of an average lies | BH 10.1
+How surprised should you be? | 14 | A | Measure surprise in bits, and what a wrong belief costs | BH 10.1
+Limits without details | 14 | A | Bound a chance from an average and a spread | BH 10.1
+Limits that bite | 13 | A | Tighten a bound with Chernoff, and bound the chance of none | BH 10.1
+Averages settle down | 13 | A | State the law of large numbers, and find how many readings are enough | BH 10.2
+The coin pays nothing back | 13 | U | Tell what evens out in the long run from what doesn’t | BH 10.2 10.3
+Areas from rain | 13 | A | Estimate an area or an average with random numbers, and its error | BH 10.2 10.6
+Why the bell is everywhere | 14 | A | Explain the central limit theorem, and when it needs patience | BH 10.3
+A hundred things at once | 14 | A | Estimate a sum with the bell | BH 10.3
+Rich on average, broke in fact | 14 | A | Tell the average growth from the typical one, and choose a stake | BH 10.3
+Squared errors | 14 | A | Use the chi-square distribution to check errors | BH 10.4
+Judging by a few readings | 14 | A | Give a range for an average with Student’s t | BH 10.4 10.5~
+One step remembers one step | 14 | A | Model a system as a Markov chain | BH 11.1
+Many steps at once | 13 | A | Work out where a chain is after several steps | BH 11.1 11.6
+Places you never return to | 14 | A | Sort states into passing and staying ones, and find how long a chain lasts | BH 11.2
 Settling into a pattern | 14 | A | Find and interpret a stationary distribution | BH 11.3
-Backwards looks the same | 13 | A | Use reversibility; explain how pages are ranked | BH 11.4 11.5~
+Backwards looks the same | 14 | A | Use reversibility to find a stationary distribution | BH 11.4 11.5~
+How pages are ranked | 13 | A | Explain and compute a page rank | BH 11.3
 Answers by wandering | 14 | A | Sample from a distribution with Metropolis-Hastings | BH 12.1
-One coordinate at a time | 13 | A | Sample with Gibbs | BH 12.2 12.3~
-Events in time and space | 14 | A | Split, merge and condition Poisson processes | BH 13.1 13.2 13.3 13.4~`,
+Steps too big, steps too small | 14 | A | Judge a sampler by its trace, and tune its steps | BH 12.1 12.4
+Looking for the best | 13 | A | Use random swaps to look for the best choice | BH 12.1
+One coordinate at a time | 14 | A | Sample with Gibbs | BH 12.2 12.3~ 12.4
+If you know how many | 14 | A | Condition a Poisson process on its count | BH 13.1 13.2
+Splitting and merging | 15 | A | Merge and split streams of arrivals | BH 13.2
+Events on a map | 15 | A | Work with random points on a plane, and find the nearest | BH 13.3 13.4~ 13.5`,
   },
   {
     title: 'A belief that learns',

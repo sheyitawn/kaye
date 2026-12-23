@@ -238,20 +238,35 @@ Position and speed are never wrong independently. Knowing how two errors hang to
 
 #### Unit 10: In the long run
 
-One toss says nothing. A million say a great deal. Here is how much, and what happens when each step depends on the last. 10 lessons, 136 minutes.
+One toss says nothing. A million say a great deal. Here is how much, and what happens when each step depends on the last. 25 lessons, 345 minutes.
 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
-| 1. Limits without details | 13 | Bound a chance from a mean and a variance | apply | BH 10.1 |
-| 2. Averages settle down | 13 | State the law of large numbers and what it does not say | apply | BH 10.2 |
-| 3. Why the bell is everywhere | 14 | Use the central limit theorem | apply | BH 10.3 |
-| 4. Judging by a few readings | 14 | Use the chi-square and Student-t distributions | apply | BH 10.4 10.5~ |
-| 5. One step remembers one step | 14 | Model a system as a Markov chain | apply | BH 11.1 11.2 |
-| 6. Settling into a pattern | 14 | Find and interpret a stationary distribution | apply | BH 11.3 |
-| 7. Backwards looks the same | 13 | Use reversibility; explain how pages are ranked | apply | BH 11.4 11.5~ |
-| 8. Answers by wandering | 14 | Sample from a distribution with Metropolis-Hastings | apply | BH 12.1 |
-| 9. One coordinate at a time | 13 | Sample with Gibbs | apply | BH 12.2 12.3~ |
-| 10. Events in time and space | 14 | Split, merge and condition Poisson processes | apply | BH 13.1 13.2 13.3 13.4~ |
+| 1. A bent rule and an average | 14 | Say on which side of the truth the rule of an average lies | apply | BH 10.1 |
+| 2. How surprised should you be? | 14 | Measure surprise in bits, and what a wrong belief costs | apply | BH 10.1 |
+| 3. Limits without details | 14 | Bound a chance from an average and a spread | apply | BH 10.1 |
+| 4. Limits that bite | 13 | Tighten a bound with Chernoff, and bound the chance of none | apply | BH 10.1 |
+| 5. Averages settle down | 13 | State the law of large numbers, and find how many readings are enough | apply | BH 10.2 |
+| 6. The coin pays nothing back | 13 | Tell what evens out in the long run from what doesn’t | understand | BH 10.2 10.3 |
+| 7. Areas from rain | 13 | Estimate an area or an average with random numbers, and its error | apply | BH 10.2 10.6 |
+| 8. Why the bell is everywhere | 14 | Explain the central limit theorem, and when it needs patience | apply | BH 10.3 |
+| 9. A hundred things at once | 14 | Estimate a sum with the bell | apply | BH 10.3 |
+| 10. Rich on average, broke in fact | 14 | Tell the average growth from the typical one, and choose a stake | apply | BH 10.3 |
+| 11. Squared errors | 14 | Use the chi-square distribution to check errors | apply | BH 10.4 |
+| 12. Judging by a few readings | 14 | Give a range for an average with Student’s t | apply | BH 10.4 10.5~ |
+| 13. One step remembers one step | 14 | Model a system as a Markov chain | apply | BH 11.1 |
+| 14. Many steps at once | 13 | Work out where a chain is after several steps | apply | BH 11.1 11.6 |
+| 15. Places you never return to | 14 | Sort states into passing and staying ones, and find how long a chain lasts | apply | BH 11.2 |
+| 16. Settling into a pattern | 14 | Find and interpret a stationary distribution | apply | BH 11.3 |
+| 17. Backwards looks the same | 14 | Use reversibility to find a stationary distribution | apply | BH 11.4 11.5~ |
+| 18. How pages are ranked | 13 | Explain and compute a page rank | apply | BH 11.3 |
+| 19. Answers by wandering | 14 | Sample from a distribution with Metropolis-Hastings | apply | BH 12.1 |
+| 20. Steps too big, steps too small | 14 | Judge a sampler by its trace, and tune its steps | apply | BH 12.1 12.4 |
+| 21. Looking for the best | 13 | Use random swaps to look for the best choice | apply | BH 12.1 |
+| 22. One coordinate at a time | 14 | Sample with Gibbs | apply | BH 12.2 12.3~ 12.4 |
+| 23. If you know how many | 14 | Condition a Poisson process on its count | apply | BH 13.1 13.2 |
+| 24. Splitting and merging | 15 | Merge and split streams of arrivals | apply | BH 13.2 |
+| 25. Events on a map | 15 | Work with random points on a plane, and find the nearest | apply | BH 13.3 13.4~ 13.5 |
 
 #### Unit 11: A belief that learns
 

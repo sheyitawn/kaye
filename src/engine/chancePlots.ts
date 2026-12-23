@@ -1,4 +1,5 @@
 /* Live plots for maths units 6 to 8: what a base rate does, tries until one works, too much agreement, noise that averages out, wear, and moments. */
+import { Phi } from './curves'
 import type { PlotModel, Pt } from './plotModels'
 
 const span = (from: number, to: number, f: (x: number) => number, n = 200): Pt[] => Array.from({ length: n + 1 }, (_, i): Pt => { const x = from + ((to - from) * i) / n; return [x, f(x)] })
@@ -69,4 +70,25 @@ const older: PlotModel = (input) => {
   return { line: span(0, p.to, at), dot: [p.t, at(p.t)], out: { belief: at(p.t), t: p.t } }
 }
 
-export const CHANCE_MODELS = { posterior, atleast, jury, fading, hazard, fingerprint, linkmix, older }
+/** What is guaranteed beyond k spreads, in percent: by the average distance (Markov), by the spread (Chebyshev), by Chernoff for the bell, and what the bell really has out there. */
+const limits: PlotModel = (input) => {
+  const p = { k: 2, from: 1, to: 4, ...input }
+  const [markov, chebyshev, chernoff, truth] = [(k: number) => Math.min(100, (100 * Math.sqrt(2 / Math.PI)) / k), (k: number) => Math.min(100, 100 / k ** 2), (k: number) => Math.min(100, 200 * Math.exp((-k * k) / 2)), (k: number) => 200 * Phi(-k)]
+  return { line: span(p.from, p.to, truth), refs: [{ label: 'Markov', points: span(p.from, p.to, markov) }, { label: 'Chebyshev', points: span(p.from, p.to, chebyshev) }, { label: 'Chernoff', points: span(p.from, p.to, chernoff) }], dot: [p.k, truth(p.k)], out: { k: p.k, markov: markov(p.k), chebyshev: chebyshev(p.k), chernoff: chernoff(p.k), truth: truth(p.k) } }
+}
+
+/** Chernoff's limit for a bell beyond a spreads on both sides, in percent, for every choice of t. */
+const chernoff: PlotModel = (input) => {
+  const p = { a: 3, t: 1, from: 0.5, to: 5, ...input }
+  const at = (t: number) => 200 * Math.exp((t * t) / 2 - p.a * t)
+  return { line: span(p.from, p.to, at), dot: [p.t, at(p.t)], out: { t: p.t, limit: at(p.t), best: at(p.a), truth: 200 * Phi(-p.a) } }
+}
+
+/** How many are there at once, if `rate` arrive per hour and each stays `stay` hours on average (without memory). Nobody at the start. */
+const filling: PlotModel = (input) => {
+  const p = { rate: 12, stay: 0.5, at: 1, to: 6, ...input }
+  const f = (t: number) => p.rate * p.stay * (1 - Math.exp(-t / p.stay))
+  return { line: span(0, p.to, f), refs: [{ label: 'in the long run', points: [[0, p.rate * p.stay], [p.to, p.rate * p.stay]] }], dot: [p.at, f(p.at)], out: { there: f(p.at), end: p.rate * p.stay, at: p.at } }
+}
+
+export const CHANCE_MODELS = { posterior, atleast, jury, fading, hazard, fingerprint, linkmix, older, limits, chernoff, filling }

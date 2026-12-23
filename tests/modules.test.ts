@@ -9,6 +9,8 @@ import { fewestTaps, type Vehicle } from '../src/engine/drive'
 import { BOAT } from '../src/engine/hull'
 import { arrowGoal, gridGoal, type ArrowGoal } from '../src/engine/plane'
 import { spaceGoal, type SpaceSetup } from '../src/engine/matrix'
+import { bendGoal, stacksGoal, settleGoal, rainGoal, sumsGoal, stakeGoal, coverGoal, type BendSetup, type StacksSetup, type SettleSetup, type RainSetup, type SumsSetup, type StakeSetup, type CoverSetup } from '../src/engine/longrun'
+import { wanderGoal, pagesGoal, metroGoal, traceGoal, cargoGoal, gibbsGoal, streamsGoal, fieldGoal, wanderSound, type WanderSetup, type PagesSetup, type MetroSetup, type TraceSetup, type CargoSetup, type GibbsSetup, type StreamsSetup, type FieldSetup } from '../src/engine/wander'
 import { columnsSound, cloudGoal, quadsGoal, carpetGoal, learnGoal, smearGoal, stretchGoal, columnsGoal, type CloudSetup, type QuadsSetup, type CarpetSetup, type LearnSetup, type SmearSetup, type StretchSetup, type ColumnsSetup } from '../src/engine/pairs'
 import { addupSound, densitySound, densityGoal, histogramGoal, throughGoal, arrivalsGoal, centresGoal, likelyGoal, estimateGoal, addupGoal, type DensitySetup, type HistogramSetup, type ThroughSetup, type ArrivalsSetup, type CentresSetup, type LikelySetup, type EstimateSetup, type AddupSetup } from '../src/engine/curves'
 import { carryFits, jointSound, stackGoal, distGoal, sampleGoal, balanceGoal, carryGoal, squaresGoal, jointGoal, type StackSetup, type DistSetup, type SampleSetup, type BalanceSetup, type CarrySetup, type SquaresSetup, type JointSetup } from '../src/engine/numbers'
@@ -218,6 +220,22 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
       if (d.widget === 'stretch' && p.goal) expect(stretchGoal(p as unknown as StretchSetup), id).toBe('open')
       if (d.widget === 'columns' && p.goal) expect(columnsGoal(p as unknown as ColumnsSetup), id).toBe('open')
       if (d.widget === 'columns') expect(columnsSound(p as unknown as ColumnsSetup), `${id}: every dot must be inside the picture`).toBe(true)
+      if (d.widget === 'bend' && p.goal) expect(bendGoal(p as unknown as BendSetup), id).toBe('open')
+      if (d.widget === 'stacks' && p.goal) expect(stacksGoal(p as unknown as StacksSetup), id).toBe('open')
+      if (d.widget === 'settle' && p.goal) expect(settleGoal(p as unknown as SettleSetup), id).toBe('open')
+      if (d.widget === 'rain' && p.goal) expect(rainGoal(p as unknown as RainSetup), id).toBe('open')
+      if (d.widget === 'sums' && p.goal) expect(sumsGoal(p as unknown as SumsSetup), id).toBe('open')
+      if (d.widget === 'stake' && p.goal) expect(stakeGoal(p as unknown as StakeSetup), id).toBe('open')
+      if (d.widget === 'cover' && p.goal) expect(coverGoal(p as unknown as CoverSetup), id).toBe('open')
+      if (d.widget === 'wander' && p.goal) expect(wanderGoal(p as unknown as WanderSetup), id).toBe('open')
+      if (d.widget === 'pages' && p.goal) expect(pagesGoal(p as unknown as PagesSetup), id).toBe('open')
+      if (d.widget === 'metro' && p.goal) expect(metroGoal(p as unknown as MetroSetup), id).toBe('open')
+      if (d.widget === 'trace' && p.goal) expect(traceGoal(p as unknown as TraceSetup), id).toBe('open')
+      if (d.widget === 'cargo' && p.goal) expect(cargoGoal(p as unknown as CargoSetup), id).toBe('open')
+      if (d.widget === 'gibbs' && p.goal) expect(gibbsGoal(p as unknown as GibbsSetup), id).toBe('open')
+      if (d.widget === 'streams' && p.goal) expect(streamsGoal(p as unknown as StreamsSetup), id).toBe('open')
+      if (d.widget === 'field' && p.goal) expect(fieldGoal(p as unknown as FieldSetup), id).toBe('open')
+      if (d.widget === 'wander') expect(wanderSound(p as unknown as WanderSetup), `${id}: every row must add up to 1`).toBe(true)
       if (d.widget === 'fit') expect(fitGoal(p as unknown as FitSetup), id).toBe('open')
       if (d.widget === 'shadow') expect(shadowGoal(p as unknown as ShadowSetup), id).toBe('open')
       if (d.widget === 'fuse' && !p.stream) expect(fuseGoal(p as unknown as FuseSetup), id).toBe('open')

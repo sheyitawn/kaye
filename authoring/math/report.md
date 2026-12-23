@@ -97,3 +97,15 @@
 - The book's chapters 7, 8 and 9 are covered in full, with section 8.6 of Strang and sections 7.1 and 7.2 of Labbe. Not proved: the general rule for changing several variables, which is explained with tiles that grow. The code in R is replaced by Python.
 - Labbe gives 68 percent for the one-sigma ellipse. That's the number for one dimension; the lesson and the reading guide use 39 percent, worked out here.
 - All examples (sounders, grippers, crews, used boats) are ours and made up for practice, not measured.
+
+## Unit 10, In the long run
+25 lessons, 345 minutes, 98 cards, 25 problems, 24 reading chunks, 37 diagrams.
+
+- New diagrams: `bend` (two values on a curve: the average of the results against the result of the average), `stacks` (build a distribution out of counters and watch Markov, Chebyshev, surprise or belief), `settle` (six people toss at once: the share settles, the lead doesn't), `rain` (areas from random drops), `sums` (exact distribution of a sum next to the bell), `stake` (average against typical growth), `cover` (which ranges hold the truth), `wander` (a chain with arrows: walk it, send a crowd, mark places, see the flows), `pages` (change links, see the ranking), `metro` and `trace` (Metropolis on places and on a line), `cargo` (loading a boat with simulated annealing), `gibbs`, `streams` (merge, split or condition a Poisson stream) and `field` (random points on a map). Live plots for the three limits, for Chernoff's knob and for a harbour that fills up.
+- Every puzzle in a diagram is tested: it starts unsolved, and it can be solved with what the diagram allows. 23 more tests check the engines against exact results.
+- 75 number answers and 240 numbers in explanations, notebook tasks and solutions worked out a second time, apart from the app: thin strips, counts built up one try at a time, matrices applied step by step, long simulations. No number was wrong.
+- Found and fixed while checking: the paths of the coin tosses lost their beginning when they got long. Some labels lay on each other or were cut off at the edge. Two equations and one line of code were too wide. The search for the best load could only move one thing at a time and often got stuck; it now also swaps two.
+- 1,740 texts drawn at phone width, all fit. All 37 diagrams looked at, and every puzzle solved in the running app. All 25 lessons read through once more in full.
+- The outline had 10 lessons, now 25: entropy, Chernoff, the coin that pays nothing back, Monte Carlo areas, growth and stakes, chi-square, Student's t, transient states, reversible chains, PageRank, tuning a sampler, annealing, Gibbs, and three lessons on Poisson processes each got room of their own.
+- The book's chapters 10 to 13 are covered in full. Named, but not proved: the strong law, the convergence theorem for chains, the average return time and the theorem that slow enough cooling finds the best. The code in R is replaced by Python.
+- All examples (rescue boats, buoys, danfos, charging stations) are ours and made up for practice, not measured.

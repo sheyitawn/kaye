@@ -27,6 +27,25 @@ export function gamma(x: number): number {
   return Math.sqrt(2 * Math.PI) * t ** (x - 0.5) * Math.exp(-t) * c.reduce((a, v, i) => a + v / (x + i), 0.99999999999980993)
 }
 
+/** The area up to x under the sum of n squared bells, n a whole number: two at a time from n = 1 or 2. */
+export function chiBelow(x: number, n: number) {
+  if (x <= 0) return 0
+  const h = x / 2
+  let k = n % 2 ? 0.5 : 1
+  let left = n % 2 ? 2 * Phi(-Math.sqrt(x)) : Math.exp(-h)
+  // Each step adds the piece hᵏ e⁻ʰ / Γ(k + 1).
+  for (let t = (h ** k * Math.exp(-h)) / gamma(k + 1); k < n / 2 - 0.1; k++) { left += t; t *= h / (k + 1) }
+  return 1 - left
+}
+/** The area up to t under Student's curve with n degrees of freedom, n a whole number. */
+export function studentBelow(t: number, n: number) {
+  const a = Math.atan(t / Math.sqrt(n))
+  const [s, c] = [Math.sin(a), Math.cos(a)]
+  let [sum, term] = [0, n % 2 ? c : 1]
+  for (let k = n % 2 ? 1 : 0; k <= n - 2; k += 2) { sum += term; term *= (c * c * (k + 1)) / (k + 2) }
+  return n % 2 ? 0.5 + (a + s * sum) / Math.PI : 0.5 + (s * sum) / 2
+}
+
 interface Curve {
   pdf: (x: number, s: Set) => number
   cdf: (x: number, s: Set) => number
@@ -87,6 +106,10 @@ export const CURVES = {
   humps: { pdf: (x, s) => (phi((x - s.mu - s.gap) / s.sd) + phi((x - s.mu + s.gap) / s.sd)) / (2 * s.sd), cdf: (x, s) => (Phi((x - s.mu - s.gap) / s.sd) + Phi((x - s.mu + s.gap) / s.sd)) / 2, about: (s) => { const v = s.sd ** 2 + s.gap ** 2; return { mean: s.mu, sd: Math.sqrt(v), skew: 0, kurt: (3 * s.sd ** 4 + 6 * (s.sd * s.gap) ** 2 + s.gap ** 4) / v ** 2 - 3 } }, mode: (s) => (s.gap > s.sd ? s.mu - s.gap : s.mu) },
   /** Looks like a bell, but far-out values are common (a t with 3 degrees of freedom, brought to spread sd). */
   heavy: { pdf: (x, s) => { const z = (x - s.mu) / s.sd; return 2 / (Math.PI * s.sd * (1 + z * z) ** 2) }, cdf: (x, s) => { const z = (x - s.mu) / s.sd; return 0.5 + (Math.atan(z) + z / (1 + z * z)) / Math.PI }, about: (s) => ({ mean: s.mu, sd: s.sd, skew: 0, kurt: Infinity }), mode: (s) => s.mu },
+  /** The sum of n squared bells. */
+  chi: { pdf: (x, s) => after(x, () => (x / 2) ** (s.n / 2 - 1) * Math.exp(-x / 2) / (2 * gamma(s.n / 2))), cdf: (x, s) => after(x, () => chiBelow(x, s.n)), about: (s) => ({ mean: s.n, sd: Math.sqrt(2 * s.n), skew: Math.sqrt(8 / s.n), kurt: 12 / s.n }), mode: (s) => Math.max(0, s.n - 2) },
+  /** A bell over a spread that was estimated from n + 1 readings. With n of 1 or 2 its spread has no end; n = 1 has no average either. */
+  student: { pdf: (x, s) => (gamma((s.n + 1) / 2) / (Math.sqrt(s.n * Math.PI) * gamma(s.n / 2))) * (1 + (x * x) / s.n) ** (-(s.n + 1) / 2), cdf: (x, s) => studentBelow(x, s.n), about: (s) => ({ mean: 0, sd: s.n > 2 ? Math.sqrt(s.n / (s.n - 2)) : Infinity, skew: 0, kurt: s.n > 4 ? 6 / (s.n - 4) : Infinity }), mode: () => 0 },
   /** The square of a number that is equally likely everywhere from 0 to 1. */
   squared: { pdf: (x) => (x > 0 && x <= 1 ? 1 / (2 * Math.sqrt(x)) : 0), cdf: (x) => Math.sqrt(Math.max(0, Math.min(1, x))), about: () => fromRaw(1 / 3, 1 / 5, 1 / 7, 1 / 9), mode: () => 0 },
 } satisfies Record<string, Curve>
@@ -96,7 +119,8 @@ export const curve = (kind: CurveName) => CURVES[kind] as Curve
 export function under(kind: CurveName, s: Set, q: number) {
   const f = curve(kind)
   const { mean, sd } = f.about(s)
-  let [lo, hi] = [mean - sd, mean + sd]
+  const wide = Number.isFinite(sd) ? sd : 1
+  let [lo, hi] = [mean - wide, mean + wide]
   while (f.cdf(lo, s) > q && lo > -1e9) lo -= 2 * (hi - lo)
   while (f.cdf(hi, s) < q && hi < 1e9) hi += 2 * (hi - lo)
   for (let i = 0; i < 80; i++) { const m = (lo + hi) / 2; if (f.cdf(m, s) < q) lo = m; else hi = m }

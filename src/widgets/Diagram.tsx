@@ -27,6 +27,22 @@ import { Four } from './Four'
 import type { FourSetup } from '../engine/solve'
 import { InOut, type InOutParams } from './InOut'
 import { Network, type NetworkParams } from './Network'
+import { Bend, type BendParams } from './Bend'
+import { Stacks, type StacksParams } from './Stacks'
+import { Settle, type SettleParams } from './Settle'
+import { Rain, type RainParams } from './Rain'
+import { Sums, type SumsParams } from './Sums'
+import { Stake, type StakeParams } from './Stake'
+import { Cover, type CoverParams } from './Cover'
+import { Wander, type WanderParams } from './Wander'
+import { Pages } from './Pages'
+import type { PagesSetup } from '../engine/wander'
+import { Metro, type MetroParams } from './Metro'
+import { Trace, type TraceParams } from './Trace'
+import { Cargo, type CargoParams } from './Cargo'
+import { Gibbs, type GibbsParams } from './Gibbs'
+import { Streams, type StreamsParams } from './Streams'
+import { Field, type FieldParams } from './Field'
 import { Cloud, type CloudParams } from './Cloud'
 import { Quads, type QuadsParams } from './Quads'
 import { Carpet, type CarpetParams } from './Carpet'
@@ -348,6 +364,51 @@ export function Diagram({
       break
     case 'columns':
       body = <Columns params={p as unknown as ColumnsParams} />
+      break
+    case 'bend':
+      body = <Bend params={p as unknown as BendParams} />
+      break
+    case 'stacks':
+      body = <Stacks params={p as unknown as StacksParams} />
+      break
+    case 'settle':
+      body = <Settle params={p as unknown as SettleParams} />
+      break
+    case 'rain':
+      body = <Rain params={p as unknown as RainParams} />
+      break
+    case 'sums':
+      body = <Sums params={p as unknown as SumsParams} />
+      break
+    case 'stake':
+      body = <Stake params={p as unknown as StakeParams} />
+      break
+    case 'cover':
+      body = <Cover params={p as unknown as CoverParams} />
+      break
+    case 'wander':
+      body = <Wander params={p as unknown as WanderParams} />
+      break
+    case 'pages':
+      body = <Pages params={p as unknown as PagesSetup} />
+      break
+    case 'metro':
+      body = <Metro params={p as unknown as MetroParams} />
+      break
+    case 'trace':
+      body = <Trace params={p as unknown as TraceParams} />
+      break
+    case 'cargo':
+      body = <Cargo params={p as unknown as CargoParams} />
+      break
+    case 'gibbs':
+      body = <Gibbs params={p as unknown as GibbsParams} />
+      break
+    case 'streams':
+      body = <Streams params={p as unknown as StreamsParams} />
+      break
+    case 'field':
+      body = <Field params={p as unknown as FieldParams} />
       break
     case 'network':
       body = <Network params={p as unknown as NetworkParams} />

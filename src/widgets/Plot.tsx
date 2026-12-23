@@ -128,6 +128,10 @@ function Panel({
     onCursor(Math.max(xMin, Math.min(xMax, (cursor ?? xMin) + (by * (xMax - xMin)) / 40)))
   }
   const refs = main ? (runs[0].refs ?? []) : []
+  // Names of curves that end close together: the upper one moves up until both can be read.
+  const lift = new Map<string, number>()
+  let above = Infinity
+  for (const r of refs.filter((q) => q.points[0][1] !== q.points[q.points.length - 1][1]).sort((a, b) => a.points[a.points.length - 1][1] - b.points[b.points.length - 1][1])) lift.set(r.label, (above = Math.min(y(r.points[r.points.length - 1][1]) - 5, above - 12)))
   const values = cursor === null ? null : runs.map((r) => at(pick(r), cursor))
   return (
     <div>
@@ -191,7 +195,7 @@ function Panel({
           // A curve that ends just above the line would run through its name: then the name goes below.
           const under = flat && runs.some((run) => { const q = run.line.at(-1); const gap = q ? y(p[1]) - y(q[1]) : 0; return gap > 3 && gap < 22 })
           return (
-            <text key={r.label} x={flat ? W - PAD.r - 2 : Math.min(x(p[0]) + 4, W - 96)} y={y(p[1]) + (under ? 13 : -5)} textAnchor={flat ? 'end' : 'start'} className="svg-text halo" fontSize={10}>
+            <text key={r.label} x={flat ? W - PAD.r - 2 : Math.min(x(p[0]) + 4, W - 96)} y={lift.get(r.label) ?? y(p[1]) + (under ? 13 : -5)} textAnchor={flat ? 'end' : 'start'} className="svg-text halo" fontSize={10}>
               {r.label}
             </text>
           )
