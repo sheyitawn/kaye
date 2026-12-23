@@ -540,5 +540,537 @@
     ],
     "audioUrl": "audio/nutr-ep-spoon-in-the-stew.mp3",
     "seconds": 598.2
+  },
+  {
+    "id": "nutr-ep-twenty-in-a-hospital",
+    "moduleId": "nutr",
+    "unitId": "nutr-u2",
+    "type": "primer",
+    "title": "Twenty people in a hospital",
+    "minutes": 11,
+    "preQuestion": "When somebody tells you something about food, how do you find out whether it’s true?",
+    "chapters": [
+      {
+        "title": "Two of everything",
+        "startLine": 0
+      },
+      {
+        "title": "The new boots",
+        "startLine": 12
+      },
+      {
+        "title": "Heads or tails",
+        "startLine": 29
+      },
+      {
+        "title": "Eighteen percent of what?",
+        "startLine": 49
+      },
+      {
+        "title": "What stays in the drawer",
+        "startLine": 63
+      },
+      {
+        "title": "Five questions",
+        "startLine": 74
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "EXPERT",
+        "text": "Twenty people move into a hospital. For four weeks. They’re not ill. They get a bed, and three meals a day, and snacks, and somebody tells them, eat as much as you like.",
+        "time": 0.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "Where do I sign?",
+        "time": 11.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There’s a catch. For two weeks, everything’s from a factory. Packets, tins, things in plastic. And for two weeks, everything’s been cooked from scratch. And you don’t get to choose which comes first.",
+        "time": 13.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then?",
+        "time": 26.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And then a nurse comes and takes the tray away, and they weigh what’s left.",
+        "time": 27.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "All this, to find out that crisps aren’t good for you? I could’ve told them that.",
+        "time": 33.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Could you? How do you know?",
+        "time": 40.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well. Everybody knows.",
+        "time": 42.7
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s just it. Everybody knows that carrots are good for your eyes, and that you shouldn’t eat late, and that this tea cleans your liver. And somebody’s selling the tea. So here’s what I’d like to do today. Not, what should you eat. But, when somebody tells you something about food, how do you find out whether it’s true?",
+        "time": 44.52
+      },
+      {
+        "speaker": "HOST",
+        "text": "And you need twenty people in a hospital for that.",
+        "time": 64.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You need to understand why somebody went to all that trouble. Because if you understand that, you can take almost any headline apart, on your phone, in the queue at the bank.",
+        "time": 68.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "Good. Then start with the queue.",
+        "time": 79.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Do you play football?",
+        "time": 82.97
+      },
+      {
+        "speaker": "HOST",
+        "text": "On Sundays. Five-a-side. Badly.",
+        "time": 84.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "All right. I’m selling boots. I say, they make you faster. And I’ve got proof. I’ve looked at a hundred players in Lagos. Fifty wear my boots, fifty don’t. And the ones with my boots are faster.",
+        "time": 87.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then they’re good boots.",
+        "time": 100.48
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Who buys expensive boots?",
+        "time": 102.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "People who... oh. People who train.",
+        "time": 104.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "People who are serious about it. They were fast before they went to the shop. My boots could be made of cardboard, and I’d still have my proof.",
+        "time": 106.85
+      },
+      {
+        "speaker": "HOST",
+        "text": "So you’d have to look at people who train just as much.",
+        "time": 115.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You can try. You ask, how often do you train? And you put like with like. That helps. But you can only do that with things you’ve thought of. Perhaps they sleep better. Perhaps they’re younger. Perhaps something’s going on that nobody’s ever asked about.",
+        "time": 120.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "And with food it’s the same.",
+        "time": 137.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "With food it’s worse. People who eat a lot of vegetables may well smoke less, too, and move more, and go to the doctor sooner. So you look at a hundred thousand people, and the vegetable eaters live longer, and you still don’t know whether it was the vegetables.",
+        "time": 139.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "But everybody’d say it was. It’d be on the radio.",
+        "time": 156.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And sometimes it’s gone really wrong. There’s a yellow stuff in carrots and in mangoes. Beta-carotene. People who had a lot of it in their food got less lung cancer. So they made a pill, and gave it to people who smoked, or who’d worked with asbestos. Over eighteen thousand people took part.",
+        "time": 160.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "And it didn’t work.",
+        "time": 179.71
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It was worse than that. They had to stop two years early. The people with the pill got more lung cancer. More than a quarter more.",
+        "time": 181.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "From carrots?",
+        "time": 191.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "From the pill. Not from carrots. The carrots had perhaps only been standing next to whatever it really was.",
+        "time": 193.03
+      },
+      {
+        "speaker": "HOST",
+        "text": "So how do you do it properly? With the boots.",
+        "time": 200.71
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What would you do?",
+        "time": 204.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’d say, you, you and you, you get the boots. And you three don’t.",
+        "time": 206.91
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And you’d give them to your friends.",
+        "time": 212.54
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’d be fair!",
+        "time": 215.37
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’d try. And you’d still have a feeling about who’s going to be good. So you take that away from yourself. You toss a coin. Heads, boots. Tails, no boots. And the coin doesn’t know who trains, and who sleeps badly. It doesn’t even know what you forgot to ask.",
+        "time": 216.85
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then they’re the same, both teams.",
+        "time": 234.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "If there are enough of them. With six players a coin can go badly wrong. With a thousand it can’t, not by much. And that’s the whole trick. It’s why a trial like that can tell you more than a hundred thousand people you’ve only watched.",
+        "time": 237.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "But in the hospital there were only twenty.",
+        "time": 253.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes. So they did something clever. Everybody ate both. First one, then the other, and chance decided which came first. So you’re not comparing me with you. You’re comparing me with me.",
+        "time": 256.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "And they knew what they were eating.",
+        "time": 268.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Of course they did. You can’t hide a sandwich. But they were told it wasn’t about losing weight, they wore loose clothes, and nobody told them what the scale said. And the food that was put on the table was matched. The same energy, the same sugar, the same fat, the same salt, the same fibre. All that was there. How much of it they ate, that was up to them.",
+        "time": 271.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "Go on, then. What came out?",
+        "time": 294.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On the factory food they ate about five hundred calories more. Every day.",
+        "time": 297.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "Five hundred! That’s a meal.",
+        "time": 302.56
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And they put on nearly a kilo in two weeks. On the other food, they lost nearly a kilo.",
+        "time": 304.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "Because it tasted better.",
+        "time": 312.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They were asked. They found both about equally pleasant.",
+        "time": 313.84
+      },
+      {
+        "speaker": "HOST",
+        "text": "So why?",
+        "time": 317.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nobody knows for sure. They ate faster. There was more energy in every mouthful. Those are good guesses. But a guess isn’t a result, and the people who did the study say so themselves. That’s how you know they’re decent.",
+        "time": 318.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "So now I’ve got a good study. A coin, enough people, everything. And the headline says, sausages, eighteen percent more cancer. Then I’m allowed to be frightened.",
+        "time": 334.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Eighteen percent of what?",
+        "time": 345.81
+      },
+      {
+        "speaker": "HOST",
+        "text": "Of... cancer.",
+        "time": 347.58
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I’ll sell you a lottery ticket. It doubles your chances.",
+        "time": 349.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "From one in a million to two in a million.",
+        "time": 352.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’d laugh at me. But with food, nobody asks. So let’s ask. A hundred people who never eat processed meat. No ham, no sausages, no bacon. About eight of them get bowel cancer, by the time they’re eighty-five. That’s been worked out for Australia. Now another hundred, and they have two slices of ham, every single day, all their lives.",
+        "time": 356.7
+      },
+      {
+        "speaker": "HOST",
+        "text": "Eighteen percent more. So, twenty-six?",
+        "time": 380.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what everybody hears. Eight, and eighteen percent of eight. That’s nine.",
+        "time": 383.64
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nine. Instead of eight.",
+        "time": 388.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "About one more person in a hundred. For ham every day. It’s not nothing. If a whole country does it, that’s a lot of people. But you can hold it in your hand now. You can decide whether you want the ham.",
+        "time": 390.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "And they said it was like smoking!",
+        "time": 403.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They put it in the same group as smoking. And the group only says how sure they are. Not how bad it is. They’re sure about both. But smoking kills about a million people a year, by cancer alone. For processed meat the figure was thirty-four thousand.",
+        "time": 406.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "So they’re sure that it’s small.",
+        "time": 424.14
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s a very good way to say it.",
+        "time": 426.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One more, and it’s my favourite. I want to show that a food gives you headaches. Any food. So I test twenty of them. Rice, yam, okra, egusi. And let’s say none of them does anything.",
+        "time": 430.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then you find nothing.",
+        "time": 443.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’d think so. But people have headaches anyway. And by chance they’ve got a few more in the week with the tomatoes. Usually we say, if that would only happen by luck one time in twenty, then we’ll take it seriously.",
+        "time": 445.43
+      },
+      {
+        "speaker": "HOST",
+        "text": "And you’ve tested twenty.",
+        "time": 460.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So on average, one of them’s going to look guilty. And I write, tomatoes cause headaches. And I don’t mention the other nineteen.",
+        "time": 461.85
+      },
+      {
+        "speaker": "HOST",
+        "text": "But that’s lying.",
+        "time": 470.48
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It might not even feel like it. I found something! I’m excited! And the magazine’s excited. And somebody else tested tomatoes and found nothing, and that’s boring, so it stays in a drawer. You never hear about it.",
+        "time": 471.98
+      },
+      {
+        "speaker": "HOST",
+        "text": "So everything I read has already been through a sieve. And the sieve lets the exciting ones through.",
+        "time": 486.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s why, these days, a good study says beforehand what it’s going to look for. In public, with a date on it. And that’s why one study is never the answer. You want all of them together, the boring ones too.",
+        "time": 492.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "And who paid for it.",
+        "time": 506.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Ask that, yes. Somebody looked at studies on drinks. Of the trials that a company had paid for completely, not one came out against the drink. Of the ones without company money, more than a third did. That doesn’t mean that any single one’s false. It means, look twice.",
+        "time": 508.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "So, I’m in the queue. My phone says, coffee makes you live longer. What do I do?",
+        "time": 527.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You ask five things. Who was it? People, or mice, or cells in a dish? How many?",
+        "time": 534.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "And two, what against what. Coffee, or what instead?",
+        "time": 540.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Did somebody toss a coin, or did they only watch? Three, how much. In people out of a hundred, not in percent.",
+        "time": 543.81
+      },
+      {
+        "speaker": "HOST",
+        "text": "Four.",
+        "time": 551.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Four, what could fool me. Who pays, what did they leave out, how many things did they test. And five, is it about somebody like me?",
+        "time": 552.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if it doesn’t say?",
+        "time": 561.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you’ve got your answer. If the article doesn’t tell you, you put the phone away and you drink your coffee. You’re allowed to like it.",
+        "time": 563.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. Let me see if I’ve got it. One. People who eat well also do other things well. So watching isn’t enough. You need a coin.",
+        "time": 573.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the boots.",
+        "time": 582.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "Two. If somebody says percent, I say, of what? And I want it in people.",
+        "time": 583.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Eight and nine.",
+        "time": 589.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "And three. One study’s one study. I only see what came out of the drawer.",
+        "time": 591.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that goes for the twenty in the hospital as well. It was a beautiful trial. It was also small, and short. So somebody in England did it again, a different way, for longer, with people living at home. And this time both menus followed the rules for healthy eating. On both of them, people lost a little weight. And on the simple food, about twice as much.",
+        "time": 597.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it holds.",
+        "time": 621.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So far, it holds. Next time we’ll stop talking about studies and follow one mouthful of rice and beans. Down the hatch, round a great many bends, and into your blood.",
+        "time": 623.13
+      }
+    ],
+    "takeaways": [
+      "People who eat well also do other things well. Watching can’t untangle that; drawing lots can.",
+      "If somebody says “percent”, ask “of what?”, and turn it into people: 18% more on top of eight in a hundred is about one more.",
+      "One study is one study, and what’s boring stays in the drawer. Look for all of them together, and at what was announced beforehand."
+    ],
+    "showNotes": "Goes with unit 2, Who says so? Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Hall and others 2019, Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain, Cell Metabolism 30",
+        "url": "https://doi.org/10.1016/j.cmet.2019.05.008"
+      },
+      {
+        "title": "Dicken and others 2025, Ultraprocessed or minimally processed diets following healthy dietary guidelines, Nature Medicine",
+        "url": "https://doi.org/10.1038/s41591-025-03842-0"
+      },
+      {
+        "title": "International Agency for Research on Cancer, Questions and answers on red and processed meat, 2015",
+        "url": "https://www.iarc.who.int/wp-content/uploads/2018/11/Monographs-QA_Vol114.pdf"
+      },
+      {
+        "title": "English and Slevin 2015, Confused about your cancer risk from eating meat? The Conversation"
+      },
+      {
+        "title": "Fred Hutchinson Cancer Center 2004, news on the CARET trial of beta-carotene and vitamin A"
+      },
+      {
+        "title": "Lesser and others 2007, Relationship between funding source and conclusion among nutrition-related scientific articles, PLoS Medicine 4",
+        "url": "https://doi.org/10.1371/journal.pmed.0040005"
+      },
+      {
+        "title": "Lindshield, Intermediate Nutrition, chapter 1 (LibreTexts)",
+        "url": "https://med.libretexts.org/Bookshelves/Nutrition/Intermediate_Nutrition_(Lindshield)"
+      }
+    ],
+    "reviewNotes": [
+      "Illustrations, not reports: the football boots, the lottery ticket, the twenty foods and the headaches, the coffee headline.",
+      "The hospital trial: Hall and others 2019. 20 adults, 28 days, order by chance, 508 kcal a day more on the ultra-processed diet; +0.9 and −0.9 kg. Matched were the meals as offered (energy, fat, sugar, sodium, fibre, carbohydrate, protein), not as eaten. They were told it wasn’t a weight loss study; they knew it compared two diets.",
+      "“The yellow stuff in carrots”: the CARET trial gave beta-carotene together with vitamin A to over 18,000 smokers, former smokers and people exposed to asbestos; 28% more lung cancer, stopped nearly two years early. “Perhaps only standing next to it” is one explanation; the high dose is another.",
+      "Eight and nine in a hundred: English and Slevin 2015, for Australia up to the age of 85: 7.9% without processed meat, 9.3% with 50 g a day. Two slices of ham for 50 g: worked out from Cancer Research UK (79 g is about three slices).",
+      "A million and 34,000 cancer deaths a year: the agency’s questions and answers of 2015, estimates from the Global Burden of Disease project.",
+      "Drinks and funding: Lesser and others 2007, interventional studies on soft drinks, juice and milk: 0% against 37% unfavourable conclusions.",
+      "The English trial: Dicken and others 2025, 55 adults, eight weeks on each diet, both by the British guidelines: −1.05% and −2.06% of body weight. The food was delivered to their homes, free. The hospital trial’s lead author was on this team too."
+    ],
+    "audioUrl": "audio/nutr-ep-twenty-in-a-hospital.mp3",
+    "seconds": 635.5
   }
 ]

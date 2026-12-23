@@ -3714,6 +3714,57 @@ a.card.module-tile,
 .block-diagram .segmented {
   margin-bottom: 8px;
 }
+.claim-line {
+  margin: 0 0 8px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--surface-2);
+  font-weight: 700;
+}
+.claim-slot {
+  margin-top: 10px;
+}
+.claim-slot + .plot-read {
+  margin-top: 14px;
+}
+.claim-slot > .small {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 800;
+  color: var(--ink-2);
+}
+.claim-slot .chip {
+  min-height: 38px;
+  padding: 6px 12px;
+  border-radius: 14px;
+  font-size: 0.86rem;
+  text-align: left;
+}
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.shelf > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5px 2px;
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  font-size: 0.74rem;
+  line-height: 1.25;
+  text-align: center;
+}
+.shelf > div[data-hit] {
+  border-color: var(--plot-1);
+  background: var(--soft-gold);
+}
+.shelf b {
+  font-size: 0.86rem;
+}
 .meal-rows {
   margin: 8px 0;
 }

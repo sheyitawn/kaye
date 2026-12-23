@@ -111,23 +111,23 @@ You can’t change what you haven’t looked at. Seven days of honest notes, and
 
 #### Unit 2: Who says so?
 
-Coffee kills, coffee saves. Before the first piece of advice comes the question of how anybody could know. 13 lessons, 170 minutes.
+Coffee kills, coffee saves. Before the first piece of advice comes the question of how anybody could know. 13 lessons, 181 minutes.
 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
-| 1. A question that can fail | 12 | Turn a claim about food into a hypothesis that a study could refute | understand | HN 1.6; IN 1.1~ |
-| 2. Watching people | 13 | Tell cohort, case-control and cross-sectional studies apart, and say what each can show | understand | HN 1.7; IN 1.2; EX 19.1 |
-| 3. Something else explains it | 13 | Find the confounder behind a link, and say what adjusting can and can’t do | apply | IN 1.2; EX 19.1; GF young-karr-2011 |
-| 4. The coin decides | 13 | Explain what random allocation does that no adjustment can | understand | HN 1.7; IN 1.4; EX 19.1; GF ioannidis-2018 |
-| 5. Blind, crossed over, washed out | 13 | Choose a control, blinding and a crossover for a food study | apply | IN 1.4; GF hall-2019 |
-| 6. From a dish to a mouse to you | 12 | Say how far a result from cells or animals carries | create or judge | IN 1.3; EX 1.8 |
-| 7. Double the risk of what? | 14 | Turn a relative risk into an absolute one, and into a number needed to treat | apply | IN 1.2 1.5; GF iarc-2015 |
-| 8. Could it be chance? | 14 | Read a confidence interval and a p-value without saying more than they do | apply | IN 1.5; EX 1.5 |
-| 9. Test enough and something shines | 13 | Spot a result that was picked out of many | create or judge | IN 1.5 1.7; GF schoenfeld-2013 |
-| 10. How a result gets printed | 12 | Follow a study from the lab to peer review, and see what never gets printed | understand | IN 1.6; HN 1.7~ |
-| 11. All the studies at once | 14 | Read a forest plot, and say what a meta-analysis can’t repair | apply | IN 1.7; GF schwingshackl-2021 |
-| 12. Who paid, and who ate? | 12 | Weigh funding, self-reports and what replaced the food | create or judge | IN 1.7; GF lesser-2007 |
-| 13. Read one paper, start to end | 15 | Read a trial and write its verdict in five lines | create or judge | IN 1.6 1.7; HN 1.6; GF hall-2019 |
+| 1. A question that can fail | 12 | Turn a claim about food into a hypothesis that a study could refute | understand | HN 1.6; IN 1.1~; GF batubo-2023 |
+| 2. Watching people | 14 | Tell cohort, case-control and cross-sectional studies apart, and say what each can show | understand | HN 1.7; IN 1.2; EX 19.1; GF batubo-2023 |
+| 3. Something else explains it | 14 | Find the confounder behind a link, and say what adjusting can and can’t do | apply | IN 1.2 1.7; EX 19.1; GF young-karr-2011 cochrane-handbook atbc-caret stadelmaier-2024 schwingshackl-2021 |
+| 4. The coin decides | 13 | Explain what random allocation does that no adjustment can | understand | HN 1.7; IN 1.4; EX 19.1; GF ioannidis-2018 consort-2025 predimed-2018 cochrane-handbook |
+| 5. Blind, crossed over, washed out | 14 | Choose a control, blinding and a crossover for a food study | apply | IN 1.4; GF hall-2019 dicken-2025 cochrane-handbook |
+| 6. From a dish to a mouse to you | 13 | Say how far a result from cells or animals carries | create or judge | IN 1.3; EX 1.8 |
+| 7. Double the risk of what? | 15 | Turn a relative risk into an absolute one, and into a number needed to treat | apply | IN 1.2 1.5; EX 19.1; GF iarc-2015 english-2015 klein-2011 cochrane-handbook batubo-2023 |
+| 8. Could it be chance? | 15 | Read a confidence interval and a p-value without saying more than they do | apply | IN 1.5; EX 1.5; GF asa-2016 hall-2019 batubo-2023 cochrane-handbook |
+| 9. Test enough and something shines | 13 | Spot a result that was picked out of many | create or judge | IN 1.5 1.7; GF schoenfeld-2013 klein-2011 consort-2025 |
+| 10. How a result gets printed | 13 | Follow a study from the lab to peer review, and see what never gets printed | understand | IN 1.6; HN 1.7~; EX 1.5; GF schmucker-2014 consort-2025 cochrane-handbook |
+| 11. All the studies at once | 15 | Read a forest plot, and say what a meta-analysis can’t repair | apply | IN 1.7; GF batubo-2023 cochrane-handbook |
+| 12. Who paid, and who ate? | 15 | Weigh funding, self-reports and what replaced the food | create or judge | IN 1.2 1.7; EX 19.1; GF lesser-2007 lundh-2017 fat-harvard |
+| 13. Read one paper, start to end | 15 | Read a trial and write its verdict in five lines | create or judge | IN 1.6 1.7; HN 1.6; GF hall-2019 dicken-2025 consort-2025 |
 
 #### Unit 3: From the plate to the blood
 

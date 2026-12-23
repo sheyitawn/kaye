@@ -27,19 +27,19 @@ Why you eat what you eat | 12 | U | Say which forces besides hunger choose your 
     title: 'Who says so?',
     why: 'Coffee kills, coffee saves. Before the first piece of advice comes the question of how anybody could know.',
     lessons: `
-A question that can fail | 12 | U | Turn a claim about food into a hypothesis that a study could refute | HN 1.6; IN 1.1~
-Watching people | 13 | U | Tell cohort, case-control and cross-sectional studies apart, and say what each can show | HN 1.7; IN 1.2; EX 19.1
-Something else explains it | 13 | A | Find the confounder behind a link, and say what adjusting can and can’t do | IN 1.2; EX 19.1; GF young-karr-2011
-The coin decides | 13 | U | Explain what random allocation does that no adjustment can | HN 1.7; IN 1.4; EX 19.1; GF ioannidis-2018
-Blind, crossed over, washed out | 13 | A | Choose a control, blinding and a crossover for a food study | IN 1.4; GF hall-2019
-From a dish to a mouse to you | 12 | C | Say how far a result from cells or animals carries | IN 1.3; EX 1.8
-Double the risk of what? | 14 | A | Turn a relative risk into an absolute one, and into a number needed to treat | IN 1.2 1.5; GF iarc-2015
-Could it be chance? | 14 | A | Read a confidence interval and a p-value without saying more than they do | IN 1.5; EX 1.5
-Test enough and something shines | 13 | C | Spot a result that was picked out of many | IN 1.5 1.7; GF schoenfeld-2013
-How a result gets printed | 12 | U | Follow a study from the lab to peer review, and see what never gets printed | IN 1.6; HN 1.7~
-All the studies at once | 14 | A | Read a forest plot, and say what a meta-analysis can’t repair | IN 1.7; GF schwingshackl-2021
-Who paid, and who ate? | 12 | C | Weigh funding, self-reports and what replaced the food | IN 1.7; GF lesser-2007
-Read one paper, start to end | 15 | C | Read a trial and write its verdict in five lines | IN 1.6 1.7; HN 1.6; GF hall-2019`,
+A question that can fail | 12 | U | Turn a claim about food into a hypothesis that a study could refute | HN 1.6; IN 1.1~; GF batubo-2023
+Watching people | 14 | U | Tell cohort, case-control and cross-sectional studies apart, and say what each can show | HN 1.7; IN 1.2; EX 19.1; GF batubo-2023
+Something else explains it | 14 | A | Find the confounder behind a link, and say what adjusting can and can’t do | IN 1.2 1.7; EX 19.1; GF young-karr-2011 cochrane-handbook atbc-caret stadelmaier-2024 schwingshackl-2021
+The coin decides | 13 | U | Explain what random allocation does that no adjustment can | HN 1.7; IN 1.4; EX 19.1; GF ioannidis-2018 consort-2025 predimed-2018 cochrane-handbook
+Blind, crossed over, washed out | 14 | A | Choose a control, blinding and a crossover for a food study | IN 1.4; GF hall-2019 dicken-2025 cochrane-handbook
+From a dish to a mouse to you | 13 | C | Say how far a result from cells or animals carries | IN 1.3; EX 1.8
+Double the risk of what? | 15 | A | Turn a relative risk into an absolute one, and into a number needed to treat | IN 1.2 1.5; EX 19.1; GF iarc-2015 english-2015 klein-2011 cochrane-handbook batubo-2023
+Could it be chance? | 15 | A | Read a confidence interval and a p-value without saying more than they do | IN 1.5; EX 1.5; GF asa-2016 hall-2019 batubo-2023 cochrane-handbook
+Test enough and something shines | 13 | C | Spot a result that was picked out of many | IN 1.5 1.7; GF schoenfeld-2013 klein-2011 consort-2025
+How a result gets printed | 13 | U | Follow a study from the lab to peer review, and see what never gets printed | IN 1.6; HN 1.7~; EX 1.5; GF schmucker-2014 consort-2025 cochrane-handbook
+All the studies at once | 15 | A | Read a forest plot, and say what a meta-analysis can’t repair | IN 1.7; GF batubo-2023 cochrane-handbook
+Who paid, and who ate? | 15 | C | Weigh funding, self-reports and what replaced the food | IN 1.2 1.7; EX 19.1; GF lesser-2007 lundh-2017 fat-harvard
+Read one paper, start to end | 15 | C | Read a trial and write its verdict in five lines | IN 1.6 1.7; HN 1.6; GF hall-2019 dicken-2025 consort-2025`,
   },
   {
     title: 'From the plate to the blood',

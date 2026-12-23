@@ -134,6 +134,14 @@ import { Packet } from './Packet'
 import { Hunt } from './Hunt'
 import { Needs, type NeedsParams } from './Needs'
 import { Heap, type HeapParams } from './Heap'
+import { Claim } from './Claim'
+import { Lurker, type LurkerParams } from './Lurker'
+import { Allot, type AllotParams } from './Allot'
+import { People, type PeopleParams } from './People'
+import { Shuffle, type ShuffleParams } from './Shuffle'
+import { Shelf, type ShelfParams } from './Shelf'
+import { Forest } from './Forest'
+import type { ClaimSetup, ForestSetup } from '../engine/studies'
 import type { HuntSetup, MealSetup, PacketSetup } from '../engine/food'
 import { Faulttree } from './Faulttree'
 import { Risk, type RiskParams } from './Risk'
@@ -980,6 +988,27 @@ export function Diagram({
       break
     case 'heap':
       body = <Heap params={p as unknown as HeapParams} />
+      break
+    case 'claim':
+      body = <Claim params={p as unknown as ClaimSetup} />
+      break
+    case 'lurker':
+      body = <Lurker params={p as unknown as LurkerParams} />
+      break
+    case 'allot':
+      body = <Allot params={p as unknown as AllotParams} />
+      break
+    case 'people':
+      body = <People params={p as unknown as PeopleParams} />
+      break
+    case 'shuffle':
+      body = <Shuffle params={p as unknown as ShuffleParams} />
+      break
+    case 'shelf':
+      body = <Shelf params={p as unknown as ShelfParams} />
+      break
+    case 'forest':
+      body = <Forest params={p as unknown as ForestSetup} />
       break
     case 'faulttree':
       body = <Faulttree params={p as unknown as FaultTreeSetup} />
