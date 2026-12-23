@@ -4,7 +4,15 @@
 set -u
 sha=$(git rev-parse HEAD); repo=sheyitawn/kaye; site=https://sheyitawn.github.io/kaye
 for i in $(seq 1 40); do id=$(gh run list --repo $repo --commit "$sha" --json databaseId -q '.[0].databaseId'); [ -n "$id" ] && break; sleep 2; done
-gh run watch "$id" --interval 3 --repo $repo --exit-status >/dev/null 2>&1 && echo "deploy ok" || { echo "deploy FAILED: run $id"; exit 1; }
+# Watching can break off when the connection drops, so the run itself is asked how it ended.
+end=
+for i in $(seq 1 20); do
+  gh run watch "$id" --interval 3 --repo $repo >/dev/null 2>&1
+  end=$(gh run view "$id" --repo $repo --json conclusion -q .conclusion 2>/dev/null)
+  [ -n "$end" ] && break
+  sleep 5
+done
+[ "$end" = success ] && echo "deploy ok" || { echo "deploy FAILED: run $id ended with '$end'"; exit 1; }
 want=$(grep -oE "\"$1-$2-l[0-9]+\"" "content/modules/$1/$2.json" | sort -u | wc -l)
 for i in $(seq 1 10); do
   main=$(curl -s "$site/?$(date +%s)" | grep -oE 'assets/index-[^"]+\.js' | head -1)

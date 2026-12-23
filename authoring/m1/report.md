@@ -443,3 +443,5 @@ Problem m1-p187 designs a whole heading autopilot, and uses the unit from end to
 **Limits.** All boats, currents and gusts are simulated with plausible, invented numbers. The robot on two wheels has invented figures too. Loops that stay safe with a wrong model (robust design) are only touched.
 
 **Worth judging.** Lessons 13 and 14 carry the Riccati equation. Is one worked line per step enough there, or would a second worked example help?
+
+**Episode.** "A guess at the helm", 8 minutes, 6 chapters: a broom on the palm of your hand, what a mistake is worth to you, a football match on the radio as a picture of the observer, why you may steer by a guess, and what no proof promises. Speech recognition caught 81% of the words. The broom and the football are illustrations, marked as such in `reviewNotes`.

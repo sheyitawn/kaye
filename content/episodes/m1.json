@@ -3806,5 +3806,405 @@
     ],
     "audioUrl": "audio/m1-ep-the-wrong-way-round.mp3",
     "seconds": 511
+  },
+  {
+    "id": "m1-ep-a-guess-at-the-helm",
+    "moduleId": "m1",
+    "unitId": "m1-u10",
+    "type": "primer",
+    "title": "A guess at the helm",
+    "minutes": 8,
+    "preQuestion": "Your boat only sees where it is, not how fast it goes or how hard the current pushes. May it steer by a guess about the rest?",
+    "chapters": [
+      {
+        "title": "A guess at the helm",
+        "startLine": 0
+      },
+      {
+        "title": "The broom on your hand",
+        "startLine": 6
+      },
+      {
+        "title": "What’s it worth to you?",
+        "startLine": 21
+      },
+      {
+        "title": "Football on the radio",
+        "startLine": 29
+      },
+      {
+        "title": "Is that allowed?",
+        "startLine": 45
+      },
+      {
+        "title": "Three things to keep",
+        "startLine": 59
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "Last time you told me something that sounded wrong. You said I could feed my boat a guess, instead of the truth, and let it steer by that. So that’s my question today. Who’d hand the wheel to somebody who’s only guessing?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You do it all the time. But let’s be careful about what’s at stake. Your boat has a satellite receiver. It tells you where she is. It doesn’t tell you how fast she’s going, or how hard the current pushes. And without those, she can’t stop at a jetty.",
+        "time": 13.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "Why not? She sees the jetty getting closer.",
+        "time": 30.71
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So do you, when you roll up to a red light. But you don’t brake because of where you are. You brake because of where you are, and how fast.",
+        "time": 33.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "Right. Ten metres away at walking pace is fine. Ten metres away at full speed is a repair bill.",
+        "time": 44.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So we need two things. A way to steer with everything at once. And a way to know everything, when you can only see a part of it.",
+        "time": 51.99
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "First one. Have you ever balanced a broom on your palm?",
+        "time": 63.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "Everyone has. For about four seconds.",
+        "time": 67.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What do you look at?",
+        "time": 70.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "The top. If it leans, I run after it.",
+        "time": 72.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Only if it leans?",
+        "time": 75.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "No. If it leans, but it’s already coming back, I leave it alone.",
+        "time": 77.56
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you’re using two numbers. How far it leans, and how fast it’s falling. And if you also want to walk across the room with it, there are two more. Where you are, and how fast you walk. Four numbers. And you’ve got one hand.",
+        "time": 82.59
+      },
+      {
+        "speaker": "HOST",
+        "text": "One hand for four things. That can’t be enough.",
+        "time": 97.2
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "But it is. Take each number, multiply it by its own gain, and add them all up. That sum is what your hand does. And with the right four gains, the whole thing calms down any way you like. Quick or slow, with or without swinging.",
+        "time": 100.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "Any way I like?",
+        "time": 116.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nearly. There’s one catch. Suppose you hold two brooms side by side, on the same hand, exactly the same length. One leans to the left, the other to the right. What do you do?",
+        "time": 118.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "If I help one, I drop the other.",
+        "time": 130.59
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And it doesn’t matter how clever you are. Your hand does the same to both. So the difference between them can’t be reached. Before you build a controller, you ask whether your motors can reach everything that moves. There’s a short test for it, and in unit ten you’ll do it by hand.",
+        "time": 133.83
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if one broom is shorter?",
+        "time": 151.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then they fall at different speeds. And then, on paper, one hand can save them both.",
+        "time": 154.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "Good. So I pick four gains. How? I wouldn’t know where to begin.",
+        "time": 160.59
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You begin with a price. What’s it worth to you to be there sooner?",
+        "time": 166.09
+      },
+      {
+        "speaker": "HOST",
+        "text": "You mean like taking a bike through the traffic, instead of sitting on the bus.",
+        "time": 171.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Exactly that. It costs more, and you’re there sooner. Now do the same for the boat. Say what you’d just about accept. A metre off. Fifty newtons of thrust. Ten degrees of lean. That gives every mistake a price, and every push a price. And then there’s one set of gains with the lowest bill for the whole trip.",
+        "time": 178.03
+      },
+      {
+        "speaker": "HOST",
+        "text": "And somebody has to find it.",
+        "time": 199.22
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The computer does. It starts at the end of the trip and works backwards. In the very last moment there’s nothing left to decide. One moment before that, it’s easy. And so on, back to the start.",
+        "time": 201.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I’m not choosing gains any more. I’m saying what bothers me.",
+        "time": 215.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And you can argue about that with a captain. Nobody can argue with a captain about gain number three.",
+        "time": 219.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "But all of that needs the four numbers. And I only see one.",
+        "time": 226.88
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So here comes the second half. You’re stuck on Third Mainland Bridge, and there’s football on the radio. You can’t see the pitch. But have you got a picture of the match?",
+        "time": 232.38
+      },
+      {
+        "speaker": "HOST",
+        "text": "Of course. I see all of it.",
+        "time": 243.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Where does it come from? The commentator doesn’t tell you where all twenty two players are.",
+        "time": 245.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "He gives me a bit, and I fill in the rest. If there was a long ball, I know they’re all running.",
+        "time": 251.17
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So the match runs on in your head. And when he says, throw in on the left?",
+        "time": 259.7
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I move it over to the left.",
+        "time": 266.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s an observer. The boat carries a second boat, in the computer. It gets the same orders as the real one, and it follows the same physics. That’s the match in your head. And whenever the receiver says something else than the copy expected, the copy gets a nudge.",
+        "time": 269.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the speed? Nobody ever tells it the speed.",
+        "time": 286.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. But if the copy keeps falling behind, it must be too slow. So the same surprise corrects the place, and the speed. And even the current. You tell the copy, there may be a push that I can’t see. Then it goes on being wrong, until it’s found one that fits.",
+        "time": 290.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it measures the current without a sensor.",
+        "time": 308.37
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes. With a model and some patience.",
+        "time": 311.82
+      },
+      {
+        "speaker": "HOST",
+        "text": "How hard should I nudge it?",
+        "time": 314.43
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That depends on the commentator. If he’s calm and precise, move the whole picture. If he screams at every pass, only move it a little.",
+        "time": 316.99
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s the filter from two episodes ago. How much do I trust you.",
+        "time": 326.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s the same thing. The Kalman filter is an observer, with the nudge worked out for you.",
+        "time": 330.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "Now the part I’ve been waiting for. I take the match in my head, and I steer by that.",
+        "time": 337.39
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And you’re worried.",
+        "time": 344.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "Yes! The copy is wrong, so I steer wrong. So the boat goes somewhere strange, and then the copy is even more wrong. It could go round and round.",
+        "time": 346.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s just what you’d fear. Now watch. The boat gets an order. Who else gets it?",
+        "time": 355.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "The copy.",
+        "time": 360.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So a strange order moves them both, in the same way. And the distance between them?",
+        "time": 362.25
+      },
+      {
+        "speaker": "HOST",
+        "text": "Stays what it was. Oh. So the copy’s mistake doesn’t care how I steer.",
+        "time": 367.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not a bit. It dies out on its own, at the pace you chose. And once it’s gone, you’re steering by the truth. So you can design the two halves apart. First the controller, as if you knew everything. Then the observer, as if nobody were steering. Put them together, and both do what they were built to do. It’s called separation.",
+        "time": 373.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "That is beautiful. Where’s the trap?",
+        "time": 394.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’re learning. I said the copy follows the same physics. What if it doesn’t?",
+        "time": 397.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "If the real boat’s heavier, say. Then the same order moves them differently.",
+        "time": 402.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And your nice argument is gone. In the nineteen sixties, engineers were in love with this. State your prices, get the best controller. With the true state, it forgives you a lot. Then they put in the observer, and some loops fell apart when the model was only slightly wrong. In the seventies John Doyle asked how much safety such a loop is guaranteed to have. He answered in three words. There are none.",
+        "time": 407.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "None. After all that maths.",
+        "time": 434.24
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The maths is right. It just answers another question. So before she goes into the water, you give the copy the wrong boat on purpose. Half the thrust, twice the drag, a late rudder. If she still behaves, you can go home and sleep.",
+        "time": 436.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me try, then. First. Don’t steer by one number. Steer by everything that moves, like the broom. How far, and how fast.",
+        "time": 453.29
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Second. What you can’t see, you let run along in a copy. The same orders, the same physics, and a nudge whenever it’s surprised.",
+        "time": 461.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "And third. You may steer by the guess, because the copy’s mistake doesn’t care where you steer. As long as the copy is the right boat.",
+        "time": 470.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In unit ten you’ll do all of it. You’ll drag the poles around with your finger, keep a robot on two wheels from falling over, and find a current that nobody measured.",
+        "time": 479.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 489.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time somebody lifts your boat out of the water, drives her across town, and puts her back in. She wakes up, and nothing’s where it was. And she doesn’t even have a map.",
+        "time": 491.37
+      },
+      {
+        "speaker": "HOST",
+        "text": "What does she do?",
+        "time": 502.56
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "She draws one. While she’s lost. Listen to the next one.",
+        "time": 504.58
+      }
+    ],
+    "takeaways": [
+      "Steer by everything that moves, not by one number: each state gets its own gain, and the sum is your order.",
+      "What you can’t see runs along in a copy: the same orders, the same physics, and a nudge whenever the sensor surprises it.",
+      "You may steer by the guess, because the copy’s mistake doesn’t depend on how you steer. But only as long as the copy is the right boat, so test it with a wrong one."
+    ],
+    "showNotes": "Goes with unit 10, State feedback and observers. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Åström & Murray, Feedback Systems, second edition, chapters 7 and 8"
+      },
+      {
+        "title": "Doyle, Guaranteed margins for LQG regulators, IEEE Transactions on Automatic Control, 1978",
+        "url": "https://resolver.caltech.edu/CaltechAUTHORS:20190308-152210560"
+      }
+    ],
+    "reviewNotes": [
+      "The broom on the palm: the balancing robot of lesson 9, with four states and one force. Two equal brooms: the two equal loads of lesson 3 (Feedback Systems, example 7.2).",
+      "\"On paper, one hand can save them both\": with two different lengths the system is reachable. In practice the gains get very large when the lengths are close, which lesson 3 shows.",
+      "Prices from the values you would just about accept: Bryson’s rule, lesson 14. Working backwards from the end: lesson 15.",
+      "The figures one metre, fifty newtons and ten degrees are examples, not values for a real boat.",
+      "Football on the radio is the everyday picture for an observer (lesson 19). The copy that finds the current: lesson 29.",
+      "Separation: Feedback Systems, section 8.3, and lesson 21. The error of the copy contains neither the gain nor the wish.",
+      "The 1960s and 1970s: Feedback Systems names Rosenbrock, Horowitz and Doyle. The abstract of Doyle’s paper of 1978 reads \"There are none.\" (Caltech library record).",
+      "Test with a wrong boat: lesson 23.",
+      "The hook for unit 11: the kidnapped robot, and building a map while lost."
+    ],
+    "audioUrl": "audio/m1-ep-a-guess-at-the-helm.mp3",
+    "seconds": 509
   }
 ]
