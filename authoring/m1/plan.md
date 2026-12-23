@@ -69,7 +69,7 @@ Checked against three outside courses, so the module is not just whatever the bo
 | G7 | Collision-avoidance research | Kuwata, Wolf, Zarzhitsky & Huntsberger 2011, *Safe Maritime Navigation with COLREGS Using Velocity Obstacles*, IROS: https://www-robotics.jpl.nasa.gov/media/documents/Kuwata11IROS_final_v3.pdf · Burmeister & Constapel 2021, *Frontiers in Robotics and AI* 8:739013 · Hu, Hu, Naeem & Wang 2022, *Journal of Automation and Intelligence* 1:100003 · Eriksen, Bitar, Breivik & Lekkas 2020, *Frontiers in Robotics and AI* 7:11 |
 | G8 | Rules for autonomous ships | IMO MASS Code, MSC.595(111), adopted 21 May 2026, and the IMO FAQ |
 | G9 | Current robot middleware | ROS 2 documentation; release dates from https://endoflife.date/ros-2 |
-| G10 | Pictures of rubbish on water | Cheng et al. 2021, *FloW*, ICCV: 2,000 images, 5,271 labelled objects |
+| G10 | Pictures of rubbish on water | Cheng et al. 2021, *FloW*, ICCV: 2,000 images, 5,271 labelled objects. The publisher’s page refuses automated reading, so the figures come from Li et al. 2023, *JMSE* 11(12), 2234, which describes and uses the data; also *WasteBench* (arXiv 2611.39536) and *WaterScenes* (arXiv 2307.06505) |
 | G11 | Current detectors and their licences | Ultralytics YOLO26 docs and paper (arXiv 2606.03748); RF-DETR documentation |
 | G12 | Which heading sensor to buy, and how it fails | Henkel 2017 (PMC5492446); Kozlov & Kapralov 2022 (PMC9824128), both *Sensors* |
 | G13 | Inertial navigation with rotation errors | Barfoot, 2nd ed. 2024, ch. 9.4: https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser24.pdf |
@@ -82,7 +82,7 @@ Checked against three outside courses, so the module is not just whatever the bo
 
 G14 and G16 were merged into G2 and the errata table.
 
-**Not read in full yet:** the papers in G4, G7, G10, G11 and G12 (so far only abstracts or search summaries), the MIT textbook (contents only), and Fossen's slides (titles and key parts). Each is read before its unit is written, and a source that does not hold up gets replaced.
+**Not read in full yet:** the paper on FloW itself in G10 (closed to automated reading; replaced as described there), the MIT textbook (contents only), and Fossen's slides (titles and key parts). Each is read before its unit is written, and a source that does not hold up gets replaced.
 
 ### Fossen's handbook
 
@@ -667,24 +667,85 @@ The habits that separate a model that works on your laptop from one that works o
 
 #### Unit 15: Vision for floating debris
 
-From one neuron to a detector that finds trash on the water, with a test plan written before the code. 14 lessons, 180 minutes.
+From one neuron to a detector that finds trash on the water, with a test plan written before the code. 75 lessons, 1016 minutes.
 
 | Lesson | Min | You can... | Level | Covers |
 |---|---|---|---|---|
-| 1. From a neuron to a network | 12 | Explain what hidden layers add | understand | GE 9.1 |
-| 2. Backpropagation | 15 | Push gradients through a small network by hand | apply | GE 9.1 A |
-| 3. A training loop in PyTorch | 14 | Write the loop and find the missing line | apply | GE 10.1 10.2 10.3 10.4 10.5 |
-| 4. Building and keeping a classifier | 12 | Build, tune, save and reload an image classifier | apply | GE 9.2~ 9.3 10.6 10.7 10.8 10.9 10.10~ |
-| 5. Why deep networks were hard to train | 12 | Connect vanishing gradients to initialisation, activation and normalisation | understand | GE 11.1 |
-| 6. Optimisers and learning rates | 12 | Read a loss curve and choose the next change | analyse or create | GE 11.3 11.4 |
-| 7. Borrowed features and regularisation | 12 | Fine-tune a pretrained model on a small dataset | apply | GE 11.2 11.5 11.6 12.8 |
-| 8. Convolution on images | 14 | Compute output size and parameters of a convolution layer | apply | GE 12.1 12.2 12.3 12.4 |
-| 9. Architectures worth knowing | 12 | Say what each design fixed | understand | GE 12.5 12.6~ 12.7 |
-| 10. Finding objects | 14 | Compute IoU, apply non-max suppression and read mAP | apply | GE 12.9 12.10 · G11 |
-| 11. Tracking and segmentation | 12 | Combine a detector with a Kalman filter to follow an object | understand | GE 12.11 12.12 |
-| 12. A debris detector, planned first | 15 | Write the data, split and test plan for the trash robot | analyse or create | G10 G11 |
-| 13. Sequences, transformers and generative models | 12 | Know which family fits which problem | remember | GE 13^ 14^ 15^ 16^ 17^ 18^ 19^ B^ |
-| 14. Deep learning, the reference | 12 | Find your way around Bishop and know when to open it | remember | BI 1^ 2^ 3^ 4^ 5^ 6^ 7^ 8^ 9^ 10^ 11^ 12^ 13^ 14^ 15^ 16^ 17^ 18^ 19^ 20^ A^ B^ C^ |
+| 1. A neuron that says yes or no | 12 | Say what a neuron works out, and read its weights | understand | GE 9.1 · BI 1^ |
+| 2. The line that moves when it’s wrong | 13 | Correct a neuron by the perceptron rule, and say when that ends | apply | GE 9.1 · BI 2^ 5^ |
+| 3. Not with one line | 13 | Explain what a hidden layer adds, with exclusive or | understand | GE 9.1 · BI 6^ |
+| 4. Why the bend matters | 13 | Say why there has to be a bend between two layers, and build a curve from hinges | understand | GE 9.1 · BI 6^ |
+| 5. A whole layer in one line | 13 | Work out a dense layer as a matrix product and count its weights | apply | GE 9.1 |
+| 6. Forward, then who’s to blame? | 14 | Go forward and back through one neuron by hand | apply | GE 9.1 · BI 8^ |
+| 7. Backwards through a layer | 14 | Send blame back through a layer, over several paths and through a bend | apply | GE 9.1 · BI 8^ |
+| 8. Four ways to get a slope | 13 | Compare four ways to a slope, and use a nudge as a check | apply | GE A · BI 8^ B^ |
+| 9. Don’t start all the same | 12 | Say why the start weights have to be random, and compare runs fairly | understand | GE 9.1 · BI 7^ |
+| 10. What comes out at the end? | 14 | Choose the end and the cost of a network to fit the question | apply | GE 9.2~ · BI 4^ 5^ |
+| 11. How deep, how wide? | 14 | Choose depth, width and learning rate for a first try | analyse or create | GE 9.3 · BI 6^ |
+| 12. Boxes of numbers | 14 | Use tensors: shape, type, copy or view, and the graphics card | apply | GE 10.1 · BI A^ |
+| 13. The slope for free | 13 | Let PyTorch work out slopes, and keep them clean | apply | GE 10.1 · BI 8^ |
+| 14. Five lines that train | 13 | Write the five lines of a training loop | apply | GE 10.2 10.3 |
+| 15. Stack the layers | 13 | Stack layers, count their weights, and write a module of your own | apply | GE 10.3 10.6 |
+| 16. A handful at a time | 13 | Feed a network in batches with a dataset and a loader | apply | GE 10.4 |
+| 17. Is it any good yet? | 13 | Test a network properly while it trains | apply | GE 10.5 |
+| 18. Two ways in, two ways out | 14 | Build networks with several inputs, a shortcut or several answers | apply | GE 10.6 |
+| 19. From photo to answer | 14 | Build a classifier for photos, and turn its scores into an answer | apply | GE 10.7 |
+| 20. Let the search learn | 14 | Let a search program choose the settings, and break off hopeless tries | apply | GE 10.8 · BI 1^ |
+| 21. Keep it, and load it safely | 13 | Save a network with everything it needs, load it safely, and speed it up | apply | GE 10.9 10.10~ |
+| 22. The signal that dies | 13 | Explain why the signal dies or explodes in deep networks | understand | GE 11.1 · BI 9^ |
+| 23. Start with the right size | 13 | Choose start weights by the number of inputs and the bend | apply | GE 11.1 · BI 7^ |
+| 24. Neurons that die | 13 | Spot dead neurons, and choose a bend | analyse or create | GE 11.1 |
+| 25. Keep every layer level | 15 | Work out batch normalisation by hand, in training and in use | apply | GE 11.1 · BI 7^ |
+| 26. A layer of its own, and a leash | 13 | Tell layer from batch normalisation, and clip slopes | apply | GE 11.1 · BI 7^ |
+| 27. Roll, don’t walk | 14 | Work out momentum, and say where it helps | apply | GE 11.3 · BI 7^ |
+| 28. Every weight its own step | 14 | Work out RMSProp and Adam, and choose an optimizer | apply | GE 11.3 · BI 7^ |
+| 29. Fast first, gentle later | 14 | Plan the learning rate over time, and find its top speed | apply | GE 11.4 · BI 7^ |
+| 30. Somebody is always missing | 14 | Use dropout and other leashes, and get the scale right | apply | GE 11.5 · BI 9^ |
+| 31. Ask a hundred times | 13 | Ask a network many times, and read the spread | apply | GE 11.5 · BI 9^ |
+| 32. Read the curve, change one thing | 15 | Read learning curves, and choose the next single change | analyse or create | GE 11.6 · BI 9^ |
+| 33. Why not connect everything? | 13 | Say why dense layers fail for photos, and what windows do better | understand | GE 12.1 12.2 · BI 10^ |
+| 34. A small window that slides | 14 | Slide a window by hand, and count a layer’s weights | apply | GE 12.2 · BI 10^ |
+| 35. Edges, steps and sizes | 14 | Work out sizes from padding, window and stride | apply | GE 12.2 · BI 10^ |
+| 36. Many filters, many channels | 14 | Work with stacks of maps, and with windows of one dot | apply | GE 12.2 · BI 10^ |
+| 37. Keep only the strongest | 13 | Pool a map by hand, and say what it gains and loses | apply | GE 12.3 12.4 · BI 10^ |
+| 38. Build your own CNN | 15 | Build a small CNN, and work out how much it sees | apply | GE 12.5 · BI 10^ |
+| 39. Will it fit? | 13 | Work out weights, work and memory of a CNN | apply | GE 12.2 |
+| 40. From LeNet to Inception | 13 | Say what LeNet, AlexNet, VGG and GoogLeNet each added | understand | GE 12.5 · BI 1^ |
+| 41. The shortcut | 13 | Explain what a shortcut makes easy, and build one | understand | GE 12.5 12.6~ · BI 9^ |
+| 42. Cheaper windows | 14 | Compare cheaper kinds of layers, and choose a network for the board | analyse or create | GE 12.5 12.7 |
+| 43. More pictures from the same pictures | 13 | Vary photos so that the label stays right | apply | GE 12.5 12.8 · BI 9^ |
+| 44. Borrow somebody’s eyes | 15 | Fine-tune a borrowed network on few photos | apply | GE 11.2 12.8 · BI 6^ |
+| 45. What is it looking at? | 12 | Find out what a network looks at, and set it a trap | analyse or create | BI 10^ |
+| 46. A box around the bottle | 13 | Describe a box by numbers, and price its error fairly | apply | GE 12.9 · BI 10^ |
+| 47. How much do two boxes agree? | 13 | Work out IoU and GIoU | apply | GE 12.9 · BI 10^ |
+| 48. Slide it once | 13 | Say how one pass can replace a sliding network | understand | GE 12.10 · BI 10^ |
+| 49. One bottle, five boxes | 12 | Tidy up overlapping boxes with NMS, and know its limits | apply | GE 12.10 · G11 · BI 10^ |
+| 50. A grid that guesses boxes | 14 | Read what a YOLO cell says | apply | GE 12.10 · G11 |
+| 51. What’s a good detector? | 14 | Work out average precision by hand, and read mAP with care | apply | GE 12.10 |
+| 52. Far away is small | 14 | Work out how far a detector sees, and choose lens and input size | analyse or create | GE 12.10 · G10 |
+| 53. From a box to a place on the water | 14 | Turn a box into bearing and distance, with an error | apply | G10 |
+| 54. Which detector, and may I? | 13 | Choose a detector by sight, speed and licence | analyse or create | GE 12.10 · G11 |
+| 55. Same bottle, next picture | 14 | Follow bottles from photo to photo with a filter and an assignment | apply | GE 12.11 |
+| 56. Every dot gets a name | 14 | Say what a mask adds, and how a network draws it | understand | GE 12.12 · BI 10^ |
+| 57. Day, dusk, glare | 14 | Find out where a detector fails: light, water, place | analyse or create | G10 G11 |
+| 58. Plan your photos | 14 | Plan photos and labels by a table | analyse or create | G10 G11 |
+| 59. The exam before the program | 14 | Write the exam before training | analyse or create | G10 G11 |
+| 60. Small computer, fast enough | 15 | Fit a network onto a small computer, and work out the reaction time | apply | GE 10.10~ B^ · G11 |
+| 61. Copy yesterday first | 13 | Set up a forecast that everything else has to beat | apply | GE 13^ |
+| 62. A memory with doors | 14 | Say how a network remembers, and what its doors do | understand | GE 13^ · BI 12^ |
+| 63. Every word gets a place | 13 | Explain embeddings and tokens, and compare two places | understand | GE 14^ · BI 12^ |
+| 64. Ask, and listen to whoever fits | 14 | Work out attention by hand | apply | GE 14^ · BI 12^ |
+| 65. Everybody looks at everybody | 14 | Read a transformer block | understand | GE 15^ · BI 12^ |
+| 66. Guess the next word | 14 | Say how language models learn, and why they make things up | understand | GE 15^ · BI 12^ |
+| 67. A photo in pieces | 14 | Explain how a transformer sees a photo and finds boxes | understand | GE 16^ 17^ · BI 12^ |
+| 68. Type what you’re looking for | 13 | Say how photos and words share one space, and use that for labelling | understand | GE 16^ · BI 12^ |
+| 69. Through the narrow door | 13 | Use an autoencoder as an alarm for what’s never been seen | understand | GE 18^ · BI 16^ 19^ |
+| 70. A picture out of noise | 14 | Compare VAE, GAN and diffusion | understand | GE 18^ · BI 17^ 19^ 20^ |
+| 71. Paid at the end | 14 | Work out returns and Q-learning on a small map | understand | GE 19^ |
+| 72. When the table gets too big | 14 | Say how networks learn to act, and why the simulator comes first | understand | GE 19^ |
+| 73. News from the neighbours | 13 | Pass messages along a graph by hand, and spot over-smoothing | understand | BI 11^ 13^ |
+| 74. Left or right, never the middle | 13 | Predict several answers at once, with a mixture or a flow | understand | BI 3^ 6^ 14^ 15^ 18^ |
+| 75. The debris detector, start to finish | 15 | Carry a detector from the photos to a message the boat can steer by | analyse or create | GE 12.10 · G10 G11 · BI C^ |
 
 #### Unit 16: A boat you can trust
 

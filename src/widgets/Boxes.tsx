@@ -1,5 +1,5 @@
 import { useState, type KeyboardEvent, type PointerEvent } from 'react'
-import { boxesAt, boxesSolved, type Box, type BoxesSetup } from '../engine/see'
+import { bottleIn, boxesAt, boxesSolved, type Box, type BoxesSetup } from '../engine/see'
 import { Bottle, Water } from './Bottle'
 import { Readout } from './Readout'
 
@@ -7,6 +7,7 @@ const K = 34, snap = (v: number) => Math.round(v * 4) / 4
 /** Draw a box round the bottle, or push one over another: how much do they agree? */
 export function Boxes({ params: p }: { params: Omit<BoxesSetup, 'sliders'> }) {
   const [box, setBox] = useState<Box>(p.start), [vals, setVals] = useState({}), { out } = boxesAt(p, box), [a, b, c, d] = box, t = p.truth, clip = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, snap(v))), [grab, setGrab] = useState<[number, number]>([0, 0])
+  const bottle = p.bottle === undefined ? undefined : bottleIn(t, p.bottle)
   const both: Box = [Math.max(a, t[0]), Math.max(b, t[1]), Math.min(c, t[2]), Math.min(d, t[3])]
   const act = (kind: 'move' | 'low' | 'high', x: number, y: number) => setBox(kind === 'move' ? (() => { const l = clip(x, 0, 10 - (c - a)), u = clip(y, 0, 7 - (d - b)); return [l, u, l + c - a, u + d - b] })() : kind === 'low' ? [clip(x, 0, c - 0.5), clip(y, 0, d - 0.5), c, d] : [a, b, clip(x, a + 0.5, 10), clip(y, b + 0.5, 7)])
   const at = (e: PointerEvent<SVGGElement>): [number, number] => { const r = e.currentTarget.ownerSVGElement!.getBoundingClientRect(); return [((e.clientX - r.left) / r.width) * 10, ((e.clientY - r.top) / r.height) * 7] }
@@ -21,7 +22,7 @@ export function Boxes({ params: p }: { params: Omit<BoxesSetup, 'sliders'> }) {
     <div className="plot">
       <svg viewBox="0 0 340 238" role="group" aria-label={`Overlap ${Math.round(100 * out.iou)} percent`}>
         <Water w={340} h={238} id="boxes-water" />
-        {p.bottle !== undefined && <Bottle x={((t[0] + t[2]) / 2) * K} y={((t[1] + t[3]) / 2) * K} h={Math.min(((t[3] - t[1]) * K) / Math.max(0.36, Math.abs(Math.cos((p.bottle * Math.PI) / 180)) + 0.34 * Math.abs(Math.sin((p.bottle * Math.PI) / 180))), ((t[2] - t[0]) * K) / Math.max(0.36, Math.abs(Math.sin((p.bottle * Math.PI) / 180)) + 0.34 * Math.abs(Math.cos((p.bottle * Math.PI) / 180))))} turn={p.bottle} />}
+        {bottle && <Bottle x={bottle.x * K} y={bottle.y * K} h={bottle.h * K} turn={p.bottle} />}
         {!p.hide && out.inter > 0 && <rect x={both[0] * K} y={both[1] * K} width={(both[2] - both[0]) * K} height={(both[3] - both[1]) * K} fill="var(--plot-3)" fillOpacity={0.35} />}
         {!p.hide && <rect x={t[0] * K} y={t[1] * K} width={(t[2] - t[0]) * K} height={(t[3] - t[1]) * K} fill="none" stroke="var(--plot-2)" strokeWidth={2.6} strokeDasharray="7 4" />}
         <g {...hold('move', [a, b])} aria-label="The box. Arrow keys move it."><rect x={a * K} y={b * K} width={(c - a) * K} height={(d - b) * K} fill="var(--plot-1)" fillOpacity={0.12} stroke="var(--plot-1)" strokeWidth={2.8} /></g>

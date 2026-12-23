@@ -29,7 +29,7 @@ export function Kernel({ params: p }: { params: KernelParams }) {
   const tap = (q: number) => p.edit && setKernel(kernel.map((v, n) => (n === q ? (v === 0 ? 1 : v === 1 ? -1 : 0) : v)))
   return (
     <div className="plot">
-      {p.pick && <div className="chips">{p.pick.map((q) => <button key={q.name} type="button" className="chip" aria-pressed={q.kernel.join() === kernel.join()} onClick={() => setKernel(q.kernel)}>{q.name}</button>)}</div>}
+      {p.pick && <div className="chips" style={{ margin: '8px 0' }}>{p.pick.map((q) => <button key={q.name} type="button" className="chip" aria-pressed={q.kernel.join() === kernel.join()} onClick={() => setKernel(q.kernel)}>{q.name}</button>)}</div>}
       <svg viewBox="0 0 340 182" role="group" aria-label={`The picture, and the map the window makes: ${m.length} by ${m[0].length}`}>
         <Map m={photo} x={2} y={2} size={162} top={1.15} on={{ i: i * s.stride - s.pad, j: j * s.stride - s.pad, k: k.length }} onPick={(a, b) => { const c = (k.length - 1) / 2; setAt([Math.max(0, Math.min(m.length - 1, Math.round((a - c + s.pad) / s.stride))), Math.max(0, Math.min(m[0].length - 1, Math.round((b - c + s.pad) / s.stride)))]) }} label={PHOTOS[p.photo].name} />
         <Map m={m} x={176} y={2} size={162} top={top} on={{ i, j, k: 1 }} onPick={(a, b) => setAt([a, b])} label={`the map: ${m.length} × ${m[0].length}`} />

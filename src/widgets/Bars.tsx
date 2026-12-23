@@ -84,7 +84,7 @@ export function Bars({ params }: { params: BarsParams }) {
           )
         })}
       </svg>
-      {params.unit && <div className="caption">{params.unit}</div>}
+      {params.unit && params.unit !== '%' && <div className="caption">{params.unit}</div>}
       {frame.note && <div className="caption">{frame.note}</div>}
     </div>
   )

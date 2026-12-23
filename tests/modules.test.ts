@@ -90,6 +90,12 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
     }
   })
 
+  it('words to pick from are marked as such: a written blank accepts everything on its list', () => {
+    // Three words for every blank looks like a choice, so such a step needs `pick` unless the words really mean the same.
+    const same = ['math-u3-l1-s14']
+    for (const s of steps) if (s.type === 'cloze' && !s.pick && s.blanks.length > 1) expect(s.blanks.every((b) => b.length === 3) && !same.includes(s.id), s.id).toBe(false)
+  })
+
   it('every lesson follows the recipe', () => {
     for (const l of lessons) {
       expect(l.minutes, l.id).toBeGreaterThanOrEqual(8)
@@ -137,6 +143,7 @@ describe.each(ids.filter((id) => Object.keys(filesOf(id)).length))('%s content',
   it('plots name real models, sliders that do something, and at most three curves', () => {
     const plots = steps.flatMap((s) => ('diagram' in s && s.diagram?.widget === 'plot' ? [{ id: s.id, p: s.diagram.params as Record<string, any> }] : []))
     for (const { id, p } of plots) {
+      if (p.second) expect(MODELS[p.model as keyof typeof MODELS]({ ...p.set }).second?.length, `${id}: a second panel needs a second curve`).toBeGreaterThan(1)
       const model = MODELS[p.model as keyof typeof MODELS]
       expect(model, id).toBeTypeOf('function')
       expect((p.curves ?? []).length, id).toBeLessThanOrEqual(3)

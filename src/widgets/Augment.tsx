@@ -29,7 +29,7 @@ export function Augment({ params: p }: { params: AugmentSetup }) {
           {c.noise > 0 && Array.from({ length: 500 }, (_, i) => <rect key={i} x={(i * 137.5 + n * 31) % 340} y={(i * 73.3 + n * 17) % 214} width={2.4} height={2.4} fill={i % 2 ? '#fff' : '#000'} fillOpacity={c.noise} />)}
         </g>
       </svg>
-      <div className="chips">{p.changes.map((q, i) => <button key={q.name} type="button" className="chip" aria-pressed={on[i]} onClick={() => tap(i)}>{q.name}</button>)}</div>
+      <div className="chips" style={{ margin: '8px 0' }}>{p.changes.map((q, i) => <button key={q.name} type="button" className="chip" aria-pressed={on[i]} onClick={() => tap(i)}>{q.name}</button>)}</div>
       <div className="row" style={{ gap: 8, marginTop: 10 }}><button type="button" className="btn small primary" disabled={!on.some(Boolean)} onClick={() => setN(n + 1)}>Another picture</button></div>
       <div className="plot-read" aria-live="polite"><Goal goal={p.goal} solved={augmentSolved(p, on)} />{last >= 0 && <div><span>{p.changes[last].name}: {p.changes[last].why}</span></div>}</div>
     </div>

@@ -11,7 +11,7 @@ export function Squeeze({ params: p }: { params: SqueezeParams }) {
   const [vals, setVals] = useState(() => startValues(p.sliders ?? [])), [of, setOf] = useState(0), { s, codes, back, errors, out } = squeezeAt(p, vals, of), top = Math.max(...codes.map(Math.abs), 1), far = Math.max(...errors, s.bar) * 1.05
   return (
     <div className="plot">
-      <div className="chips">{SHOTS.map((q, i) => <button key={q.name} type="button" className="chip" aria-pressed={of === i} onClick={() => setOf(i)}>{q.name}</button>)}</div>
+      <div className="chips" style={{ margin: '8px 0' }}>{SHOTS.map((q, i) => <button key={q.name} type="button" className="chip" aria-pressed={of === i} onClick={() => setOf(i)}>{q.name}</button>)}</div>
       <svg viewBox="0 0 340 134" role="img" aria-label={`Rebuilt with an error of ${num(out.error, 0)}`}>
         <Shot at={SHOTS[of].at} size={112} x={3} y={3} /><Shot at={back} size={112} x={225} y={3} />
         {codes.map((c, i) => { const h = 112 / Math.max(6, codes.length); return <rect key={i} x={c < 0 ? 170 + (44 * c) / top : 170} y={3 + i * h + 56 - (codes.length * h) / 2} width={(44 * Math.abs(c)) / top} height={h - 1.6} rx={2} fill={c < 0 ? 'var(--plot-2)' : 'var(--plot-3)'} /> })}

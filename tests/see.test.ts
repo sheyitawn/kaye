@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { boxesAt, cellsAt, farAt, iou, kernelGoal, kernelMatch, layersAt, lookAt, nmsAt, outSize, PHOTOS, poolAt, rankedAt, sightAt, slide, type Box } from '../src/engine/see'
+import { bottleBox, bottleIn, boxesAt, cellsAt, farAt, iou, kernelGoal, kernelMatch, layersAt, lookAt, nmsAt, outSize, PHOTOS, poolAt, rankedAt, sightAt, slide, type Box } from '../src/engine/see'
 import { attendAt, augmentGoal, badgeAt, bestRoute, fitTogether, flatQ, guessClean, LEARNER, maskAt, noiseAt, shapesAt, squeezeAt, stillThere, trip } from '../src/engine/seeMore'
 import { seeded } from '../src/engine/filters'
 
@@ -27,6 +27,11 @@ describe('windows and layers', () => {
 })
 
 describe('boxes', () => {
+  it('draws the bottle so that it fills its box', () => {
+    const t: Box = [3, 1.5, 7, 5], b = bottleIn(t, 50), q = bottleBox(b.x, b.y, b.h, 50)
+    expect(q[0]).toBeGreaterThanOrEqual(3 - 1e-9); expect(q[1]).toBeGreaterThanOrEqual(1.5 - 1e-9); expect(q[2]).toBeLessThanOrEqual(7 + 1e-9); expect(q[3]).toBeLessThanOrEqual(5 + 1e-9)
+    expect(iou(t, q).iou).toBeGreaterThan(0.95)
+  })
   it('measures overlap', () => { expect(iou([0, 0, 4, 4], [2, 0, 6, 4]).iou).toBeCloseTo(1 / 3); expect(iou([0, 0, 2, 2], [4, 0, 6, 2])).toMatchObject({ iou: 0 }); expect(iou([0, 0, 2, 2], [4, 0, 6, 2]).giou).toBeCloseTo(-1 / 3); expect(boxesAt({ truth: [1, 1, 3, 3] }, [1, 1, 3, 3]).out.iou).toBe(1) })
   it('keeps the surest of the boxes that agree', () => {
     const b = (x: number): Box => [x, 0, x + 2, 2], p = { things: [b(0), b(5)], guesses: [{ box: b(0), score: 0.9, of: 0 }, { box: b(0.2), score: 0.8, of: 0 }, { box: b(5), score: 0.7, of: 1 }, { box: b(8), score: 0.2, of: -1 }] }

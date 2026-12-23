@@ -724,3 +724,105 @@ The corrections listed for units 5 to 10 were looked up on the pages as well. Th
 **Worth judging.** Sixty-two lessons is a lot. The route through them is the order of a project, not the order of the book. If you want to get to the pictures sooner, lessons 1 to 38 are what unit 15 builds on; 39 to 61 can wait.
 
 **Episode.** "Past questions", 9 minutes, 6 chapters: ten thousand pictures and no mistake, the curve that touched every dot, the exam paper in the drawer, two million letters in 1936, ninety-nine percent right and no bottle found, and what happens after the good mark. Speech recognition caught 77% of the words. The exam with past questions and the program that always says "water" are illustrations, marked as such in `reviewNotes`; the poll of 1936 follows the book.
+
+## Unit 15, Vision for floating debris
+
+75 lessons, 1016 minutes, 849 steps, 238 cards, 42 problems with full solutions, 63 reading chunks.
+
+| Objective | Lesson | Tested by | Cards | Problem |
+| --- | --- | --- | --- | --- |
+| Say what a neuron works out, and read its weights | l1 | predict (neuron), typed (number), match, mcq, typed, multi | 3 | m1-p350 |
+| Correct a neuron by the perceptron rule, and say when that ends | l2 | predict (nudge), typed (number), order, multi, typed | 3 | m1-p350 |
+| Explain what a hidden layer adds, with exclusive or | l3 | predict (neuron), mcq, typed (number), predict (playground), cloze, typed | 3 | m1-p351 |
+| Say why there has to be a bend between two layers, and build a curve from hinges | l4 | typed (number), predict (hinges), mcq, predict (plot), match, typed, sort | 3 | m1-p351 |
+| Work out a dense layer as a matrix product and count its weights | l5 | predict (shapes), typed (number), match, typed, predict (layers), multi | 3 | m1-p351 |
+| Go forward and back through one neuron by hand | l6 | predict (blame), typed (number), match, mcq, order | 3 | m1-p352 |
+| Send blame back through a layer, over several paths and through a bend | l7 | typed (number), predict (blame), mcq, cloze, predict (playground), multi | 3 | m1-p352 |
+| Compare four ways to a slope, and use a nudge as a check | l8 | predict (plot), typed (number), match, typed, multi | 3 | m1-p352 |
+| Say why the start weights have to be random, and compare runs fairly | l9 | predict (playground), typed (number), mcq, typed, multi, cloze | 3 | m1-p353 |
+| Choose the end and the cost of a network to fit the question | l10 | sort, mcq, typed (number), predict (plot), typed | 3 | m1-p354 |
+| Choose depth, width and learning rate for a first try | l11 | mcq, predict (playground), typed (number), sort, typed | 3 | m1-p355 |
+| Use tensors: shape, type, copy or view, and the graphics card | l12 | typed, typed (number), predict (shapes), mcq, sort | 4 | m1-p356 |
+| Let PyTorch work out slopes, and keep them clean | l13 | typed (number), match, predict (plot), order, mcq, typed | 3 | m1-p357 |
+| Write the five lines of a training loop | l14 | typed (number), order, mcq, match, predict (playground), typed, multi | 3 | m1-p357 |
+| Stack layers, count their weights, and write a module of your own | l15 | typed (number), predict (layers), cloze, mcq, typed, sort | 3 | m1-p355 |
+| Feed a network in batches with a dataset and a loader | l16 | typed (number), order, predict (plot), match, mcq, typed | 3 | m1-p357 |
+| Test a network properly while it trains | l17 | sort, typed (number), predict (plot), multi, typed | 3 | m1-p357 |
+| Build networks with several inputs, a shortcut or several answers | l18 | typed (number), mcq, predict (blame), multi, typed | 3 | m1-p354 |
+| Build a classifier for photos, and turn its scores into an answer | l19 | typed (number), predict (softmax), match, order, typed | 4 | m1-p354 |
+| Let a search program choose the settings, and break off hopeless tries | l20 | predict (plot), mcq, typed (number), order, typed | 3 | m1-p358 |
+| Save a network with everything it needs, load it safely, and speed it up | l21 | order, mcq, multi, typed (number), match, typed | 3 | m1-p358 |
+| Explain why the signal dies or explodes in deep networks | l22 | typed (number), predict (plot), mcq, sort, typed | 3 | m1-p353 |
+| Choose start weights by the number of inputs and the bend | l23 | typed (number), match, predict (plot), multi, typed | 3 | m1-p353 |
+| Spot dead neurons, and choose a bend | l24 | typed (number), predict (playground), predict (plot), match, sort, typed | 3 | m1-p352 |
+| Work out batch normalisation by hand, in training and in use | l25 | typed (number), predict (plot), mcq, sort, typed | 3 | m1-p359 |
+| Tell layer from batch normalisation, and clip slopes | l26 | typed (number), sort, predict (race), order, mcq, typed | 3 | m1-p359 |
+| Work out momentum, and say where it helps | l27 | typed (number), predict (plot), predict (race), mcq, match, typed | 3 | m1-p360 |
+| Work out RMSProp and Adam, and choose an optimizer | l28 | typed (number), predict (race), match, mcq, typed | 3 | m1-p360 |
+| Plan the learning rate over time, and find its top speed | l29 | typed (number), match, predict (plot), order, typed | 4 | m1-p360 |
+| Use dropout and other leashes, and get the scale right | l30 | predict (dropout), typed (number), mcq, predict (playground), sort, typed | 3 | m1-p361 |
+| Ask a network many times, and read the spread | l31 | typed (number), predict (dropout), sort, mcq, multi, typed | 3 | m1-p361 |
+| Read learning curves, and choose the next single change | l32 | match, order, predict (plot), sort, mcq, typed | 4 | m1-p362 |
+| Say why dense layers fail for photos, and what windows do better | l33 | typed (number), mcq, match, predict (layers), sort, typed | 3 | m1-p364 |
+| Slide a window by hand, and count a layer’s weights | l34 | typed (number), predict (kernel), match, mcq, typed | 4 | m1-p363 |
+| Work out sizes from padding, window and stride | l35 | typed (number), predict (kernel), match, predict (plot), mcq, typed | 3 | m1-p363 |
+| Work with stacks of maps, and with windows of one dot | l36 | typed (number), order, predict (layers), sort, cloze, typed | 3 | m1-p364 |
+| Pool a map by hand, and say what it gains and loses | l37 | typed (number), predict (pool), sort, mcq, typed | 3 | m1-p363 |
+| Build a small CNN, and work out how much it sees | l38 | predict (layers), typed (number), predict (sight), order, mcq, typed | 3 | m1-p364 |
+| Work out weights, work and memory of a CNN | l39 | typed (number), predict (layers), match, multi, typed | 3 | m1-p365 |
+| Say what LeNet, AlexNet, VGG and GoogLeNet each added | l40 | multi, predict (bars), typed (number), match, mcq, typed | 3 | m1-p366 |
+| Explain what a shortcut makes easy, and build one | l41 | typed (number), predict (plot), mcq, sort, typed | 3 | m1-p366 |
+| Compare cheaper kinds of layers, and choose a network for the board | l42 | typed (number), predict (layers), match, sort | 3 | m1-p366 |
+| Vary photos so that the label stays right | l43 | predict (augment), sort, mcq, typed (number), multi, typed | 3 | m1-p367 |
+| Fine-tune a borrowed network on few photos | l44 | mcq, order, predict (plot), match, multi, typed | 4 | m1-p367 |
+| Find out what a network looks at, and set it a trap | l45 | match, mcq, predict (bars), typed (number), sort, cloze, typed | 3 | m1-p368 |
+| Describe a box by numbers, and price its error fairly | l46 | typed (number), predict (boxes), mcq, sort, typed | 3 | m1-p369 |
+| Work out IoU and GIoU | l47 | typed (number), predict (boxes), sort, match, typed | 3 | m1-p369 |
+| Say how one pass can replace a sliding network | l48 | typed (number), predict (plot), mcq, cloze, order, typed | 3 | m1-p370 |
+| Tidy up overlapping boxes with NMS, and know its limits | l49 | order, predict (nms), match, typed (number), sort, multi, typed | 3 | m1-p370 |
+| Read what a YOLO cell says | l50 | typed (number), predict (cells), match, mcq, typed | 3 | m1-p370 |
+| Work out average precision by hand, and read mAP with care | l51 | typed (number), predict (ranked), sort, typed, mcq | 3 | m1-p371 |
+| Work out how far a detector sees, and choose lens and input size | l52 | typed (number), predict (far), match, mcq, sort, typed | 3 | m1-p372 |
+| Turn a box into bearing and distance, with an error | l53 | typed (number), predict (look), sort, mcq, typed | 3 | m1-p372 |
+| Choose a detector by sight, speed and licence | l54 | match, predict (bars), mcq, sort, order, typed (number), typed | 3 | m1-p373 |
+| Follow bottles from photo to photo with a filter and an assignment | l55 | order, predict (badge), typed (number), sort, cloze, typed | 3 | m1-p374 |
+| Say what a mask adds, and how a network draws it | l56 | sort, predict (mask), typed (number), cloze, mcq, typed | 3 | m1-p375 |
+| Find out where a detector fails: light, water, place | l57 | predict (plot), match, typed (number), multi, order, typed | 3 | m1-p376 |
+| Plan photos and labels by a table | l58 | typed (number), multi, predict (piles), sort, typed | 3 | m1-p376 |
+| Write the exam before training | l59 | sort, typed (number), predict (plot), order, mcq | 3 | m1-p377 |
+| Fit a network onto a small computer, and work out the reaction time | l60 | predict (plot), typed (number), sort, mcq, typed | 4 | m1-p373 |
+| Set up a forecast that everything else has to beat | l61 | predict (plot), typed (number), predict (bars), order, sort, typed | 3 | m1-p378 |
+| Say how a network remembers, and what its doors do | l62 | typed (number), predict (plot), match, sort, typed | 4 | m1-p379 |
+| Explain embeddings and tokens, and compare two places | l63 | typed (number), predict (arrows), match, typed, sort | 3 | m1-p380 |
+| Work out attention by hand | l64 | typed (number), predict (attend), order, match, mcq, typed | 3 | m1-p380 |
+| Read a transformer block | l65 | predict (attend), typed (number), predict (shapes), order, sort, typed | 4 | m1-p381 |
+| Say how language models learn, and why they make things up | l66 | predict (softmax), typed (number), sort, multi, typed | 4 | m1-p382 |
+| Explain how a transformer sees a photo and finds boxes | l67 | typed (number), sort, predict (bars), match, mcq, typed | 3 | m1-p383 |
+| Say how photos and words share one space, and use that for labelling | l68 | typed (number), predict (attend), multi, order, match, typed | 3 | m1-p384 |
+| Use an autoencoder as an alarm for what’s never been seen | l69 | predict (squeeze), mcq, typed (number), match, typed | 3 | m1-p385 |
+| Compare VAE, GAN and diffusion | l70 | typed (number), sort, predict (noise), match, typed | 4 | m1-p386 |
+| Work out returns and Q-learning on a small map | l71 | match, typed (number), predict (bars), predict (learner), sort, typed | 4 | m1-p387 |
+| Say how networks learn to act, and why the simulator comes first | l72 | match, typed (number), sort, mcq, multi, typed | 4 | m1-p388 |
+| Pass messages along a graph by hand, and spot over-smoothing | l73 | sort, typed (number), predict (plot), match, multi, typed | 3 | m1-p389 |
+| Predict several answers at once, with a mixture or a flow | l74 | typed (number), predict (bars), match, predict (plot), sort, typed | 3 | m1-p390 |
+| Carry a detector from the photos to a message the boat can steer by | l75 | order, match, predict (bars), typed (number), predict (plot), sort | 3 | m1-p391 |
+
+**Changed from the plan.** The unit grew from fourteen lessons to seventy-five, about seventeen hours. It covers chapters 9 to 19 and both appendices of Géron’s book, and the parts of Bishop & Bishop that the plan sends here: networks, training, convolution, attention, graphs, autoencoders, mixtures and flows. Géron’s chapter 17 is only a pointer to the web in the printed book, so it has no lesson. Against the plan, the detectors are those of December 2026 (YOLO26 and RF-DETR), and lesson 54 is as much about their licences as about their speed.
+
+**New in the app.** Twenty-five diagrams: `neuron`, `nudge` (the perceptron, patch by patch), `playground` (a small network that really trains while you watch), `hinges` (bend a line with your own corners), `shapes`, `layers` (stack layers and see weights, memory and field of view), `blame` (backpropagation on a graph, step by step), `race` (four optimizers downhill), `dropout`, `kernel` (set the nine numbers of a window yourself), `pool`, `sight`, `augment`, `boxes` (draw one, push one, read the overlap), `nms`, `cells`, `ranked` (precision, recall and AP from one list), `far` (dots on a bottle at a distance), `look` (from a box to a place on the water), `badge` (tracking), `mask`, `attend`, `squeeze` (an autoencoder), `noise` (diffusion) and `learner` (Q-learning on a small harbour). They compute what they show: small networks, kernels, filters and tables run in the app. With them come 23 plot models.
+
+**Also changed: fill-in questions.** The proofreading brought up an old mistake. In units 13 and 14 I had listed wrong words beside the right one for each gap, as if they were choices, but the app took every word on the list as correct. Twenty-six questions there, and nine in this unit, now show the words to tap, and only the right one counts. Questions in the other units accept typed answers as before; their lists were read through again and hold only real alternatives.
+
+**Proofreading.** Five separate readers went through the lessons and problems; the reading guide is still with a sixth. Their task was to recompute the numbers and to compare the texts with the books. They found about 150 points, among them real mistakes: a distance the wrong way round, a wrong claim about tanh, orders with more than one right answer, a puzzle whose easiest solution taught the opposite of its lesson. All were corrected or, in a few cases, decided against with a reason.
+
+**Numbers.** All 138 number answers and 55 further figures were worked out a second time by a separate script. All 92 puzzles were solved in the running app. The PyTorch in the lessons was read through and compared with the current documentation where it matters, but not run: there is no Python on this computer.
+
+**Slips found in the books, checked on the printed pages.** Géron, p. 335: EfficientNet’s third factor is printed as 1.1; the paper has 1.15, and only that comes near the rule on the same page. Géron, p. 573: the range of a signed 64-bit number is printed as −2³² to 2³² − 1; it is −2⁶³ to 2⁶³ − 1. The reading guide has you find both. Géron, p. 323, gives 17% as AlexNet’s error in the competition of 2012; the paper has 15.3% there (seven networks averaged), and 17.0% for the photos of 2010. The lesson uses 15.3%.
+
+**Sources that could not be read.** The paper on the FloW photos sits on a site that refuses automated reading. Its numbers come from a later paper that uses the photos (Li et al. 2023), and the lessons say so. The photos themselves are given out on request, without a stated licence.
+
+**Limits.** The small networks in the diagrams learn made-up patches, not photos. Transformers, diffusion, graphs and learning by reward get enough to understand and judge them, not enough to build large ones.
+
+**Worth judging.** For your boat, lessons 1 to 60 and 75 are the path. Lessons 61 to 74 follow the books further than a debris detector needs; they can wait.
+
+**Episode.** "The wolf in the snow", 11 minutes, 6 chapters: a list of a million numbers, a painted wall seen through paper tubes, who told whom, the snow behind the wolf, a bottle six dots wide, and why the camera can’t be trusted on its own. Speech recognition caught 80% of the words. The wall, the paper tubes and the bottle photos from the pier are illustrations, marked as such in `reviewNotes`; the dates and shares follow the books and papers listed with the episode.

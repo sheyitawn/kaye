@@ -22,6 +22,18 @@ describe('one neuron', () => {
   })
 })
 
+describe('news and bends', () => {
+  it('carries news one neighbour further per round, and too many rounds make all alike', () => {
+    for (const rounds of [0, 1, 3, 7]) expect(M.gossip({ rounds, listen: 0.4 }).out.heard).toBe(rounds + 1)
+    expect(M.gossip({ rounds: 1, listen: 0.5 }).line.slice(0, 2)).toEqual([[1, 50], [2, 25]])
+    expect(M.gossip({ rounds: 200, listen: 0.5 }).out.spread).toBeLessThan(2); expect(M.gossip({ rounds: 200, listen: 0 }).out.spread).toBe(100)
+  })
+  it('bends one bell into two without losing any chance', () => {
+    for (const push of [0, 1, 3]) for (const steep of [0.5, 1, 3]) expect(M.pushed({ push, steep }).out.area, `${push} ${steep}`).toBeCloseTo(1, 2)
+    expect(M.pushed({ push: 0 }).out).toMatchObject({ apart: 0, dip: 100 }); expect(M.pushed({ push: 3, steep: 3 }).out.dip).toBeLessThan(30)
+  })
+})
+
 describe('forwards and backwards', () => {
   it('knows the slope of every bend', () => {
     for (const n of BEND_NAMES) for (const z of [-2.3, -0.4, 0.7, 1.9]) if (n !== 'step') expect(BENDS[n].d(z), `${n} at ${z}`).toBeCloseTo((BENDS[n].f(z + 1e-5) - BENDS[n].f(z - 1e-5)) / 2e-5, 4)

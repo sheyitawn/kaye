@@ -106,6 +106,18 @@ export function iou(a: Box, b: Box) {
 }
 export interface BoxesSetup extends Pic { truth: Box; start: Box; /** Draws the bottle that the true box belongs to, turned by so many degrees. */ bottle?: number; /** The true box itself is hidden. */ hide?: boolean; /** The box keeps its size and can only be moved. */ fixed?: boolean }
 export const boxesAt = (p: Pick<BoxesSetup, 'truth'>, b: Box) => { const q = iou(p.truth, b), mid = Math.hypot((b[0] + b[2] - p.truth[0] - p.truth[2]) / 2, (b[1] + b[3] - p.truth[1] - p.truth[3]) / 2); return { out: { iou: q.iou, giou: q.giou, inter: q.inter, union: q.union, area: areaOf(b), mid } as Set } }
+/** Corners of the drawn bottle (one high, middle at 0): bottom, shoulders, cap. */
+const OUTLINE = [[-0.17, 0.5], [0.17, 0.5], [0.17, -0.16], [-0.17, -0.16], [-0.08, -0.5], [0.08, -0.5]]
+/** How far a bottle of that height reaches when it's turned to the left by so many degrees. */
+export function bottleBox(x: number, y: number, h: number, turn: number): Box {
+  const a = (-turn * Math.PI) / 180, at = OUTLINE.map(([u, v]) => [x + h * (u * Math.cos(a) - v * Math.sin(a)), y + h * (u * Math.sin(a) + v * Math.cos(a))]), xs = at.map((q) => q[0]), ys = at.map((q) => q[1])
+  return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]
+}
+/** The largest bottle with that turn that fits into a box, in its middle. */
+export function bottleIn(t: Box, turn: number) {
+  const q = bottleBox(0, 0, 1, turn), h = Math.min((t[2] - t[0]) / (q[2] - q[0]), (t[3] - t[1]) / (q[3] - q[1]))
+  return { x: (t[0] + t[2]) / 2 - (h * (q[0] + q[2])) / 2, y: (t[1] + t[3]) / 2 - (h * (q[1] + q[3])) / 2, h }
+}
 export const boxesSolved = (p: BoxesSetup, b: Box) => met(p.goal, boxesAt(p, b).out, {})
 const halves = (a: number, b: number) => Array.from({ length: Math.floor(4 * (b - a)) + 1 }, (_, i) => a + i / 4)
 export const boxesGoal = (p: BoxesSetup) => judge(boxesSolved(p, p.start), () => {

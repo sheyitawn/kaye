@@ -6227,5 +6227,577 @@
     ],
     "audioUrl": "audio/m1-ep-past-questions.mp3",
     "seconds": 559.2
+  },
+  {
+    "id": "m1-ep-wolf-in-the-snow",
+    "moduleId": "m1",
+    "unitId": "m1-u15",
+    "type": "primer",
+    "title": "The wolf in the snow",
+    "minutes": 11,
+    "preQuestion": "A photo is a long list of numbers. If a bottle drifts a finger to the left, nearly all of them change. How could a program still see the same bottle?",
+    "chapters": [
+      {
+        "title": "A heap of dots",
+        "startLine": 0
+      },
+      {
+        "title": "The painted wall",
+        "startLine": 14
+      },
+      {
+        "title": "Who told you that?",
+        "startLine": 35
+      },
+      {
+        "title": "The wolf in the snow",
+        "startLine": 53
+      },
+      {
+        "title": "Six dots",
+        "startLine": 71
+      },
+      {
+        "title": "Not on its own",
+        "startLine": 85
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "You owe me something. My camera gives me dots. Coloured dots, a whole heap of them. And any small child looks at them and says, bottle. So how does it happen? How does a heap of dots turn into a bottle?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Take a small picture. Three hundred thousand dots. And each dot is three numbers. How much red, how much green, how much blue.",
+        "time": 13.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "So nearly a million numbers.",
+        "time": 22.2
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s all the computer gets. A very long list. Now, somewhere in that list there’s a bottle. What do you tell the program to look for?",
+        "time": 24.19
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well. Something long, with a neck. And a red cap.",
+        "time": 33.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There’s no neck in the list. There’s a two hundred and eleven, and then a two hundred and nine.",
+        "time": 37.37
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then I show it a picture of a bottle, and I say, find me the same numbers.",
+        "time": 44.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And now the bottle drifts a finger to the left.",
+        "time": 51.54
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then all the numbers are different.",
+        "time": 55.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nearly every one, wherever it was. For you, it’s the same bottle. For the list, it’s a stranger.",
+        "time": 58.38
+      },
+      {
+        "speaker": "HOST",
+        "text": "So that’ll never work.",
+        "time": 64.85
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s why it took so long. In nineteen ninety-six, a computer won a game of chess against the world champion. And there was still no program that could reliably tell you if there’s a puppy in the picture.",
+        "time": 66.48
+      },
+      {
+        "speaker": "HOST",
+        "text": "Because we don’t know how we do it ourselves.",
+        "time": 79.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You can’t tell me how you see a bottle. You just see it. And that’s a problem, if you have to write it down. It’s a problem for your boat, too. If she can’t see the bottle, all the rest of it, the steering, the maps, the rules of the road, has nowhere to go.",
+        "time": 83.7
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Have you seen the big paintings on the walls, under the bridges?",
+        "time": 104.84
+      },
+      {
+        "speaker": "HOST",
+        "text": "Sure. Some of them are as long as a bus stop.",
+        "time": 108.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Stand right in front of one, with your nose nearly on it. And now take a piece of paper, roll it up, and look through it.",
+        "time": 112.99
+      },
+      {
+        "speaker": "HOST",
+        "text": "A paper tube. Then I see a piece as big as my hand.",
+        "time": 122.48
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Can you tell me what the painting shows?",
+        "time": 127.45
+      },
+      {
+        "speaker": "HOST",
+        "text": "No chance.",
+        "time": 130.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "But you can answer a very small question. Is it bright at the top and dark at the bottom? Yes or no.",
+        "time": 132.01
+      },
+      {
+        "speaker": "HOST",
+        "text": "That I can do.",
+        "time": 140.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Good. Then walk along the whole wall, up and down, with your tube. And at every place, you ask that one question. And you make a little cross wherever it’s a yes.",
+        "time": 142.33
+      },
+      {
+        "speaker": "HOST",
+        "text": "And at the end I’ve got a sheet full of crosses.",
+        "time": 152.85
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A map of all the level edges on that wall. Now send a second person, with another question. Is it bright on the left and dark on the right? And a third one, for the slanted ones.",
+        "time": 157.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "And none of them knows what’s on the wall.",
+        "time": 169.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "None of them ever will. But now there’s a second group. They never get to see the wall. They only get the sheets with the crosses, and they’ve got paper tubes as well.",
+        "time": 172.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "So they look at crosses.",
+        "time": 182.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And they ask, is there a level edge here, and an upright one right beside it? Yes? Then it’s a corner. And the third group gets the sheets with the corners, and the curves. And they say, this could be a neck. That could be a cap.",
+        "time": 185.33
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the last one in the line says, bottle.",
+        "time": 200.26
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And she’s never seen the wall. That’s what your computer does. A small window that slides over the picture, always with the same question. And then again, over the answers.",
+        "time": 203.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if the bottle drifts a finger to the left?",
+        "time": 215.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then the crosses move a finger to the left. Nobody minds. They ask the same thing everywhere.",
+        "time": 219.52
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s clever. Who thought of that?",
+        "time": 225.81
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Your own head did it first. In nineteen fifty-eight, two researchers, Hubel and Wiesel, looked at how cats see. And they found cells in the brain that only care about one small spot. And some of them only answer to a line, and only if it stands at the right angle. They got the Nobel Prize for it, much later.",
+        "time": 228.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "But wait. Somebody has to hand out the questions. Who decides that the second group should look for corners?",
+        "time": 250.37
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nobody.",
+        "time": 257.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "Come on. Somebody has to.",
+        "time": 258.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On the first day, every one of them gets a nonsense question. Rolled with dice. And then you show them a photo, and all the sheets go down the line, and the last one says, canoe.",
+        "time": 260.33
+      },
+      {
+        "speaker": "HOST",
+        "text": "And it’s a bottle.",
+        "time": 271.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So you go to the last one and you say, that was wrong. Who told you that?",
+        "time": 273.84
+      },
+      {
+        "speaker": "HOST",
+        "text": "And she points at the group in front of her.",
+        "time": 280.77
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "She says, mostly those two. This one shouted neck when there wasn’t any. So she listens to him a little less next time. And he turns round and asks, well, who told me that? And so it goes back, group by group, all the way to the people with their noses on the wall.",
+        "time": 284.32
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the blame goes round.",
+        "time": 301.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It goes backwards. And everybody changes their question. A tiny bit, really tiny. And then the next photo. And after many thousand photos, somebody in the first group asks for level edges. And nobody ever told him to.",
+        "time": 303.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "That gives me goose bumps. And that works?",
+        "time": 319.95
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For a long time, hardly anybody believed it. In nineteen sixty-nine there was a famous book which showed that one group on its own can’t even learn, this one or that one, but not both. Some people were so disappointed that they left.",
+        "time": 323.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the trick with the blame?",
+        "time": 340.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A student wrote it down in nineteen seventy, in his master’s thesis. It wasn’t about any of this. It took until nineteen eighty-five before three researchers showed what it does for a network. And at the end of the nineties, banks let such a network read the numbers on cheques.",
+        "time": 342.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "And then everybody had it.",
+        "time": 360.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then it stayed small. Until twenty twelve. There was a competition. Photos of a thousand kinds of things, and you had five guesses for each one. The best programs still missed the right one in twenty-six out of a hundred. And then somebody came along with a deep network, and it missed fifteen.",
+        "time": 362.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "What did they have that the others didn’t?",
+        "time": 382.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "More than a million photos, with the answer beside each one. And the chips that people had bought for their computer games. Three years later it was under four. People who tried the same test missed about five.",
+        "time": 385.87
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it sees better than I do. We’re done. Put it on the boat.",
+        "time": 400.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In twenty sixteen, some researchers taught a program to tell wolves from huskies.",
+        "time": 406.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "They look very much alike.",
+        "time": 411.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And it got most of them right. Then they looked at which part of the photo it used.",
+        "time": 413.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "The ears? The eyes?",
+        "time": 421.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The snow.",
+        "time": 422.77
+      },
+      {
+        "speaker": "HOST",
+        "text": "The snow?",
+        "time": 423.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In all the photos with a wolf, there was snow on the ground. In the others, there wasn’t. They’d set it up that way. It was a trap. And the program walked right in. Snow means wolf.",
+        "time": 425.06
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it isn’t stupid. It took the easy way.",
+        "time": 437.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It always takes the easy way. Remember who hands out the questions. Nobody. So if the snow does the job, somebody in that line will ask about snow. Now, where did you take your photos of bottles?",
+        "time": 441.34
+      },
+      {
+        "speaker": "HOST",
+        "text": "Most of them from the pier. It’s easier, you just stand there.",
+        "time": 455.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the weeds?",
+        "time": 460.04
+      },
+      {
+        "speaker": "HOST",
+        "text": "From the boat. Oh no.",
+        "time": 461.29
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What has it learned?",
+        "time": 463.46
+      },
+      {
+        "speaker": "HOST",
+        "text": "To recognise the pier.",
+        "time": 465.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And you’d never have noticed, because the photos in your exam are from the same pier. So do something very simple. Take a grey card, and cover a corner of the photo. Ask again. Move the card, ask again. Where does the answer change?",
+        "time": 466.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "It should change when I cover the bottle.",
+        "time": 483.07
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if it changes when you cover the pier, you go back and take new photos.",
+        "time": 486.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. New photos, grey card, it looks at the bottle. Now can I put it on the boat?",
+        "time": 493.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How far away is the bottle?",
+        "time": 501.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "Twenty metres, say.",
+        "time": 503.6
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "With a wide lens, and the picture made smaller so that the little computer can keep up, your bottle is about six dots wide.",
+        "time": 505.22
+      },
+      {
+        "speaker": "HOST",
+        "text": "Six! With six dots, I couldn’t tell you what it is either.",
+        "time": 513.6
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nobody can. There’s a well known collection of photos of floating bottles, from a small boat. More than half of the bottles in it are smaller than thirty-two dots across. That’s where the good programs become bad programs.",
+        "time": 518.59
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I buy a better one.",
+        "time": 533.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’d do better with a lens that sees less of the world and shows it larger. Or let the boat go closer and look again. She doesn’t have to know at twenty metres what it is. There’s something, go and look. That’s enough.",
+        "time": 535.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s what I’d do.",
+        "time": 549.77
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And there’s the water. In twenty twenty-six, somebody published a comparison. A program that finds floating rubbish. In its own waters it gets ninety-one points out of a hundred. On photos from somewhere else, forty-seven.",
+        "time": 551.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "Half of it gone. Just like that?",
+        "time": 567.59
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Another camera, another light, another colour of brown. But here’s the good news. They took a hundred photos from the new place, marked the bottles by hand, and let it learn a bit more. And most of it came back.",
+        "time": 570.7
+      },
+      {
+        "speaker": "HOST",
+        "text": "A hundred photos. That’s one morning.",
+        "time": 584.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One morning at the jetty, and an evening with a mug of tea. For every new water.",
+        "time": 587.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "Let me see if I’ve got it. First, nobody tells it what a bottle is. Small windows, small questions, the same ones everywhere, row after row. And when it’s wrong, the blame goes back down the line.",
+        "time": 594.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And second?",
+        "time": 607.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "It takes the easy way. So I ask it what it looked at. With a grey card.",
+        "time": 608.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the third?",
+        "time": 614.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "Count the dots, not the metres. And when I take it to new water, I bring a hundred photos from there.",
+        "time": 616.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In unit fifteen, you’ll do it all with your own fingers. You’ll build one of those little windows, number by number. You’ll send the blame backwards. You’ll draw boxes round bottles, and set the bar for what counts as one. And at the end, there’s a whole detector, from the first photo to the message that goes to the helm.",
+        "time": 624.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "One thing, though. It’ll still be wrong sometimes.",
+        "time": 644.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes.",
+        "time": 647.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "And there might be somebody swimming out there.",
+        "time": 648.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes.",
+        "time": 651.98
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I’ve got a boat with a very good pair of eyes, and I can’t rely on them. And the compass drifts, and the signal goes away under the bridge. Nothing on this boat is always right.",
+        "time": 653.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. Nothing ever will be.",
+        "time": 664.59
+      },
+      {
+        "speaker": "HOST",
+        "text": "So how do you build a boat you can trust, out of parts that you can’t?",
+        "time": 666.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the last one.",
+        "time": 672.59
+      }
+    ],
+    "takeaways": [
+      "Nobody tells the network what a bottle is. Small windows ask the same small question everywhere, row after row, and when the answer is wrong, the blame goes back through the rows.",
+      "It takes the easy way, even if that’s the snow behind the wolf. Cover parts of the photo and see what it was looking at.",
+      "Count in dots, not in metres. And for every new water, label about a hundred photos from there."
+    ],
+    "showNotes": "Goes with unit 15, Vision for floating debris. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Géron, Hands-On Machine Learning, chapters 9 and 12: the perceptron and the book of 1969, Linnainmaa’s thesis and the paper of 1985, Hubel and Wiesel, LeNet-5, the competition from 2012 on"
+      },
+      {
+        "title": "Bishop & Bishop, Deep Learning, chapter 10: the photos and classes of the competition"
+      },
+      {
+        "title": "Krizhevsky, Sutskever & Hinton 2012, section 6: the error rates of the competition",
+        "url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+      },
+      {
+        "title": "Ribeiro, Singh & Guestrin 2016, “Why Should I Trust You?”, section 6.4: wolves and huskies",
+        "url": "https://arxiv.org/abs/1602.04938"
+      },
+      {
+        "title": "Li et al. 2023, Journal of Marine Science and Engineering 11(12) 2234: the size of the bottles in the FloW photos",
+        "url": "https://www.mdpi.com/2077-1312/11/12/2234"
+      },
+      {
+        "title": "WasteBench, November 2026: at home, elsewhere, and after a hundred labelled photos",
+        "url": "https://arxiv.org/abs/2611.39536"
+      }
+    ],
+    "reviewNotes": [
+      "Illustrations, not reports: the painted wall and the people with paper tubes, the talk about who told whom, the bottle photos from the pier, the evening with a mug of tea.",
+      "Six dots: a bottle 25 cm long at 20 m, a lens of 70 degrees, the picture shrunk to 640 dots across (unit 15, lesson 52).",
+      "26, 15 and under 4 of 100: share of photos whose right class wasn’t among the five guesses. Runner-up of 2012 (26.2), the winning entry of 2012 (15.3, seven networks averaged) and ResNet 2015 (3.6). Géron prints 17 for 2012; in the paper 17.0 belongs to the photos of 2010. About 5 for people: common in the literature.",
+      "91 and 47: mAP50 of a small YOLO26 on floating rubbish, at home and after learning from other collections. With 100 labelled photos, 77 to 93% of the home score came back.",
+      "Chess, 1996: Géron, chapter 12. Deep Blue won single games in 1996 and the match in 1997, so the script says “a game”.",
+      "The year of the thesis (1970) and of the paper (1985; journal version 1986) follow Géron."
+    ],
+    "audioUrl": "audio/m1-ep-wolf-in-the-snow.mp3",
+    "seconds": 674.9
   }
 ]

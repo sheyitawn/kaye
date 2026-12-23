@@ -1,6 +1,6 @@
 # M1 progress
 
-**Now:** Units 1 to 14 are live, and so is the whole Maths On-Ramp (see `authoring/math/`). Units 15 and 16 show as coming soon; the exam, Module Map and completion stay closed until all 16 are in. Next: unit 15.
+**Now:** Units 1 to 15 are live, and so is the whole Maths On-Ramp (see `authoring/math/`). Unit 16 shows as coming soon; the exam, Module Map and completion stay closed until all 16 are in. Next: unit 16.
 
 ## Done
 - Text and contents of the books in `authoring/raw/m1/` (local only).
@@ -20,11 +20,12 @@
 - Unit 12, Guidance, navigation and control at sea: 39 lessons, 130 cards, 39 problems, 17 reading chunks; nine new diagrams (`follow`, `circle`, `slant`, `aim`, `drift`, `curves`, `chase`, `share`, `crests`) and twenty-two plot models.
 - Unit 13, Rules of the road: 37 lessons, 119 cards, 37 problems, 13 reading chunks; eight new diagrams (`meet`, `sector`, `navlights`, `horn`, `cone`, `fanout`, `trials`, `conn`) and eleven plot models.
 - Unit 14, Machine learning that holds up: 62 lessons, 198 cards, 45 problems, 18 reading chunks; fourteen new diagrams (`verdict`, `cuts`, `cutoff`, `mixups`, `softmax`, `folds`, `piles`, `descent`, `price`, `huddle`, `islands`, `unroll`, `tint`, `bandit`) and 38 plot models. Italics in all texts.
+- Unit 15, Vision for floating debris: 75 lessons, 238 cards, 42 problems, 63 reading chunks; twenty-five new diagrams (`neuron`, `nudge`, `hinges`, `blame`, `playground`, `race`, `dropout`, `kernel`, `pool`, `layers`, `shapes`, `sight`, `boxes`, `nms`, `ranked`, `cells`, `far`, `look`, `badge`, `mask`, `augment`, `attend`, `noise`, `squeeze`, `learner`) and 23 plot models. Fill-in questions with words to pick from.
 - Listen: episode list, player, transcript, sleep timer, offline downloads, listening log. Episodes play as recordings; one without a recording is read by the device's own voices.
 - Episode 1, Put a loop around it (12 min, recorded with computer-made voices).
 
 ## Next
-1. Units 15 and 16, one batch each, each with an episode (`authoring/episode.sh` records it in about 2 minutes). Each goes live as soon as it is made: add `uN.json`, run `node authoring/coming.mjs m1`, look at it with `authoring/look.js`, check, commit, push.
+1. Unit 16, each with an episode (`authoring/episode.sh` records it in about 2 minutes). Each goes live as soon as it is made: add `uN.json`, run `node authoring/coming.mjs m1`, look at it with `authoring/look.js`, check, commit, push.
 
 ## Unit status
 | Unit | Lessons | Cards | Problems | Episode | Status |
@@ -43,6 +44,7 @@
 | 12 Guidance, navigation and control at sea | 39 | 130 | 39 | recorded | live |
 | 13 Rules of the road | 37 | 119 | 37 | recorded | live |
 | 14 Machine learning that holds up | 62 | 198 | 45 | recorded | live |
+| 15 Vision for floating debris | 75 | 238 | 42 | recorded | live |
 
 ## Page offsets (PDF page minus printed page)
 Thrun 12 · Bishop 20 falling to 7 (blank pages are left out; see `BI_GAPS` in build-plan.mjs) · Lynch & Park 17 · Barfoot, first edition 16 · Labbe 1 · Feedback Systems numbers its pages by chapter (1-1 is PDF 14, 2-1 is PDF 42, 7-4 is PDF 235).

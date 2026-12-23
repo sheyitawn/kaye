@@ -9,7 +9,7 @@ export function Readout({ p, out, vals, onVals, solved }: { p: Omit<Pic, 'slider
       <Sliders sliders={p.sliders ?? []} values={vals} onChange={onVals} />
       <div className="plot-read" aria-live="polite">
         <Goal goal={p.goal} solved={solved ?? met(p.goal, out, { ...p.set, ...vals })} />
-        {p.read && <div>{p.read.map((r) => <span key={r.out}>{r.label} <b>{Number.isFinite(out[r.out]) ? withUnit(num(out[r.out], r.digits ?? 1), r.unit) : '–'}</b></span>)}</div>}
+        {p.read && <div>{p.read.map((r) => <span key={r.out}>{r.label} <b>{Number.isFinite(out[r.out]) && out[r.out] !== 9999 ? withUnit(num(out[r.out], r.digits ?? 1), r.unit) : '–'}</b></span>)}</div>}
       </div>
     </>
   )

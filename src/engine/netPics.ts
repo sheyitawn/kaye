@@ -18,7 +18,7 @@ function remember<T>(make: (key: string) => T) { const kept = new Map<string, T>
 export interface NeuronSetup extends Pic { names: [string, string]; says: string; want: number[]; two?: boolean }
 export const CASES: P2[] = [[0, 0], [0, 1], [1, 0], [1, 1]]
 const NEURON = { w1: 0, w2: 0, b: 0, a1: 1, a2: 1, ab: 0, c1: 1, c2: 1, cb: 0, v1: 1, v2: 1, vb: 0 }
-const fires = (z: number) => (z > 1e-9 ? 1 : 0)
+const fires = (z: number) => (z > -1e-9 ? 1 : 0)
 export function neuronAt(p: Pick<NeuronSetup, 'want' | 'two' | 'set'>, vals: Set) {
   const s = { ...NEURON, ...p.set, ...vals }
   const say = (x: P2) => { if (!p.two) { const z = s.w1 * x[0] + s.w2 * x[1] + s.b; return { z, h: [] as number[], hz: [] as number[], y: fires(z) } } const hz = [s.a1 * x[0] + s.a2 * x[1] + s.ab, s.c1 * x[0] + s.c2 * x[1] + s.cb], h = hz.map(fires), z = s.v1 * h[0] + s.v2 * h[1] + s.vb; return { z, h, hz, y: fires(z) } }
@@ -78,7 +78,7 @@ export const hingesGoal = (p: HingesSetup) => {
 }
 
 /* ---------- Forwards the values, backwards the blame ---------- */
-export interface BlameSetup { knots: (Knot & { label: string; at: P2 })[]; rate?: number; /** Everything is shown from the start. */ open?: boolean; goal?: { text: string; id: string; range: [number, number]; steps?: number } }
+export interface BlameSetup { knots: (Knot & { label?: string; at: P2 })[]; rate?: number; /** Everything is shown from the start. */ open?: boolean; goal?: { text: string; id: string; range: [number, number]; steps?: number } }
 export const blameStart = (p: BlameSetup): Set => Object.fromEntries(p.knots.filter((k) => k.op === 'in').map((k) => [k.id, k.value ?? 0]))
 export function blameStep(p: BlameSetup, values: Set): Set { const { g } = blame(p.knots, values); return Object.fromEntries(Object.entries(values).map(([id, v]) => [id, p.knots.find((k) => k.id === id)!.weight ? v - (p.rate ?? 0.1) * g[id] : v])) }
 export const blameSolved = (p: BlameSetup, values: Set, steps: number) => !!p.goal && within(blame(p.knots, values).v[p.goal.id], p.goal.range) && steps <= (p.goal.steps ?? 99)

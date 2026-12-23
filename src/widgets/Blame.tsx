@@ -19,7 +19,7 @@ export function Blame({ params: p }: { params: BlameSetup }) {
         {p.knots.flatMap((k) => (k.of ?? []).map((from, i) => { const [x1, y1] = pos(p.knots.find((q) => q.id === from)!.at), [x2, y2] = pos(k.at), hot = back.includes(k.id); return <line key={`${k.id} ${i}`} x1={x1} y1={y1} x2={x2} y2={y2} stroke={hot ? 'var(--plot-1)' : 'var(--edge)'} strokeWidth={hot ? 2.4 : 1.8} /> }))}
         {p.knots.map((k) => { const [x, y] = pos(k.at), inn = k.op === 'in', bright = newest === k.id; return <g key={k.id}>
           <circle cx={x} cy={y} r={15} fill={inn ? (k.weight ? 'var(--gold)' : 'var(--surface-3)') : 'var(--surface-2)'} stroke={bright ? 'var(--ink)' : 'var(--ink-3)'} strokeWidth={bright ? 2.6 : 1.4} />
-          <text x={x} y={y + 5} textAnchor="middle" fontSize={13} fontWeight={800} style={{ fill: 'var(--ink)' }}>{inn ? k.label : SIGN[k.op]}</text>
+          <text x={x} y={y + 5} textAnchor="middle" fontSize={13} fontWeight={800} style={{ fill: inn && k.weight ? '#2e2a29' : 'var(--ink)' }}>{inn ? k.label : SIGN[k.op]}</text>
           {!inn && k.label && <text x={x + 17} y={y - 12} className="svg-text halo" fontSize={11}>{k.label}</text>}
           {known(k.id) && <text x={x} y={y - 19} textAnchor="middle" fontSize={12} fontWeight={800} className="halo" style={{ fill: 'var(--plot-2)' }}>{trim(v[k.id])}</text>}
           {back.includes(k.id) && <text x={x} y={y + 29} textAnchor="middle" fontSize={12} fontWeight={800} className="halo" style={{ fill: 'var(--plot-1)' }}>{trim(g[k.id])}</text>}
