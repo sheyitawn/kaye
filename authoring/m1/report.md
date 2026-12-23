@@ -517,3 +517,5 @@ The corrections listed for units 5 to 10 were looked up on the pages as well. Th
 **Limits.** Harbours, sensors and trips are simulated, with invented but plausible figures. Three-dimensional maps and SLAM with cameras are only touched; unit 15 comes back to depth from pictures. Chapters 12 and 13 of the book are in overview.
 
 **Worth judging.** Lessons 31 to 36 build up SLAM from one line to a net of springs. Is the step from the table (lesson 32) to the springs (lesson 35) small enough?
+
+**Episode.** "Lost, and drawing a map", 9 minutes, 6 chapters: a boat that wakes up in the wrong harbour, a swarm that needs strangers, drawing a map of a market you’ve never seen, the red shop that repairs everything, two red shops that ruin everything, and the way along the wall. Speech recognition caught 80% of the words. The market, its shops and the bus stop are illustrations, marked as such in `reviewNotes`.

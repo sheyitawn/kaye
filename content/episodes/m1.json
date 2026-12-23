@@ -4206,5 +4206,435 @@
     ],
     "audioUrl": "audio/m1-ep-a-guess-at-the-helm.mp3",
     "seconds": 509
+  },
+  {
+    "id": "m1-ep-lost-and-drawing-a-map",
+    "moduleId": "m1",
+    "unitId": "m1-u11",
+    "type": "primer",
+    "title": "Lost, and drawing a map",
+    "minutes": 9,
+    "preQuestion": "To draw a map you must know where you are, and to know where you are you need a map. How can a boat start with neither?",
+    "chapters": [
+      {
+        "title": "She wakes up somewhere else",
+        "startLine": 0
+      },
+      {
+        "title": "Sure, and wrong",
+        "startLine": 6
+      },
+      {
+        "title": "The market you’ve never seen",
+        "startLine": 16
+      },
+      {
+        "title": "The red shop",
+        "startLine": 32
+      },
+      {
+        "title": "Two red shops",
+        "startLine": 47
+      },
+      {
+        "title": "The way along the wall",
+        "startLine": 59
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "Last time you left my boat in a terrible state. Somebody lifted her out of the water, drove her across town, and put her back in. She wakes up, nothing’s where it was, and she has no map. And you said she’d draw one while she’s lost.",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I did.",
+        "time": 18.07
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ve thought about that all week, and I don’t believe it. To draw a map, I have to know where I’m standing. And to know where I’m standing, I need a map. So how does anybody ever start?",
+        "time": 19.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the whole question for today. And it matters, because it’s not only about kidnapped boats. Think of an evening under the bridge. The satellites are gone. She has a laser, a log of what her motors did, and that’s it. If she thinks she’s five metres to the left of where she really is, she drives into a pillar.",
+        "time": 33.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "And she’s sure about it the whole time.",
+        "time": 54.11
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the worst part. Being lost isn’t so bad. Being lost and not knowing it, that breaks boats.",
+        "time": 57.38
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then let’s begin there. Say she still has her old map. She’s in the wrong harbour, and she doesn’t know. How could she ever find out?",
+        "time": 64.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two episodes ago we had a swarm. Hundreds of guesses, each one says, I’m the boat, I’m here. The ones that fit what she sees get copied, the others die out.",
+        "time": 74.63
+      },
+      {
+        "speaker": "HOST",
+        "text": "And after a while they all sit in one place. I remember. It was lovely.",
+        "time": 85.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s lovely until somebody picks her up. Now all the guesses sit in the old place, and not a single one in the new place. And copying never invents anything.",
+        "time": 90.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "So they’d sit there for ever.",
+        "time": 101.95
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For ever. Unless you throw in a few strangers. Guesses from anywhere in the harbour. If one of them lands near her, it fits much better than all the others, and in a few rounds the whole swarm has moved over.",
+        "time": 104.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "But I don’t want strangers in there all the time.",
+        "time": 118.25
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So you need an alarm. How do you notice that you’ve got off the bus at the wrong stop?",
+        "time": 122.54
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nothing fits. One strange shop, fine, maybe it’s new. But if the whole street looks wrong, I stop walking.",
+        "time": 130.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s it, exactly. She remembers how well things usually fit, and how well they’ve been fitting just now. If just now is much worse than usual, she lets the strangers in. And she slows down.",
+        "time": 137.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "Good. But that was with a map. Take it away.",
+        "time": 151.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then come with me to Ikeja. Computer Village. You’ve never been there, your phone is dead, and you’ve got a pencil and paper. What’s the first thing you draw?",
+        "time": 155.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "I don’t know. A cross. That’s me.",
+        "time": 165.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And where on the paper?",
+        "time": 168.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "Wherever I like. In the middle.",
+        "time": 171.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ve just done the most important step. You didn’t ask where you are in the world. You said, here is zero. That’s the one thing you’ll ever know for sure.",
+        "time": 173.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "That feels like cheating.",
+        "time": 183.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s allowed, because nobody can prove you wrong. Next to you there’s a red shop. You draw it, two steps to the right. How good is that?",
+        "time": 185.22
+      },
+      {
+        "speaker": "HOST",
+        "text": "Very good. It’s right there.",
+        "time": 194.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now you walk. Thirty steps, a bend, thirty more. And you see a man selling chargers. You draw him. How good is that?",
+        "time": 196.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "Less good. Because I’m not so sure any more how far I’ve walked.",
+        "time": 205.02
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So whatever is wrong with you, goes into the chargers. And ten minutes later?",
+        "time": 210.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "Everything I draw is a bit off. And it’s getting worse. My map’s drifting away.",
+        "time": 215.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes. But look closely at how it’s wrong. The man with the chargers, and the woman with the phone cases next to him. You drew both from the same spot. If he’s three steps too far to the left on your paper, where is she?",
+        "time": 220.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "Three steps too far to the left as well.",
+        "time": 234.7
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So you don’t know where either of them is. But you know very well how they stand to each other. Your map isn’t bad. It’s a lot of good little pieces, and you don’t quite know how they hang together.",
+        "time": 238.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And then you turn a corner, and there’s a red shop.",
+        "time": 254.19
+      },
+      {
+        "speaker": "HOST",
+        "text": "The red shop? The first one?",
+        "time": 258.77
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The first one. By your paper it should be twenty steps further on. But there it is.",
+        "time": 261.54
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then my paper’s wrong. And I know by how much!",
+        "time": 268.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What do you correct?",
+        "time": 272.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "Myself, first. I’m standing next to the red shop, so I know where I am. And then the last thing I drew before it, because I got that from the same bad spot. And then the one before, a little less.",
+        "time": 274.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And the very first ones?",
+        "time": 289.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "Hardly at all. They were good.",
+        "time": 291.7
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ve just closed a loop. That’s what the people who build robots call it. One look at one old friend, and it repairs a whole row of things that you can’t even see any more.",
+        "time": 294.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "Wait. That’s strange, though. I looked at a shop, and a man three streets away became more certain.",
+        "time": 305.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because he was tied to you. All those mistakes were really one mistake, yours, and it had gone into everything. Find out how big it is, and you can take it out everywhere. That’s why the filter doesn’t only remember how unsure each thing is. It also remembers which things are wrong together.",
+        "time": 311.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the ties are the map.",
+        "time": 330.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I couldn’t say it better. In Sydney they did this under water. A robot called Oberon, with a sonar, and a row of targets that people had put there for it. It went along the row, turned round, and came back past the same targets. That turning round is the red shop.",
+        "time": 333.38
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if I walk round the market ten times?",
+        "time": 351.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then the shape of your map gets better and better. But where the market lies in Lagos, that you’ll never find out by walking in circles. You’d have to ask somebody, or look at a satellite.",
+        "time": 355.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "What if there are two red shops?",
+        "time": 368.65
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the question that ruins maps.",
+        "time": 371.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’d think I’m back at the start. And I’m not.",
+        "time": 373.99
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So you repair everything. Three streets, all of it, neatly bent into the wrong shape. And now you’re very sure. A little mistake in distance is only a little mistake. A wrong name breaks everything.",
+        "time": 378.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what do I do? I can’t doubt every shop.",
+        "time": 391.85
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Three things. First, wait. Don’t ask only, is it red. Ask whether the one next door fits as well. Two shops together are much harder to mix up than one.",
+        "time": 396.04
+      },
+      {
+        "speaker": "HOST",
+        "text": "Fine. Second?",
+        "time": 407.21
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Use a pencil. What you’ve seen only once doesn’t go onto the map. It goes onto a list beside it. Maybe it was just a van. When you’ve seen it a few times, it may come over. Until then, it has no say in where you are.",
+        "time": 408.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "And third?",
+        "time": 423.69
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Keep your notes. Don’t only keep the finished map. Think of every measurement as a rubber band. This shop to that corner, about thirty steps. This corner to me, about ten. The map is where all the bands come to rest. And if you find out later that one of them was wrong?",
+        "time": 424.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "I take it off, and the whole thing jumps back.",
+        "time": 442.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "If you’d thrown your notes away, that wouldn’t work. Then the mistake is baked in.",
+        "time": 446.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "One more. Now she has a map. She wants to go home, across the open water. Straight line?",
+        "time": 452.8
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Would you? It’s a dark night, you can see three metres, and the harbour mouth is narrow.",
+        "time": 458.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "No. I’d go along the wall. It’s longer, but I know where I am.",
+        "time": 464.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A robot in a museum did just that. There was a hall, about forty metres across. The plan that only counted metres went right through the middle. The one that also counted doubt went along the walls. It took longer, and it had a better chance of arriving.",
+        "time": 469.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "So knowing where you are is worth a detour.",
+        "time": 487.44
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the first of our three. Doubt has a price, and you can pay it with a longer way.",
+        "time": 491.18
+      },
+      {
+        "speaker": "HOST",
+        "text": "Second. If you’ve got no map, say here is zero, and start drawing. And come past the red shop again, as soon as you can. One old friend repairs the lot.",
+        "time": 498.37
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And third. Being a bit wrong is normal. Being wrong about who’s who is dangerous. So use a pencil, and keep your notes.",
+        "time": 508.57
+      },
+      {
+        "speaker": "HOST",
+        "text": "And in unit eleven?",
+        "time": 516.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ll carry a boat off yourself, and see whether she finds out. You’ll draw a harbour while you’re lost. And you’ll pull the rubber bands out one by one.",
+        "time": 518.38
+      },
+      {
+        "speaker": "HOST",
+        "text": "So now she knows where she is, and she knows where home is. Then she only has to point her nose at it, and go.",
+        "time": 529.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Does she? There’s a current from the side. She points straight at the light, all the way, and she still goes in a big curve, and comes at it from the wrong side.",
+        "time": 539.33
+      },
+      {
+        "speaker": "HOST",
+        "text": "Why?",
+        "time": 551.74
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because for a boat, where the nose points and where she goes are two different things. That’s the next one. Listen to it with the wind in your face.",
+        "time": 552.75
+      }
+    ],
+    "takeaways": [
+      "Without a map, call the place where you are zero and start drawing. Errors grow on the way, but things drawn from the same spot are wrong together.",
+      "Seeing one old landmark again repairs you and everything drawn since: that’s closing the loop. So plan to come back early.",
+      "A small error in distance is normal, a mixed-up name ruins the map. Put new things on a waiting list, and keep the measurements, so that a wrong one can be taken out."
+    ],
+    "showNotes": "Goes with unit 11, Where am I? Localisation and maps. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Thrun, Burgard & Fox, Probabilistic Robotics, early draft, chapters 7, 8, 10, 11 and 16"
+      },
+      {
+        "title": "Ferreira & Dias, Probabilistic Approaches to Robotic Perception, chapter 5"
+      }
+    ],
+    "reviewNotes": [
+      "The kidnapped robot, and why believing you know is worse than knowing that you don’t: Probabilistic Robotics, section 7.1 (page 159), and lessons 13 and 22.",
+      "Fresh guesses and the alarm with two memories: section 8.3.4 (pages 204 to 206), lesson 22. The bus stop is an illustration.",
+      "Computer Village in Ikeja is a real market. The red shop, the man with the chargers and the woman with the phone cases are illustrations (the market is the picture of lesson 31).",
+      "Here is zero; errors of things drawn from the same spot are shared: lesson 31. Closing the loop, and who gains most: lesson 33, section 10.2.",
+      "Oberon, University of Sydney: section 10.2.3 (pages 260 to 261). A pencil sonar, objects put into the water by the researchers in a row, the robot passes them, turns round and moves back.",
+      "Round and round only makes the shape better, not the place on the globe: section 10.2, lesson 33.",
+      "Two neighbours together are harder to mix up: lesson 17. The provisional list: section 10.3.3, lesson 34. Taking a wrong link out again: section 11.5 and lesson 35; the rubber bands are the springs of that lesson.",
+      "The museum hall, about forty metres wide: section 16.5 (pages 473 to 474). The shortest way crossed the open area, the coastal planner stayed near the obstacles, took longer and had better chances of arriving.",
+      "Three metres of sight, the narrow harbour mouth and five metres to the left are examples.",
+      "The hook for unit 12: heading and course are different, and steering straight at the target in a cross current gives a curve."
+    ],
+    "audioUrl": "audio/m1-ep-lost-and-drawing-a-map.mp3",
+    "seconds": 562.6
   }
 ]

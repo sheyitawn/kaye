@@ -36,7 +36,7 @@
 | 8 The Kalman filter | 32 | 114 | 31 | recorded | live |
 | 9 Nonlinear fusion on the boat | 39 | 153 | 40 | recorded | live |
 | 10 State feedback and observers | 34 | 118 | 34 | recorded | live |
-| 11 Where am I? Localisation and maps | 41 | 128 | 41 | being recorded | live |
+| 11 Where am I? Localisation and maps | 41 | 128 | 41 | recorded | live |
 
 ## Page offsets (PDF page minus printed page)
 Thrun 12 · Bishop 20 falling to 7 (blank pages are left out; see `BI_GAPS` in build-plan.mjs) · Lynch & Park 17 · Barfoot, first edition 16 · Labbe 1 · Feedback Systems numbers its pages by chapter (1-1 is PDF 14, 2-1 is PDF 42, 7-4 is PDF 235).
@@ -44,7 +44,7 @@ Thrun 12 · Bishop 20 falling to 7 (blank pages are left out; see `BI_GAPS` in b
 ## Open questions
 - Fossen's slides state no licence, so they are treated like the books. The table in plan.md says which slides feed which lesson.
 - Signs in the *Feedback Systems* Ex. 5.18 correction: re-derive.
-- *Probabilistic Robotics* errata page could not be read: cross-check equations. Check a suspected misprint on the page itself with `authoring/pdfpage.ps1` (it turns PDF pages into pictures): the extracted text drops roots, hats and strokes.
+- *Probabilistic Robotics* errata page could not be read: cross-check equations. Check a suspected misprint on the page itself with `authoring/page.ps1` (it turns PDF pages into pictures): the extracted text drops roots, hats and strokes.
 - FloW images: no licence stated; access is by request to the authors.
 - Current speed in the Lagos lagoon: no published figure found.
 
