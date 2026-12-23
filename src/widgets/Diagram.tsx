@@ -148,6 +148,11 @@ import { Orders } from './Orders'
 import { Culprit } from './Culprit'
 import { Unfold, type UnfoldParams } from './Unfold'
 import type { CulpritSetup, OrdersSetup, WallSetup } from '../engine/gut'
+import { Starch, type StarchParams } from './Starch'
+import { Snip } from './Snip'
+import { Pancreas } from './Pancreas'
+import { Granule, type GranuleParams } from './Granule'
+import type { PancreasSetup, SnipSetup } from '../engine/sugar'
 import type { HuntSetup, MealSetup, PacketSetup } from '../engine/food'
 import { Faulttree } from './Faulttree'
 import { Risk, type RiskParams } from './Risk'
@@ -1030,6 +1035,18 @@ export function Diagram({
       break
     case 'unfold':
       body = <Unfold params={p as unknown as UnfoldParams} />
+      break
+    case 'starch':
+      body = <Starch params={p as unknown as StarchParams} />
+      break
+    case 'snip':
+      body = <Snip params={p as unknown as SnipSetup} />
+      break
+    case 'pancreas':
+      body = <Pancreas params={p as unknown as PancreasSetup} />
+      break
+    case 'granule':
+      body = <Granule params={p as unknown as GranuleParams} />
       break
     case 'faulttree':
       body = <Faulttree params={p as unknown as FaultTreeSetup} />

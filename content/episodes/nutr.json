@@ -1619,5 +1619,617 @@
     ],
     "audioUrl": "audio/nutr-ep-spoonful-of-rice-and-beans.mp3",
     "seconds": 742.3
+  },
+  {
+    "id": "nutr-ep-one-teaspoon",
+    "moduleId": "nutr",
+    "unitId": "nutr-u4",
+    "type": "primer",
+    "title": "One teaspoon of sugar",
+    "minutes": 13,
+    "preQuestion": "All the sugar in your blood fits in one teaspoon. A plate of rice brings twenty. Where does it go?",
+    "chapters": [
+      {
+        "title": "One teaspoon",
+        "startLine": 0
+      },
+      {
+        "title": "The apron and the box",
+        "startLine": 12
+      },
+      {
+        "title": "Bread is sugar holding hands",
+        "startLine": 31
+      },
+      {
+        "title": "The orange and the juice",
+        "startLine": 49
+      },
+      {
+        "title": "When nobody carries",
+        "startLine": 67
+      },
+      {
+        "title": "What goes on the plate",
+        "startLine": 83
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "You’ve got a teaspoon in your hand.",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A teaspoon of sugar. Guess what this is.",
+        "time": 3.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "Too little for my tea.",
+        "time": 6.27
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s all the sugar in your blood. All of it, right now, going round in the whole of you.",
+        "time": 8.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "One teaspoon? In five litres?",
+        "time": 16.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One teaspoon. And now think of your lunch. A plate of rice, a proper one. By the time your belly’s finished with it, that’s maybe twenty of these. And they all have to go through your blood.",
+        "time": 18.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it goes up to twenty.",
+        "time": 30.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "If it did, you’d be in hospital. In a healthy person it hardly moves. It goes up a bit, it comes down again, and after a couple of hours you’d never know there’d been rice.",
+        "time": 33.09
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then where does it all go?",
+        "time": 44.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the question for today. Where does it go, and who’s carrying it? Because once you’ve got that, you can see what’s different about bread and beans, or juice and an orange. And you can see what’s broken when somebody says, I’ve got sugar.",
+        "time": 47.29
+      },
+      {
+        "speaker": "HOST",
+        "text": "My uncle says that. I’ve got sugar. As if it’s something you catch.",
+        "time": 62.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You don’t catch it. Something that used to carry it away has stopped carrying. Let’s go and look at the one who carries.",
+        "time": 67.07
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You know the woman who sells rice on your corner?",
+        "time": 75.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "Mama Bisi. Of course.",
+        "time": 79.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How much money has she got in her apron?",
+        "time": 81.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "Small change. Never much. The real money’s in a box under the table.",
+        "time": 85.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Why?",
+        "time": 89.48
+      },
+      {
+        "speaker": "HOST",
+        "text": "Because she’s not stupid. If the apron’s full, it tears, or somebody helps themselves. And if it’s empty, she can’t give anybody change.",
+        "time": 90.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s your blood. It’s the apron. There’s always a little in it, never a lot, never nothing. And the box under the table is your liver. The big one, at home, that’s your muscles.",
+        "time": 99.77
+      },
+      {
+        "speaker": "HOST",
+        "text": "And who puts it in the box?",
+        "time": 111.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Two people. One’s called insulin. When lunch comes in, and the apron’s filling up, insulin comes and says, put it away. Open the muscles, open the fat, fill up the liver. And the level comes down.",
+        "time": 114.04
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the other one?",
+        "time": 127.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Works at night. That’s glucagon. You’re asleep, nothing’s coming in, and your brain still wants paying, all night long. So glucagon goes to the liver and says, hand some out. And in the morning the apron’s still got its small change.",
+        "time": 129.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "What about the muscles? You said that’s the big box.",
+        "time": 145.68
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s the big box, and it’s locked from the inside. A muscle takes sugar, but it never gives any back. What’s in your legs stays in your legs, until you walk it off.",
+        "time": 149.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it’s only the liver that shares.",
+        "time": 160.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Only the liver. And it can’t do that for ever. A day, a bit more, and it’s as good as empty. And then it does something clever. It makes new sugar, out of leftovers. In fact it’s been doing that since the first night.",
+        "time": 163.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "You’re an engineer’s dream, you know that? That’s a control loop. Something measures, something pushes up, something pushes down.",
+        "time": 178.19
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s exactly that. And it’s got the same trouble as all of them. It’s slow. The order goes out now, and it works in a while. So you mustn’t wait until the level’s sky high. In the lessons you get to do it yourself. You’re the pancreas, somebody drinks a big glass of sugar, and you’ve got four buttons.",
+        "time": 185.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "And?",
+        "time": 205.33
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’ll have a lot of respect for your pancreas afterwards.",
+        "time": 206.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. But I don’t eat sugar for lunch. I eat rice. Bread. Eba.",
+        "time": 211.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You eat sugar holding hands. That’s what starch is. The same little ring, over and over, hundreds of them, thousands, in a long chain. And it takes your belly no time at all to pull them apart.",
+        "time": 216.87
+      },
+      {
+        "speaker": "HOST",
+        "text": "So bread is slower than sugar. Because it has to be taken apart first.",
+        "time": 230.61
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what I’d have said. It’s what a lot of books say, and one of ours says it as well. And then you look at the table, in the same chapter, a few lines further down. They’ve measured it. They gave people bread, and they gave people sugar, and they looked at how far the blood went up. And white bread goes up further than table sugar.",
+        "time": 235.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "Further? How?",
+        "time": 256.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because table sugar’s only half of it. Half of it is the ring we’re talking about. The other half’s a different one, fruit sugar, and that goes to the liver and stops there. But the starch in bread’s all ring. Every bit of it.",
+        "time": 257.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then bread’s worse than sugar?",
+        "time": 273.01
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. That’s the next trap. The number only tells you how strong it is, gram for gram. It doesn’t tell you what else is in there, or how much you’re eating. Watermelon scores high. But it’s nearly all water. One slice hardly counts.",
+        "time": 274.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "Nobody stops at one slice.",
+        "time": 290.76
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I believe you. So you ask two things. How strong, and how much. And what’s a big plate of pounded yam?",
+        "time": 292.87
+      },
+      {
+        "speaker": "HOST",
+        "text": "Strong. And a lot of it.",
+        "time": 300.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Both. And beans?",
+        "time": 302.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "Gentle.",
+        "time": 304.07
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Gentle, and slow. And a good part of the beans never gets into your blood at all. That goes to the tenants, at the far end. You remember them.",
+        "time": 305.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "The gas.",
+        "time": 314.61
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The gas. When beans were measured in Nigeria, boiled beans, moin-moin, akara, they all came out low. About half of what pure glucose does.",
+        "time": 315.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "So eat beans.",
+        "time": 326.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Or eat beans with the rice. Nobody’s taking away your rice. Half the rice, and beans beside it. Or go for a little walk afterwards. When a muscle works, it opens its own door. It hardly needs insulin for that.",
+        "time": 327.74
+      },
+      {
+        "speaker": "HOST",
+        "text": "Last time you promised me an orange.",
+        "time": 343.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I did. There was a study, a long time ago, with apples. Ten people. The same amount of sugar each time, all of it from apples. Once as whole apples, once as a purée, once as juice.",
+        "time": 346.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the juice went up faster.",
+        "time": 360.11
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No! That’s what’s nice about it. It went up about the same each time. But juice goes down eleven times as fast. And afterwards people were less full. And then, a while later, the sugar in the blood fell, further down than it should. After the whole apples it didn’t.",
+        "time": 362.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it’s not the sugar. It’s that I don’t notice it.",
+        "time": 381.02
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what I take from it, yes. You wouldn’t eat four oranges in a row. But you’d drink four in a glass, and then have lunch. So the World Health Organization counts juice in with the sugar in your tea. The orange itself doesn’t count. The same with honey, by the way. Honey counts.",
+        "time": 385.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "Honey counts? My mother will want a word with you.",
+        "time": 403.95
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Tell her it’s lovely, and it’s sugar. And never for a baby, not in the first year. That can be really dangerous.",
+        "time": 408.22
+      },
+      {
+        "speaker": "HOST",
+        "text": "And does sugar make you fat?",
+        "time": 415.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now listen, this is a good one. If you swap it, so a bit more sugar and a bit less of something else, the same calories, then nothing happens. The weight stays the same.",
+        "time": 418.13
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it doesn’t.",
+        "time": 429.24
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "But that’s not how people live. Nobody drinks a bottle of cola and says, right, now I’ll leave out a slice of bread. It comes on top. In the Netherlands they gave children a small drink every day, at school. Half of them got one with sugar, half got one that only tasted of it. And nobody knew who had which.",
+        "time": 430.64
+      },
+      {
+        "speaker": "HOST",
+        "text": "Blind.",
+        "time": 451.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Blind. After a year and a half, the ones with sugar had put on a kilo more. From one small drink a day.",
+        "time": 452.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "And they were jumping off the walls.",
+        "time": 462.07
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Ah. No. That one’s been tested, too. Again and again, blind, and the children weren’t any wilder. But do you know what they did once? They took mothers who were sure that sugar made their boys wild. And they told some of them, he’s just had a lot of sugar. And he hadn’t. None of them had.",
+        "time": 465.04
+      },
+      {
+        "speaker": "HOST",
+        "text": "Don’t tell me.",
+        "time": 484.02
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And those mothers said, look at him, he’s all over the place.",
+        "time": 485.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what’s wrong with my uncle?",
+        "time": 490.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There are two ways it can break. One is, the carrier’s gone. The body’s own defence has killed the cells that make insulin. That’s type one. It often hits children, and it can come within weeks. They drink and drink, they’re always in the toilet, they get thin.",
+        "time": 493.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "Because of what they’ve eaten?",
+        "time": 510.9
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. And that matters, because people blame the parents. It isn’t sweets, and it isn’t anybody’s fault. That child needs insulin, that same day, and then for life. If a child’s very thirsty, and losing weight, and starts being sick, or breathing hard, you go to the hospital now. Not tomorrow.",
+        "time": 513.18
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the other way?",
+        "time": 533.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The other way’s much more common. The carrier’s there, but nobody’s listening. Insulin knocks at the muscle, knocks at the liver, and they only open a crack. So the pancreas sends more, and more, and for years nobody notices. And one day it can’t keep up. That’s type two.",
+        "time": 534.84
+      },
+      {
+        "speaker": "HOST",
+        "text": "And that’s my uncle.",
+        "time": 553.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Probably. And for a long time people said, once you’ve got that, it only gets worse. And then a team in Britain tried something. They took people who’d had it for a few years at most, and helped half of them to lose a lot of weight. A real lot. And after a year, nearly half of those didn’t have it any more. Without tablets.",
+        "time": 555.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "Gone?",
+        "time": 576.72
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not gone for good. Doctors call it remission. If the weight comes back, it can come back as well, so you keep having it checked. But for now, yes. In the other group it was hardly anybody.",
+        "time": 577.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "He’ll want to try that tomorrow.",
+        "time": 591.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then he should go to his clinic first. That’s important. If somebody’s on insulin, or on certain tablets, and just stops eating, then the sugar falls too low. They shake, they sweat, they talk nonsense, and that’s an emergency within minutes. Then it’s sugar at once. A small glass of juice.",
+        "time": 593.78
+      },
+      {
+        "speaker": "HOST",
+        "text": "So then juice is right.",
+        "time": 613.76
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then juice is exactly right. As long as they’re awake and can swallow. If they’re not, don’t pour anything into them. Call an ambulance, straight away.",
+        "time": 615.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "And me? I’m not ill.",
+        "time": 626.21
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then find out. That’s the thing with this one. You don’t feel it. A small blood test, and you know. And there’s a stage before, where the number’s a bit high. That’s the best moment of all. In a big trial they took people like that, and helped them lose a little weight and walk half an hour on most days. Out of every hundred, eleven a year got it without help. With help, it was five.",
+        "time": 628.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "So how much should I eat of all that? Rice, bread, yam. Half? A quarter? None?",
+        "time": 653.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There are people who’ll sell you none, and there are people who’ll sell you only. And somebody’s tested it. Six hundred people, a whole year. Half ate little fat, half ate few carbohydrates, and both of them the healthy sort. And at the end they’d lost about the same.",
+        "time": 660.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it doesn’t matter.",
+        "time": 677.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It matters less than people shout. What matters more is what kind. Is there something in it for the tenants? Beans, whole grain, vegetables, fruit you have to chew. People who eat a lot of that die less often, and get type two less often. That’s from watching people, mostly, so I’m saying it carefully. But it fits with everything else we know.",
+        "time": 679.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "And I’ve got a trick from the internet. Cook the rice, put it in the fridge, and half the calories are gone.",
+        "time": 702.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Something does happen. Some of the starch lines up again, and your belly can’t get at it. But it’s about one gram in a hundred. On a big plate that’s not even a mouthful.",
+        "time": 711.62
+      },
+      {
+        "speaker": "HOST",
+        "text": "One gram!",
+        "time": 722.58
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And if you leave the pot standing in the kitchen all day first, you can get properly ill from it. So if you do it, put it in the fridge within an hour, flat, and eat it the next day. And put beans with it. The beans do more than the fridge.",
+        "time": 723.85
+      },
+      {
+        "speaker": "HOST",
+        "text": "Three things to take home.",
+        "time": 743.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One. Your blood only holds a teaspoon. Everything you eat has to be carried away, and that’s what insulin’s for. Two. How strong, and how much. Not just one of them. And eat your fruit, don’t drink it. And three. You don’t feel it when it starts. So have it measured.",
+        "time": 745.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’ll take my uncle with me.",
+        "time": 763.19
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Take your uncle.",
+        "time": 765.73
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 767.07
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time it’s the red oil. Fat. For years it was the villain, and now some people say it was innocent all along. And they’ve both left something out.",
+        "time": 768.49
+      }
+    ],
+    "takeaways": [
+      "Your blood holds one teaspoon of glucose. Insulin puts away what comes in; glucagon gets it out of the liver again at night.",
+      "Ask two things about a food: how strongly it raises blood sugar, and how much of it there is. And eat your fruit, don’t drink it.",
+      "Type 2 diabetes starts without your feeling it. Have your blood sugar measured."
+    ],
+    "showNotes": "Goes with unit 4, Sugar, starch and fibre. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Human Nutrition: 2020 Edition, University of Hawai‘i, chapter 4",
+        "url": "https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/4-introduction/"
+      },
+      {
+        "title": "Lindshield, Intermediate Nutrition, sections 2.1, 4.4 and 4.5 (LibreTexts)",
+        "url": "https://med.libretexts.org/Bookshelves/Nutrition/Intermediate_Nutrition_(Lindshield)"
+      },
+      {
+        "title": "Wasserman 2009, Four grams of glucose, American Journal of Physiology 296",
+        "url": "https://doi.org/10.1152/ajpendo.90563.2008"
+      },
+      {
+        "title": "Oboh and Agu 2010, glycaemic index of cowpeas prepared in different ways, Journal of Food Biochemistry 34",
+        "url": "https://doi.org/10.1111/j.1745-4514.2010.00423.x"
+      },
+      {
+        "title": "Haber and others 1977, Depletion and disruption of dietary fibre, The Lancet 2",
+        "url": "https://doi.org/10.1016/s0140-6736(77)90494-9"
+      },
+      {
+        "title": "Te Morenga and others 2013, Dietary sugars and body weight, BMJ 346",
+        "url": "https://doi.org/10.1136/bmj.e7492"
+      },
+      {
+        "title": "De Ruyter and others 2012, sugar-free or sugar-sweetened beverages in children, New England Journal of Medicine 367",
+        "url": "https://doi.org/10.1056/nejmoa1203034"
+      },
+      {
+        "title": "Hoover and Milich 1994, sugar expectancies and mother-child interactions, Journal of Abnormal Child Psychology 22",
+        "url": "https://doi.org/10.1007/bf02168088"
+      },
+      {
+        "title": "Wolraich and others 1995, The Effect of Sugar on Behavior or Cognition in Children, JAMA 274",
+        "url": "https://doi.org/10.1001/jama.1995.03530200053037"
+      },
+      {
+        "title": "Lean and others 2018, DiRECT, The Lancet 391",
+        "url": "https://doi.org/10.1016/s0140-6736(17)33102-1"
+      },
+      {
+        "title": "Knowler and others 2002, Diabetes Prevention Program, New England Journal of Medicine 346",
+        "url": "https://doi.org/10.1056/nejmoa012512"
+      },
+      {
+        "title": "Gardner and others 2018, DIETFITS, JAMA 319",
+        "url": "https://doi.org/10.1001/jama.2018.0245"
+      },
+      {
+        "title": "Reynolds and others 2019, Carbohydrate quality and human health, The Lancet 393",
+        "url": "https://doi.org/10.1016/s0140-6736(18)31809-9"
+      },
+      {
+        "title": "Sonia and others 2015, cooling of cooked white rice, Asia Pacific Journal of Clinical Nutrition 24",
+        "url": "https://doi.org/10.6133/apjcn.2015.24.4.13"
+      },
+      {
+        "title": "US National Institute of Diabetes and Digestive and Kidney Diseases, pages on diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes"
+      },
+      {
+        "title": "US Centers for Disease Control and Prevention, Treatment of Low Blood Sugar",
+        "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html"
+      }
+    ],
+    "reviewNotes": [
+      "Illustrations, not reports: Mama Bisi’s apron and box, the uncle, the four oranges in a glass.",
+      "About 4 g of glucose in the blood of a person of 70 kg: Wasserman 2009. “Maybe twenty teaspoons” for a plate of rice: 300 g of boiled rice hold 85 g of carbohydrate, at 4.2 g a teaspoon.",
+      "The liver’s store: about 100 g, as good as empty after a day or a day and a half; new glucose from the first night on: Jensen 2011, Rothman 1991 (lesson 4).",
+      "White bread 75, table sugar 65: table 11-1 in the Open Textbook of Exercise Physiology, whose text says simple sugars raise blood sugar faster.",
+      "“It stops there” for fructose: the liver takes up nearly all of it (Lindshield, 4.4) and turns part into glucose later. Simplified.",
+      "Boiled beans 46.6, moin-moin 51.0, akara 53.4: Oboh and Agu 2010. An overview of 2023 gives beans higher values; lesson 5 deals with that.",
+      "Apples: Haber and others 1977, ten people, 60 g of carbohydrate each time; similar rise, eleven times faster, less full, marked fall after juice.",
+      "Children’s drink: de Ruyter and others 2012, 641 children, 250 ml, 104 kcal, 18 months, 7.37 against 6.35 kg gained; 26% stopped drinking it.",
+      "Mothers: Hoover and Milich 1994, 35 boys; all of them had a placebo. Wolraich and others 1995: 23 comparisons; a small effect in some children isn’t ruled out.",
+      "Weight loss: DiRECT, diabetes for up to six years, 306 people, 46% against 4% in remission after a year.",
+      "Prevention: Knowler and others 2002, 11.0 against 4.8 new cases per 100 people and year; at least 150 minutes of movement a week and 7% less weight as goals. “Half an hour on most days” is five times 30 minutes.",
+      "Low blood sugar: 15 to 20 g of fast carbohydrate, half a cup of juice; by mouth only for somebody who’s awake and able to swallow: US National Institute of Diabetes and Digestive and Kidney Diseases; US Centers for Disease Control and Prevention.",
+      "Rice: 0.64 against 1.65 g of resistant starch in 100 g, Sonia and others 2015. Cooling and storing: Food Standards Scotland, Western Australian Department of Health.",
+      "“You’re an engineer’s dream” is said to the expert; the listener is an engineer."
+    ],
+    "audioUrl": "audio/nutr-ep-one-teaspoon.mp3",
+    "seconds": 779.1
   }
 ]

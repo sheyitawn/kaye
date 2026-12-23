@@ -4,6 +4,7 @@ import { registerSW } from 'virtual:pwa-register'
 import { App } from './App'
 import { ensureSettings } from './db/actions'
 import { loadModules } from './content'
+import { loadDiagrams } from './widgets/LazyDiagram'
 // Catches the browser's install prompt early, for the intro's Install button.
 import './ui/install'
 import '@fontsource-variable/nunito'
@@ -24,6 +25,8 @@ void start()
       </StrictMode>,
     ),
   )
+  // The first screen has no pictures; by the time a lesson shows one, they're here.
+  .then(() => loadDiagrams())
 
 // Offline support: the service worker caches the app; updates install on the next visit.
 registerSW({ immediate: true })

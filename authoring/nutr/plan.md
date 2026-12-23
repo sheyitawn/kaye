@@ -151,22 +151,22 @@ A mouthful of jollof is still outside your body. Here’s the route it takes, an
 
 #### Unit 4: Sugar, starch and fibre
 
-Garri, bread and Coke become the same molecule in the end. What differs is how fast, and what comes with it. 12 lessons, 153 minutes.
+Garri, bread and Coke become the same molecule in the end. What differs is how fast, and what comes with it. 12 lessons, 171 minutes.
 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
-| 1. From one ring to a thousand | 12 | Tell sugars, starch, glycogen and fibre apart by how they’re built | understand | HN 4.1; IN 2.1 |
-| 2. Cut to pieces | 12 | Follow starch and sugar down to glucose, and say which enzyme cuts what | understand | HN 4.2; IN 3.5~ 4.4 |
-| 3. Two hormones, one level | 14 | Explain with a control loop how insulin and glucagon hold blood sugar | understand | HN 4.2; IN 4.5; PS 14.3^ |
-| 4. What glucose is for | 12 | Say where glucose goes: used, stored or turned into something else | understand | HN 4.3; IN 6.2~ |
-| 5. How high, how long | 14 | Work out a glycaemic load, and say why the index alone misleads | apply | IN 4.5; HN 4.2 4.5~; EX 11.2 |
-| 6. Same meal, two people | 13 | Judge a glucose monitor’s curve in a healthy person | create or judge | GF hall-2018-cgm zeevi-2015 |
-| 7. Food for somebody else: fibre | 13 | Tell kinds of fibre apart, and plan a day with enough | apply | HN 4.1 4.4; IN 2.1; GF reynolds-2019 |
-| 8. Hot rice, cold rice | 12 | Explain resistant starch, and what cooking and cooling do to it | apply | IN 2.1; CC 1.5; GF raigond-2015 |
-| 9. Added sugar | 13 | Say what trials show about sugar, and what’s only suspected | create or judge | HN 4.4; GF temorenga-2013 who-sugar-2015 |
-| 10. Sweet without sugar | 12 | Weigh the evidence on sweeteners | create or judge | HN 4.5; CC 4.8~; GF who-nss-2023 |
-| 11. When the loop breaks | 14 | Tell type 1 from type 2, and explain insulin resistance | understand | HN 18.5; IN 7.4~; GF taylor-2013 |
-| 12. How much carbohydrate? | 12 | Choose an amount and a kind for your day | apply | HN 4.5; IN 8.4~; GF dehghan-2017 seidelmann-2018 |
+| 1. From one ring to a thousand | 13 | Tell sugars, starch, glycogen and fibre apart by how they’re built | understand | HN 4.1; IN 2.1 |
+| 2. Cut to pieces | 13 | Follow starch and sugar down to glucose, and say which enzyme cuts what | understand | HN 4.2; IN 3.5~ 4.4; GF ap-17-9 atkinson-2008 |
+| 3. Two hormones, one level | 15 | Explain with a control loop how insulin and glucagon hold blood sugar | understand | HN 4.2; IN 4.5; PS 14.3^; GF wasserman-2009 shah-2019 ap-17-9 niddk-diabetes |
+| 4. What glucose is for | 14 | Say where glucose goes: used, stored or turned into something else | understand | HN 4.3; IN 6.2~ 7.4~; EX 11.2; GF jensen-2011 rothman-1991 owen-1967 woerle-2003 ap-17-9 |
+| 5. How high, how long | 15 | Work out a glycaemic load, and say why the index alone misleads | apply | IN 4.5; HN 4.2 4.5~; EX 11.2; GF atkinson-2008 kouame-2015 oboh-agu-2010 okoduwa-2023 shukla-2017 buffey-2022 sacks-2014 jenkins-2021 harvard-starch |
+| 6. Same meal, two people | 14 | Judge a glucose monitor’s curve in a healthy person | create or judge | GF hall-2018-cgm zeevi-2015 shah-2019 hengist-2025 niddk-diabetes |
+| 7. Food for somebody else: fibre | 15 | Tell kinds of fibre apart, and plan a day with enough | apply | HN 4.1 4.4; IN 2.1; GF reynolds-2019 brown-1999 haber-1977 who-fibre-2023 niddk-diabetes |
+| 8. Hot rice, cold rice | 14 | Explain resistant starch, and what cooking and cooling do to it | apply | HN 4.1; CC 1.5; GF raigond-2015 sonia-2015 siminiuc-2026 harvard-starch rice-safety |
+| 9. Added sugar | 15 | Say what trials show about sugar, and what’s only suspected | create or judge | HN 4.4; GF temorenga-2013 who-sugar-2015 who-healthy-diet fda-sugar haber-1977 moynihan-2014 deruyter-2012 imamura-2015 gracner-2024 hoover-1994 wolraich-1995 |
+| 10. Sweet without sugar | 14 | Weigh the evidence on sweeteners | create or judge | HN 4.5; IN 2.1; GF who-nss-2023 who-aspartame-2023 fda-sugar nci-sweeteners mcglynn-2022 deruyter-2012 imamura-2015 debras-2023 suez-2022 |
+| 11. When the loop breaks | 15 | Tell type 1 from type 2, and explain insulin resistance | understand | HN 18.5; IN 4.5; GF taylor-2013 lean-2018 knowler-2002 uloko-2018 niddk-diabetes cdc-low ap-17-9 |
+| 12. How much carbohydrate? | 14 | Choose an amount and a kind for your day | apply | HN 4.5; IN 8.4~; EX 11.2; GF dehghan-2017 seidelmann-2018 gardner-2018 reynolds-2019 who-fibre-2023 who-healthy-diet niddk-diabetes |
 
 #### Unit 5: Fat
 

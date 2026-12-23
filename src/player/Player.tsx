@@ -8,7 +8,7 @@ import { logError, makeActivityTimer, recordStep, setErrorType } from '../db/act
 import type { BlockType, StepResultRow } from '../db/db'
 import { Checklist, Inline, ProgressBar, Rich, SelfMark } from '../ui/common'
 import { Icon } from '../ui/Icon'
-import { Diagram } from '../widgets/Diagram'
+import { Diagram } from '../widgets/LazyDiagram'
 import { ChoiceInput, ClozeInput, LabelInput, MatchInput, MultiInput, OrderInput, SortInput, TypedInput } from '../steps/Steps'
 
 export type PlayerMode = StepResultRow['mode']

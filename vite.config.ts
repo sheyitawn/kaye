@@ -41,7 +41,7 @@ export default defineConfig({
       },
     }),
   ],
-  // Content and zod ship in the main bundle (~210 kB gzipped), precached for offline use.
+  // The pictures, the equations and each unit are downloads of their own, all precached for offline use.
   build: { chunkSizeWarningLimit: 900 },
   test: {
     environment: 'node',

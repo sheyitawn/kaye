@@ -1,9 +1,9 @@
 # Food Science, Nutrition & Lifestyle: progress
 
-**Done:** units 1 to 3 are live with their episodes. The other units show “Coming soon” in the app.
+**Done:** units 1 to 4 are live with their episodes. The other units show “Coming soon” in the app.
 
 ## Next
-Unit 4, Sugar, starch and fibre
+Unit 5, Fat
 
 ## Unit status
 | Unit | Lessons | Cards | Problems | Pages | Episode | Status |
@@ -11,9 +11,10 @@ Unit 4, Sugar, starch and fibre
 | 1 Your plate in numbers | 12 | 55 | 20 (p1 to p20) | N-1 to N-12 | A spoon in the stew | live |
 | 2 Who says so? | 13 | 60 | 20 (p21 to p40) | N-13 to N-25 | Twenty people in a hospital | live |
 | 3 From the plate to the blood | 13 | 61 | 20 (p41 to p60) | N-26 to N-38 | One spoonful of rice and beans | live |
+| 4 Sugar, starch and fibre | 12 | 54 | 20 (p61 to p80) | N-39 to N-50 | One teaspoon of sugar | live |
 
 ## Numbers in use
-Next problem `nutr-p61`, next notebook page `N-39`.
+Next problem `nutr-p81`, next notebook page `N-51`.
 
 ## To resume
 The books are read online; their addresses are in the reading guide of each unit. `node authoring/nutr/build-plan.mjs` rebuilds the ledger and the unit tables in plan.md, and fails if a section has no lesson. `node authoring/coming.mjs nutr` refreshes the list of units still to come.

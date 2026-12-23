@@ -1353,6 +1353,15 @@ kbd {
   color: var(--ink-3);
   margin-top: 6px;
 }
+/* While the code that draws the pictures loads: the space a picture roughly needs. */
+.diagram-wait {
+  display: grid;
+  place-items: center;
+  min-height: 220px;
+  color: var(--ink-3);
+  font-size: 14px;
+}
+
 .diagram.locked {
   display: grid;
   place-items: center;
