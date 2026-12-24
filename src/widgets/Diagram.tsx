@@ -170,6 +170,12 @@ import { Day } from './Day'
 import { Plan } from './Plan'
 import { Tank, type TankParams } from './Tank'
 import { Works } from './Works'
+import type { BathSetup, CuffSetup, JugSetup, ToteSetup } from '../engine/water'
+import { Bath } from './Bath'
+import { Cuff } from './Cuff'
+import { Jug } from './Jug'
+import { Seas, type SeasParams } from './Seas'
+import { Tote } from './Tote'
 import type { PancreasSetup, SnipSetup } from '../engine/sugar'
 import type { HuntSetup, MealSetup, PacketSetup } from '../engine/food'
 import { Faulttree } from './Faulttree'
@@ -1107,6 +1113,21 @@ export function Diagram({
       break
     case 'plan':
       body = <Plan params={p as unknown as PlanSetup} />
+      break
+    case 'bath':
+      body = <Bath params={p as unknown as BathSetup} />
+      break
+    case 'seas':
+      body = <Seas params={p as unknown as SeasParams} />
+      break
+    case 'cuff':
+      body = <Cuff params={p as unknown as CuffSetup} />
+      break
+    case 'jug':
+      body = <Jug params={p as unknown as JugSetup} />
+      break
+    case 'tote':
+      body = <Tote params={p as unknown as ToteSetup} />
       break
     case 'faulttree':
       body = <Faulttree params={p as unknown as FaultTreeSetup} />

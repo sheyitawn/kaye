@@ -225,6 +225,22 @@ export function hum(waves: { f: number; a: number }[]): () => void {
   }
 }
 
+/** One heartbeat in a stethoscope: a low, soft knock. Follows the Sounds setting. */
+export function heartbeat() {
+  buzz('tap')
+  const ac = enabled ? audio() : null
+  if (!ac) return
+  const t = ac.currentTime + 0.01, o = ac.createOscillator(), g = ac.createGain()
+  o.frequency.setValueAtTime(95, t)
+  o.frequency.exponentialRampToValueAtTime(48, t + 0.12)
+  g.gain.setValueAtTime(0.0001, t)
+  g.gain.exponentialRampToValueAtTime(0.5, t + 0.015)
+  g.gain.exponentialRampToValueAtTime(0.0001, t + 0.16)
+  o.connect(g).connect(ac.destination)
+  o.start(t)
+  o.stop(t + 0.18)
+}
+
 /** A ship's horn for `secs` seconds: a few low notes with a soft edge. Follows the Sounds setting. */
 export function blast(secs: number) {
   buzz(secs > 1 ? 'knock' : 'tap')

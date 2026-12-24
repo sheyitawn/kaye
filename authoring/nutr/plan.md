@@ -258,15 +258,15 @@ Sixty percent of you is water, and it’s kept to within a glass or two. In Lago
 | 1. Two seas | 12 | Say where the body’s water is, and what keeps it there | understand | HN 3.1 3.2 3.3; EX 9.1~ |
 | 2. What pulls water | 13 | Foresee which way water moves between two solutions | apply | HN 3.2; IN 13.1 |
 | 3. Thirst and kidneys | 13 | Explain with a loop how the body notices and corrects a lack of water | understand | HN 3.4 2.8 |
-| 4. How much should I drink? | 12 | Work out your sweat loss, and check it by weight and colour | apply | HN 3.4 16.6; EX 9.1 11.7; GF armstrong-1994 |
-| 5. Too little, too much | 13 | Tell dehydration from water intoxication, and act on it | create or judge | HN 3.9; EX 9.1; GF hew-butler-2015 |
-| 6. Sodium | 13 | Find the salt in a day, and say where most of it hides | apply | HN 3.5 3.6; IN 13.2; CC 9.2~ |
-| 7. Pressure | 14 | Say what the two numbers mean, and how salt raises them | understand | HN 3.9 18.5; IN 13.6; GF esc-bp-2024 |
-| 8. Salt on trial | 14 | Judge the evidence on salt, from blood pressure to deaths | create or judge | GF he-2013 neal-2021 odonnell-2014; IN 13.6 |
-| 9. Potassium and DASH | 13 | Plan a day by the DASH pattern with Nigerian food | apply | HN 3.8 18.2; IN 13.4 13.6; GF sacks-2001 |
+| 4. How much should I drink? | 12 | Work out your sweat loss, and check it by weight and colour | apply | HN 3.4 16.6; EX 9.1 11.7; GF yamada-2022 barnes-2019 water-pages |
+| 5. Too little, too much | 13 | Tell dehydration from water intoxication, and act on it | create or judge | HN 3.9; EX 9.1; GF hew-butler-2015 almond-2005 kim-2001 akpede-1997 |
+| 6. Sodium | 13 | Find the salt in a day, and say where most of it hides | apply | HN 3.5 3.6; IN 13.2; CC 9.2~; GF odili-2020 ojo-2026 christopher-2024 archer-2022 |
+| 7. Pressure | 14 | Say what the two numbers mean, and how salt raises them | understand | HN 3.9 18.5; IN 13.6; GF esc-bp-2024 gupta-2023 nwankwo-2026 amusa-2025 |
+| 8. Salt on trial | 14 | Judge the evidence on salt, from blood pressure to deaths | create or judge | GF he-2013 filippini-2021 forrester-2005 bplttc-2021 neal-2021 yuan-2023 bernabe-ortiz-2020 odonnell-2014 ma-2022; IN 13.6 |
+| 9. Potassium and DASH | 13 | Plan a day by the DASH pattern with Nigerian food | apply | HN 3.8 18.2; IN 13.4 13.6; GF appel-1997 sacks-2001 juraschek-2017 ma-2022 |
 | 10. Chloride and company | 11 | Say what chloride and the acid balance have to do with vomiting and hard breathing | understand | HN 3.5 3.7; IN 13.3; EX 9.5 |
-| 11. Is the water safe? | 12 | Decide which water to drink, and how to treat it | apply | HN 3.10; GF who-water nafdac-sachet |
-| 12. Coffee, zobo, energy drinks | 13 | Weigh the drinks of a day: caffeine, sugar, water | create or judge | HN 3.11; GF efsa-caffeine-2015 |
+| 11. Is the water safe? | 12 | Decide which water to drink, and how to treat it | apply | HN 3.10; GF who-water clasen-2015 okagbue-2026 nafdac-check water-pages |
+| 12. Coffee, zobo, energy drinks | 13 | Weigh the drinks of a day: caffeine, sugar, water | create or judge | HN 3.11; GF efsa-caffeine-2015 killer-2014 abdelmonem-2022 ellis-2022 ndu-2011 ezemenahi-2024 |
 
 #### Unit 10: Small but vital
 

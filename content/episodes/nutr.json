@@ -4357,5 +4357,419 @@
     ],
     "audioUrl": "audio/nutr-ep-not-a-bank-account.mp3",
     "seconds": 581.4
+  },
+  {
+    "id": "nutr-ep-pot-of-soup",
+    "moduleId": "nutr",
+    "unitId": "nutr-u9",
+    "type": "primer",
+    "title": "You’re a pot of soup",
+    "minutes": 10,
+    "preQuestion": "A runner drinks a cup of water at every table of a marathon, thirsty or not. What can happen?",
+    "chapters": [
+      {
+        "title": "A pot of soup",
+        "startLine": 0
+      },
+      {
+        "title": "Salt pulls water",
+        "startLine": 12
+      },
+      {
+        "title": "Lagos in March",
+        "startLine": 20
+      },
+      {
+        "title": "Too much",
+        "startLine": 30
+      },
+      {
+        "title": "The number you can’t feel",
+        "startLine": 40
+      },
+      {
+        "title": "From the sachet to the cup",
+        "startLine": 50
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "It’s March. It’s Lagos. I’ve sweated through one shirt already, and it’s not even nine. So give me a number. How much am I supposed to drink?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Eight glasses.",
+        "time": 9.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "Really?",
+        "time": 10.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. But that’s what everybody says, isn’t it? Eight glasses a day. People have gone looking for the evidence behind that, and there isn’t any.",
+        "time": 11.82
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what’s the right number?",
+        "time": 20.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what we’ll find out on this walk. And it matters, because you can get this wrong in two directions. Too little water can kill you. So can too much. And with salt it’s the same story.",
+        "time": 23.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s cheerful.",
+        "time": 35.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It gets better, because your body’s very good at this. Picture a pot of soup on the stove. That’s you. More than half of you is water, forty litres or so, and it’s salted. Leave the pot on the fire, and what happens?",
+        "time": 36.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "The water goes. The soup gets salty.",
+        "time": 51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Right. And if you pour in a bucket of water?",
+        "time": 53.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then it tastes of nothing.",
+        "time": 57.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And your body’s the cook, standing there with a spoon, tasting, all day long. That’s all today is. One cook, one pot, and the same taste, whatever the weather does.",
+        "time": 60.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "Who’s doing the tasting?",
+        "time": 72.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There’s a small spot in your brain. When you sweat, you lose water and salt, but more water. So what’s left in the pot gets a bit saltier. The brain tastes that, and it does two things. It makes you thirsty. And it tells your kidneys, hold on to the water. That’s why it comes out dark and there isn’t much of it.",
+        "time": 74.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "So dark means I’m late.",
+        "time": 94.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Dark means drink something. Pale yellow means you’re fine. And if it’s like clear water all day long, you’re probably drinking more than you need. But listen. If it’s ever pink, or red, or brown like cola, that’s not about drinking. That can be blood. That’s a doctor, even if it only happens once.",
+        "time": 96.56
+      },
+      {
+        "speaker": "HOST",
+        "text": "Noted. You said salt pulls water. What does that mean?",
+        "time": 117.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Slice a cucumber, put salt on it, wait ten minutes. What’s on the plate?",
+        "time": 120.78
+      },
+      {
+        "speaker": "HOST",
+        "text": "Water.",
+        "time": 125.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The salt pulled it out. Water goes where the salt is. Your body can’t pump water, it hasn’t got a pump for that. It moves the salt, and the water follows. That’s why people lost at sea can’t drink the sea. It’s far saltier than they are. So it pulls water out of their cells, and to get rid of all that salt they need more water than they drank. They end up drier.",
+        "time": 126.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "So. The number.",
+        "time": 151.39
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There’s a lovely study. Marked water, more than five and a half thousand people, all over the world. And they measured how much water really goes through a person in a day. For a man of thirty or so, a bit over four litres. For a woman, about three and a half. But some people were at one, and a few were over ten.",
+        "time": 152.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ten litres!",
+        "time": 173.88
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So any single number’s wrong for nearly everybody. And part of it comes with your food. Cooked rice is mostly water. Soup is. A mango is. In weather like this, at a desk, it might leave you around three litres to drink. If you’re carrying cement, a good deal more. So don’t count glasses. Drink when you’re thirsty, and look at the colour.",
+        "time": 175.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if I’m really working? Or running?",
+        "time": 197.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then use a scale. Weigh yourself before, weigh yourself after. Every kilo that’s gone is a litre of sweat you haven’t put back. Try not to lose more than two in every hundred kilos. And never, ever come back heavier than you left.",
+        "time": 200.74
+      },
+      {
+        "speaker": "HOST",
+        "text": "Heavier? Who comes back from a run heavier?",
+        "time": 216.93
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Hold that thought. First, the heat. Somebody on your site feels dizzy, sick, sweating like mad. Get them into the shade, take off what you can, water on the skin, fan them, let them drink. In half an hour they should be better. If they’re not, or if they start talking nonsense, or they pass out, treat it as heatstroke. The cooling’s broken down. Call one one two, and keep cooling them until somebody comes. If nobody answers, get them to a hospital.",
+        "time": 220.21
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the sign’s the head.",
+        "time": 250.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The sign’s the head. Anybody who’s confused in the heat is an emergency.",
+        "time": 253.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "Now. The heavier runner.",
+        "time": 259.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Boston, two thousand and two. Researchers took blood from nearly five hundred people at the finish of the marathon. And about one in eight had too little sodium in the blood. The soup was too thin.",
+        "time": 260.99
+      },
+      {
+        "speaker": "HOST",
+        "text": "Because they’d sweated it all out?",
+        "time": 274.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what everybody guesses. No. Mostly because they’d drunk too much. At every table, a cup, because somebody’d told them to drink before they’re thirsty. The ones who’d gained weight on the way were most at risk. And remember, water goes where the salt is. If the blood’s thin, the water goes into the cells, and they swell. In your leg, who cares? But your brain’s in a box.",
+        "time": 277.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh.",
+        "time": 302.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Headache, being sick, confusion, fits. It’s rare, but people have died of it. So the advice to runners now is as simple as it gets. Drink when you’re thirsty.",
+        "time": 303.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "And what about the opposite? A child with a running stomach. They’re losing water and salt.",
+        "time": 315.28
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Yes, and that still kills hundreds of thousands of small children every year. Now, plain water alone won’t put it right, because the salt’s gone, too. But here’s something beautiful. In the wall of the gut there’s a door that only opens if salt and sugar come together. And when they go through, the water follows. And that door still works when the child’s ill. That’s all a sachet of O R S is. Salt, sugar, clean water, in exactly the right amounts.",
+        "time": 320.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "So, not cola.",
+        "time": 351.24
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Not cola, not juice. Far too much sugar, and that pulls water the wrong way. One sachet, and exactly as much clean water as it says on the packet. Small sips, again and again, and keep on feeding or breastfeeding. And if there’s blood in it, or the child can’t keep anything down, or has no tears, or you can hardly wake them, don’t wait. Go.",
+        "time": 352.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right, the salt. My mother says I put too much. My doctor says I put too much. I can’t taste it.",
+        "time": 377.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You wouldn’t. The World Health Organization says, under a teaspoon a day, in everything. The world eats about twice that. And do you know what’s in a stock cube?",
+        "time": 385.98
+      },
+      {
+        "speaker": "HOST",
+        "text": "Flavour.",
+        "time": 396.27
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Salt. More than half of it. One small cube, and nearly half your day’s gone. Two cubes in your share of the pot, and you’re as good as done before you’ve touched the salt.",
+        "time": 397.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "And what does it do to me? I feel fine.",
+        "time": 408.11
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the trouble. More salt in the pot, so the body keeps more water, so there’s more soup in the same pipes. The pressure goes up. And you don’t feel it. About one adult in three in Nigeria’s got high blood pressure, and all over the world, nearly half of the people who have it don’t know. The first thing some of them notice is a stroke.",
+        "time": 411.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what do I do?",
+        "time": 433.63
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Get it measured. It takes a few minutes. Two numbers. If the upper one’s a hundred and forty or more, or the lower one’s ninety or more, and it’s still like that on other days, see a doctor. And then there’s this. Six hundred villages in China. Half of them got a different salt, with a quarter of it swapped for a salt with potassium in it. After nearly five years, there’d been fourteen percent fewer strokes. And fewer people had died.",
+        "time": 435.81
+      },
+      {
+        "speaker": "HOST",
+        "text": "From a different salt!",
+        "time": 464.85
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "From a different salt. These were older people, and most of them had already had a stroke, so it won’t be as much for you. And it isn’t for everybody. If your kidneys are bad, or you take certain tablets for your heart or your pressure, extra potassium can upset your heartbeat, and that can kill. So you ask first. And it isn’t meant for children or pregnant women. But less cube, more onion, more pepper, more ginger? That’s for everybody. Give it a week or two, and your tongue gets used to it.",
+        "time": 466.66
+      },
+      {
+        "speaker": "HOST",
+        "text": "We’ve been talking about water all this time, and I’m standing next to somebody selling it. Is it safe?",
+        "time": 500.19
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Often. Not always. When researchers went through twenty Nigerian studies on sachet water, some brands had germs in them. So look at three things. Is there a NAFDAC number, and when you type it in on their website, does it belong to that brand? Is the bag dry and whole? And has it been standing in the sun? Weeks of sun and plastic don’t go well together. And if you’ve only got water you don’t trust, let it boil hard for one minute. Then put a lid on it.",
+        "time": 506.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "And coffee? Does that count? I heard it dries you out.",
+        "time": 537.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Fifty men, four cups a day, for three days. Then the same with water. The body couldn’t tell the difference. So yes, it counts. For a healthy adult three mugs a day are fine. If you’re pregnant or breastfeeding, stop at one. And zobo counts, too. It even brings the pressure down a little. But don’t swap your tablets for it. And go easy on the sugar.",
+        "time": 542.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what do I take with me?",
+        "time": 566.81
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Three things. One, you’re a pot of soup with a good cook in it. Drink when you’re thirsty, look at the colour, and forget about eight glasses. Two, in the heat, watch the head. Somebody who’s confused is an emergency. And you can drink too much, too. And three, you can’t feel your blood pressure. So have it measured, and go easy on the cube.",
+        "time": 569.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 591.48
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time we look at the things you need the least of. A few thousandths of a gram a day, or less. And without them you can go blind, or run out of blood that carries oxygen. Small, but vital.",
+        "time": 592.9
+      }
+    ],
+    "takeaways": [
+      "Your body keeps the salt in its water at one level. Drink when you’re thirsty and look at the colour; nobody has shown that everyone needs eight glasses.",
+      "Confusion in the heat is an emergency: call 112 and keep cooling. And too much water can be as dangerous as too little.",
+      "You can’t feel high blood pressure. Have it measured, and go easy on stock cubes, noodles and salt."
+    ],
+    "showNotes": "Goes with unit 9, Water and salt. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Human Nutrition: 2020 Edition, University of Hawai‘i, chapter 3",
+        "url": "https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/3-introduction/"
+      },
+      {
+        "title": "Yamada and others 2022, how much water goes through a person, Science 378",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9764345/"
+      },
+      {
+        "title": "NOAA, Can humans drink seawater?",
+        "url": "https://oceanservice.noaa.gov/facts/drinksw.html"
+      },
+      {
+        "title": "NHS, Heat exhaustion and heatstroke",
+        "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/"
+      },
+      {
+        "title": "NHS, Dehydration",
+        "url": "https://www.nhs.uk/conditions/dehydration/"
+      },
+      {
+        "title": "Almond and others 2005, sodium after the Boston Marathon, New England Journal of Medicine 352",
+        "url": "https://doi.org/10.1056/nejmoa043901"
+      },
+      {
+        "title": "Hew-Butler and others 2015, consensus on hyponatraemia in sport, Clinical Journal of Sport Medicine 25",
+        "url": "https://doi.org/10.1097/jsm.0000000000000221"
+      },
+      {
+        "title": "WHO, Diarrhoeal disease",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+      },
+      {
+        "title": "WHO, Sodium reduction",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction"
+      },
+      {
+        "title": "WHO, Hypertension",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+      },
+      {
+        "title": "Christopher and Fregene 2024, salt in Nigerian stock cubes",
+        "url": "https://juniperpublishers.com/nfsij/NFSIJ.MS.ID.555864.php"
+      },
+      {
+        "title": "Neal and others 2021, a salt substitute in 600 villages, New England Journal of Medicine 385",
+        "url": "https://doi.org/10.1056/nejmoa2105675"
+      },
+      {
+        "title": "Okagbue and others 2026, sachet water in Nigeria, BMC Public Health 26",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13692890/"
+      },
+      {
+        "title": "CDC Yellow Book, Water disinfection for travelers",
+        "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html"
+      },
+      {
+        "title": "Killer and others 2014, coffee and the body’s water, PLoS ONE 9",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3886980/"
+      },
+      {
+        "title": "EFSA, Caffeine",
+        "url": "https://www.efsa.europa.eu/en/topics/topic/caffeine"
+      },
+      {
+        "title": "Abdelmonem and others 2022, hibiscus and blood pressure",
+        "url": "https://doi.org/10.1097/fjc.0000000000001161"
+      }
+    ],
+    "reviewNotes": [
+      "Illustrations by the authors: the pot of soup and its cook, the cucumber, the shirt, the building site, the stall.",
+      "About one in eight: 13% of 488 runners in the Boston Marathon of 2002 (Almond 2005).",
+      "Around three litres left to drink at a desk in Lagos in March: the equation of Yamada 2022 for a man of 75 kg at 29 °C and 80% humidity gives 4.2 litres in all, 2.9 of them as drinks.",
+      "One stock cube: 4 g with about 23 g of sodium per 100 g is 0.9 g of sodium, close to half of the 2 g of the WHO.",
+      "Fourteen percent fewer strokes: rate ratio 0.86, range 0.77 to 0.96 (Neal 2021). 12% fewer deaths.",
+      "Three mugs of coffee: 96 mg of caffeine each, against 400 mg a day; 200 mg in pregnancy and while breastfeeding (EFSA).",
+      "Heat, signs for a doctor, and blood in the urine: NHS pages."
+    ],
+    "audioUrl": "audio/nutr-ep-pot-of-soup.mp3",
+    "seconds": 607.2
   }
 ]

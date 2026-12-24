@@ -20,7 +20,8 @@ export interface PlotParams {
   /** Shows the model's second signal in a panel of its own. */
   second?: Axis
   /** Numbers under the plot: which output, what to call it. */
-  read?: { out: string; label: string; unit?: string; digits?: number }[]
+  /** names: what the values 0, 1, 2… are called. */
+  read?: { out: string; label: string; unit?: string; digits?: number; names?: string[] }[]
   /** One line of readings for all curves together, when they'd all say the same. */
   readOnce?: boolean
   /** Bring these numbers into these ranges with the sliders. */
@@ -73,7 +74,7 @@ export function Plot({ params }: { params: PlotParams }) {
               {params.read!.map((x) => (
                 <span key={x.out}>
                   <b>
-                    {Number.isFinite(r.out[x.out]) ? withUnit(num(r.out[x.out], x.digits), x.unit) : '–'}
+                    {x.names?.[r.out[x.out]] ?? (Number.isFinite(r.out[x.out]) ? withUnit(num(r.out[x.out], x.digits), x.unit) : '–')}
                   </b>{' '}
                   {x.label}
                 </span>
