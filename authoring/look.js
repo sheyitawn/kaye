@@ -72,3 +72,18 @@ export async function show(...specs) {
     return h('div', null, specs.map((spec, i) => h('section', { key: i, id: `show-${i}` }, h(Diagram, { spec, interactive: true }))))
   })
 }
+
+/** The steps where you tap parts of a picture, ready to be answered: they show the result after the last tap. */
+export async function labels(module, ...names) {
+  const steps = (await Promise.all(names.map((n) => unit(module, n)))).flatMap((u) => u.unit.lessons.flatMap((l) => l.steps)).filter((s) => s.type === 'label')
+  await open(async (h) => {
+    const React = (await import(/* @vite-ignore */ loaded('/deps/react.js'))).default
+    const [{ LabelInput }, { checkAnswer }] = await Promise.all([import(/* @vite-ignore */ loaded('/src/steps/Steps.tsx')), import(/* @vite-ignore */ loaded('/src/engine/answer.ts'))])
+    const One = ({ step }) => {
+      const [result, setResult] = React.useState(null)
+      return h('section', { id: step.id, 'data-score': result?.score }, h('small', null, step.id), h('p', null, step.prompt), h(LabelInput, { step, revealed: !!result, result, onResponse: (r) => r && setResult(checkAnswer(step, r)) }))
+    }
+    return h('div', null, steps.map((step) => h(One, { key: step.id, step })))
+  })
+  return steps
+}

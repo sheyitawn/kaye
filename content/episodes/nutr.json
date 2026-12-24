@@ -3352,5 +3352,559 @@
     ],
     "audioUrl": "audio/nutr-ep-building-site.mp3",
     "seconds": 624.9
+  },
+  {
+    "id": "nutr-ep-after-the-wedding",
+    "moduleId": "nutr",
+    "unitId": "nutr-u7",
+    "type": "primer",
+    "title": "After the wedding",
+    "minutes": 12,
+    "preQuestion": "You drink three big bottles of beer until midnight. Can you drive at seven?",
+    "chapters": [
+      {
+        "title": "Three bottles at a wedding",
+        "startLine": 0
+      },
+      {
+        "title": "One coin for everything",
+        "startLine": 11
+      },
+      {
+        "title": "The dam",
+        "startLine": 23
+      },
+      {
+        "title": "The night shift",
+        "startLine": 41
+      },
+      {
+        "title": "And the beer?",
+        "startLine": 55
+      },
+      {
+        "title": "But one glass is good for the heart",
+        "startLine": 69
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "EXPERT",
+        "text": "Put your hand on your neck. Go on.",
+        "time": 0.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’m walking. All right. It’s warm.",
+        "time": 3.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Where’s that coming from?",
+        "time": 6.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "It’s Lagos. Everything’s warm.",
+        "time": 8.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’d be warm in a cold room, too. You’re the only thing in that room that heats itself. All night, with nobody touching a switch.",
+        "time": 10.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "So there’s a generator in there.",
+        "time": 19.22
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "There are lots of them, in nearly every cell you’ve got. And today we follow one evening through them. You’re at a wedding. You eat a big plate of jollof, you drink three big bottles of beer, and you go to bed at midnight.",
+        "time": 22.05
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s not a made-up example. That was my cousin’s wedding.",
+        "time": 36.37
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then tell me. When you got into the car at seven the next morning, was the beer gone?",
+        "time": 40.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "I’d slept! I had coffee!",
+        "time": 47.01
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Hold that thought. Because that question can kill somebody. And you can work it out, once you know how the generator runs.",
+        "time": 48.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. The jollof. What happens to it?",
+        "time": 57.69
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Your muscle can’t use rice. It can’t even use sugar. It takes one coin and nothing else. A tiny molecule, called A T P. You snap a piece off it, and that pays for one tug, one heartbeat, one thought. And then it’s flat, and it’s got to be charged again.",
+        "time": 61.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "Like a phone.",
+        "time": 78.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Like a phone with a terrible battery. You’ve got less than a hundred grams of the stuff in your muscles. If you don’t charge it, it’s gone in a few seconds. So how much do you think you use in a day?",
+        "time": 79.77
+      },
+      {
+        "speaker": "HOST",
+        "text": "I don’t know. Half a kilo?",
+        "time": 95.58
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Something like your own weight.",
+        "time": 98.32
+      },
+      {
+        "speaker": "HOST",
+        "text": "Come on.",
+        "time": 100.19
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Sixty, seventy kilos. The same few grams, charged again and again, hundreds of times a day. Somebody worked it out from how much oxygen we breathe.",
+        "time": 101.34
+      },
+      {
+        "speaker": "HOST",
+        "text": "And that’s what the jollof’s for. Charging.",
+        "time": 112.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what the jollof’s for. And only about a third of it makes it into the coin. The rest becomes heat.",
+        "time": 115.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "My neck.",
+        "time": 122.04
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Your neck.",
+        "time": 123.07
+      },
+      {
+        "speaker": "HOST",
+        "text": "So how do you charge a molecule?",
+        "time": 124.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "First you chop. The sugar’s cut in half, and that gives you two coins, straight away. No oxygen needed. That’s what a muscle leans on when you run for the bus.",
+        "time": 128.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "And I get the burn in my legs. Lactic acid.",
+        "time": 138.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Everybody says that, and lactate’s got a bad name. But it isn’t rubbish. It’s half a sugar that’s still got nearly everything in it. The muscle sends it off, and your heart burns it, or the liver makes sugar out of it again.",
+        "time": 142.91
+      },
+      {
+        "speaker": "HOST",
+        "text": "So two coins for a sugar. That’s a bit thin.",
+        "time": 157.47
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s very thin. If you’ve got oxygen, you get about thirty-two.",
+        "time": 161.81
+      },
+      {
+        "speaker": "HOST",
+        "text": "Thirty-two! Where from?",
+        "time": 166.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You know the Kainji dam?",
+        "time": 167.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "Water up top, falls through the turbines, light in my house. Sometimes.",
+        "time": 170.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s it. That’s what’s in your cells. Not as a picture. There’s really a wall, thinner than anything you can see, and really a turbine that turns. Only it isn’t water behind the wall. It’s bits of hydrogen. The food pays for pumping them up. They rush back down, through the turbine, and it goes round, something like a hundred times a second. And with every turn it presses new coins.",
+        "time": 175.12
+      },
+      {
+        "speaker": "HOST",
+        "text": "There’s a turbine in me. That actually turns.",
+        "time": 201.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Somebody hung a glowing thread on one and watched it go round under a microscope.",
+        "time": 203.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "And what do I need the oxygen for, then?",
+        "time": 209.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It stands at the end of the line and takes the used electrons away. That’s all it does. And it turns into water. If it’s not there, there’s a queue all the way back, and everything stops.",
+        "time": 213.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I breathe because somebody’s got to take the rubbish out.",
+        "time": 225.79
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the best sentence I’ve heard about breathing in a long time.",
+        "time": 229.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "Can you break it? The dam?",
+        "time": 233.69
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You can knock a hole in it. Then you burn and burn, and it all turns to heat, and there are no coins. Somebody sells that, by the way. As a slimming pill. It’s called D N P. It’s a yellow industrial chemical, and people have died of it, because nobody can plug the hole again. They cook from the inside. If you ever see it online, leave it. And if somebody’s taken it, it’s a hospital, straight away, even if they’re still feeling fine.",
+        "time": 236.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I’m in bed. The dam’s running. On jollof.",
+        "time": 266.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "To begin with. Your blood sugar’s up, insulin’s up, and everybody burns sugar. Whatever’s left goes into the store, in the liver and the muscles.",
+        "time": 269.38
+      },
+      {
+        "speaker": "HOST",
+        "text": "And what doesn’t fit turns into fat. That’s what everybody says about rice.",
+        "time": 279.36
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It can. But your body hates doing it. The store’s got to be full first, and that takes a lot of rice. In one study they stuffed three men with carbohydrate for days before it really got going. What happens normally is much simpler. When there’s a lot of sugar around, you burn the sugar. And the fat from the same plate, the oil, the chicken skin, that isn’t needed. So that’s what gets put away.",
+        "time": 284.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the rice doesn’t become the belly. It saves the belly from being burned.",
+        "time": 310.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Exactly. It comes to the same thing on your trousers, if you eat more than you need. But now you know who’s guilty. The two of them together.",
+        "time": 315.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "And at four in the morning?",
+        "time": 324.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "At four in the morning it’s gone quiet. Your muscles have changed over to fat. But your brain can’t burn fat. And your red blood cells can only do sugar. So your liver opens the store. And because it knows the store won’t last, it starts making new sugar. By the time you’ve gone fourteen hours without food, about half of what it sends out is freshly made.",
+        "time": 326.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "Made of what? Fat?",
+        "time": 350.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the one thing it can’t do. Well, a tiny corner of the fat, but not the big part. There’s a one-way door in the middle. Sugar can go through to fat, fat can’t come back. So it takes lactate, and it takes a bit of protein.",
+        "time": 352.01
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if I didn’t eat for weeks?",
+        "time": 367.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then the liver turns fat into something the brain can take. Ketones. After five or six weeks without food, they were doing most of the work. That was in a hospital, with doctors all around, so please don’t try it. But it’s how people have lived through famines.",
+        "time": 370.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "I know somebody who’s doing keto. His breath smells like nail polish.",
+        "time": 387.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what it is, nearly. If his insulin works, that’s harmless. But if somebody’s got diabetes, and their breath smells like that, and they’re being sick, or breathing fast and deep, or they’re confused, that’s not a diet. That’s an emergency. There’s no insulin to hold it back. Don’t wait until morning.",
+        "time": 392.59
+      },
+      {
+        "speaker": "HOST",
+        "text": "You still owe me the beer.",
+        "time": 413.67
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I do. Alcohol’s a guest who pushes in. Your body can’t store it, so it goes first, and the liver does nearly all of it. And while it’s busy with the beer, it hardly burns any fat. That’s how a liver gets fatty.",
+        "time": 416.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "And how quickly does it work?",
+        "time": 430.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the thing. It doesn’t get any quicker. It’s got one speed, more or less, like one person washing up. You can pile up the plates as high as you like. Coffee doesn’t help, a cold shower doesn’t help, sleep doesn’t help. Only hours help.",
+        "time": 433.27
+      },
+      {
+        "speaker": "HOST",
+        "text": "Three big bottles.",
+        "time": 449.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Take a man of seventy kilos, and he drinks them quickly. That’s roughly one and a half grams in each litre of blood. The limit for driving here is half a gram, and for a new driver it’s practically nothing. And in an hour you lose about nought point one five.",
+        "time": 450.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "So one and a half, down to a half. That’s...",
+        "time": 468.31
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "More than six hours, before you’re even under the limit. And nearly ten until it’s gone. And that’s an average. Some people are a third slower than that, and some are twice as fast. You don’t know which one you are.",
+        "time": 472.25
+      },
+      {
+        "speaker": "HOST",
+        "text": "I started at nine, stopped at midnight, and drove at seven.",
+        "time": 486.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then some of it was gone before you stopped. So you were probably under. Probably. And you may still have had some in you, and you couldn’t have told.",
+        "time": 491.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "And I’d had my coffee, and I felt great.",
+        "time": 502.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Coffee makes you a drunk who’s awake. If you’ve got to drive the next morning, count the evening before. Or don’t drink. Or get somebody else to drive.",
+        "time": 505.92
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if one of the guests is lying in the corner, and you can’t wake them?",
+        "time": 516.1
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then nobody says, let him sleep it off. The level can go on climbing while he’s lying there. If you can’t wake him, or he’s hardly breathing, or he looks blue or very pale, you call an ambulance. One one two, or in Lagos, seven six seven. You roll him onto his side, you keep him warm, and you stay. If he stops breathing, or there’s just a gasp now and then, you press down hard on his chest, again and again. On the phone they’ll tell you how. And no coffee, no cold water.",
+        "time": 522.25
+      },
+      {
+        "speaker": "HOST",
+        "text": "My uncle drinks one glass of red wine every evening. For his heart. He says it’s been proved.",
+        "time": 555.33
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That idea comes from studies. Big ones. People who drank a little lived longer than people who drank nothing.",
+        "time": 561.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "Well then.",
+        "time": 569.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So who are they, the people who drink nothing?",
+        "time": 570.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "My aunt. She’s in church four times a week.",
+        "time": 574.02
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Your aunt. And who else? The man who had to stop because his liver’s finished. The woman whose heart tablets don’t go with it. They’re ill, and they’re all in the group that drinks nothing.",
+        "time": 577.85
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh. So the glass isn’t making anybody healthier. The others were sick already.",
+        "time": 589.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s a good part of it. And people who have one careful glass often live more carefully altogether. They smoke less, they walk more. When somebody took a hundred and seven studies and sorted that out as well as they could, there was hardly anything left of the benefit. What was left could be chance.",
+        "time": 594.58
+      },
+      {
+        "speaker": "HOST",
+        "text": "And one glass does harm?",
+        "time": 614.18
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One glass does little. But it isn’t nothing. The risk of breast cancer goes up a bit with even one a day. Not because of the wine, or the beer. It’s the alcohol, and what the body makes of it on the way. So the World Health Organization says, there’s no amount that’s safe for certain. The less, the better. The British say, if you do drink, stay under fourteen units a week. That’s four and a half of your big bottles.",
+        "time": 616.42
+      },
+      {
+        "speaker": "HOST",
+        "text": "In a week.",
+        "time": 643.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "In a week. And none at all if you’re pregnant. And there’s one more thing, and it matters. If somebody drinks heavily every day, they mustn’t just stop overnight. That can give them fits, it can kill them. They should stop, but with a doctor.",
+        "time": 645.42
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what do I take home from the wedding?",
+        "time": 661.25
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Three things. One, everything you eat is changed into the same coin, and it goes over a dam to get there. Oxygen just clears up at the end. Two, sugar rarely turns into fat. It gets burned first, and the fat waits. And three, the liver’s got one speed. So count the hours, not the coffees.",
+        "time": 664.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 685.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time we do the sums. What goes in, what goes out, and why the scales don’t do what the calculator says. Energy in, energy out.",
+        "time": 687.29
+      }
+    ],
+    "takeaways": [
+      "All food is changed into one coin, ATP. Most of it is made at a tiny dam with a turbine, and oxygen clears up at the end.",
+      "Sugar rarely turns into fat. It’s burnt first, and the fat from the same plate is stored.",
+      "The liver breaks alcohol down at one speed, about 0.15 g per litre an hour. Coffee, showers and sleep don’t speed it up. If somebody can’t be woken: call an ambulance, lay them on their side, stay. If they stop breathing or only gasp: chest compressions."
+    ],
+    "showNotes": "Goes with unit 7, The engine. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Human Nutrition: 2020 Edition, University of Hawai‘i, chapters 7 and 8",
+        "url": "https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/8-the-atom/"
+      },
+      {
+        "title": "Intermediate Nutrition (Lindshield), chapters 6 and 7",
+        "url": "https://med.libretexts.org/Bookshelves/Nutrition/Intermediate_Nutrition_(Lindshield)"
+      },
+      {
+        "title": "Open Textbook of Exercise Physiology (MacIntosh), chapter 6",
+        "url": "https://med.libretexts.org/Bookshelves/Sports_and_Exercise/Open_Textbook_of_Exercise_Physiology_(MacIntosh)"
+      },
+      {
+        "title": "Buono and Kolkhorst 2001, ATP in a marathon, as quoted in BioNumbers, entry 105606",
+        "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=105606"
+      },
+      {
+        "title": "Noji and others 1997, the turbine seen turning, Nature 386",
+        "url": "https://doi.org/10.1038/386299a0"
+      },
+      {
+        "title": "Watt and others 2010, what an ATP costs, PNAS 107",
+        "url": "https://doi.org/10.1073/pnas.1011099107"
+      },
+      {
+        "title": "Grundlingh and others 2011, deaths from DNP, Journal of Medical Toxicology 7",
+        "url": "https://doi.org/10.1007/s13181-011-0162-6"
+      },
+      {
+        "title": "Acheson and others 1988, stuffing with carbohydrate, American Journal of Clinical Nutrition 48",
+        "url": "https://doi.org/10.1093/ajcn/48.2.240"
+      },
+      {
+        "title": "Landau and others 1996, new glucose hour by hour, Journal of Clinical Investigation 98",
+        "url": "https://doi.org/10.1172/jci118803"
+      },
+      {
+        "title": "Owen and others 1967, the brain in a long fast, Journal of Clinical Investigation 46",
+        "url": "https://doi.org/10.1172/jci105650"
+      },
+      {
+        "title": "NHS, Diabetic ketoacidosis",
+        "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/"
+      },
+      {
+        "title": "Jones 2010, how fast alcohol leaves the blood, Forensic Science International 200",
+        "url": "https://doi.org/10.1016/j.forsciint.2010.02.021"
+      },
+      {
+        "title": "NHS, Alcohol poisoning; NIAAA, Understanding the dangers of alcohol overdose",
+        "url": "https://www.nhs.uk/conditions/alcohol-poisoning/"
+      },
+      {
+        "title": "St John Ambulance, How to do CPR on an adult",
+        "url": "https://www.sja.org.uk/first-aid-advice/cpr/"
+      },
+      {
+        "title": "Zhao and others 2023, alcohol and deaths from all causes, JAMA Network Open 6",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066463/"
+      },
+      {
+        "title": "Bagnardi and others 2015, alcohol and cancer, British Journal of Cancer 112",
+        "url": "https://doi.org/10.1038/bjc.2014.579"
+      },
+      {
+        "title": "WHO, Alcohol, fact sheet, 2024",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol"
+      }
+    ],
+    "reviewNotes": [
+      "Illustrations, not reports: the wedding, the uncle with the wine, the aunt, the friend on keto.",
+      "“Your own weight”: 0.136 kg of ATP for each litre of oxygen (Buono and Kolkhorst 2001), and 400 to 500 litres of oxygen a day, make 54 to 68 kg. Less than 100 g in the muscles: worked out in lesson 1.",
+      "“A third”: 30 to 40% of the energy ends up in ATP (Human Nutrition, chapter 8).",
+      "“A hundred times a second”: Watt and others 2010. The glowing thread: Noji and others 1997, on the enzyme’s F1 part.",
+      "“Three men”: Acheson and others 1988, room for about 500 g before the fat balance rose.",
+      "“About half”: 47% of the glucose newly made after 14 hours (Landau and others 1996).",
+      "“Most of the work”: ketones as the brain’s main fuel after five to six weeks, three obese patients in hospital (Owen and others 1967).",
+      "Three bottles of 60 cl at 5% hold 71 g of alcohol. 71 ÷ (0.7 × 70) = 1.45 g per litre; under 0.5 after 6.3 hours, zero after 9.7 hours at 0.15 an hour. Range 0.10 to 0.35 (Jones 2010).",
+      "Limit for drivers in Nigeria: 0.05 g per 100 ml (WHO road safety profile 2023); nearly zero for new and young drivers.",
+      "Emergency numbers: 112 for Nigeria (Wikipedia’s list), 767 and 112 for Lagos (BusinessDay). Chest compressions when somebody stops breathing or only gasps: St John Ambulance, reviewed September 2026.",
+      "107 studies: 0.93 (0.85 to 1.01) after adjusting (Zhao and others 2023). Breast cancer 1.04 (1.01 to 1.07) with up to 12.5 g a day (Bagnardi and others 2015).",
+      "14 units are 112 g of alcohol; a bottle of 60 cl at 5% is 3 units: 4.7 bottles."
+    ],
+    "audioUrl": "audio/nutr-ep-after-the-wedding.mp3",
+    "seconds": 697.3
   }
 ]

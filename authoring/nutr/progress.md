@@ -1,9 +1,9 @@
 # Food Science, Nutrition & Lifestyle: progress
 
-**Done:** units 1 to 6 are live with their episodes. The other units show “Coming soon” in the app.
+**Done:** units 1 to 7 are live with their episodes. The other units show “Coming soon” in the app.
 
 ## Next
-Unit 7, The engine
+Unit 8, Energy in, energy out
 
 ## Unit status
 | Unit | Lessons | Cards | Problems | Pages | Episode | Status |
@@ -14,6 +14,7 @@ Unit 7, The engine
 | 4 Sugar, starch and fibre | 12 | 54 | 20 (p61 to p80) | N-39 to N-50 | One teaspoon of sugar | live |
 | 5 Fat | 12 | 57 | 20 (p81 to p100) | N-51 to N-62 | Instead of what? | live |
 | 6 Protein | 12 | 42 | 20 (p101 to p120) | N-63 to N-74 | The building site | live |
+| 7 The engine | 13 | 50 | 20 (p121 to p140) | N-75 to N-87 | After the wedding | live |
 
 ## Numbers in use
 Next problem `nutr-p121`, next notebook page `N-75`.

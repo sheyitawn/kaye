@@ -162,6 +162,10 @@ import { Cleave } from './Cleave'
 import { Barrel } from './Barrel'
 import { Tape } from './Tape'
 import type { BarrelSetup, CleaveSetup, FoldSetup, TapeSetup } from '../engine/protein'
+import type { RoadsSetup, RotaSetup, WorksSetup } from '../engine/fuel'
+import { Roads } from './Roads'
+import { Rota } from './Rota'
+import { Works } from './Works'
 import type { PancreasSetup, SnipSetup } from '../engine/sugar'
 import type { HuntSetup, MealSetup, PacketSetup } from '../engine/food'
 import { Faulttree } from './Faulttree'
@@ -1081,6 +1085,15 @@ export function Diagram({
       break
     case 'tape':
       body = <Tape params={p as unknown as TapeSetup} />
+      break
+    case 'works':
+      body = <Works params={p as unknown as WorksSetup} />
+      break
+    case 'roads':
+      body = <Roads params={p as unknown as RoadsSetup} />
+      break
+    case 'rota':
+      body = <Rota params={p as unknown as RotaSetup} />
       break
     case 'faulttree':
       body = <Faulttree params={p as unknown as FaultTreeSetup} />

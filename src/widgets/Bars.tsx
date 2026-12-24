@@ -77,8 +77,8 @@ export function Bars({ params }: { params: BarsParams }) {
                 style={{ transition: 'width 0.5s ease' }}
               />
               <text x={labelW + barW + 8} y={y + 21} className="svg-text" fontSize={14} fontWeight={700}>
-                {v}
-                {params.unit?.startsWith('%') ? '%' : ''}
+                {item ? v : '–'}
+                {item && params.unit?.startsWith('%') ? '%' : ''}
               </text>
             </g>
           )

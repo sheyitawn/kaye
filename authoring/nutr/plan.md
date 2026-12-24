@@ -212,19 +212,19 @@ Bread and air go in, movement and warmth come out. In between is a wheel that tu
 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
-| 1. One coin for everything | 12 | Say what ATP is, and why you turn over your own weight of it | understand | HN 8.2; IN 6.1; EX 6.2 |
-| 2. Small helpers | 12 | Explain what enzymes and coenzymes do, and why a vitamin isn’t a fuel | understand | IN 6.1; HN 8.2 |
-| 3. Glucose cut in half | 13 | Follow glucose to pyruvate, with and without oxygen | understand | IN 6.2; EX 6.4; HN 8.2 |
+| 1. One coin for everything | 12 | Say what ATP is, and why you turn over your own weight of it | understand | HN 8.2; IN 6.1; EX 6.2; GF buono-2001 |
+| 2. Small helpers | 12 | Explain what enzymes and coenzymes do, and why a vitamin isn’t a fuel | understand | IN 6.1; HN 8.2 9.3~ |
+| 3. Glucose cut in half | 13 | Follow glucose to pyruvate, with and without oxygen | understand | IN 6.2; EX 6.4; HN 8.2; GF gladden-2004 gaps-u7 |
 | 4. The wheel | 13 | Say what goes into the citric acid cycle and what comes out | understand | IN 6.2; EX 6.5 |
-| 5. A dam full of protons | 13 | Explain how a gradient makes ATP, and where the oxygen ends up | understand | IN 6.2; EX 6.5 |
+| 5. A dam full of protons | 13 | Explain how a gradient makes ATP, and where the oxygen ends up | understand | IN 6.2; EX 6.5; GF watt-2010 hinkle-2005 noji-1997 grundlingh-2011 nzwalo-2011 gaps-u7 |
 | 6. Fat, two carbons at a time | 13 | Work out what a fatty acid yields, and why it needs more oxygen | apply | IN 6.3; HN 5.6~ |
-| 7. When sugar runs out | 13 | Explain ketones, and tell a diet from an emergency | understand | IN 6.3 7.4; HN 18.2~ |
-| 8. Protein as firewood | 12 | Say when protein is burnt, and where its nitrogen goes | understand | IN 6.4; HN 6.5~ |
-| 9. Fed, fasting, starving | 14 | Foresee which fuel is used hour by hour after the last meal | apply | IN 7.1 7.2 7.3 7.4; HN 4.3~ |
-| 10. Can sugar become fat? | 13 | Say which conversions work, which don’t, and how much each really does | create or judge | IN 7.1 6.3; GF hellerstein-1999 |
-| 11. A glass, step by step | 13 | Work out a blood alcohol level, and how long it takes to go | apply | HN 7.1 7.2; IN 6.5 7.2~ |
-| 12. What alcohol does | 13 | Name the harms of alcohol by organ and by dose | understand | HN 7.3; PS 4.5~; GF iarc-alcohol |
-| 13. Is one glass good for you? | 13 | Explain how the healthy moderate drinker came about, and what’s left of them | create or judge | HN 7.4; GF biddinger-2022 zhao-2023 |
+| 7. When sugar runs out | 13 | Explain ketones, and tell a diet from an emergency | understand | IN 6.3 7.4; HN 18.2~; GF owen-1967 owen-1969 cahill-1976 hall-2021 dka-pages |
+| 8. Protein as firewood | 12 | Say when protein is burnt, and where its nitrogen goes | understand | IN 6.4; HN 6.5~; GF kim-2020 gaps-u7 |
+| 9. Fed, fasting, starving | 14 | Foresee which fuel is used hour by hour after the last meal | apply | IN 7.1 7.2 7.3 7.4; HN 4.3~; GF landau-1996 rothman-1991 owen-1967 owen-1969 cahill-1976 anton-2018 dka-pages gaps-u7 |
+| 10. Can sugar become fat? | 13 | Say which conversions work, which don’t, and how much each really does | create or judge | IN 7.1 6.3; GF hellerstein-1999 acheson-1988 mcdevitt-2001 lammert-2000 |
+| 11. A glass, step by step | 13 | Work out a blood alcohol level, and how long it takes to go | apply | HN 7.1 7.2; IN 6.5 7.2~; GF jones-2010 maudens-2014 zakhari-2006 brooks-2009 alcohol-pages |
+| 12. What alcohol does | 13 | Name the harms of alcohol by organ and by dose | understand | HN 7.3; GF iarc-alcohol bagnardi-2015 zakhari-2006 alcohol-pages gaps-u7 |
+| 13. Is one glass good for you? | 13 | Explain how the healthy moderate drinker came about, and what’s left of them | create or judge | HN 7.4; GF biddinger-2022 zhao-2023 stockwell-2024 millwood-2019 gbd-alcohol-2022 alcohol-pages |
 
 #### Unit 8: Energy in, energy out
 
