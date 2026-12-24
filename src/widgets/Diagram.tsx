@@ -165,6 +165,10 @@ import type { BarrelSetup, CleaveSetup, FoldSetup, TapeSetup } from '../engine/p
 import type { RoadsSetup, RotaSetup, WorksSetup } from '../engine/fuel'
 import { Roads } from './Roads'
 import { Rota } from './Rota'
+import type { DaySetup, PlanSetup } from '../engine/energy'
+import { Day } from './Day'
+import { Plan } from './Plan'
+import { Tank, type TankParams } from './Tank'
 import { Works } from './Works'
 import type { PancreasSetup, SnipSetup } from '../engine/sugar'
 import type { HuntSetup, MealSetup, PacketSetup } from '../engine/food'
@@ -1094,6 +1098,15 @@ export function Diagram({
       break
     case 'rota':
       body = <Rota params={p as unknown as RotaSetup} />
+      break
+    case 'day':
+      body = <Day params={p as unknown as DaySetup} />
+      break
+    case 'tank':
+      body = <Tank params={p as unknown as TankParams} />
+      break
+    case 'plan':
+      body = <Plan params={p as unknown as PlanSetup} />
       break
     case 'faulttree':
       body = <Faulttree params={p as unknown as FaultTreeSetup} />

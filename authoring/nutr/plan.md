@@ -233,21 +233,21 @@ The sum always works out. What nobody told you is that both sides move when you 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
 | 1. Where a day’s energy goes | 13 | Split a day into resting, digesting and moving | understand | HN 8.1 8.3 8.5; EX 6.1 11.8 |
-| 2. Measure a fire without seeing it | 14 | Work out energy from oxygen and carbon dioxide | apply | EX 6.3 1.3; HN 8.3~ |
-| 3. Water with a label | 13 | Explain doubly labelled water, and why it changed the field | understand | HN 8.3; GF westerterp-2017 schoeller-1990 |
-| 4. Your resting number | 14 | Work out your resting energy, and give its error | apply | HN 8.3; EX 11.8 11.10 |
-| 5. Your whole day | 14 | Work out a day’s energy from an activity level and from METs | apply | HN 8.3 8.5; EX 11.8 11.10; GF compendium-2024 |
-| 6. The budget that pushes back | 14 | Weigh the additive and the constrained picture of energy use | create or judge | GF pontzer-2016 careau-2021 pontzer-2012 |
+| 2. Measure a fire without seeing it | 14 | Work out energy from oxygen and carbon dioxide | apply | EX 6.3 1.3; HN 8.3~; GF weir-1949 |
+| 3. Water with a label | 13 | Explain doubly labelled water, and why it changed the field | understand | HN 8.3; GF westerterp-2017 schoeller-1990 lichtman-1992 |
+| 4. Your resting number | 14 | Work out your resting energy, and give its error | apply | HN 8.3; EX 11.8 11.10; GF frankenfield-2005 |
+| 5. Your whole day | 14 | Work out a day’s energy from an activity level and from METs | apply | HN 8.3 8.5; EX 11.8 11.10; GF compendium-2024 fao-energy-2004 levine-1999 westerterp-2004 |
+| 6. The budget that pushes back | 14 | Weigh the additive and the constrained picture of energy use | create or judge | GF pontzer-2016 careau-2021 pontzer-2012 flanagan-2024 mcgrosky-2025 |
 | 7. Age isn’t what you think | 12 | Say how energy use changes over a life | understand | GF pontzer-2021 |
-| 8. Hungry, full | 13 | Say which signals start and stop a meal, and which watch the stores | understand | HN 8.4; IN 4.5~; GF hall-2022-energy |
-| 9. Seven thousand seven hundred | 14 | Work out a loss with the simple rule, and say why it promises too much | apply | HN 8.3 18.3~; GF hall-2011 hall-2013-rule |
-| 10. The scale lies daily | 14 | Find the trend in noisy weigh-ins | apply | GF hall-2011 bhutani-2017; IN 6.2^ |
-| 11. What BMI can and can’t tell | 13 | Work out a BMI and a waist ratio, and say what each one misses | create or judge | HN 2.12; NA 9.1; EX 11.11~; GF who-bmi |
+| 8. Hungry, full | 13 | Say which signals start and stop a meal, and which watch the stores | understand | HN 8.4; IN 4.5~; GF hall-2022-energy hall-guo-2017 suzuki-2011 |
+| 9. Seven thousand seven hundred | 14 | Work out a loss with the simple rule, and say why it promises too much | apply | HN 8.3 18.3~; GF hall-2011 hall-2013-rule hall-2008-rule thomas-2013 hall-2018-regain |
+| 10. The scale lies daily | 14 | Find the trend in noisy weigh-ins | apply | GF hall-2011 bhutani-2017 turicchi-2020 kreitzman-1992 benn-2016 steinberg-2014 weight-pages; IN 6.2^ |
+| 11. What BMI can and can’t tell | 13 | Work out a BMI and a waist ratio, and say what each one misses | create or judge | HN 2.12; NA 9.1; EX 11.11~; GF who-bmi aune-2016 yusuf-2005 ashwell-2016 chukwuonye-2022 weight-pages |
 | 12. What are you made of? | 13 | Compare the ways to measure body fat, and their errors | understand | HN 2.12; NA 10.1 10.2 10.3 12.1 12.2^ 12.3^ 12.4 12.5^ 12.6^ 12.7 12.8^ 12.9 12.10~ 12.11~ 12.12 12.13^ 12.14 |
-| 13. Why it comes back | 13 | Explain why a lost kilo pulls back, and what helps against it | create or judge | HN 8.6 18.3; GF fothergill-2016 sumithran-2011 |
-| 14. Which diet wins? | 14 | Compare diets by what they have in common and by who stuck to them | create or judge | HN 18.2 8.6; GF gardner-2018 hall-guo-2017 |
-| 15. Pills, pens and surgery | 13 | Say what the new drugs do, how much, and what happens afterwards | understand | GF wilding-2021 wilding-2022; HN 8.6~ |
-| 16. Work out your own deficit | 14 | Make a forecast for four weeks, with a range | apply | HN 8.3; GF hall-2011 |
+| 13. Why it comes back | 13 | Explain why a lost kilo pulls back, and what helps against it | create or judge | HN 8.6 18.3; GF fothergill-2016 sumithran-2011 hall-2018-regain hall-2022-loser kerns-2017 anderson-2001 wing-2005 donnelly-2009 |
+| 14. Which diet wins? | 14 | Compare diets by what they have in common and by who stuck to them | create or judge | HN 18.2 8.6; GF gardner-2018 hall-guo-2017 johnston-2014 ge-2020 dansinger-2005 |
+| 15. Pills, pens and surgery | 13 | Say what the new drugs do, how much, and what happens afterwards | understand | GF wilding-2021 wilding-2022 jastreboff-2022 aronne-2024 aronne-2025 lincoff-2023 west-2026 carlsson-2020 sjostrom-2013 vetrugno-2025 weight-pages medicine-pages false-pens; HN 8.6~ |
+| 16. Work out your own deficit | 14 | Make a forecast for four weeks, with a range | apply | HN 8.3; EX 11.8; GF hall-2011 frankenfield-2005 eating-disorders-africa-2026 weight-pages |
 
 #### Unit 9: Water and salt
 

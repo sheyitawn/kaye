@@ -3906,5 +3906,456 @@
     ],
     "audioUrl": "audio/nutr-ep-after-the-wedding.mp3",
     "seconds": 697.3
+  },
+  {
+    "id": "nutr-ep-not-a-bank-account",
+    "moduleId": "nutr",
+    "unitId": "nutr-u8",
+    "type": "primer",
+    "title": "You’re not a bank account",
+    "minutes": 10,
+    "preQuestion": "You eat 500 kcal less every day for a year. How much lighter will you be?",
+    "chapters": [
+      {
+        "title": "Twenty-three kilos by next Christmas",
+        "startLine": 0
+      },
+      {
+        "title": "The fire that never goes out",
+        "startLine": 10
+      },
+      {
+        "title": "The budget",
+        "startLine": 24
+      },
+      {
+        "title": "What the scale says on a Tuesday",
+        "startLine": 32
+      },
+      {
+        "title": "The tank with a hole in the side",
+        "startLine": 42
+      },
+      {
+        "title": "Which one wins?",
+        "startLine": 56
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "I’ve done it. I’ve bought a scale.",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Congratulations. And?",
+        "time": 3.32
+      },
+      {
+        "speaker": "HOST",
+        "text": "And I’ve got an app. The app says, eat five hundred calories less a day, and in a year I’m twenty-three kilos lighter. I did the sum myself. It’s right.",
+        "time": 5.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The sum’s right. The answer’s wrong.",
+        "time": 15.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "How can the sum be right and the answer wrong?",
+        "time": 18.49
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because the sum thinks you’re a bank account. Take out five hundred a day, and the balance goes down by five hundred a day, for ever. But you’re not an account. You push back. If you really kept it up for a whole year, it’d be about half of that.",
+        "time": 22.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "Half! So where do the other eleven kilos go?",
+        "time": 37.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what we’re walking through today. Where your energy goes, what the scale’s really telling you, and who’s pulling the weight back up. And why there’s a pen on the market that’d make you lose weight, and one with the same label that could kill you.",
+        "time": 41.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "On a Thursday morning.",
+        "time": 56.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On a Thursday morning. And before we start, one thing. Today’s about how bodies work. It isn’t a plan for everybody. If you’re pregnant or breastfeeding, or under eighteen, or slim already, or you’ve ever had an eating disorder, please don’t make a diet out of this. And if you take medicine for diabetes, talk to your doctor before you eat less. And if somebody’s losing weight and doesn’t know why, that’s not good luck. That’s a visit to the doctor.",
+        "time": 58.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. So where does it go? I sit in a car for three hours a day. I can’t be using much.",
+        "time": 89.35
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’d be surprised. More than half of what you use goes on lying still.",
+        "time": 97.81
+      },
+      {
+        "speaker": "HOST",
+        "text": "On nothing?",
+        "time": 103.26
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "On staying alive. Your cells leak. Salt creeps in, all day, and it’s got to be pumped out again. Your liver’s working, your brain’s working. That’s the biggest bill, and you can’t do much about it.",
+        "time": 104.54
+      },
+      {
+        "speaker": "HOST",
+        "text": "And how does anybody know? You can’t put a meter on a person.",
+        "time": 117.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You can, and it’s beautiful. You drink a glass of water. But the water’s marked. Some of its hydrogen and some of its oxygen are a bit heavier than usual. It’s harmless. The marked hydrogen only leaves you as water. The marked oxygen leaves as water, too, but also in your breath, as carbon dioxide. So the oxygen’s gone sooner. And the difference tells the lab how much you’ve burned.",
+        "time": 123.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I just walk around? For how long?",
+        "time": 150.98
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "A week or two. A few urine samples, and that’s it. No mask, no lab. Your normal life. And when they’d done that with more than six thousand people, a few things we all believed fell over.",
+        "time": 154.67
+      },
+      {
+        "speaker": "HOST",
+        "text": "Like?",
+        "time": 167.57
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Like, my metabolism slowed down when I turned thirty.",
+        "time": 168.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "Hey. That’s my line.",
+        "time": 172.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s everybody’s line. And it isn’t so. For your size, you burn at fifty-five what you burned at twenty-five. It’s flat, from twenty to about sixty. Only then does it start to go down, and slowly.",
+        "time": 174.06
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it wasn’t my birthday.",
+        "time": 188.32
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It wasn’t your birthday. It may well have been the car. Or the meat pies.",
+        "time": 190.74
+      },
+      {
+        "speaker": "HOST",
+        "text": "Fine. Then I’ll run. An hour every morning. That adds up.",
+        "time": 197.29
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Partly. Here’s what bothered the researchers. There’s a people in Tanzania, the Hadza. They hunt, they gather, they walk for hours every day. And when somebody measured them with the marked water, they didn’t use more energy than office workers in America. Not once you allow for their size.",
+        "time": 201.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "That can’t be right.",
+        "time": 220.13
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what they said, too. The idea is that your body works with something like a budget. Spend more on running, and it saves somewhere else. You sit down more in the evening. You take the lift.",
+        "time": 222.03
+      },
+      {
+        "speaker": "HOST",
+        "text": "I do take the lift.",
+        "time": 234.8
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And in a study from twenty twenty-four, people really trained, for half a year. About half of them saved a good part of it. The other half didn’t. And you couldn’t tell from their age or their build who’d be who.",
+        "time": 237.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "So don’t bother running?",
+        "time": 250.79
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Do bother! It’s good for your heart and your sugar and your sleep. We’ll get to that. Just don’t run to pay for a meat pie. On average, more than a quarter of what you burn in extra movement gets saved somewhere else.",
+        "time": 252.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I eat less. I did that. For four days! And this morning I weighed more.",
+        "time": 267.39
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What did you have last night?",
+        "time": 273.86
+      },
+      {
+        "speaker": "HOST",
+        "text": "Suya.",
+        "time": 276.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Salt. Salt holds water. So this morning you had a litre of water on board that wasn’t there yesterday. That’s a kilo. And how much fat can you lose in a day, if you leave out five hundred calories?",
+        "time": 277.49
+      },
+      {
+        "speaker": "HOST",
+        "text": "I don’t know.",
+        "time": 291.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "About sixty-five grams.",
+        "time": 292.24
+      },
+      {
+        "speaker": "HOST",
+        "text": "Sixty-five grams?",
+        "time": 294.25
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The weight of an egg. And you’re looking for it under a kilo of water that comes and goes. It’s like trying to hear somebody whisper next to a generator.",
+        "time": 295.94
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the scale’s useless.",
+        "time": 305.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One morning’s useless. Weigh yourself a few mornings in the week, always the same way, and take the average. Then compare it with the average four weeks later. That’s when you’ll hear the whisper. And if a number on the scale can ruin your day, then leave it. Put it away. You don’t need it. Your belt knows, too.",
+        "time": 307.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "You still owe me eleven kilos.",
+        "time": 328.25
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "I do. Think of a water tank on a roof. Somebody’s drilled a hole in the side, halfway up. What happens?",
+        "time": 330.83
+      },
+      {
+        "speaker": "HOST",
+        "text": "It runs out. Fast at first. Then slower. And then it stops at the hole.",
+        "time": 338.12
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s you, eating less. A lighter body needs less. It’s got less to carry, less to feed. For every kilo you lose, you need about twenty-four calories a day less. So your gap of five hundred gets smaller and smaller, and at some point it’s gone. About half the way takes a year. Nearly all of it takes three.",
+        "time": 344.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "So that’s where they go.",
+        "time": 364.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s if you never slip. Now comes the real problem. It’s hunger. For every kilo you lose, your appetite asks for something like a hundred calories a day more. Five kilos lighter, and it’s asking for a whole extra meal. And often you don’t even notice. You just eat a little more.",
+        "time": 367.14
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it’s not that I’m weak.",
+        "time": 386.42
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It’s not that you’re weak. In one study they looked at people’s blood a whole year after a diet. The hormones that say hungry were still up. The ones that say enough were still down. You’re holding a dog on a lead, and the dog doesn’t get tired.",
+        "time": 388.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the pens? My barber’s talking about them. Everybody’s talking about them.",
+        "time": 404.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They make the dog sleepy. They copy a hormone from your gut that says, enough. And they work. In the big trial, people lost about fifteen percent of their weight. But two things. When people stopped, about two thirds of it was back within a year. So it’s more like tablets for blood pressure than like a course of antibiotics. And it’s a medicine for people who are ill from their weight. It needs a doctor.",
+        "time": 409.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the one that kills?",
+        "time": 435.75
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Twenty twenty-three. Nigeria’s drug agency, NAFDAC, warns of pens with a famous label on them. And inside, it’s insulin. If you haven’t got diabetes and you inject insulin to get slim, your sugar can crash until you pass out. You can die of it. So never from a barber, never from a chat, never from a stall.",
+        "time": 437.85
+      },
+      {
+        "speaker": "HOST",
+        "text": "What if it’s happened already? Somebody’s shaking, sweating, talking nonsense?",
+        "time": 460.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Sugar, at once, if they can swallow. A soft drink with real sugar. And call one one two. If they can’t swallow, nothing in the mouth. Just call. And go to the hospital even if they feel better, because insulin can go on working for hours.",
+        "time": 465.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "So tell me which diet, and I’ll go to work.",
+        "time": 483.6
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They’ve been raced against each other. Low fat, low carb, the ones with names. After half a year, low carb’s a little ahead. After a year, you can’t tell them apart.",
+        "time": 487.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it doesn’t matter.",
+        "time": 498.59
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What matters is whether you’re still doing it. So don’t ask, which one’s best? Ask, which one would I still be eating next Christmas? And look at what the good ones have in common. Lots of vegetables and beans. Little sugar. Not much out of a packet. That’s efo riro and beans. You don’t need an app for that.",
+        "time": 500.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "And how much less?",
+        "time": 520.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Less than you think. Three hundred a day, five hundred at most. That’s a spoonful less oil in the pot and water instead of a soft drink. After four weeks you look at your averages. If less has happened than you’d worked out, you haven’t failed. You’ve measured something. Your body needs less than the formula thought, or something never made it into your notes.",
+        "time": 522.5
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what do I take with me?",
+        "time": 544.99
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Three things. One, you’re not a bank account. The gap closes by itself, so the calculator always promises too much. Two, one morning on the scale is mostly water. Look at averages, weeks apart. And three, what pulls the weight back is hunger, not a weak character. So choose something you can live with, and never buy a pen without a doctor.",
+        "time": 547.75
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 571.22
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time, that litre of water. Why you’re a bag of salt water, and what Lagos in March does to it. Water and salt.",
+        "time": 572.64
+      }
+    ],
+    "takeaways": [
+      "The gap closes by itself: for each kilogram lost, you need about 24 kcal a day less. After a year about half of the way is done.",
+      "One morning on the scale is mostly water. Compare weekly averages, three to four weeks apart.",
+      "What pulls the weight back is mostly hunger, not a weak character. The best diet is one you’d still be eating in a year. Weight-loss pens only from a doctor and a registered pharmacy."
+    ],
+    "showNotes": "Goes with unit 8, Energy in, energy out. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Human Nutrition: 2020 Edition, University of Hawai‘i, chapters 8 and 18",
+        "url": "https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/8-weight-management/"
+      },
+      {
+        "title": "Westerterp 2017, energy use with marked water, European Journal of Applied Physiology 117",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5486561/"
+      },
+      {
+        "title": "Pontzer and others 2021, energy use over a life, Science 373",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8370708/"
+      },
+      {
+        "title": "Pontzer and others 2012, the Hadza, PLoS ONE 7",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3405064/"
+      },
+      {
+        "title": "Flanagan and others 2024, 24 weeks of training",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214370/"
+      },
+      {
+        "title": "Careau and others 2021, how much is saved elsewhere, Current Biology 31",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8551017/"
+      },
+      {
+        "title": "Hall and others 2011, how weight follows energy, Lancet 378",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3880593/"
+      },
+      {
+        "title": "Hall and Kahan 2018, keeping lost weight off, Medical Clinics of North America 102",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5764193/"
+      },
+      {
+        "title": "Bhutani and others 2017, what two weeks on the scale are made of",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5506524/"
+      },
+      {
+        "title": "Sumithran and others 2011, hormones a year after a diet, New England Journal of Medicine 365",
+        "url": "https://doi.org/10.1056/nejmoa1105816"
+      },
+      {
+        "title": "Johnston and others 2014, named diets compared, JAMA 312",
+        "url": "https://doi.org/10.1001/jama.2014.10397"
+      },
+      {
+        "title": "Wilding and others 2021, semaglutide, New England Journal of Medicine 384",
+        "url": "https://doi.org/10.1056/nejmoa2032183"
+      },
+      {
+        "title": "Wilding and others 2022, a year after stopping, Diabetes, Obesity and Metabolism 24",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9542252/"
+      },
+      {
+        "title": "NAFDAC, Public Alert No. 014/2023 on falsified Ozempic pens",
+        "url": "https://nafdac.gov.ng/?p=7762"
+      },
+      {
+        "title": "NHS, Low blood sugar (hypoglycaemia)",
+        "url": "https://www.nhs.uk/conditions/hypoglycaemia/"
+      },
+      {
+        "title": "NHS, Unintentional weight loss",
+        "url": "https://www.nhs.uk/conditions/unintentional-weight-loss/"
+      }
+    ],
+    "reviewNotes": [
+      "Illustrations by the authors: the scale and the app, the barber, the suya, the car, the generator, the dog on the lead.",
+      "23 kilos in a year: 500 × 365 / 7,700 = 23.7 (simple rule). About half of it: the forecast after Hall 2011 gives 11.7 kg after a year.",
+      "65 grams a day: 500 / 7,700 of a kilogram. The egg is a comparison of ours.",
+      "24 kcal a day for each kilogram, half of the way in about a year, 95% in about three: Hall 2011, for adults with overweight, on average.",
+      "More than a quarter saved: 28% in Careau 2021. Half a year of training: 14 of 29 saved, Flanagan 2024.",
+      "Appetite about 100 kcal a day for each kilogram lost: Hall and Kahan 2018.",
+      "Semaglutide 14.9% in 68 weeks (Wilding 2021); 11.6 of 17.3 points back a year after stopping (Wilding 2022).",
+      "Who shouldn’t diet, unexplained weight loss, and what to do in low blood sugar: NHS pages."
+    ],
+    "audioUrl": "audio/nutr-ep-not-a-bank-account.mp3",
+    "seconds": 581.4
   }
 ]

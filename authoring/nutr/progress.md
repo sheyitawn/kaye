@@ -1,9 +1,9 @@
 # Food Science, Nutrition & Lifestyle: progress
 
-**Done:** units 1 to 7 are live with their episodes. The other units show “Coming soon” in the app.
+**Done:** units 1 to 8 are live with their episodes. The other units show “Coming soon” in the app.
 
 ## Next
-Unit 8, Energy in, energy out
+Unit 9, Water and salt
 
 ## Unit status
 | Unit | Lessons | Cards | Problems | Pages | Episode | Status |
@@ -15,9 +15,10 @@ Unit 8, Energy in, energy out
 | 5 Fat | 12 | 57 | 20 (p81 to p100) | N-51 to N-62 | Instead of what? | live |
 | 6 Protein | 12 | 42 | 20 (p101 to p120) | N-63 to N-74 | The building site | live |
 | 7 The engine | 13 | 50 | 20 (p121 to p140) | N-75 to N-87 | After the wedding | live |
+| 8 Energy in, energy out | 16 | 64 | 20 (p141 to p160) | N-88 to N-103 | You’re not a bank account | live |
 
 ## Numbers in use
-Next problem `nutr-p121`, next notebook page `N-75`.
+Next problem `nutr-p161`, next notebook page `N-104`.
 
 ## To resume
 The books are read online; their addresses are in the reading guide of each unit. `node authoring/nutr/build-plan.mjs` rebuilds the ledger and the unit tables in plan.md, and fails if a section has no lesson. `node authoring/coming.mjs nutr` refreshes the list of units still to come.
