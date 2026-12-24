@@ -8,6 +8,8 @@ interface Axis {
   label: string
   min?: number
   max?: number
+  /** The numbers to print, when round steps don't suit (months, say). */
+  at?: number[]
 }
 export interface PlotParams {
   model: PlotModelName
@@ -49,7 +51,7 @@ export function Plot({ params }: { params: PlotParams }) {
   const xs = runs[0].line.map((p) => p[0])
   const xMin = params.x.min ?? Math.min(...xs)
   const xMax = params.x.max ?? Math.max(...xs)
-  const panel = { xMin, xMax, cursor, onCursor: setCursor, curves }
+  const panel = { xMin, xMax, marks: params.x.at, cursor, onCursor: setCursor, curves }
 
   return (
     <div className="plot">
@@ -96,6 +98,7 @@ function Panel({
   curves,
   xMin,
   xMax,
+  marks,
   cursor,
   onCursor,
   main = false,
@@ -108,6 +111,7 @@ function Panel({
   curves: { label: string }[]
   xMin: number
   xMax: number
+  marks?: number[]
   cursor: number | null
   onCursor: (x: number | null) => void
   main?: boolean
@@ -167,7 +171,7 @@ function Panel({
             </text>
           </g>
         ))}
-        {ticks(xMin, xMax, 5).map((v) => (
+        {(marks ?? ticks(xMin, xMax, 5)).map((v) => (
           <text key={v} x={x(v)} y={H - 8} textAnchor={v === xMax ? 'end' : 'middle'} className="svg-text" fontSize={10}>
             {String(v).replace('-', '−')}
           </text>

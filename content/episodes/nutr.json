@@ -4771,5 +4771,464 @@
     ],
     "audioUrl": "audio/nutr-ep-pot-of-soup.mp3",
     "seconds": 607.2
+  },
+  {
+    "id": "nutr-ep-one-screw",
+    "moduleId": "nutr",
+    "unitId": "nutr-u10",
+    "type": "primer",
+    "title": "One screw short",
+    "minutes": 11,
+    "preQuestion": "A vitamin saved lives in one trial and did nothing in the next. How can both be true?",
+    "chapters": [
+      {
+        "title": "One screw short",
+        "startLine": 0
+      },
+      {
+        "title": "Chickens and sailors",
+        "startLine": 12
+      },
+      {
+        "title": "Who’s in the trial?",
+        "startLine": 24
+      },
+      {
+        "title": "The bucket in the gearbox",
+        "startLine": 32
+      },
+      {
+        "title": "Tea and tired people",
+        "startLine": 42
+      },
+      {
+        "title": "In the salt",
+        "startLine": 52
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "HOST",
+        "text": "I’m in a pharmacy in Lekki. I came in for plasters. And I’m standing in front of a wall of vitamins, floor to ceiling. Energy. Immunity. Hair. Heart. So tell me. Do I need any of this?",
+        "time": 0.4
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Probably not. But some people walking past that shelf really do. And one or two bottles on it could do somebody harm.",
+        "time": 13.28
+      },
+      {
+        "speaker": "HOST",
+        "text": "Vitamins? Harm?",
+        "time": 21.11
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what today’s about. Who needs what, and how we know. You build robots, right?",
+        "time": 22.66
+      },
+      {
+        "speaker": "HOST",
+        "text": "On a good day.",
+        "time": 28.14
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "How much of a robot is screws?",
+        "time": 29.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "By weight? Hardly anything.",
+        "time": 32.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And what happens if one of them’s missing?",
+        "time": 34.79
+      },
+      {
+        "speaker": "HOST",
+        "text": "Depends which one. An arm falls off. Or it runs for a week, and then something starts to rattle, and nobody knows why.",
+        "time": 38.06
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s a vitamin. That’s iron, and iodine, and all the others. You need a few thousandths of a gram a day. Of some of them, a few millionths. They aren’t fuel. They don’t build much. They hold things together, and they let the machine run. Now, second question. Your robot has every screw it needs. I give you a bucket with a thousand more. Does it run faster?",
+        "time": 46.01
+      },
+      {
+        "speaker": "HOST",
+        "text": "No. And if I pour the bucket into the gearbox, it doesn’t run at all.",
+        "time": 70.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then you’ve understood most of that shelf. One screw short, and it stops. A bucket extra, and at best nothing happens. The rest is finding out who’s short of what.",
+        "time": 76.32
+      },
+      {
+        "speaker": "HOST",
+        "text": "So how did anybody find out? You can’t see a vitamin.",
+        "time": 88.45
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Chickens. At the end of the nineteenth century, people in Asia who lived on white rice were getting ill. Weak legs, bad nerves, and in the end the heart. It’s called beriberi. A Dutch doctor called Eijkman saw that his chickens had something just like it. They could hardly stand. And they were fed white rice.",
+        "time": 93.15
+      },
+      {
+        "speaker": "HOST",
+        "text": "White rice did it?",
+        "time": 114.34
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What was missing from it did it. When they got the bran, the brown skin that comes off in the polishing, they were back on their feet. So it wasn’t a germ, and it wasn’t a poison. Something was missing. People weren’t used to thinking like that. An illness from something that isn’t there.",
+        "time": 115.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "One screw short.",
+        "time": 133.85
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Exactly. That one was vitamin B one. And there’s an older story, about sailors. On long voyages their gums swelled up, their teeth fell out, old wounds opened again. On one English ship, at least three hundred and eighty men out of five hundred and ten died. Then in seventeen forty-seven a ship’s surgeon called James Lind took twelve sick men, put them in pairs, and gave each pair something different. Cider. Vinegar. Sea water.",
+        "time": 135.42
+      },
+      {
+        "speaker": "HOST",
+        "text": "Sea water. Those poor two.",
+        "time": 165.51
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And one pair got two oranges and a lemon every day. Six days later the fruit had run out, and one of the two was fit for work.",
+        "time": 167.55
+      },
+      {
+        "speaker": "HOST",
+        "text": "So from then on, everybody got lemons.",
+        "time": 176.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’d think so. The navy gave out lemon juice in seventeen ninety-five.",
+        "time": 179.36
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s nearly fifty years!",
+        "time": 184.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "He’d buried it in a thick book, he had trouble believing it himself, and he recommended boiling the juice down, which destroys a lot of the vitamin. Finding something out is one thing. Getting it onto the plate is another. Remember that, because it comes back at the end.",
+        "time": 186.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. But I’ve got oranges. I’ve got pepper. I’m not a sailor.",
+        "time": 205.19
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And that’s the point. Let me tell you about two trials, or rather two kinds of trial. In the first, small children in poor countries, many of them short of vitamin A, get a high dose of it a couple of times a year. Nineteen trials, more than a million children. About one death in eight didn’t happen.",
+        "time": 210.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "From one vitamin.",
+        "time": 231.1
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "From one vitamin. Without it you can’t see in the dark, then the eye dries out, and you die of things like diarrhoea that other children get over. So if a health worker offers it for a small child, take it. Now the second one. The United States, nearly twenty-six thousand people, in their fifties, sixties, seventies. Half get vitamin D every day, half get a dummy. Five years later, just as many had cancer, just as many had heart attacks and strokes. And as many broken bones.",
+        "time": 232.65
+      },
+      {
+        "speaker": "HOST",
+        "text": "So vitamin A works and vitamin D doesn’t?",
+        "time": 266.87
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s what the headlines say. But look who was in it. In the first, many of the children were short. In the second, most people had enough to begin with. You tightened a screw that was already tight.",
+        "time": 270.04
+      },
+      {
+        "speaker": "HOST",
+        "text": "So before I believe any of this, I should ask who was in the trial.",
+        "time": 282.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That’s the best question there is, in front of that shelf.",
+        "time": 288.7
+      },
+      {
+        "speaker": "HOST",
+        "text": "You said harm.",
+        "time": 293.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Finland, twenty-nine thousand men, all smokers. Now, people who eat plenty of vegetables get less lung cancer. That was known. And vegetables are full of beta-carotene, the orange in the carrot. So they put it in a pill.",
+        "time": 295.33
+      },
+      {
+        "speaker": "HOST",
+        "text": "Makes sense.",
+        "time": 311.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It made perfect sense. And the men who got it had eighteen percent more lung cancer. Not less. More. A second trial in America, with smokers and people who’d worked with asbestos, came out even worse. They stopped it almost two years early.",
+        "time": 312.93
+      },
+      {
+        "speaker": "HOST",
+        "text": "But carrots are all right?",
+        "time": 330.1
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Carrots are fine. It’s the pill. So if you smoke, or used to work with asbestos, no beta-carotene in tablets. And what did we learn? That people who eat vegetables are different in a hundred ways. And that a carrot isn’t one chemical.",
+        "time": 332.51
+      },
+      {
+        "speaker": "HOST",
+        "text": "Anything else on that shelf I should worry about?",
+        "time": 349.25
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Three things. One, ready-made vitamin A. It’s in many multivitamins, and there’s a huge amount of it in liver. If you’re pregnant, or trying to be, leave out both, the liver, and any tablet that contains vitamin A, unless your clinic gave it to you. Too much can harm the child. Two, iron tablets. A handful of them can kill a toddler. They look like sweets. Lock them away. And if it’s happened, straight to a hospital, even if the child seems fine. And three, piling up. One pack for immunity, one for hair, one multivitamin. There’s zinc in all three. Nobody adds it up. And too much zinc, for months on end, pushes out your copper, and then you get short of blood, and your nerves suffer.",
+        "time": 353.03
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the pill for one screw loosens another.",
+        "time": 402.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It really does.",
+        "time": 405.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "Can I ask about my sister? She’s always tired. Everybody tells her, take iron.",
+        "time": 407.62
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "She might be right to. But she should find out first. You carry two to four grams of iron, a few nails’ worth. Most of it’s in your blood, and that’s what holds the oxygen. And the body’s stingy with it, it uses the same iron over and over. The way you really lose it is by bleeding.",
+        "time": 413.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "So, women.",
+        "time": 432.23
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Women, above all, every month. And here’s the nasty part. First the store runs down, and the ordinary blood test still says everything’s fine. So she should ask for one more number. It’s called ferritin. That’s the store. And if it’s empty, there are two jobs. Fill it up, and find out where the iron’s going. Very heavy periods aren’t something you just have to live with. And if it’s a man, or an older woman, who’s short of iron, a doctor has to look for bleeding in the gut.",
+        "time": 433.47
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if it isn’t iron at all?",
+        "time": 465.96
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then iron won’t help. Malaria makes you short of blood, too. So do other things. Test, then tablets.",
+        "time": 468.76
+      },
+      {
+        "speaker": "HOST",
+        "text": "And food? She lives on beans.",
+        "time": 476.01
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Beans are good. But iron from plants has a hard time getting in. And she drinks tea with it?",
+        "time": 478.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "Always.",
+        "time": 484.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then let’s fix that for free. In test meals, strong tea held back most of the iron. Fresh pepper or an orange with the beans, that opens the door. So, pepper on the beans, and the tea an hour or two later. Same food, same money, and a good deal more gets into her blood.",
+        "time": 486.03
+      },
+      {
+        "speaker": "HOST",
+        "text": "So who does need a pill?",
+        "time": 506.22
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Fewer people than the shelf thinks. Anybody who might get pregnant. That’s folic acid, four hundred millionths of a gram a day, starting before the pregnancy, and for the first twelve weeks. The child’s spine closes in the first month, before many women even know. In the trial that settled it, with women who’d already had one affected child, it prevented about seven cases in ten. If she’s got diabetes, or it’s happened in the family before, she asks a doctor, because she may need more.",
+        "time": 508.73
+      },
+      {
+        "speaker": "HOST",
+        "text": "Who else?",
+        "time": 541.26
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Vegans. There’s no reliable B twelve in plants. The store lasts for years, so they feel wonderful, and then the nerves go. A child over six months who has diarrhoea gets zinc for a few days, along with the rehydration salts. And anybody a doctor has tested and found short.",
+        "time": 542.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "And me? Thirty-something, eats everything?",
+        "time": 562.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You save your money. Nearly four hundred thousand healthy adults in America, followed for more than twenty years. The ones who took a multivitamin every day didn’t live any longer.",
+        "time": 564.68
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then why did you say, remember the lemon?",
+        "time": 576.58
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Because the best one of all isn’t on that shelf. It’s in your kitchen. Iodine. Without it, a child’s brain can’t grow properly in the womb. Far from the sea there’s hardly any in the soil. And you can’t ask a whole country to take a pill every day. So people put it in the salt. In Nigeria that’s been the rule since the nineties. And when they tested salt from people’s kitchens a few years ago, there was iodine in every sample.",
+        "time": 580.2
+      },
+      {
+        "speaker": "HOST",
+        "text": "Every one?",
+        "time": 609.86
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Every one. Nobody notices it, nobody has to remember it, and it costs next to nothing. That’s what it looks like when somebody does get the lemon onto the plate. So buy iodised salt. Not more salt. The same salt, or less, with iodine in it.",
+        "time": 611.08
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right. What do I take with me? Apart from the plasters.",
+        "time": 628.55
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Three things. One, these are screws, not fuel. One missing, and the machine stops. More than you need does nothing, or it does harm. Two, before you believe a pill, ask who was in the trial. Were they short of it? Are you? And three, being tired isn’t a diagnosis. Test first, find out why, and then the tablet.",
+        "time": 633.41
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 654.73
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time we go into the kitchen. What the fire does to your food. Why meat turns brown, why beans turn soft, and what’s lost down the sink with the water.",
+        "time": 656.16
+      }
+    ],
+    "takeaways": [
+      "Vitamins and minerals are screws, not fuel: if one is missing the machine stops, and more than you need does nothing or does harm.",
+      "Before you believe a pill, ask who was in the trial. Those who lacked something gained; those who had enough didn’t.",
+      "Being tired isn’t a diagnosis. Have it tested, find the cause, and only then take the tablet."
+    ],
+    "showNotes": "Goes with unit 10, Small but vital. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Human Nutrition: 2020 Edition, University of Hawai‘i, chapter 9",
+        "url": "https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/9-introduction/"
+      },
+      {
+        "title": "Human Nutrition: 2020 Edition, University of Hawai‘i, chapter 11",
+        "url": "https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/11-introduction/"
+      },
+      {
+        "title": "Tröhler 2003, James Lind and scurvy: 1747 to 1795, James Lind Library",
+        "url": "https://www.jameslindlibrary.org/articles/james-lind-and-scurvy-1747-to-1795/"
+      },
+      {
+        "title": "Wikipedia, James Lind",
+        "url": "https://en.wikipedia.org/wiki/James_Lind"
+      },
+      {
+        "title": "Imdad and others 2022, vitamin A for young children, Cochrane review",
+        "url": "https://doi.org/10.1002/14651858.cd008524.pub4"
+      },
+      {
+        "title": "Manson and others 2019, vitamin D, cancer and heart disease (VITAL), New England Journal of Medicine 380",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6425757/"
+      },
+      {
+        "title": "LeBoff and others 2022, vitamin D and fractures, New England Journal of Medicine",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9716639/"
+      },
+      {
+        "title": "Alpha-Tocopherol, Beta Carotene Cancer Prevention Study Group 1994, New England Journal of Medicine 330",
+        "url": "https://doi.org/10.1056/nejm199404143301501"
+      },
+      {
+        "title": "Omenn and others 1996, beta-carotene and vitamin A (CARET), New England Journal of Medicine 334",
+        "url": "https://doi.org/10.1056/nejm199605023341802"
+      },
+      {
+        "title": "NHS, Vitamin A",
+        "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-a/"
+      },
+      {
+        "title": "NHS, B vitamins and folic acid",
+        "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/"
+      },
+      {
+        "title": "NHS, Iron deficiency anaemia",
+        "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+      },
+      {
+        "title": "Nations and others 2008, zinc, copper and nerves, Neurology 71",
+        "url": "https://doi.org/10.1212/01.wnl.0000312375.79881.94"
+      },
+      {
+        "title": "Hurrell, Reddy and Cook 1999, tea and iron, British Journal of Nutrition 81",
+        "url": "https://doi.org/10.1017/s0007114599000537"
+      },
+      {
+        "title": "MRC Vitamin Study Research Group 1991, folic acid, The Lancet 338",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1677062/"
+      },
+      {
+        "title": "Lazzerini and Wanzira 2016, zinc for diarrhoea in children, Cochrane review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5450879/"
+      },
+      {
+        "title": "Loftfield and others 2024, multivitamins and mortality, JAMA Network Open",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208972/"
+      },
+      {
+        "title": "National Food Consumption and Micronutrient Survey 2021, Key Findings",
+        "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/0b03e023-c7eb-4d6f-8740-a6e795c82db0/content"
+      }
+    ],
+    "reviewNotes": [
+      "Illustrations by the authors: the pharmacy, the robot and its screws, the sister and her tea.",
+      "About one death in eight: 12% fewer deaths, risk ratio 0.88, range 0.83 to 0.93 (Imdad 2022).",
+      "Just as many cancers and heart events: 793 against 824, and 396 against 409, of 25,871 people (VITAL).",
+      "Eighteen percent more lung cancer: ATBC 1994, range 3 to 36%. The second trial, CARET, was stopped 21 months early.",
+      "About seven cases in ten: 6 against 21 affected children, 72% fewer (MRC 1991).",
+      "Tea held back 79 to 94% of the iron in single test meals; over weeks of ordinary eating the difference is smaller (lesson 13).",
+      "Zinc for children with diarrhoea: from six months, as the clinic gives it.",
+      "Iodine in every sample of household salt: Nigeria’s survey of 2021."
+    ],
+    "audioUrl": "audio/nutr-ep-one-screw.mp3",
+    "seconds": 667.3
   }
 ]

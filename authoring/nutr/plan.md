@@ -270,28 +270,28 @@ Sixty percent of you is water, and it’s kept to within a glass or two. In Lago
 
 #### Unit 10: Small but vital
 
-A few thousandths of a gram decide whether you see at night. And most of the pills sold for it do nothing. 18 lessons, 229 minutes.
+A few thousandths of a gram decide whether you see at night. And most of the pills sold for it do nothing. 18 lessons, 240 minutes.
 
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
-| 1. Vitamins: what the word means | 12 | Sort vitamins by what they dissolve in, and foresee what that means | understand | HN 9.1; IN 8.1 8.2 8.3 |
-| 2. Vitamin A: seeing in the dark | 13 | Explain night blindness, and say who needs a capsule | understand | HN 9.2; IN 12.6; GF imdad-2022 |
-| 3. Vitamin D: the one you make | 14 | Say when sun is enough, and what trials of capsules found | create or judge | HN 9.2; IN 12.1; GF manson-2019 |
-| 4. E and K | 11 | Say what vitamins E and K do, and who has to watch out | understand | HN 9.2; IN 9.2 12.5 |
-| 5. Vitamin C and the sailors | 13 | Explain scurvy, and check the claim about colds | understand | HN 9.3; IN 9.3; GF hemila-2013 |
-| 6. The B team | 13 | Match four B vitamins to the step in the engine they serve | understand | HN 9.3; IN 10.3 10.4 10.5 10.6 10.7 10.8 |
-| 7. Folate, B12 and the nerves | 14 | Say who’s at risk of a lack, and why one can hide the other | apply | HN 9.3; IN 11.1 11.2 11.3; GF mrc-1991 |
-| 8. Rust and antioxidants | 13 | Explain why a good idea failed in the trials | create or judge | HN 9.4 9.5; IN 9.1; EX 11.6; GF bjelakovic-2012 |
-| 9. Colours in plants | 11 | Say what’s known about plant chemicals and what’s advertising | create or judge | HN 9.6 |
-| 10. Calcium and a living bone | 14 | Explain how bone is rebuilt, and how blood calcium is held | understand | HN 10.1 10.2 2.10; IN 12.2 |
-| 11. Bone for life | 13 | Plan for strong bones: food, sun, load | apply | HN 18.4~ 10.2; EX 19.8; IN 12.2~ |
-| 12. Phosphorus, magnesium, sulfur | 12 | Say what the quieter minerals do, and where they are | understand | HN 10.3 10.4 10.5 10.6; IN 12.3 13.5 |
-| 13. Iron | 14 | Work out how much iron a meal really gives | apply | HN 11.1 11.2; IN 12.7 |
-| 14. Zinc and copper | 12 | Say what a lack of zinc does, and why too much of it steals copper | understand | HN 11.3 11.4; IN 12.8 12.9 |
-| 15. Iodine and selenium | 13 | Explain goitre, and why salt was chosen to end it | understand | HN 11.5 11.6; IN 9.4 10.1 |
-| 16. The rest of the row | 11 | Say what fluoride, chromium, manganese and molybdenum are for | remember | HN 11.7 11.8 11.9 11.10 11.11; IN 10.2 12.4 |
-| 17. In the flour, in the salt | 13 | Judge a programme that adds nutrients to everybody’s food | create or judge | HN 18.6~; GF nfcms-2024 mrc-1991 |
-| 18. Do I need a pill? | 13 | Decide for one person which supplement makes sense, if any | create or judge | HN 16.7 9.4; EX 11.6; GF uspstf-2022 |
+| 1. Thirteen small helpers | 11 | Sort vitamins by what they dissolve in, and foresee what that means | understand | HN 9.1; IN 8.1 8.2 8.3; GF lpi-pages nhs-vitamins |
+| 2. Seeing in the dark | 13 | Explain night blindness, and say who needs a capsule | understand | HN 9.2; IN 12.6; GF nhs-vitamins lpi-pages nfcms-2024 imdad-2022 |
+| 3. The one you make yourself | 14 | Say when sun is enough, and what trials of capsules found | create or judge | HN 9.2; IN 12.1; GF webb-1988 manson-2019 leboff-2022 lpi-pages clemens-1982 nhs-vitamins thacher-1999 |
+| 4. E guards, K gives grip | 13 | Say what vitamins E and K do, and who has to watch out | understand | HN 9.2; IN 9.2 12.5; GF select-2011 lpi-pages miller-2005 nhs-vitamins |
+| 5. Twelve sailors and a lemon | 13 | Explain scurvy, and check the claim about colds | understand | HN 9.3; IN 9.3; GF trohler-2003 levine-1996 lpi-pages nhs-vitamins hemila-2013 nfcms-2024 |
+| 6. The B team | 14 | Match four B vitamins to the step in the engine they serve | understand | HN 9.3; IN 10.3 10.4 10.5 10.6 10.7 10.8; GF nhs-vitamins adamolekun-1997 nishimune-2000 frank-2022 nfcms-2024 patel-2017 lpi-pages |
+| 7. Folate, B12 and the nerves | 14 | Say who’s at risk of a lack, and why one can hide the other | apply | HN 9.3; IN 11.1 11.2 11.3; GF lpi-pages nhs-vitamins mrc-1991 ugwu-2007 nfcms-2024 eyinla-2026 |
+| 8. Rust | 14 | Explain why a good idea failed in the trials | create or judge | HN 9.4 9.5; IN 9.1; EX 11.6; GF atbc-1994 caret-1996 nhs-vitamins bjelakovic-2012 |
+| 9. Colours in plants | 12 | Say what’s known about plant chemicals and what’s advertising | create or judge | HN 9.6; GF lpi-pages hurrell-1999 erdman-2009 aune-2017-fruit cosmos-2022 |
+| 10. A living bone | 14 | Explain how bone is rebuilt, and how blood calcium is held | understand | HN 10.1 10.2 2.10; IN 12.2; GF parfitt-1983 lpi-pages nfcms-2024 nhs-vitamins |
+| 11. Bone for life | 14 | Plan for strong bones: food, sun, load | apply | HN 18.4~ 10.2; EX 19.8; IN 12.2~; GF lang-2004 kannus-1995 nhs-vitamins liftmor-2018 bolland-2015 bolland-2010 |
+| 12. The quiet workers | 12 | Say what the quieter minerals do, and where they are | understand | HN 10.3 10.4 10.5 10.6; IN 12.3 13.5; GF garrison-2020 lpi-pages nhs-vitamins nsabimana-2024 mah-2021 |
+| 13. Iron | 15 | Work out how much iron a meal really gives | apply | HN 11.1 11.2; IN 12.7; GF hurrell-1999 cook-1977 lpi-pages cook-2001 baech-2003 hallberg-1991 fuzi-2017 hurrell-2010 stoffel-2017 nhs-vitamins nfcms-2024 |
+| 14. Zinc and copper | 13 | Say what a lack of zinc does, and why too much of it steals copper | understand | HN 11.3 11.4; IN 12.8 12.9; GF nations-2008 nault-2024 prasad-2013 nfcms-2024 lpi-pages nhs-vitamins lazzerini-2016 |
+| 15. Iodine and selenium | 14 | Explain goitre, and why salt was chosen to end it | understand | HN 11.5 11.6; IN 9.4 10.1; GF zimmermann-2008 lpi-pages nhs-vitamins gain-2022 egbuta-2003 nfcms-2024 dillon-1999 rayman-2012 thomson-2008 |
+| 16. The rest of the row | 13 | Say what fluoride, chromium, manganese and molybdenum are for | remember | HN 11.7 11.8 11.9 11.10 11.11; IN 10.2 12.4; GF lpi-pages walsh-2019 nhs-vitamins fluoridation-2024 ali-2026 efsa-chromium-2014 lee-2026-manganese nations-2008 |
+| 17. In the flour, in the salt | 13 | Judge a programme that adds nutrients to everybody’s food | create or judge | HN 18.6~; GF nfcms-2024 keats-2019 lpi-pages gain-2022 eyinla-2026 vosti-2026 nhs-vitamins dong-2017 |
+| 18. Do I need a pill? | 14 | Decide for one person which supplement makes sense, if any | create or judge | HN 16.7 9.4; EX 11.6; GF loftfield-2024 nhs-vitamins imdad-2022 lazzerini-2016 lpi-pages uspstf-2022 oconnor-2022 |
 
 #### Unit 11: What happens in the kitchen
 

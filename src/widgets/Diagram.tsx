@@ -171,6 +171,11 @@ import { Plan } from './Plan'
 import { Tank, type TankParams } from './Tank'
 import { Works } from './Works'
 import type { BathSetup, CuffSetup, JugSetup, ToteSetup } from '../engine/water'
+import type { PotSetup, SocketsSetup, SwitchesSetup } from '../engine/small'
+import { Pot } from './Pot'
+import { Sockets } from './Sockets'
+import { Struts, type StrutsParams } from './Struts'
+import { Switches } from './Switches'
 import { Bath } from './Bath'
 import { Cuff } from './Cuff'
 import { Jug } from './Jug'
@@ -1128,6 +1133,18 @@ export function Diagram({
       break
     case 'tote':
       body = <Tote params={p as unknown as ToteSetup} />
+      break
+    case 'switches':
+      body = <Switches params={p as unknown as SwitchesSetup} />
+      break
+    case 'sockets':
+      body = <Sockets params={p as unknown as SocketsSetup} />
+      break
+    case 'pot':
+      body = <Pot params={p as unknown as PotSetup} />
+      break
+    case 'struts':
+      body = <Struts params={p as unknown as StrutsParams} />
       break
     case 'faulttree':
       body = <Faulttree params={p as unknown as FaultTreeSetup} />

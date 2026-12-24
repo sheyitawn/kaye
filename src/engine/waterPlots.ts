@@ -4,7 +4,7 @@ import { PER_SALT, seasAt } from './water'
 
 const xs = (from: number, to: number, n = 60) => Array.from({ length: n + 1 }, (_, i) => from + ((to - from) * i) / n)
 /** A straight line with a point where its name should stand. */
-const straight = (a: Pt, b: Pt, near: number): Pt[] => [a, [near, a[1] + ((b[1] - a[1]) * (near - a[0])) / (b[0] - a[0])], b]
+export const straight = (a: Pt, b: Pt, near: number): Pt[] => [a, [near, a[1] + ((b[1] - a[1]) * (near - a[0])) / (b[0] - a[0])], b]
 
 /** Litres of water that pass through a body in a day (Yamada and others, 2022). rich: 0 for a rich country, 1 for one in the middle, 2 for a poor one. */
 export const turnoverAt = (p: { pal: number; kg: number; man: number; damp: number; athlete: number; rich: number; high: number; age: number; temp: number }) =>
