@@ -1,9 +1,9 @@
 # Food Science, Nutrition & Lifestyle: progress
 
-**Done:** units 1 to 5 are live with their episodes. The other units show “Coming soon” in the app.
+**Done:** units 1 to 6 are live with their episodes. The other units show “Coming soon” in the app.
 
 ## Next
-Unit 6, Protein
+Unit 7, The engine
 
 ## Unit status
 | Unit | Lessons | Cards | Problems | Pages | Episode | Status |
@@ -13,9 +13,10 @@ Unit 6, Protein
 | 3 From the plate to the blood | 13 | 61 | 20 (p41 to p60) | N-26 to N-38 | One spoonful of rice and beans | live |
 | 4 Sugar, starch and fibre | 12 | 54 | 20 (p61 to p80) | N-39 to N-50 | One teaspoon of sugar | live |
 | 5 Fat | 12 | 57 | 20 (p81 to p100) | N-51 to N-62 | Instead of what? | live |
+| 6 Protein | 12 | 42 | 20 (p101 to p120) | N-63 to N-74 | The building site | live |
 
 ## Numbers in use
-Next problem `nutr-p101`, next notebook page `N-63`.
+Next problem `nutr-p121`, next notebook page `N-75`.
 
 ## To resume
 The books are read online; their addresses are in the reading guide of each unit. `node authoring/nutr/build-plan.mjs` rebuilds the ledger and the unit tables in plan.md, and fails if a section has no lesson. `node authoring/coming.mjs nutr` refreshes the list of units still to come.

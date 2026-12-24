@@ -2796,5 +2796,561 @@
     ],
     "audioUrl": "audio/nutr-ep-instead-of-what.mp3",
     "seconds": 692
+  },
+  {
+    "id": "nutr-ep-building-site",
+    "moduleId": "nutr",
+    "unitId": "nutr-u6",
+    "type": "primer",
+    "title": "The building site",
+    "minutes": 10,
+    "preQuestion": "How much of your body is rebuilt in a day, and what happens if one kind of block runs out?",
+    "chapters": [
+      {
+        "title": "The house that’s always coming down",
+        "startLine": 0
+      },
+      {
+        "title": "Twenty kinds of block",
+        "startLine": 11
+      },
+      {
+        "title": "The one that runs out",
+        "startLine": 26
+      },
+      {
+        "title": "How many, and how fast",
+        "startLine": 40
+      },
+      {
+        "title": "The feet",
+        "startLine": 56
+      },
+      {
+        "title": "The bucket",
+        "startLine": 69
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "EXPERT",
+        "text": "Quick question. That arm of yours. How old is it?",
+        "time": 0.4
+      },
+      {
+        "speaker": "HOST",
+        "text": "Same as the rest of me. Thirty-something.",
+        "time": 3.92
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nice try. A lot of what’s in it wasn’t there at Easter.",
+        "time": 7.24
+      },
+      {
+        "speaker": "HOST",
+        "text": "Excuse me?",
+        "time": 12.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Your body pulls down about a quarter of a kilo of protein a day. And builds a quarter of a kilo back up. Every single day. While you sleep, while you’re stuck in traffic.",
+        "time": 13.59
+      },
+      {
+        "speaker": "HOST",
+        "text": "A quarter of a kilo! That’s a decent piece of meat.",
+        "time": 25.2
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It is. And if you add it all up, it takes about two months, and you’ve rebuilt as much as there is in you. That’s on average. Some of it goes in an hour, and some of it stays for years.",
+        "time": 29.85
+      },
+      {
+        "speaker": "HOST",
+        "text": "So I’m a building site.",
+        "time": 45.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You’re a building site that never closes. And a building site needs blocks. That’s what we’re talking about today. What happens if the blocks run out? How many do you really need? And who’s selling you blocks you don’t need at all?",
+        "time": 47.3
+      },
+      {
+        "speaker": "HOST",
+        "text": "I know somebody like that. He’s got a tub on his kitchen shelf as big as a bucket.",
+        "time": 61.3
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "We’ll come to the bucket.",
+        "time": 68.46
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "So. A house in Lagos. What’s it made of?",
+        "time": 71.54
+      },
+      {
+        "speaker": "HOST",
+        "text": "Blocks. Cement. Hope.",
+        "time": 74.66
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The house that’s you is made of twenty kinds of block. They’re called amino acids. And they’re strung on a line, one after the other, a hundred, two hundred, a thousand. And then the line folds itself up. All by itself, because some of the blocks can’t stand water, so they crawl inside.",
+        "time": 76.37
+      },
+      {
+        "speaker": "HOST",
+        "text": "And that makes muscle.",
+        "time": 95.53
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That makes muscle, and hair, and the red stuff in your blood, and the insulin we talked about, and whatever’s cutting up your breakfast right now. Same twenty blocks. Different order.",
+        "time": 97.19
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if the order’s wrong?",
+        "time": 109.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "One block. In sickle cell, it’s one single block that’s been swapped, in a line of nearly a hundred and fifty. An oily one, sitting on the outside, where it shouldn’t be. And because of that, they stick together, and the blood cell bends.",
+        "time": 111.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "One block. And the whole house feels it.",
+        "time": 126.83
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And a lot of families here know what that means.",
+        "time": 130.3
+      },
+      {
+        "speaker": "HOST",
+        "text": "So when I eat a piece of fish, I get fish blocks.",
+        "time": 134.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "You get blocks. That’s the point. Your stomach unfolds the fish, your gut takes it to pieces, and what goes into your blood is nearly all single blocks. And they don’t remember.",
+        "time": 139.09
+      },
+      {
+        "speaker": "HOST",
+        "text": "They don’t remember what?",
+        "time": 151.1
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "That they were ever a fish. Or an egg. Or that stuff in the pretty bottle, collagen, for your skin. Nobody sends it to your skin with a label on. It goes to the block yard, like everything else. And there your body takes what it needs.",
+        "time": 152.97
+      },
+      {
+        "speaker": "HOST",
+        "text": "My aunt’s going to be furious.",
+        "time": 168.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Tell her gently.",
+        "time": 171.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "All right, twenty kinds. Does it matter which ones I eat?",
+        "time": 173.6
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Eleven of them you can make yourself, from leftovers. Nine you can’t. Those nine have got to be delivered. And now picture the site. There’s a wall going up, and it needs all nine kinds. You’ve got mountains of eight of them. And the ninth’s run out.",
+        "time": 178.09
+      },
+      {
+        "speaker": "HOST",
+        "text": "Then everybody sits down and waits.",
+        "time": 194.78
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then everybody sits down. And here’s the bad bit. You can’t store the other eight. There’s no shed. They get burned.",
+        "time": 197.17
+      },
+      {
+        "speaker": "HOST",
+        "text": "So it’s the scarcest one that decides.",
+        "time": 204.89
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Always. And in rice, that’s one called lysine. Rice has got only about three quarters of what you’d need. Bread, not even half. And you can eat as much rice as you like, it’s still short of the same one.",
+        "time": 207.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "And beans?",
+        "time": 221.84
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Beans have got stacks of it.",
+        "time": 223.09
+      },
+      {
+        "speaker": "HOST",
+        "text": "Ah. Rice and beans.",
+        "time": 225.64
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Rice and beans. Bread and ewa agoyin. Or akara and pap. Somebody worked that out long before anybody had a laboratory.",
+        "time": 227.35
+      },
+      {
+        "speaker": "HOST",
+        "text": "And I thought it was just because it tastes good.",
+        "time": 237.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And it doesn’t even have to be on the same plate. Rice at noon, beans at night, that’ll do. Half a cup of beans to two cups of rice, and on paper the gap’s closed.",
+        "time": 241.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "And if somebody eats garri. Garri, morning, noon and night.",
+        "time": 252.37
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then there are two gaps. It’s got the wrong blocks, and there are hardly any of them. That’s when the beans, or an egg, or a piece of fish really count. And for a child, more than anybody.",
+        "time": 256.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "So how much do I need? And please don’t say, it depends.",
+        "time": 269.85
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It depends on two things. How heavy you are, and what you want. If you want to stay healthy, it’s a bit under a gram a day for each kilo of you. You weigh what, seventy?",
+        "time": 274.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "In a good week.",
+        "time": 286.08
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Then it’s just under sixty grams. That’s two eggs, a cup and a half of beans, and a piece of chicken about the size of your palm. And that’s already with a safety margin.",
+        "time": 287.95
+      },
+      {
+        "speaker": "HOST",
+        "text": "That’s not a lot.",
+        "time": 299.16
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "If you lift weights and want more muscle, the gains stop growing at about one point six for each kilo. Above that, it’s mostly expensive. And if you’re over sixty-five, you should have rather more than the young, because the old site’s a bit hard of hearing.",
+        "time": 301.02
+      },
+      {
+        "speaker": "HOST",
+        "text": "My friend with the bucket says it’s got to be thirty minutes after training. Or it’s wasted.",
+        "time": 317.5
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Thirty minutes. Somebody looked at that. They put all the trials together, and it did seem to help. And then they noticed something. The ones who drank a shake right after training had simply had more protein. In the whole day.",
+        "time": 323.37
+      },
+      {
+        "speaker": "HOST",
+        "text": "Oh, that’s sneaky.",
+        "time": 337.88
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And when they allowed for that, the thirty minutes were gone. It’s the day that counts.",
+        "time": 339.44
+      },
+      {
+        "speaker": "HOST",
+        "text": "And he says, more than twenty-five grams at once, the body can’t take it.",
+        "time": 345.76
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They tested that, too. Young men, after lifting weights. Some got twenty-five grams, and some got a hundred. Milk protein, and it was marked, so you could follow it.",
+        "time": 351.6
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the hundred went down the toilet.",
+        "time": 362.82
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The hundred took its time. After twelve hours it was still arriving, and it was still being built in. Nothing was wasted that anybody could see. It just takes longer to unload a lorry than a wheelbarrow.",
+        "time": 365.85
+      },
+      {
+        "speaker": "HOST",
+        "text": "So the man who eats once a day.",
+        "time": 379.85
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Isn’t throwing it away. At least not if he’s young and he trains. They didn’t test anybody else.",
+        "time": 383.12
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Now a serious one. There’s an illness where little children swell up. The feet first, then the legs, then the face. And the belly sticks out. Do you know the word?",
+        "time": 390.16
+      },
+      {
+        "speaker": "HOST",
+        "text": "Kwashiorkor.",
+        "time": 400.81
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "It comes from Ghana. And for eighty years, everybody knew where it came from. Too little protein. Protein holds the water in your blood. Without protein, the water runs out into the feet. Lovely story. It’s in our textbook, too.",
+        "time": 402.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "You’ve got that look again.",
+        "time": 418.03
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Well, there were twins, in Malawi. More than three hundred pairs. Same mother, same house, same pot. And very often one of them fell ill, and the other didn’t.",
+        "time": 420.39
+      },
+      {
+        "speaker": "HOST",
+        "text": "Same pot?",
+        "time": 430.94
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Same pot. And when somebody compared what children had eaten, the ones who swelled up and the ones who just got thin had lived on much the same food. A bit less egg. That was the difference.",
+        "time": 432.23
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what is it?",
+        "time": 444.99
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Nobody knows for certain. It’s hunger, that’s for sure, and something else on top. An infection, perhaps, or the bacteria in the gut, or the walls of the vessels. People are still arguing about it. But you don’t have to win that argument to save a child.",
+        "time": 446.8
+      },
+      {
+        "speaker": "HOST",
+        "text": "What do I do?",
+        "time": 463.74
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Press your thumb on the top of the foot. Both feet. Count to three. If a dent stays behind, in both of them, you go. Today. Not tomorrow, and not after an egg. To a hospital, or a treatment centre. It’s an emergency, even if the child looks nice and round.",
+        "time": 465.69
+      },
+      {
+        "speaker": "HOST",
+        "text": "And at home I just give it more to eat?",
+        "time": 484.52
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "No. And that’s important. A child who’s that ill can be harmed by being fed too much, too fast. They’ve got special food there, and they know how. And if the arm’s very thin, so thin that it comes up red on the measuring band, it’s the same thing. Go.",
+        "time": 488.26
+      },
+      {
+        "speaker": "HOST",
+        "text": "Right. The bucket.",
+        "time": 506.38
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "What does it say on it?",
+        "time": 507.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "Eighty per cent protein. In gold.",
+        "time": 510.09
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "And how does anybody know that?",
+        "time": 512.72
+      },
+      {
+        "speaker": "HOST",
+        "text": "They measure it?",
+        "time": 515.2
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "They measure nitrogen. Every block’s got nitrogen in it, so you count the nitrogen, you multiply, and there’s your protein. And what does a crook do?",
+        "time": 516.53
+      },
+      {
+        "speaker": "HOST",
+        "text": "Puts in something else that’s got nitrogen in it.",
+        "time": 526.8
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Something cheap. And the test’s happy. In two thousand and eight, in China, there was a chemical like that in milk powder for babies. More than fifty thousand children had to see a doctor.",
+        "time": 529.96
+      },
+      {
+        "speaker": "HOST",
+        "text": "For a number on a tin.",
+        "time": 542.41
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "For a number on a tin. It’s rarely that bad. But a powder isn’t a medicine. In a lot of places, nobody checks it before it’s sold. So, first question, do you need it at all? Work it out. If there’s a gap of twenty grams, that’s a cup of beans and an egg. And that costs a fraction.",
+        "time": 544.7
+      },
+      {
+        "speaker": "HOST",
+        "text": "And is it bad for my kidneys, all that protein?",
+        "time": 564.15
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "If they’re healthy, trials haven’t found any harm, up to now. But most of those trials only ran for a few months. If they’re ill, it’s another matter. Then a doctor’s got to tell you how much. And the trouble is, you don’t feel it. So if you’ve got high blood pressure, or diabetes, get a blood test and a urine test before you buy the bucket.",
+        "time": 568.31
+      },
+      {
+        "speaker": "HOST",
+        "text": "So what do I take home?",
+        "time": 590.97
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Three things. One, you’re a building site, and it’s the scarcest block that decides. So put beans with the rice, or fish with the garri. Two, it’s the day that counts, not the minute. And three, a swollen foot on a child is an emergency, whatever they’ve been eating.",
+        "time": 593.61
+      },
+      {
+        "speaker": "HOST",
+        "text": "And the bucket?",
+        "time": 611.54
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "The bucket can hold the door open.",
+        "time": 612.88
+      },
+      {
+        "speaker": "HOST",
+        "text": "And next time?",
+        "time": 615.24
+      },
+      {
+        "speaker": "EXPERT",
+        "text": "Next time we light the fire. You eat, you breathe, and your hand’s warm. Where does that come from? It’s called, The engine.",
+        "time": 616.66
+      }
+    ],
+    "takeaways": [
+      "Your body takes down and rebuilds about 250 g of protein a day. Nine of its twenty amino acids have to come from food, and the scarcest one sets the limit: put beans with rice, or fish with garri.",
+      "The total of the day counts, not the minute after training, and a big portion isn’t wasted.",
+      "If a dent stays in both feet of a child, it’s an emergency: go to a hospital or treatment centre at once."
+    ],
+    "showNotes": "Goes with unit 6, Protein. Listen before the lessons as a warm-up, or after them as a recap.",
+    "sources": [
+      {
+        "title": "Human Nutrition: 2020 Edition, University of Hawai‘i, chapter 6, Protein",
+        "url": "https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/6-introduction/"
+      },
+      {
+        "title": "Intermediate Nutrition (Lindshield), sections 2.2, 4.6 and 6.4",
+        "url": "https://med.libretexts.org/Bookshelves/Nutrition/Intermediate_Nutrition_(Lindshield)"
+      },
+      {
+        "title": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov"
+      },
+      {
+        "title": "De Vries-ten Have and others 2020, protein in Nigeria, Nutrition Research Reviews 33",
+        "url": "https://doi.org/10.1017/S0954422419000222"
+      },
+      {
+        "title": "Rand, Pellett and Young 2003, nitrogen balance and protein requirements, American Journal of Clinical Nutrition 77",
+        "url": "https://doi.org/10.1093/ajcn/77.1.109"
+      },
+      {
+        "title": "Morton and others 2018, protein and resistance training, British Journal of Sports Medicine 52",
+        "url": "https://doi.org/10.1136/bjsports-2017-097608"
+      },
+      {
+        "title": "Bauer and others 2013, protein for older people, Journal of the American Medical Directors Association 14",
+        "url": "https://doi.org/10.1016/j.jamda.2013.05.021"
+      },
+      {
+        "title": "Schoenfeld, Aragon and Krieger 2013, protein timing, Journal of the International Society of Sports Nutrition 10",
+        "url": "https://doi.org/10.1186/1550-2783-10-53"
+      },
+      {
+        "title": "Trommelen and others 2023, 100 g of protein after exercise, Cell Reports Medicine 4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10772463/"
+      },
+      {
+        "title": "Smith and others 2013, Malawian twin pairs, Science 339",
+        "url": "https://doi.org/10.1126/science.1229000"
+      },
+      {
+        "title": "Sullivan and others 2006, diet of children with kwashiorkor and marasmus, Maternal & Child Nutrition 2",
+        "url": "https://doi.org/10.1111/j.1740-8709.2006.00053.x"
+      },
+      {
+        "title": "Tickell and Denno 2016, a review of the WHO guidelines on severe malnutrition, Bulletin of the World Health Organization 94",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5034633/"
+      },
+      {
+        "title": "WHO, Melamine-contaminated powdered infant formula in China, 29 September 2008",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2008_09_29a-en"
+      },
+      {
+        "title": "Devries and others 2018, protein and healthy kidneys, Journal of Nutrition 148",
+        "url": "https://doi.org/10.1093/jn/nxy197"
+      },
+      {
+        "title": "KDIGO 2024 guideline on chronic kidney disease",
+        "url": "https://kdigo.org"
+      }
+    ],
+    "reviewNotes": [
+      "Illustrations, not reports: the building site, the lorry and the wheelbarrow, the friend with the bucket, the aunt with the collagen drink.",
+      "“A quarter of a kilo a day”: over 250 g of protein broken down and rebuilt daily (Human Nutrition, chapter 6). “About two months”: 14 kg of protein in a body of 70 kg, divided by 250 g, gives 56 days, an average.",
+      "“One block”: position six of the beta chain of haemoglobin, 147 amino acids with the first one, valine for glutamate (OpenStax Biology 2e, 3.4).",
+      "“Nearly all single blocks”: amino acids, and a few pairs and threes, enter the portal vein (Lindshield, 4.6).",
+      "“Three quarters”, “not even half”: lysine 36 mg (rice) and 22 mg (white flour) in each gram of protein, need 48 mg (USDA; FAO 2013). Two cups of rice and half a cup of beans reach 104%, before digestion is counted. “On paper” is there for that reason.",
+      "“A bit under a gram”: 0.83 g/kg covers about 97.5% of healthy adults (Rand and others 2003); 70 kg gives 58 g. Two eggs 12.6 g, a cup and a half of beans 19.8 g, 100 g of chicken 27 g: 59 g.",
+      "“One point six”: Morton and others 2018, upper end of the range 2.2. Over 65: 1.0 to 1.2 g/kg (Bauer and others 2013).",
+      "100 g against 25 g: 36 healthy young men, 12 hours (Trommelen and others 2023). It measured building of protein, not muscle after months.",
+      "Twins: 317 pairs; in 43% one twin was malnourished and the other not (Smith and others 2013). Diets: equally varied, but 17 against 24 helpings of egg a month (Sullivan and others 2006). The causes are still disputed (Coulthard 2015, Golden 2015).",
+      "The dent and the arm band: WHO, identification of severe acute malnutrition; under 115 mm at 6 to 59 months. Too much food too fast: refeeding syndrome, as described in Tickell and Denno’s 2016 review of the WHO guidelines.",
+      "China 2008: more than 54,000 children sought treatment, three deaths confirmed by 29 September 2008 (WHO).",
+      "Kidneys: 28 trials, 1,358 people without kidney disease (Devries and others 2018). With kidney disease: KDIGO 2024."
+    ],
+    "audioUrl": "audio/nutr-ep-building-site.mp3",
+    "seconds": 624.9
   }
 ]

@@ -194,17 +194,17 @@ You take down and rebuild a few hundred grams of yourself every day. The parts h
 | Lesson | Min | Objective | Level | Sources |
 |---|---|---|---|---|
 | 1. Twenty letters | 12 | Say what an amino acid is, and which nine you have to eat | understand | HN 6.1 6.2; IN 2.2 |
-| 2. A chain that folds | 12 | Explain why shape is everything, and what heat and acid do to it | understand | HN 6.2 6.3; IN 2.2; EX 4.8~ |
-| 3. Taken apart | 12 | Follow a piece of fish from the stomach to the liver | understand | HN 6.4; IN 4.6 3.5~ |
-| 4. Torn down and rebuilt | 13 | Work out a nitrogen balance, and say what it means | apply | HN 6.4 6.6; IN 6.4~ |
+| 2. A chain that folds | 12 | Explain why shape is everything, and what heat and acid do to it | understand | HN 6.2 6.3; IN 2.2; EX 4.8~; GF evenepoel-1998 issa-2025 |
+| 3. Taken apart | 12 | Follow a piece of fish from the stomach to the liver | understand | HN 6.4; IN 4.6 3.5~; GF kurz-2021 |
+| 4. Torn down and rebuilt | 13 | Work out a nitrogen balance, and say what it means | apply | HN 6.4 6.6; IN 6.4~; GF kim-2020 |
 | 5. What it does all day | 12 | Give seven jobs of protein, with an example of each | remember | HN 6.5 6.7 |
-| 6. Beans and rice | 14 | Find the limiting amino acid, and fill it with a second food | apply | HN 6.8; IN 2.2; GF fao-diaas-2013 |
-| 7. How much? | 14 | Work out your protein for health, for muscle and for old age | apply | HN 6.8; EX 11.4; GF morton-2018 bauer-2013 |
-| 8. Spread out or all at once? | 12 | Weigh the evidence on timing and amount per meal | create or judge | EX 11.4 11.13~; GF schoenfeld-aragon-2018 trommelen-2023 |
-| 9. Too little | 13 | Explain kwashiorkor and marasmus, and why nobody can say it’s only the protein | understand | HN 6.6; GF golden-2015 |
-| 10. Too much? | 12 | Check three warnings about protein: kidneys, bones, wasted | create or judge | HN 6.6; GF devries-2018 shams-white-2017 |
-| 11. Without meat | 13 | Plan a week without meat that lacks nothing | apply | HN 6.8 18.2~ |
-| 12. Powder | 12 | Decide whether you need a shake, and read its label | create or judge | HN 6.8 16.7~; EX 11.14~ |
+| 6. Beans and rice | 14 | Find the limiting amino acid, and fill it with a second food | apply | HN 6.8; IN 2.2; GF fao-diaas-2013 tenhave-2020 kapravelou-2020 anyango-2011 |
+| 7. How much? | 14 | Work out your protein for health, for muscle and for old age | apply | HN 6.8; EX 11.4; GF morton-2018 bauer-2013 rand-2003 longland-2016 tenhave-2020 |
+| 8. Spread out or all at once? | 12 | Weigh the evidence on timing and amount per meal | create or judge | EX 11.4 11.13~; GF schoenfeld-aragon-2018 trommelen-2023 timing-2013 |
+| 9. Too little | 13 | Explain kwashiorkor and marasmus, and why nobody can say it’s only the protein | understand | HN 6.6; GF golden-2015 coulthard-2015 ciliberto-2005 sullivan-2006 smith-2013 trehan-2013 nackers-2026 tickell-2016 abitew-2021 who-sam |
+| 10. Too much? | 12 | Check three warnings about protein: kidneys, bones, wasted | create or judge | HN 6.6; GF devries-2018 shams-white-2017 bray-2012 feskanich-1996 naghshi-2020 kdigo-2024 ckd-nigeria-2018 |
+| 11. Without meat | 13 | Plan a week without meat that lacks nothing | apply | HN 6.8 18.2~; GF mariotti-2019 hevia-2021 b12-vegan |
+| 12. Powder | 12 | Decide whether you need a shake, and read its label | create or judge | HN 6.8 16.7~; EX 11.14~; GF philips-2025 bandara-2020 naeimi-2024 supplement-rules |
 
 #### Unit 7: The engine
 

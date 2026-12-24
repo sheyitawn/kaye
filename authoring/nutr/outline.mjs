@@ -98,17 +98,17 @@ How much, and which? | 12 | A | Plan the fats of a week | HN 5.7 5.10; GF hooper
     why: 'You take down and rebuild a few hundred grams of yourself every day. The parts have to come from somewhere.',
     lessons: `
 Twenty letters | 12 | U | Say what an amino acid is, and which nine you have to eat | HN 6.1 6.2; IN 2.2
-A chain that folds | 12 | U | Explain why shape is everything, and what heat and acid do to it | HN 6.2 6.3; IN 2.2; EX 4.8~
-Taken apart | 12 | U | Follow a piece of fish from the stomach to the liver | HN 6.4; IN 4.6 3.5~
-Torn down and rebuilt | 13 | A | Work out a nitrogen balance, and say what it means | HN 6.4 6.6; IN 6.4~
+A chain that folds | 12 | U | Explain why shape is everything, and what heat and acid do to it | HN 6.2 6.3; IN 2.2; EX 4.8~; GF evenepoel-1998 issa-2025
+Taken apart | 12 | U | Follow a piece of fish from the stomach to the liver | HN 6.4; IN 4.6 3.5~; GF kurz-2021
+Torn down and rebuilt | 13 | A | Work out a nitrogen balance, and say what it means | HN 6.4 6.6; IN 6.4~; GF kim-2020
 What it does all day | 12 | R | Give seven jobs of protein, with an example of each | HN 6.5 6.7
-Beans and rice | 14 | A | Find the limiting amino acid, and fill it with a second food | HN 6.8; IN 2.2; GF fao-diaas-2013
-How much? | 14 | A | Work out your protein for health, for muscle and for old age | HN 6.8; EX 11.4; GF morton-2018 bauer-2013
-Spread out or all at once? | 12 | C | Weigh the evidence on timing and amount per meal | EX 11.4 11.13~; GF schoenfeld-aragon-2018 trommelen-2023
-Too little | 13 | U | Explain kwashiorkor and marasmus, and why nobody can say it’s only the protein | HN 6.6; GF golden-2015
-Too much? | 12 | C | Check three warnings about protein: kidneys, bones, wasted | HN 6.6; GF devries-2018 shams-white-2017
-Without meat | 13 | A | Plan a week without meat that lacks nothing | HN 6.8 18.2~
-Powder | 12 | C | Decide whether you need a shake, and read its label | HN 6.8 16.7~; EX 11.14~`,
+Beans and rice | 14 | A | Find the limiting amino acid, and fill it with a second food | HN 6.8; IN 2.2; GF fao-diaas-2013 tenhave-2020 kapravelou-2020 anyango-2011
+How much? | 14 | A | Work out your protein for health, for muscle and for old age | HN 6.8; EX 11.4; GF morton-2018 bauer-2013 rand-2003 longland-2016 tenhave-2020
+Spread out or all at once? | 12 | C | Weigh the evidence on timing and amount per meal | EX 11.4 11.13~; GF schoenfeld-aragon-2018 trommelen-2023 timing-2013
+Too little | 13 | U | Explain kwashiorkor and marasmus, and why nobody can say it’s only the protein | HN 6.6; GF golden-2015 coulthard-2015 ciliberto-2005 sullivan-2006 smith-2013 trehan-2013 nackers-2026 tickell-2016 abitew-2021 who-sam
+Too much? | 12 | C | Check three warnings about protein: kidneys, bones, wasted | HN 6.6; GF devries-2018 shams-white-2017 bray-2012 feskanich-1996 naghshi-2020 kdigo-2024 ckd-nigeria-2018
+Without meat | 13 | A | Plan a week without meat that lacks nothing | HN 6.8 18.2~; GF mariotti-2019 hevia-2021 b12-vegan
+Powder | 12 | C | Decide whether you need a shake, and read its label | HN 6.8 16.7~; EX 11.14~; GF philips-2025 bandara-2020 naeimi-2024 supplement-rules`,
   },
   {
     title: 'The engine',

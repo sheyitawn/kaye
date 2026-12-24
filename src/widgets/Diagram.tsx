@@ -157,6 +157,11 @@ import { Ladder } from './Ladder'
 import type { LadderSetup } from '../engine/fat'
 import { Boat, type BoatParams } from './Boat'
 import { Panel, type PanelParams } from './Panel'
+import { Fold } from './Fold'
+import { Cleave } from './Cleave'
+import { Barrel } from './Barrel'
+import { Tape } from './Tape'
+import type { BarrelSetup, CleaveSetup, FoldSetup, TapeSetup } from '../engine/protein'
 import type { PancreasSetup, SnipSetup } from '../engine/sugar'
 import type { HuntSetup, MealSetup, PacketSetup } from '../engine/food'
 import { Faulttree } from './Faulttree'
@@ -1064,6 +1069,18 @@ export function Diagram({
       break
     case 'panel':
       body = <Panel params={p as unknown as PanelParams} />
+      break
+    case 'fold':
+      body = <Fold params={p as unknown as FoldSetup} />
+      break
+    case 'cleave':
+      body = <Cleave params={p as unknown as CleaveSetup} />
+      break
+    case 'barrel':
+      body = <Barrel params={p as unknown as BarrelSetup} />
+      break
+    case 'tape':
+      body = <Tape params={p as unknown as TapeSetup} />
       break
     case 'faulttree':
       body = <Faulttree params={p as unknown as FaultTreeSetup} />

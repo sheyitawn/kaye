@@ -26,6 +26,7 @@ import { STUDY_MODELS } from './studyPlots'
 import { GUT_MODELS } from './gutPlots'
 import { SUGAR_MODELS } from './sugarPlots'
 import { FAT_MODELS } from './fatPlots'
+import { PROTEIN_MODELS } from './proteinPlots'
 import { alias, convolve, correlate, decibels, gainAt, invert, normals, notch, recurse, sd, spectrum, windowedSinc } from './signals'
 
 export type Pt = [number, number]
@@ -521,7 +522,7 @@ export const blend: PlotModel = (input) => {
   }
 }
 
-export const MODELS = { loop, attenuation, spread, 'pid-error': pidError, odometry, 'flat-earth': flatEarth, stretch, gust: gustPlot, rolling, 'box-km': boxKm, alias: aliasPlot, average: averagePlot, steps: stepsPlot, filter: filterPlot, response: responsePlot, spectrum: spectrumPlot, match: matchPlot, echo: echoPlot, lagged, blend, ...MOTION_MODELS, ...STAY_MODELS, ...CALC_MODELS, ...CHANCE_MODELS, ...FILTER_MODELS, ...KALMAN_MODELS, ...BEND_MODELS, ...STEER_MODELS, ...MAP_MODELS, ...SEA_MODELS, ...ROAD_MODELS, ...MACHINE_MODELS, ...NET_MODELS, ...TRUST_MODELS, ...FOOD_MODELS, ...STUDY_MODELS, ...GUT_MODELS, ...SUGAR_MODELS, ...FAT_MODELS, ...EVIDENCE_MODELS, ...LOOP_MODELS } as const
+export const MODELS = { loop, attenuation, spread, 'pid-error': pidError, odometry, 'flat-earth': flatEarth, stretch, gust: gustPlot, rolling, 'box-km': boxKm, alias: aliasPlot, average: averagePlot, steps: stepsPlot, filter: filterPlot, response: responsePlot, spectrum: spectrumPlot, match: matchPlot, echo: echoPlot, lagged, blend, ...MOTION_MODELS, ...STAY_MODELS, ...CALC_MODELS, ...CHANCE_MODELS, ...FILTER_MODELS, ...KALMAN_MODELS, ...BEND_MODELS, ...STEER_MODELS, ...MAP_MODELS, ...SEA_MODELS, ...ROAD_MODELS, ...MACHINE_MODELS, ...NET_MODELS, ...TRUST_MODELS, ...FOOD_MODELS, ...STUDY_MODELS, ...GUT_MODELS, ...SUGAR_MODELS, ...FAT_MODELS, ...PROTEIN_MODELS, ...EVIDENCE_MODELS, ...LOOP_MODELS } as const
 export type PlotModelName = keyof typeof MODELS
 
 /** Round numbers for axis ticks, about n of them. */
